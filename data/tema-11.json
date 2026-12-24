@@ -1,0 +1,1292 @@
+{
+ "tema": 11,
+ "titol": "Electricitat",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "11mag",
+   "bloc": "Magnituds i lleis",
+   "titol": "Les magnituds elèctriques",
+   "p": "7-8",
+   "tipus": "taula",
+   "cols": [
+    "Magnitud",
+    "Unitat",
+    "Símbol",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Càrrega",
+     "Coulomb",
+     "C",
+     "Quantitat d'electrons"
+    ],
+    [
+     "=Intensitat",
+     "Ampere",
+     "A",
+     "Electrons que passen per segon"
+    ],
+    [
+     "=Tensió",
+     "Volt",
+     "V",
+     "Força que empeny els electrons"
+    ],
+    [
+     "=Resistència",
+     "Ohm",
+     {
+      "t": "Ω",
+      "alt": [
+       "ohm",
+       "ohms"
+      ]
+     },
+     "Oposició al pas del corrent"
+    ],
+    [
+     "=Potència",
+     "Watt",
+     "W",
+     "Energia per unitat de temps"
+    ],
+    [
+     "=Energia",
+     "Quilowatt hora",
+     "kWh",
+     "El que es paga a la factura"
+    ]
+   ],
+   "trampes": [
+    "Farad",
+    "Ah",
+    "var"
+   ],
+   "ic": [
+    "⚡",
+    "🌊",
+    "💪",
+    "🚧",
+    "💡",
+    "🧾"
+   ],
+   "trampa": "(81/23 i 81/18) La càrrega es mesura en coulombs, no en amperes. No confonguis Wh (energia) amb Ah (capacitat)."
+  },
+  {
+   "id": "11exe",
+   "bloc": "Magnituds i lleis",
+   "titol": "Ordres de magnitud",
+   "p": "7-8",
+   "tipus": "taula",
+   "cols": [
+    "Aparell",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Carregador de mòbil",
+     "5–15 W"
+    ],
+    [
+     "=Bombeta LED",
+     "10–40 W"
+    ],
+    [
+     "=Forn de cuina",
+     "2 kW"
+    ],
+    [
+     "=Cotxe Tesla Model 3",
+     "200–400 kW"
+    ],
+    [
+     "=Central nuclear Vandellòs II",
+     "1 GW"
+    ]
+   ],
+   "trampes": [
+    "100 W",
+    "50 kW",
+    "1 MW"
+   ],
+   "ic": [
+    "📱",
+    "💡",
+    "🍕",
+    "🚗",
+    "☢️"
+   ],
+   "ordre": "De menys a més potència",
+   "nota": "Rentadora: 8-12 A. Bateria d'un cotxe elèctric: 40-90 kWh; híbrid endollable: 10-20 kWh."
+  },
+  {
+   "id": "11ohm",
+   "bloc": "Magnituds i lleis",
+   "titol": "Les fórmules",
+   "p": "9-13",
+   "tipus": "taula",
+   "cols": [
+    "Busques",
+    "Fórmula"
+   ],
+   "files": [
+    [
+     "=Tensió",
+     "I · R"
+    ],
+    [
+     "=Intensitat",
+     "V / R"
+    ],
+    [
+     "=Resistència",
+     "V / I"
+    ],
+    [
+     "=Potència amb tensió i intensitat",
+     "V · I"
+    ],
+    [
+     "=Potència amb intensitat i resistència",
+     "I² · R"
+    ],
+    [
+     "=Calor per efecte Joule",
+     "I² · R · t"
+    ],
+    [
+     "=Energia consumida",
+     "P · t"
+    ],
+    [
+     "=Resistència total en sèrie",
+     {
+      "t": "R1 + R2 + R3",
+      "alt": [
+       "R1+R2",
+       "R1+R2+..."
+      ]
+     }
+    ],
+    [
+     "=Resistència total en paral·lel, 1/R =",
+     {
+      "t": "1/R1 + 1/R2 + 1/R3",
+      "alt": [
+       "1/R1+1/R2",
+       "1/R1+1/R2+..."
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "R / V",
+    "I · R²",
+    "V / t"
+   ],
+   "ic": [
+    "💪",
+    "🌊",
+    "🚧",
+    "💡",
+    "🔆",
+    "🔥",
+    "🧾",
+    "➡️",
+    "🔀"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M105 12L25 138H185Z\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M65 76H145M105 76V138\" stroke=\"#c62828\" stroke-width=\"4\"/><g font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b71c1c\"><text x=\"105\" y=\"64\">V</text><text x=\"73\" y=\"122\">I</text><text x=\"137\" y=\"122\">R</text></g><path d=\"M315 12L235 138H395Z\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M275 76H355M315 76V138\" stroke=\"#c62828\" stroke-width=\"4\"/><g font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b71c1c\"><text x=\"315\" y=\"64\">P</text><text x=\"283\" y=\"122\">V</text><text x=\"347\" y=\"122\">I</text></g></svg>",
+   "truc": "Tapa la lletra que busques: el que queda és la fórmula.",
+   "trampa": "(81/18) La intensitat és proporcional a la tensió i inversa a la resistència."
+  },
+  {
+   "id": "11pas",
+   "bloc": "Magnituds i lleis",
+   "titol": "Què passa si…",
+   "p": "9-11",
+   "tipus": "taula",
+   "cols": [
+    "Si…",
+    "Passa que"
+   ],
+   "files": [
+    [
+     "=Dobles la intensitat, la calor",
+     "Es fa 4 vegades més gran"
+    ],
+    [
+     "=Dobles la tensió, la intensitat",
+     "Es dobla"
+    ],
+    [
+     "=Dobles la resistència, la intensitat",
+     "Es fa la meitat"
+    ],
+    [
+     "=Dobles el temps, la calor es fa",
+     "El doble"
+    ],
+    [
+     "=Vols la mateixa potència amb menys tensió",
+     "Cal més intensitat"
+    ]
+   ],
+   "trampes": [
+    "No canvia",
+    "Es fa 8 vegades més gran"
+   ],
+   "ic": [
+    "🔥",
+    "💪",
+    "🚧",
+    "⏱️",
+    "🔌"
+   ],
+   "truc": "Per això les línies de transport van a molta tensió: menys intensitat i menys pèrdues.",
+   "trampa": "(81/16 i 81/19.2) La calor que fa el corrent en passar és l'efecte Joule."
+  },
+  {
+   "id": "11mat",
+   "bloc": "Magnituds i lleis",
+   "titol": "Conductors i aïllants",
+   "p": "6",
+   "tipus": "arbre",
+   "arrel": "Materials",
+   "nodes": [
+    {
+     "t": "Conductors",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Coure"
+      },
+      {
+       "t": "Alumini"
+      },
+      {
+       "t": "Aigua amb sals"
+      }
+     ]
+    },
+    {
+     "t": "Semiconductors",
+     "fix": 1,
+     "k": 3,
+     "f": [
+      {
+       "t": "Silici"
+      },
+      {
+       "t": "Germani"
+      }
+     ]
+    },
+    {
+     "t": "Aïllants",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Plàstic"
+      },
+      {
+       "t": "Goma"
+      },
+      {
+       "t": "Vidre"
+      },
+      {
+       "t": "Ceràmica"
+      },
+      {
+       "t": "Fusta seca"
+      },
+      {
+       "t": "Aire"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Fusta mullada",
+    "Terra humida"
+   ],
+   "truc": "Curt i gruixut, condueix més. Llarg i prim, menys.",
+   "trampa": "Un aïllant deixa de ser-ho si s'arriba a la seva tensió de ruptura: un llamp travessa l'aire."
+  },
+  {
+   "id": "11sep",
+   "bloc": "Circuits",
+   "titol": "Sèrie o paral·lel",
+   "p": "12-14",
+   "tipus": "taula",
+   "cols": [
+    "Circuit",
+    "Nom",
+    "Intensitat",
+    "Tensió",
+    "Si un falla"
+   ],
+   "files": [
+    [
+     "=Les bombetes van una darrere l'altra",
+     "Sèrie",
+     "La mateixa a tot arreu",
+     "Es reparteix",
+     "S'apaguen tots"
+    ],
+    [
+     "=Cada bombeta té el seu camí",
+     "Paral·lel",
+     "Es reparteix per branques",
+     "La mateixa a cada branca",
+     "Els altres funcionen"
+    ]
+   ],
+   "trampes": [
+    "Triangle",
+    "Es dobla"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 220 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M21 54V28H205V126H21V96\" fill=\"none\" stroke=\"#333\" stroke-width=\"5\"/><rect x=\"4\" y=\"54\" width=\"34\" height=\"42\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"4\"/><text x=\"21\" y=\"83\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#c62828\">V</text><circle cx=\"85\" cy=\"28\" r=\"17\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M73 16L97 40M97 16L73 40\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"28\" r=\"17\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M138 16L162 40M162 16L138 40\" stroke=\"#333\" stroke-width=\"3\"/></svg>",
+    "<svg viewBox=\"0 0 220 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M21 54V20H190V130H21V96M110 20V130\" fill=\"none\" stroke=\"#333\" stroke-width=\"5\"/><rect x=\"4\" y=\"54\" width=\"34\" height=\"42\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"4\"/><text x=\"21\" y=\"83\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#c62828\">V</text><circle cx=\"110\" cy=\"75\" r=\"17\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M98 63L122 87M122 63L98 87\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"75\" r=\"17\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M178 63L202 87M202 63L178 87\" stroke=\"#333\" stroke-width=\"3\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Sèrie, un sol camí: tots tenen la mateixa intensitat. Paral·lel, molts camins: la mateixa tensió.",
+   "trampa": "Els guants i les botes dielèctriques van en sèrie amb el cos: hi sumen resistència."
+  },
+  {
+   "id": "11mes",
+   "bloc": "Circuits",
+   "titol": "Com es connecta cada cosa",
+   "p": "12-14",
+   "tipus": "taula",
+   "cols": [
+    "Element",
+    "Connexió"
+   ],
+   "files": [
+    [
+     "=Amperímetre",
+     "En sèrie"
+    ],
+    [
+     "=Voltímetre",
+     "En paral·lel"
+    ],
+    [
+     "=Els aparells d'una casa",
+     "En paral·lel, cada un pel seu compte"
+    ],
+    [
+     "=Guants, botes i banqueta aïllant",
+     "En sèrie amb el nostre cos"
+    ]
+   ],
+   "trampes": [
+    "En triangle",
+    "Sense connectar"
+   ],
+   "ic": [
+    "🌊",
+    "💪",
+    "🏠",
+    "🧤"
+   ],
+   "truc": "Amperímetre: tot el corrent li ha de passar per dins. Voltímetre: mira de fora.",
+   "trampa": "Ha sortit a la 81/16 i a la 81/21.",
+   "nota": "Els aparells de mesura són preguntes oficials; el manual no en parla."
+  },
+  {
+   "id": "11ele",
+   "bloc": "Circuits",
+   "titol": "Parts d'un circuit",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Part",
+    "Funció"
+   ],
+   "files": [
+    [
+     "=Font de tensió",
+     "Crea la diferència de potencial"
+    ],
+    [
+     "=Conductors",
+     "Porten el corrent"
+    ],
+    [
+     "=Receptor",
+     "Converteix l'energia en llum, calor o moviment"
+    ],
+    [
+     "=Interruptor",
+     "Obre o tanca el circuit"
+    ]
+   ],
+   "trampes": [
+    "Puja la resistència del terra",
+    "Emmagatzema neutres"
+   ],
+   "ic": [
+    "🔋",
+    "🧵",
+    "💡",
+    "🎚️"
+   ],
+   "truc": "Perquè passi corrent calen dues coses: tensió i circuit tancat."
+  },
+  {
+   "id": "11hid",
+   "bloc": "Circuits",
+   "titol": "El símil de l'aigua",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Elèctric",
+    "Hidràulic"
+   ],
+   "files": [
+    [
+     "=Tensió",
+     "Pressió"
+    ],
+    [
+     "=Intensitat",
+     "Cabal"
+    ],
+    [
+     "=Resistència",
+     "Escanyament"
+    ],
+    [
+     "=Caiguda de tensió",
+     "Pèrdua de càrrega"
+    ],
+    [
+     "=Càrrega",
+     "Volum d'aigua"
+    ],
+    [
+     "=Generador",
+     "Bomba"
+    ],
+    [
+     "=Interruptor",
+     "Vàlvula"
+    ],
+    [
+     "=Motor",
+     "Turbina"
+    ],
+    [
+     "=Circuit obert",
+     "Vàlvula tancada"
+    ],
+    [
+     "=Circuit tancat",
+     "Vàlvula oberta"
+    ]
+   ],
+   "trampes": [
+    "Manegot",
+    "Ràcord"
+   ],
+   "ic": [
+    "💪",
+    "🌊",
+    "🚧",
+    "📉",
+    "⚡",
+    "🔋",
+    "🎚️",
+    "⚙️",
+    "⭕",
+    "🔗"
+   ],
+   "truc": "El volt empeny, l'ampere corre i l'ohm frena.",
+   "trampa": "Va al revés: circuit OBERT vol dir vàlvula TANCADA."
+  },
+  {
+   "id": "11cor",
+   "bloc": "Corrent altern i continu",
+   "titol": "Els tipus de corrent",
+   "p": "15-18",
+   "tipus": "taula",
+   "cols": [
+    "Ona",
+    "Nom",
+    "Com és",
+    "On es fa servir"
+   ],
+   "files": [
+    [
+     "=Una línia recta que no canvia",
+     "Continu (DC)",
+     "Sempre el mateix sentit",
+     "Piles, bateries i plaques solars"
+    ],
+    [
+     "=Una ona que puja i baixa",
+     "Altern monofàsic",
+     "Canvia de sentit",
+     "Habitatges"
+    ],
+    [
+     "=Tres ones desfasades",
+     "Altern trifàsic",
+     "Tres ones desfasades 120°",
+     "Indústria i motors"
+    ]
+   ],
+   "trampes": [
+    "Dues ones a 90°",
+    "Corrent estàtic"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 65H200\" stroke=\"#90a4ae\" stroke-width=\"3\"/><path d=\"M10 32H200\" stroke=\"#1f5fbf\" stroke-width=\"6\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 65H200\" stroke=\"#90a4ae\" stroke-width=\"3\"/><path d=\"M10 65.0L14 53.5L18 42.7L22 33.6L26 26.6L30 22.3L34 21.0L38 22.8L42 27.5L46 34.9L50 44.3L54 55.3L58 66.8L62 78.3L66 88.8L70 97.7L74 104.3L78 108.1L82 108.9L86 106.7L90 101.5L94 93.8L98 84.0L102 72.9L106 61.3L110 50.0L114 39.6L118 31.1L122 24.9L126 21.6L130 21.2L134 24.0L138 29.6L142 37.7L146 47.7L150 58.9L154 70.5L158 81.8L162 91.8L166 100.0L170 105.8L174 108.7L178 108.5L182 105.3L186 99.3L190 90.9L194 80.6L198 69.3\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"5\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 65H200\" stroke=\"#90a4ae\" stroke-width=\"3\"/><path d=\"M10 65.0L14 53.5L18 42.7L22 33.6L26 26.6L30 22.3L34 21.0L38 22.8L42 27.5L46 34.9L50 44.3L54 55.3L58 66.8L62 78.3L66 88.8L70 97.7L74 104.3L78 108.1L82 108.9L86 106.7L90 101.5L94 93.8L98 84.0L102 72.9L106 61.3L110 50.0L114 39.6L118 31.1L122 24.9L126 21.6L130 21.2L134 24.0L138 29.6L142 37.7L146 47.7L150 58.9L154 70.5L158 81.8L162 91.8L166 100.0L170 105.8L174 108.7L178 108.5L182 105.3L186 99.3L190 90.9L194 80.6L198 69.3\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M10 26.9L14 34.0L18 43.3L22 54.1L26 65.6L30 77.1L34 87.8L38 96.9L42 103.7L46 107.8L50 109.0L54 107.0L58 102.2L62 94.7L66 85.1L70 74.1L74 62.5L78 51.1L82 40.7L86 31.9L90 25.5L94 21.8L98 21.1L102 23.5L106 28.9L110 36.7L114 46.5L118 57.7L122 69.3L126 80.6L130 90.9L134 99.3L138 105.3L142 108.5L146 108.7L150 105.8L154 100.0L158 91.8L162 81.8L166 70.5L170 58.9L174 47.7L178 37.7L182 29.6L186 24.0L190 21.2L194 21.6L198 24.9\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"5\"/><path d=\"M10 103.1L14 107.5L18 109.0L22 107.4L26 102.8L30 95.6L34 86.2L38 75.3L42 63.8L46 52.3L50 41.7L54 32.7L58 26.0L62 22.0L66 21.1L70 23.2L74 28.2L78 35.8L82 45.4L86 56.5L90 68.1L94 79.5L98 89.9L102 98.5L106 104.8L110 108.3L114 108.8L118 106.2L122 100.8L126 92.8L130 82.9L134 71.7L138 60.1L142 48.8L146 38.6L150 30.3L154 24.4L158 21.4L162 21.4L166 24.4L170 30.3L174 38.6L178 48.8L182 60.1L186 71.7L190 82.9L194 92.8L198 100.8\" fill=\"none\" stroke=\"#1f7a3a\" stroke-width=\"5\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "DC, directe. AC, altern: va i ve."
+  },
+  {
+   "id": "11xar",
+   "bloc": "Corrent altern i continu",
+   "titol": "Xifres de la xarxa europea",
+   "p": "16-18",
+   "tipus": "taula",
+   "cols": [
+    "Dada",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Freqüència",
+     "50 Hz"
+    ],
+    [
+     "=Durada d'un cicle",
+     "20 ms"
+    ],
+    [
+     "=Canvis de sentit per segon",
+     "100"
+    ],
+    [
+     "=Entre fase i neutre",
+     "230 V"
+    ],
+    [
+     "=Pic entre fase i neutre",
+     "325 V"
+    ],
+    [
+     "=Entre dues fases",
+     "400 V"
+    ],
+    [
+     "=Pic entre dues fases",
+     "566 V"
+    ],
+    [
+     "=Desfasament del trifàsic",
+     "120°"
+    ]
+   ],
+   "trampes": [
+    "60 Hz",
+    "125 V",
+    "90°"
+   ],
+   "ic": [
+    "〰️",
+    "⏱️",
+    "🔄",
+    "🏠",
+    "⛰️",
+    "🏭",
+    "🏔️",
+    "📐"
+   ],
+   "truc": "El pic és el valor eficaç multiplicat per 1,41.",
+   "trampa": "230 V i 400 V són valors eficaços, no de pic."
+  },
+  {
+   "id": "11cve",
+   "bloc": "Corrent altern i continu",
+   "titol": "Càrregues en altern",
+   "p": "19",
+   "tipus": "taula",
+   "cols": [
+    "Càrrega",
+    "La intensitat va",
+    "Exemples"
+   ],
+   "files": [
+    [
+     "=Resistiva",
+     "En fase amb la tensió",
+     "Estufa i torradora"
+    ],
+    [
+     "=Inductiva",
+     "Endarrerida",
+     "Motors i transformadors"
+    ],
+    [
+     "=Capacitiva",
+     "Avançada",
+     "Condensadors i fonts d'alimentació"
+    ]
+   ],
+   "trampes": [
+    "Al doble de freqüència",
+    "Piles"
+   ],
+   "ic": [
+    "🔥",
+    "🌀",
+    "🔋"
+   ],
+   "truc": "El cotxe i el remolc: barra rígida, van junts; molla, el remolc va tard."
+  },
+  {
+   "id": "11pqs",
+   "bloc": "Corrent altern i continu",
+   "titol": "Les tres potències",
+   "p": "20",
+   "tipus": "taula",
+   "cols": [
+    "Potència",
+    "Lletra",
+    "Unitat",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Activa",
+     "P",
+     "W",
+     "La que fa feina"
+    ],
+    [
+     "=Reactiva",
+     "Q",
+     "var",
+     "La que va i ve pels camps"
+    ],
+    [
+     "=Aparent",
+     "S",
+     "VA",
+     "La total que dona la xarxa"
+    ]
+   ],
+   "trampes": [
+    "Ah",
+    "La que es perd en calor"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M150 14H270L256 156H164Z\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M155 62H265L254 153H166Z\" fill=\"#ffb300\"/><g font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#333\"><text x=\"210\" y=\"46\">Q escuma</text><text x=\"210\" y=\"114\">P cervesa</text></g><path d=\"M290 14h12v142h-12\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"4\"/><text x=\"308\" y=\"92\" font-size=\"16\" font-weight=\"700\" fill=\"#c62828\">S got sencer</text></svg>",
+   "truc": "El got de cervesa. El factor de potència és P / S: quina part del got pots beure.",
+   "trampa": "Un generador de 10 kVA potser només dona 8 o 9 kW útils si alimenta motors."
+  },
+  {
+   "id": "11con",
+   "bloc": "Corrent altern i continu",
+   "titol": "Convertir el corrent",
+   "p": "21-23",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Nom",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=AC a DC",
+     "Rectificació",
+     "Carregador de mòbil"
+    ],
+    [
+     "=DC a AC",
+     "Inversió",
+     "Plaques solars a la xarxa"
+    ],
+    [
+     "=AC a AC, canviant la tensió",
+     "Transformador",
+     "Subestació"
+    ],
+    [
+     "=Electricitat a moviment",
+     "Motor",
+     "Ventilador"
+    ],
+    [
+     "=Moviment a electricitat",
+     "Generador",
+     "Aerogenerador"
+    ]
+   ],
+   "trampes": [
+    "Condensació",
+    "Fusible"
+   ],
+   "ic": [
+    "🔌",
+    "☀️",
+    "🏗️",
+    "🌀",
+    "🌬️"
+   ],
+   "truc": "Rectificar és fer recte: l'ona es torna línia.",
+   "trampa": "El transformador només funciona amb corrent altern."
+  },
+  {
+   "id": "11seg",
+   "bloc": "Riscos per a les persones",
+   "titol": "Tensions i corrent de perill",
+   "p": "24",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Altern (AC)",
+    "Continu (DC)"
+   ],
+   "files": [
+    [
+     "=Ambient sec: segur per sota de",
+     "50 V",
+     "120 V"
+    ],
+    [
+     "=Ambient humit: segur per sota de",
+     "25 V",
+     "60 V"
+    ],
+    [
+     "=Llindar de fibril·lació",
+     "30 mA",
+     "=No en fa, però pot aturar el cor"
+    ]
+   ],
+   "trampes": [
+    "230 V",
+    "10 mA",
+    "75 V"
+   ],
+   "ic": [
+    "☀️",
+    "💧",
+    "💔"
+   ],
+   "truc": "Mullat, la meitat: de 50 a 25 i de 120 a 60.",
+   "trampa": "(81/21) 25 mA amb 2.000 Ω són 50 V: la llei d'Ohm aplicada al cos."
+  },
+  {
+   "id": "11efe",
+   "bloc": "Riscos per a les persones",
+   "titol": "Efectes sobre el cos",
+   "p": "24",
+   "tipus": "taula",
+   "cols": [
+    "Efecte",
+    "Per què passa"
+   ],
+   "files": [
+    [
+     "=Fibril·lació ventricular",
+     "L'altern desorganitza el cor"
+    ],
+    [
+     "=Cremades",
+     "Efecte Joule dins del cos"
+    ],
+    [
+     "=No poder deixar anar el cable",
+     "Contraccions musculars"
+    ],
+    [
+     "=Aturada respiratòria",
+     "Es contreuen els músculs del tòrax"
+    ]
+   ],
+   "trampes": [
+    "Manca de sucre a la sang",
+    "Baixa la temperatura"
+   ],
+   "ic": [
+    "💔",
+    "🔥",
+    "✊",
+    "🫁"
+   ],
+   "truc": "Xoc elèctric és el pas del corrent. Electrocució, quan causa la mort.",
+   "trampa": "El recorregut més perillós és el que passa pel cor: de mà a mà o de mà a peu. (81/25) La potència aparent de la xarxa no hi influeix."
+  },
+  {
+   "id": "11res",
+   "bloc": "Riscos per a les persones",
+   "titol": "La resistència del cos",
+   "p": "24",
+   "tipus": "taula",
+   "cols": [
+    "Factor",
+    "Efecte"
+   ],
+   "files": [
+    [
+     "=Pell humida o suada",
+     "Hi baixa moltíssim"
+    ],
+    [
+     "=Més tensió aplicada",
+     "Tendeix a disminuir"
+    ],
+    [
+     "=Guants i botes aïllants",
+     "Hi sumen resistència"
+    ]
+   ],
+   "trampes": [
+    "No hi té cap efecte",
+    "L'augmenta el doble"
+   ],
+   "ic": [
+    "💦",
+    "⚡",
+    "🧤"
+   ],
+   "truc": "Menys resistència, més corrent, més perill."
+  },
+  {
+   "id": "11cos",
+   "bloc": "Riscos per a les persones",
+   "titol": "El cos i el circuit",
+   "p": "25",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Exemple",
+    "Risc"
+   ],
+   "files": [
+    [
+     "=No en formem part",
+     "L'ocell al cable",
+     "No passa corrent, si no toquem res més"
+    ],
+    [
+     "=Som el circuit, en sèrie",
+     "Tocar la fase i el terra",
+     "Màxim"
+    ],
+    [
+     "=En som una part, en paral·lel",
+     "Tocar un camió grua que toca una línia",
+     "Depèn de la nostra resistència"
+    ]
+   ],
+   "trampes": [
+    "Zero sempre",
+    "Tocar un guant de goma"
+   ],
+   "ic": [
+    "🐦",
+    "⚡",
+    "🏗️"
+   ],
+   "truc": "El terra està connectat al neutre: si toques una fase, el terra tanca el circuit."
+  },
+  {
+   "id": "11pas2",
+   "bloc": "Riscos per a les persones",
+   "titol": "La tensió de pas",
+   "p": "25-26",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Com"
+   ],
+   "files": [
+    [
+     "=Com més a prop del cable",
+     "Més tensió entre els peus"
+    ],
+    [
+     "=Com més llarga la passa",
+     "Més corrent pel cos"
+    ],
+    [
+     "=Com s'ha de caminar",
+     "Passes petites amb els peus junts"
+    ],
+    [
+     "=Què no s'ha de fer mai",
+     "Estirar-se o caure"
+    ]
+   ],
+   "trampes": [
+    "Córrer a grans gambades",
+    "Res, si portes botes de carrer"
+   ],
+   "ic": [
+    "📍",
+    "👣",
+    "🐧",
+    "🚫"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 175\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"210\" cy=\"142\" rx=\"40\" ry=\"7\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/><ellipse cx=\"210\" cy=\"142\" rx=\"95\" ry=\"16\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/><ellipse cx=\"210\" cy=\"142\" rx=\"150\" ry=\"25\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/><ellipse cx=\"210\" cy=\"142\" rx=\"200\" ry=\"33\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/><path d=\"M210 6V96\" stroke=\"#333\" stroke-width=\"6\"/><path d=\"M216 90l-20 30h14l-8 26 26-36h-15l11-20z\" fill=\"#ffb300\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"62\" r=\"11\" fill=\"#c62828\"/><path d=\"M100 73V104M100 104L75 138M100 104L125 138M87 84H113\" stroke=\"#c62828\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"320\" cy=\"62\" r=\"11\" fill=\"#1f7a3a\"/><path d=\"M320 73V104M320 104L316 138M320 104L324 138M307 84H333\" stroke=\"#1f7a3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>",
+   "truc": "Camina com un pingüí.",
+   "nota": "Als centres de transformació, el terra està mallat i connectat per reduir-la."
+  },
+  {
+   "id": "11ins",
+   "bloc": "Riscos per a les persones",
+   "titol": "Riscos per a les instal·lacions",
+   "p": "26-27",
+   "tipus": "taula",
+   "cols": [
+    "Risc",
+    "Què passa"
+   ],
+   "files": [
+    [
+     "=Arc elèctric",
+     "L'aire es ionitza i el corrent salta"
+    ],
+    [
+     "=Incendi",
+     "Un mal contacte escalfa els cables"
+    ],
+    [
+     "=Explosió",
+     "Una espurna encén gas o pols"
+    ],
+    [
+     "=Sobretensió",
+     "Es fa malbé l'aïllament"
+    ],
+    [
+     "=Subtensió",
+     "L'aparell demana més corrent i s'escalfa"
+    ]
+   ],
+   "trampes": [
+    "Es talla la freqüència",
+    "El cable es refreda"
+   ],
+   "ic": [
+    "⚡",
+    "🔥",
+    "💥",
+    "📈",
+    "📉"
+   ],
+   "trampa": "Una tensió massa baixa també és perillosa."
+  },
+  {
+   "id": "11c1",
+   "bloc": "Magnituds i lleis",
+   "titol": "Càlculs: Ohm, potència i energia",
+   "p": "7-11",
+   "tipus": "calcul",
+   "formules": [
+    "I = V ÷ R · V = I · R · R = V ÷ I",
+    "P = V · I · P = I² · R",
+    "E = P · t (Wh)"
+   ],
+   "problemes": [
+    {
+     "k": "int",
+     "t": "Intensitat",
+     "v": {
+      "v": [
+       12,
+       24,
+       230
+      ],
+      "z": [
+       2,
+       4,
+       10
+      ]
+     },
+     "q": "Quin corrent passa per {z} Ω connectats a {v} V?",
+     "f": "v/z",
+     "u": "A",
+     "s": "{v} ÷ {z} = {r} A"
+    },
+    {
+     "k": "ten",
+     "t": "Tensió",
+     "v": {
+      "i": [
+       2,
+       4,
+       5,
+       10
+      ],
+      "z": [
+       3,
+       5,
+       23
+      ]
+     },
+     "q": "Per una resistència de {z} Ω passen {i} A. Quina tensió hi ha?",
+     "f": "i*z",
+     "u": "V",
+     "s": "{i} × {z} = {r} V"
+    },
+    {
+     "k": "res",
+     "t": "Resistència",
+     "v": {
+      "v": [
+       2,
+       12,
+       24,
+       230
+      ],
+      "i": [
+       2,
+       4,
+       10
+      ]
+     },
+     "q": "Amb {v} V circulen {i} A. Quina és la resistència?",
+     "f": "v/i",
+     "u": "Ω",
+     "s": "{v} ÷ {i} = {r} Ω"
+    },
+    {
+     "k": "pot",
+     "t": "Potència",
+     "v": {
+      "v": [
+       12,
+       230
+      ],
+      "i": [
+       2,
+       5,
+       10,
+       16
+      ]
+     },
+     "q": "Quina potència té un aparell de {v} V i {i} A?",
+     "f": "v*i",
+     "u": "W",
+     "s": "{v} × {i} = {r} W"
+    },
+    {
+     "k": "est",
+     "t": "Potència d'una estufa",
+     "v": {
+      "z": [
+       23,
+       46,
+       115
+      ]
+     },
+     "q": "Endolles una estufa de {z} Ω a 230 V. Quina potència fa?",
+     "f": "230*230/z",
+     "u": "W",
+     "s": "I = 230 ÷ {z}; P = 230 × I = {r} W"
+    },
+    {
+     "k": "ene",
+     "t": "Energia",
+     "v": {
+      "p": [
+       10,
+       100,
+       1000,
+       2000
+      ],
+      "h": [
+       2,
+       5,
+       10
+      ]
+     },
+     "q": "Quants Wh consumeix un aparell de {p} W en {h} hores?",
+     "f": "p*h",
+     "u": "Wh",
+     "s": "{p} × {h} = {r} Wh"
+    },
+    {
+     "k": "cos",
+     "t": "Corrent pel cos",
+     "v": {
+      "v": [
+       50,
+       120,
+       230,
+       400
+      ],
+      "z": [
+       600,
+       1000,
+       2000
+      ]
+     },
+     "q": "Toques {v} V i el teu cos té {z} Ω. Quants mA et travessen?",
+     "f": "v/z*1000",
+     "u": "mA",
+     "s": "{v} ÷ {z} × 1.000 = {r} mA (perill a partir de 30)"
+    },
+    {
+     "k": "jou",
+     "t": "Calor per efecte Joule",
+     "v": {
+      "i": [
+       2,
+       5,
+       10
+      ],
+      "z": [
+       4,
+       10,
+       20
+      ],
+      "s": [
+       10,
+       60
+      ]
+     },
+     "q": "Passen {i} A per {z} Ω durant {s} s. Quants joules de calor fan?",
+     "f": "i*i*z*s",
+     "u": "J",
+     "s": "{i}² × {z} × {s} = {r} J"
+    }
+   ],
+   "trampa": "(81/25) 120 V amb 600 Ω són 200 mA: risc alt de fibril·lació."
+  },
+  {
+   "id": "11c2",
+   "bloc": "Circuits",
+   "titol": "Càlculs: sèrie i paral·lel",
+   "p": "12-18",
+   "tipus": "calcul",
+   "formules": [
+    "Sèrie: R total = R1 + R2",
+    "Paral·lel, dues resistències: R1 · R2 ÷ (R1 + R2)",
+    "Trifàsic equilibrat: P = 3 · P fase"
+   ],
+   "problemes": [
+    {
+     "k": "ser",
+     "t": "Resistència en sèrie",
+     "v": {
+      "a": [
+       2,
+       4,
+       10
+      ],
+      "b": [
+       3,
+       6,
+       20
+      ],
+      "c": [
+       5,
+       8
+      ]
+     },
+     "q": "Quina resistència total fan {a}, {b} i {c} Ω en sèrie?",
+     "f": "a+b+c",
+     "u": "Ω",
+     "s": "{a} + {b} + {c} = {r} Ω"
+    },
+    {
+     "k": "par",
+     "t": "Resistència en paral·lel",
+     "v": {
+      "a": [
+       3,
+       6,
+       12
+      ],
+      "b": [
+       6,
+       12
+      ]
+     },
+     "q": "Quina resistència total fan {a} i {b} Ω en paral·lel?",
+     "f": "a*b/(a+b)",
+     "u": "Ω",
+     "s": "{a} × {b} ÷ ({a} + {b}) = {r} Ω"
+    },
+    {
+     "k": "fon",
+     "t": "Tensió de la font en sèrie",
+     "v": {
+      "n": [
+       2,
+       3,
+       4
+      ],
+      "z": [
+       2,
+       3,
+       5
+      ],
+      "i": [
+       2,
+       4
+      ]
+     },
+     "q": "Quina tensió ha de tenir la font per fer passar {i} A per {n} bombetes de {z} Ω en sèrie?",
+     "f": "n*z*i",
+     "u": "V",
+     "s": "({n} × {z}) × {i} = {r} V"
+    },
+    {
+     "k": "bra",
+     "t": "Corrent total en paral·lel",
+     "v": {
+      "v": [
+       12,
+       24
+      ],
+      "a": [
+       2,
+       4
+      ],
+      "b": [
+       3,
+       6
+      ]
+     },
+     "q": "Connectes {a} Ω i {b} Ω en paral·lel a {v} V. Quin corrent total dona la font?",
+     "f": "v/a+v/b",
+     "u": "A",
+     "s": "{v} ÷ {a} + {v} ÷ {b} = {r} A"
+    },
+    {
+     "k": "tri",
+     "t": "Potència trifàsica",
+     "v": {
+      "p": [
+       1000,
+       2500,
+       4000
+      ]
+     },
+     "q": "Cada fase fa {p} W en un sistema equilibrat. Quina és la potència total?",
+     "f": "3*p",
+     "u": "W",
+     "s": "3 × {p} = {r} W"
+    }
+   ],
+   "trampa": "En paral·lel, el resultat sempre és més petit que la resistència més petita."
+  }
+ ]
+}
