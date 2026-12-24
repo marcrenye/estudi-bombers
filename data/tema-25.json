@@ -60,7 +60,12 @@
     7,
     3
    ],
-   "truc": "Esquerre i dret, sempre mirant des de la cua cap al cap.",
+   "truc": [
+    "**El foc és un animal que corre.** Té cap, flancs i cua. El cap mossega i la cua gairebé no es mou.",
+    "**Esquerre i dret, com si anessis a cavall.** Sempre mirant de la cua cap al cap.",
+    "**Eix, la columna vertebral.** De l'inici fins davant de tot.",
+    "**Focus secundari, la guspira que salta.** Fa un foc nou lluny del primer."
+   ],
    "trampa": "Atacar el cap de cara és molt arriscat. Els flancs són el lloc habitual de l'atac directe."
   },
   {
@@ -108,7 +113,11 @@
     "Sector A",
     "Sector 0"
    ],
-   "truc": "eSquerre = Senars. Dret = parells.",
+   "truc": [
+    "**eSquerre, Senars; Dret, parells.** 1, 3 i 5 a l'esquerra. 2, 4 i 6 a la dreta.",
+    "**Com els números d'un carrer.** Senars a una vorera i parells a l'altra.",
+    "**Comencen per la cua.** L'1 i el 2 són els de darrere."
+   ],
    "trampa": "Als Estats Units fan servir lletres (divisions A, B, C) en sentit horari."
   },
   {
@@ -155,7 +164,11 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏙️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌿</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Interfície: doble feina, aturar el foc i protegir la gent."
+   "truc": [
+    "**Blat, bosc, casa i parc.** Una imatge per a cada entorn.",
+    "**Interfície, dues feines.** Aturar el foc i protegir gent i cases.",
+    "**Agrícola, llumí.** Poc combustible, però va molt de pressa amb vent."
+   ]
   },
   {
    "id": "25cap",
@@ -195,7 +208,11 @@
     "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"45\" y=\"70\" width=\"10\" height=\"50\" fill=\"#6d4c41\"/><circle cx=\"50\" cy=\"48\" r=\"28\" fill=\"#2e7d32\"/><rect x=\"135\" y=\"70\" width=\"10\" height=\"50\" fill=\"#6d4c41\"/><circle cx=\"140\" cy=\"48\" r=\"28\" fill=\"#2e7d32\"/><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path transform=\"translate(42 48) scale(1.2)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(42 48) scale(0.6)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(62 60) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(62 60) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(138 48) scale(1.3)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(138 48) scale(0.65)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(95 44) scale(0.9)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(95 44) scale(0.45)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Sota terra, arran de terra i a dalt."
+   "truc": [
+    "**Sota, arran i a dalt.** Subsòl, superfície i capçades.",
+    "**Com més amunt, més ràpid.** Sota terra, setmanes. A les capçades, corre i llança brases.",
+    "**Superfície, el normal.**"
+   ]
   },
   {
    "id": "25cpa",
@@ -231,7 +248,11 @@
     8
    ],
    "ordre": "De menys a més perillós",
-   "truc": "Antorxa: un arbre. Passiu: va amb el terra. Actiu: va sol."
+   "truc": [
+    "**Antorxa, un; passiu, acompanyat; actiu, sol.**",
+    "**Passiu necessita el terra.** Si apagues a baix, cau. A l'actiu ja no li cal.",
+    "**Actiu, el que fa por.** Salta de copa en copa pel seu compte."
+   ]
   },
   {
    "id": "25fla",
@@ -271,7 +292,10 @@
     8
    ],
    "ordre": "De menys a més",
-   "truc": "1, 3 i 5 metres.",
+   "truc": [
+    "**1, 3 i 5.** Fins a la cintura, fins al sostre i més alt que una planta.",
+    "**Pedres, pista i carretera.** El que pot saltar cada una."
+   ],
    "trampa": "El manual no diu què passa entre 3 i 5 metres."
   },
   {
@@ -324,7 +348,11 @@
     3
    ],
    "trampa": "És GIF també si supera la capacitat d'extinció, encara que no arribi a les 500 ha.",
-   "truc": "Paradoxa de l'extinció: com més bé apaguem, més combustible queda i pitjors són els que s'escapen."
+   "truc": [
+    "**1 i 500.** Conat fins a 1 ha; gran incendi a partir de 500.",
+    "**99 i 90, la paradoxa.** El 99 % són petits, però els pocs grans cremen més del 90 %.",
+    "**Com més bé apaguem, més combustible queda.** Per això els que s'escapen són pitjors."
+   ]
   },
   {
    "id": "25ha",
@@ -393,7 +421,11 @@
      "s": "4 × {f} = {r} m"
     }
    ],
-   "truc": "Una hectàrea és un quadrat de 100 × 100 m, com un camp de futbol i mig."
+   "truc": [
+    "**1 ha, 100 × 100 m.** Un camp de futbol i mig, més o menys.",
+    "**m² a ha, treu 4 zeros.** 50.000 m² són 5 ha.",
+    "**Flama × 4, lluny.** Flames de 10 m demanen un radi segur de 40 m."
+   ]
   },
   {
    "id": "25fit",
@@ -439,7 +471,11 @@
     2,
     3
    ],
-   "truc": "Cada estiu dolent en porta una: 86, ADF; 94, Foc Verd; 98, GRAF l'any següent.",
+   "truc": [
+    "**Cada estiu dolent en porta una.** 86, ADF. 94, Foc Verd. I el GRAF, el 99, després de l'estiu del 98.",
+    "**82, el Mundial i el Cos.** Dos naixements el mateix any. Ull: el tema 21 diu 1986.",
+    "**2006, el foc com a eina.** Ja se sap fer servir i es regula."
+   ],
    "trampa": "El GRAF neix l'1 de març de 1999, després del foc de la Catalunya Central de 1998.",
    "nota": "Aquest manual diu 1982 per al Cos de Bombers; el del tema 21 diu 1986."
   },
@@ -499,7 +535,11 @@
     8
    ],
    "ordre": "Per ordre en el temps",
-   "truc": "Continu, Corre, Crema fort, Cases, Coincideixen, Caos: sis C."
+   "truc": [
+    "**Sis C: Continu, Corre, Crema fort, Cases, Coincideixen i Caos.** Una per a cada generació.",
+    "**Cada resposta arregla el problema.** Continu, talles. Corre, corres més. Crema fort, fas foc tècnic. Cases, les defenses. Coincideixen, coordines. Caos, prevens abans.",
+    "**Una per dècada, més o menys.** 50-70, 70-80, 80-2000, 2000-10, 2010 i 2016."
+   ]
   },
   {
    "id": "25pat",
@@ -545,7 +585,11 @@
     "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path d=\"M50 40q0-24 28-22q20-20 44 0q34-2 30 22z\" fill=\"#455a64\"/><path d=\"M104 42l-14 26h14l-10 26\" stroke=\"#fdd835\" stroke-width=\"6\" fill=\"none\"/><path transform=\"translate(150 122) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(150 122) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Tres motors: terreny, vent i combustible. I una sorpresa: la tempesta."
+   "truc": [
+    "**Tres motors i una sorpresa.** Terreny, vent i combustible; la sorpresa és la tempesta.",
+    "**Mira la forma.** Puja pel pendent, topogràfic. Allargat, de vent. Bolet, convectiu. Llamp, tempesta.",
+    "**Convectiu, el que té vida pròpia.** Fa el seu propi vent."
+   ]
   },
   {
    "id": "25con",
@@ -595,7 +639,11 @@
     "☀️",
     "🌙"
    ],
-   "truc": "IN = cap a dins. DOWN = cap avall."
+   "truc": [
+    "**IN, cap a dins; DOWN, cap avall.** Indraft xucla; downdraft cau i s'escampa.",
+    "**Neix, atreu; mor, bufa.** La tempesta que es forma estira el foc. La que descarrega el llança a tot arreu.",
+    "**De dia puja i de nit baixa.** Com la gent que va al cim i torna a sopar."
+   ]
   },
   {
    "id": "25fum",
@@ -634,7 +682,12 @@
     "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path d=\"M48 100L130 14L166 30L74 100Z\" fill=\"#90a4ae\"/><path transform=\"translate(60 122) scale(0.8)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(60 122) scale(0.4)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>",
     "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path d=\"M48 100V60H76V100ZM90 46Q90 14 128 16Q164 20 156 44Q140 58 90 46Z\" fill=\"#90a4ae\"/><path transform=\"translate(60 122) scale(0.8)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(60 122) scale(0.4)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>"
    ],
-   "disseny": "imatges"
+   "disseny": "imatges",
+   "truc": [
+    "**Dreta, tombada i trencada.** Poc vent, vent i vents que canvien.",
+    "**El fum t'assenyala el camí.** Si està inclinat, apunta cap on va el foc.",
+    "**Partida, perill.** A dalt i a baix no bufa igual."
+   ]
   },
   {
    "id": "25col",
@@ -685,7 +738,11 @@
     "🔥"
    ],
    "ordre": "De més humit a més sec, i després la densitat",
-   "truc": "Com més fosca, més seca."
+   "truc": [
+    "**Blanc, humit; negre, sec.** Com més fosca, més seca i més risc.",
+    "**Compacta, fort; difusa, fluix.** Com una veu clara o un murmuri.",
+    "**Moltes columnes, molts focs.** Hi ha focus secundaris."
+   ]
   },
   {
    "id": "25cps",
@@ -720,7 +777,11 @@
     "⛰️",
     "💨"
    ],
-   "truc": "Pendent + vent + orientació = de 0 a 3.",
+   "truc": [
+    "**«POV»: Pendent, Orientació i Vent.** Com un punt de vista: mira els tres.",
+    "**Tres preguntes de sí o no.** És calent? Puja? Té el vent a favor?",
+    "**Calent = li toca el sol.** Al matí, est. Al migdia, sud. A la tarda, oest."
+   ],
    "trampa": "CPS: Campbell Prediction System, creat per Doug Campbell a finals dels anys 80."
   },
   {
@@ -762,7 +823,12 @@
     2,
     8
    ],
-   "ordre": "De menys a més perill, de baix a dalt"
+   "ordre": "De menys a més perill, de baix a dalt",
+   "truc": [
+    "**Fora, poca, mitja i plena.** 0, 1, 2 i 3.",
+    "**Com un semàfor amb tres llums.** Com més encesos, pitjor.",
+    "**3/3, no t'hi posis davant.**"
+   ]
   },
   {
    "id": "25exe",
@@ -801,7 +867,11 @@
     10,
     1
    ],
-   "truc": "Compta quants «sí»: calent? puja? vent a favor?",
+   "truc": [
+    "**Compta els «sí».** Calent? Puja? Vent a favor? El número de sís és la resposta.",
+    "**Sense vent és un no.** No cal que vagi en contra.",
+    "**Sud a les 12, calent segur.** Nord, gairebé sempre fred."
+   ],
    "nota": "El primer i el tercer cas són del manual. Els altres, inventats (Ampliació)."
   },
   {
@@ -841,7 +911,11 @@
     "Encendre un contrafoc"
    ],
    "ordre": "En ordre",
-   "truc": "Què és, com està, on canvia, cap a on va i què fem."
+   "truc": [
+    "**Què és, com està, on canvia, cap a on va i què fem.**",
+    "**És com una visita al metge.** Diagnòstic, estat, canvis, pronòstic i tractament.",
+    "**Actuar és l'últim.** Primer penses quatre vegades."
+   ]
   },
   {
    "id": "25man",
@@ -888,7 +962,11 @@
     "Evacuació",
     "Tir vertical"
    ],
-   "truc": "Directe, mulles o piques el foc. Indirecte, li treus el menjar."
+   "truc": [
+    "**Directe, a la flama; indirecte, al menjar.** O apagues el foc, o li treus el que ha de cremar.",
+    "**Aigua, eina i helicòpter: directe.**",
+    "**Màquina, foc i retardant: indirecte.** Els retardants i les escumes preparen el terreny abans que arribi."
+   ]
   },
   {
    "id": "25ein",
@@ -943,7 +1021,14 @@
     "🧪",
     "🫧"
    ],
-   "trampa": "El foc tècnic només el fa personal format i amb el vistiplau del cap d'intervenció."
+   "trampa": "El foc tècnic només el fa personal format i amb el vistiplau del cap d'intervenció.",
+   "truc": [
+    "**Eina de mà, flama petita.** Fins a 1 m: si et passa la cintura, no.",
+    "**Sòl mineral, terra neta.** Ni una arrel.",
+    "**L'aire no acaba la feina.** Sempre cal rematar a peu.",
+    "**Eixampla des d'un ancoratge; el contrafoc va a trobar-lo.** El primer fa més ampla la línia. El segon és un front nou.",
+    "**Retardant, dura; escuma, vola.**"
+   ]
   },
   {
    "id": "25eta",
@@ -989,7 +1074,11 @@
     1
    ],
    "ordre": "En ordre",
-   "truc": "Fases: Actiu, Estabilitzat, Controlat i Extingit (A-E-C-E).",
+   "truc": [
+    "**A-E-C-E.** Actiu, Estabilitzat, Controlat i Extingit.",
+    "**Atac dues vegades.** Mentre és actiu i mentre s'estabilitza.",
+    "**Etapa és la meva; fase és la del foc.** Atac, remat i rereguarda. No les barregis."
+   ],
    "trampa": "Un remat dolent és la causa més habitual de les represes.",
    "nota": "El manual diu que les etapes i les fases van en paral·lel; la correspondència exacta d'aquesta taula és orientativa."
   },
@@ -1036,7 +1125,12 @@
     "Escales",
     "Speed"
    ],
-   "truc": "Mira, ancora't, parla, fuig i refugia't. En castellà, OACEL.",
+   "truc": [
+    "**Mira, ancora't, parla, fuig i refugia't.** L, A, C, E i S, en ordre.",
+    "**LACES, cordons.** «Laces» vol dir cordons en anglès: lliga-te'ls abans d'entrar.",
+    "**La A val per dos.** Ancoratge i atenció (awareness).",
+    "**E, el camí; S, el lloc.** Ruta i zona segura."
+   ],
    "trampa": "Zona segura: un radi de 4 vegades l'alçada de la flama."
   },
   {
@@ -1078,7 +1172,12 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 424 190\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 30V170\" stroke=\"none\"/><path transform=\"translate(28 40) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(28 40) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(42 64) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(42 64) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(28 88) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(28 88) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(42 112) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(42 112) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(28 136) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(28 136) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(42 160) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(42 160) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path d=\"M66 10V180\" stroke=\"#ff6d00\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/><g transform=\"translate(205 95) rotate(-37)\"><rect x=\"-80\" y=\"-28\" width=\"118\" height=\"56\" rx=\"6\" fill=\"#c62828\"/><rect x=\"42\" y=\"-28\" width=\"38\" height=\"56\" rx=\"8\" fill=\"#8e1b1b\"/><rect x=\"60\" y=\"-22\" width=\"14\" height=\"44\" rx=\"4\" fill=\"#bbdefb\"/></g><path d=\"M66 158L150 158\" stroke=\"none\"/><text x=\"300\" y=\"100\" font-size=\"17\" font-weight=\"700\" fill=\"var(--ink)\">ombra del foc</text><text x=\"78\" y=\"178\" font-size=\"17\" font-weight=\"700\" fill=\"var(--ink)\">front</text></svg>",
    "ordre": "De menys a més greu",
-   "trampa": "La 3 només és si dins de la cabina ja no s'hi pot estar, o si el foc us sorprèn."
+   "trampa": "La 3 només és si dins de la cabina ja no s'hi pot estar, o si el foc us sorprèn.",
+   "truc": [
+    "**Preveure, tancar-se i sortir.** De menys a més desesperat.",
+    "**El camió és la teva casa.** Primer t'hi quedes a dins, amb els ruixadors.",
+    "**Si surts, a l'ombra del camió.** Al costat contrari del foc, amb els baixos coberts."
+   ]
   },
   {
    "id": "25atx",
@@ -1119,7 +1218,13 @@
     "📻",
     "🚒"
    ],
-   "nota": "El «codi vermell» és una correcció oficial del manual. A la situació 3 s'hi afegeix «dotacions atrapades en fase crítica»."
+   "nota": "El «codi vermell» és una correcció oficial del manual. A la situació 3 s'hi afegeix «dotacions atrapades en fase crítica».",
+   "truc": [
+    "**45-60, de biaix.** Ni de cara ni de costat.",
+    "**25 amb pressió, a punt.** La mànega lleugera.",
+    "**Cabina a l'ombra.** La part del darrere del camió rep el foc.",
+    "**«Codi vermell».** Les paraules que tothom entén: ho mana la correcció oficial."
+   ]
   },
   {
    "id": "25ris",
@@ -1163,6 +1268,11 @@
     "🌲",
     "🥵",
     "🚁"
+   ],
+   "truc": [
+    "**Cada risc té la seva resposta òbvia.** Canvi, vigila. Atrapat, ruta. Arbre, no a sota. Cansat, relleu. Descàrrega, aparta't.",
+    "**La columna t'avisa abans.** Mira-la sempre.",
+    "**Aigua del cel pesa.** Tones que cauen: surt de la trajectòria."
    ]
   }
  ]

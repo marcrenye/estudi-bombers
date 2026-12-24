@@ -47,7 +47,12 @@
     "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 0V180\" stroke=\"#222\" stroke-width=\"16\"/><path d=\"M100 0V180\" stroke=\"#eceff1\" stroke-width=\"12\"/><path d=\"M84.0 46.0L117.0 38.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 46.0L117.0 38.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 63.0L117.0 55.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 63.0L117.0 55.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 80.0L117.0 72.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 80.0L117.0 72.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 97.0L117.0 89.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 97.0L117.0 89.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 114.0L117.0 106.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 114.0L117.0 106.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M118.0 38.0L142.0 50.0L150.0 100.0L142.0 150.0\" stroke=\"#222\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M118.0 38.0L142.0 50.0L150.0 100.0L142.0 150.0\" stroke=\"#43a047\" stroke-width=\"8\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 114.0L96.0 124.0L126.0 130.0L140.0 150.0\" stroke=\"#222\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 114.0L96.0 124.0L126.0 130.0L140.0 150.0\" stroke=\"#43a047\" stroke-width=\"8\" fill=\"none\" stroke-linejoin=\"round\"/><ellipse cx=\"144\" cy=\"160\" rx=\"13\" ry=\"17\" fill=\"none\" stroke=\"#546e7a\" stroke-width=\"6\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Vuit, para. Resseguit, t'assegura. Ballestrinca, ràpida. Prusik i Machard, s'agafen sols.",
+   "truc": [
+    "**Vuit, para; resseguit, t'assegura.** El simple és un topall. El resseguit és el de l'arnès.",
+    "**Ballestrinca, dues voltes i a córrer.** Ràpida i s'ajusta sense desfer-la.",
+    "**Machard, mossega.** Un cordino que s'agafa quan hi carregues pes i llisca quan no.",
+    "**Un cordino fi sobre una corda grossa? Autoblocant.**"
+   ],
    "trampa": "El Prusik també és autoblocant. I sempre un nus al final de la corda.",
    "nota": "Dibuixos esquemàtics fets per a l'app: mira també les fotos de la pàgina 6 del manual."
   },
@@ -90,7 +95,12 @@
     "🧰",
     "🧗"
    ],
-   "truc": "Treball en alçada: a partir de 2 metres.",
+   "truc": [
+    "**95, la mare; les altres, les filles.** Llei 31/1995 i, el 97, els seus decrets.",
+    "**486 lloc i 1215 equip.** On treballes i amb què treballes.",
+    "**2177, el més alt: treballs en alçada.** També és el número més gran i el més nou.",
+    "**2 metres.** A partir d'aquí ja és alçada."
+   ],
    "trampa": "La llei 31/1995 només pot cedir si hi ha una catàstrofe o un risc vital imminent."
   },
   {
@@ -131,7 +141,11 @@
     "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 14H200\" stroke=\"#546e7a\" stroke-width=\"10\"/><path d=\"M92 18Q80 40 96 60T84 100\" stroke=\"#e53935\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"84\" cy=\"94\" r=\"9\" fill=\"#ffcc80\" stroke=\"#333\"/><path d=\"M84 103v26M84 110l-13 10M84 110l13 10M84 129l-10 20M84 129l10 20\" stroke=\"#c62828\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M128 70V140M118 128l10 12 10-12\" stroke=\"#fb8c00\" stroke-width=\"5\" fill=\"none\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Anticaigudes va a l'anella A de l'arnès.",
+   "truc": [
+    "**No hi arribes, hi penges o hi caus.** Retenció, suspensió i anticaigudes.",
+    "**Retenció, la corretja del gos.** Prou curta perquè no arribi a la vora.",
+    "**A d'Anticaigudes, A de l'arnès.** Es lliga a l'anella marcada amb una A."
+   ],
    "trampa": "La suspensió sempre va amb un anticaigudes. I cal «alçada lliure» a sota."
   },
   {
@@ -182,7 +196,12 @@
     "👜",
     "🕹️"
    ],
-   "truc": "En alçada, el número és el 2: 2 metres, 2 punts i 2 cordes.",
+   "truc": [
+    "**El número és el 2.** 2 metres, 2 punts i 2 cordes.",
+    "**Nus al final.** Si no, surts per la punta de la corda.",
+    "**Autoescala: motor aturat i un al control.** Dues normes que van juntes.",
+    "**Res a les mans.** Les eines, a la bossa."
+   ],
    "nota": "Tipus de SAS: simple, en línia, triangulat, de corda, amb vehicle i amb bomber."
   },
   {
@@ -223,7 +242,12 @@
     "1️⃣",
     "2️⃣"
    ],
-   "trampa": "Les de Bombers tenen les dues homologacions: semiestàtica i dinàmica simple."
+   "trampa": "Les de Bombers tenen les dues homologacions: semiestàtica i dinàmica simple.",
+   "truc": [
+    "**Estàtica, treballa; dinàmica, cau.** La dinàmica és elàstica i fa de molla.",
+    "**Ràpel amb estàtica.** No vols fer de io-io.",
+    "**Principal et penja; secundària et salva.**"
+   ]
   },
   {
    "id": "33man",
@@ -278,7 +302,13 @@
     "⚙️",
     "🧑‍🚒"
    ],
-   "trampa": "El ràpel del bomber només és per a un risc vital imminent i sense cap ancoratge fiable."
+   "trampa": "El ràpel del bomber només és per a un risc vital imminent i sense cap ancoratge fiable.",
+   "truc": [
+    "**Ventral, al melic: retenció.**",
+    "**Escalada, puges sense corda a dalt.** Ràpel, baixes. Puny i pedal, puges per la corda.",
+    "**MGO, dos mosquetons: un sempre posat.** Com les mans en una escala.",
+    "**Ràpel del bomber, el company és l'arbre.**"
+   ]
   },
   {
    "id": "33esc",
@@ -311,7 +341,12 @@
     "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"0\" y=\"44\" width=\"70\" height=\"136\" fill=\"#b0bec5\"/><path d=\"M84 20V150M118 20V150\" stroke=\"#c62828\" stroke-width=\"7\"/><path d=\"M84 34h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 54h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 74h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 94h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 114h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 134h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 22Q56 6 40 30V44M118 22Q70 -8 30 30V44\" stroke=\"#37474f\" stroke-width=\"6\" fill=\"none\"/></svg>",
     "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"0\" y=\"0\" width=\"46\" height=\"180\" fill=\"#b0bec5\"/><path d=\"M0 176H200\" stroke=\"#777\" stroke-width=\"6\"/><g transform=\"rotate(16 110 170)\"><path d=\"M92 30V172M124 30V172\" stroke=\"#c62828\" stroke-width=\"6\"/><path d=\"M92 90h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M92 108h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M92 126h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M92 144h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M92 162h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M98 -10V110M118 -10V110\" stroke=\"#1e88e5\" stroke-width=\"5\"/><path d=\"M98 4h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 22h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 40h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 58h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 76h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 94h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/></g></svg>"
    ],
-   "disseny": "imatges"
+   "disseny": "imatges",
+   "truc": [
+    "**Ganxos, es penja. Colissa, es recolza.**",
+    "**Ganxos a dalt, balcó a balcó.** Vas pujant d'un pis a l'altre.",
+    "**Colissa llisca.** Dos trams que s'allarguen."
+   ]
   },
   {
    "id": "33pol",
@@ -359,8 +394,9 @@
    ],
    "disseny": "imatges",
    "truc": [
-    "Compta quantes cordes aguanten la càrrega: aquest és l'avantatge.",
-    "Groga = fixa. Verda = mòbil, es mou amb el pes."
+    "**Compta cordes que aguanten el pes.** 1, 2 o 3: divideix 100 kg entre això.",
+    "**Groga fixa, no ajuda; verda mòbil, la meitat.**",
+    "**El mateix muntatge, 50 o 33.** Si la corda acaba al sostre, 2. Si acaba a la càrrega, 3: n'aprofites una més."
    ],
    "trampa": "Una politja fixa no estalvia força: només canvia la direcció.",
    "nota": "Ampliació: el manual gairebé no ho explica, però ho pregunten molt als exàmens. Sense comptar el fregament."
@@ -429,7 +465,13 @@
     "3️⃣",
     "🏆"
    ],
-   "truc": "Parell–Pes: amb nombre parell, la corda comença al pes.",
+   "truc": [
+    "**Fixa 1, mòbil 2 i totes dues 3.** Pel màxim d'avantatge.",
+    "**Parell, Pes.** Amb nombre parell, la corda comença a la càrrega. Senar, al sostre.",
+    "**El sostre carrega el doble.** Aguanta el pes i la teva estirada.",
+    "**0°, el pitjor.** Cordes paral·leles: tot suma. Com més obertes, menys pateix la politja.",
+    "**Tirar d'un mateix, la meitat.** Et penges i estires: dues cordes."
+   ],
    "trampa": "Per fer la meitat de força n'hi ha prou amb UNA politja, si és mòbil (81/24).",
    "nota": "Ampliació: gairebé totes surten de preguntes oficials (81/16 a 81/25 i 72/08)."
   },
@@ -522,7 +564,11 @@
      "s": "Et reparteixes entre dues cordes: {p} / 2 = {r} kg"
     }
    ],
-   "truc": "El que guanyes en força, ho perds en metres de corda.",
+   "truc": [
+    "**Força, divideix; corda, multiplica.** Pel mateix número.",
+    "**Exemple: 120 kg amb avantatge 3.** 40 kg de força, i 15 m de corda per pujar-lo 5 m.",
+    "**Sostre d'una fixa, × 2.**"
+   ],
    "nota": "Sense comptar el fregament."
   },
   {
@@ -567,7 +613,12 @@
     "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"50\" y=\"24\" width=\"100\" height=\"150\" fill=\"#eceff1\" stroke=\"#546e7a\" stroke-width=\"4\"/><path d=\"M81 100V40H130V70\" stroke=\"#333\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"105\" cy=\"40\" r=\"10\" fill=\"#c62828\"/><rect x=\"58\" y=\"100\" width=\"46\" height=\"46\" rx=\"3\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"3\"/><text x=\"81\" y=\"132\" text-anchor=\"middle\" font-size=\"24\">🧍</text><rect x=\"120\" y=\"70\" width=\"20\" height=\"44\" fill=\"#6d4c41\"/><rect x=\"158\" y=\"34\" width=\"26\" height=\"38\" fill=\"#ffe082\" stroke=\"#546e7a\" stroke-width=\"3\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "El vermell és el motor.",
+   "truc": [
+    "**Cables, pistó o motor amagat.** Adherència, hidràulic i sense cambra.",
+    "**Terrat amb caseta, adherència.** La cambra de màquines és a dalt.",
+    "**Pocs pisos, oli.** El pistó no pot ser gaire llarg.",
+    "**Edifici nou, sense cambra.** El motor és dins del forat."
+   ],
    "trampa": "La correcció oficial diu que l'hidràulic generalment no necessita contrapès, però alguns en poden dur."
   },
   {
@@ -625,7 +676,12 @@
     10,
     7
    ],
-   "dibuix": "<svg viewBox=\"0 0 420 230\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"120\" y=\"4\" width=\"180\" height=\"46\" fill=\"#ffe082\" stroke=\"#546e7a\" stroke-width=\"3\"/><rect x=\"120\" y=\"50\" width=\"180\" height=\"172\" fill=\"#eceff1\" stroke=\"#546e7a\" stroke-width=\"4\"/><path d=\"M130 52V220M212 52V220M290 52V220\" stroke=\"#90a4ae\" stroke-width=\"4\"/><path d=\"M170 120V30M250 80V30\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"210\" cy=\"28\" r=\"17\" fill=\"#c62828\"/><path d=\"M170 28H250\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"138\" y=\"120\" width=\"66\" height=\"64\" rx=\"4\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"3\"/><rect x=\"234\" y=\"80\" width=\"32\" height=\"62\" fill=\"#6d4c41\"/><path d=\"M140 150L60 150\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"150\" r=\"14\" fill=\"#111\"/><text x=\"60\" y=\"156\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">1</text><path d=\"M264 110L360 110\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"110\" r=\"14\" fill=\"#111\"/><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">2</text><path d=\"M170 90L60 90\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"90\" r=\"14\" fill=\"#111\"/><text x=\"60\" y=\"96\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">3</text><path d=\"M226 28L360 28\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"28\" r=\"14\" fill=\"#111\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">4</text><path d=\"M124 24L60 24\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"24\" r=\"14\" fill=\"#111\"/><text x=\"60\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">5</text><path d=\"M290 180L360 180\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"180\" r=\"14\" fill=\"#111\"/><text x=\"360\" y=\"186\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">6</text></svg>"
+   "dibuix": "<svg viewBox=\"0 0 420 230\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"120\" y=\"4\" width=\"180\" height=\"46\" fill=\"#ffe082\" stroke=\"#546e7a\" stroke-width=\"3\"/><rect x=\"120\" y=\"50\" width=\"180\" height=\"172\" fill=\"#eceff1\" stroke=\"#546e7a\" stroke-width=\"4\"/><path d=\"M130 52V220M212 52V220M290 52V220\" stroke=\"#90a4ae\" stroke-width=\"4\"/><path d=\"M170 120V30M250 80V30\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"210\" cy=\"28\" r=\"17\" fill=\"#c62828\"/><path d=\"M170 28H250\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"138\" y=\"120\" width=\"66\" height=\"64\" rx=\"4\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"3\"/><rect x=\"234\" y=\"80\" width=\"32\" height=\"62\" fill=\"#6d4c41\"/><path d=\"M140 150L60 150\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"150\" r=\"14\" fill=\"#111\"/><text x=\"60\" y=\"156\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">1</text><path d=\"M264 110L360 110\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"110\" r=\"14\" fill=\"#111\"/><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">2</text><path d=\"M170 90L60 90\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"90\" r=\"14\" fill=\"#111\"/><text x=\"60\" y=\"96\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">3</text><path d=\"M226 28L360 28\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"28\" r=\"14\" fill=\"#111\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">4</text><path d=\"M124 24L60 24\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"24\" r=\"14\" fill=\"#111\"/><text x=\"60\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">5</text><path d=\"M290 180L360 180\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"180\" r=\"14\" fill=\"#111\"/><text x=\"360\" y=\"186\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">6</text></svg>",
+   "truc": [
+    "**Una balança.** Cabina a un costat, contrapès a l'altre, cables i una politja a dalt.",
+    "**Adherència = fregament.** La politja no agafa els cables: els arrossega.",
+    "**Guies, com un tren vertical.**"
+   ]
   },
   {
    "id": "33sgr",
@@ -675,7 +731,11 @@
     "🚫",
     "⛰️"
    ],
-   "truc": "«Less» = sense."
+   "truc": [
+    "**Limitador mira; fre actua.** El primer s'adona que va massa ràpid i el segon la clava.",
+    "**«Less» vol dir sense.** Gearless, sense reductor.",
+    "**Quadre, el cervell.** Funicular, l'inclinat."
+   ]
   },
   {
    "id": "33hid",
@@ -720,7 +780,12 @@
     "🚰",
     "🪢"
    ],
-   "nota": "Taula de la correcció oficial: la del manual era equivocada, perquè repetia les parts de l'ascensor d'adherència."
+   "nota": "Taula de la correcció oficial: la del manual era equivocada, perquè repetia les parts de l'ascensor d'adherència.",
+   "truc": [
+    "**Com una xeringa.** La bomba empeny l'oli i el pistó puja.",
+    "**Per baixar no cal motor.** Obres la vàlvula i l'oli torna sol.",
+    "**Indirecte, amb cables.** Si no en té, el pistó empeny directament."
+   ]
   },
   {
    "id": "33tal",
@@ -760,7 +825,11 @@
     "🛗",
     "2️⃣"
    ],
-   "trampa": "Són a més de tallar la tensió des del quadre."
+   "trampa": "Són a més de tallar la tensió des del quadre.",
+   "truc": [
+    "**2 com a mínim, com les cordes.** Una pot fallar.",
+    "**Porta, fossat i sostre de la cabina.** Obrir, baix i dalt."
+   ]
   },
   {
    "id": "33res",
@@ -799,7 +868,11 @@
     2,
     1
    ],
-   "truc": "Volant, vàlvula o armari.",
+   "truc": [
+    "**Volant, vàlvula o armari.** Adherència, hidràulic i sense cambra.",
+    "**Hidràulic, només avall.** L'oli marxa i la cabina baixa.",
+    "**Els altres, a la planta més segura.**"
+   ],
    "trampa": "A tots tres, primer es talla el corrent. L'hidràulic no pot pujar sense la bomba."
   },
   {
@@ -840,7 +913,12 @@
     "👨‍👩‍👧‍👦",
     "⬜"
    ],
-   "truc": "El contrapès pesa com la cabina i la meitat de la gent. Amb poca gent, guanya el contrapès i la cabina puja.",
+   "truc": [
+    "**Contrapès = cabina + mitja càrrega.** Per això, mig plena, està equilibrada.",
+    "**Poca gent, amunt; molta gent, avall.** Guanya qui pesa més.",
+    "**Buida també puja.** Sembla estrany, però el contrapès estira.",
+    "**Divideix les places entre 2.** Aquest és el punt d'equilibri."
+   ],
    "nota": "El primer cas és una pregunta oficial. Els altres apliquen la mateixa regla (Ampliació)."
   },
   {
@@ -888,7 +966,11 @@
     "Trencar el sostre de la cabina"
    ],
    "ordre": "En ordre",
-   "truc": "Què és, com està, talla, tanca, troba, treu i fora de servei.",
+   "truc": [
+    "**Què és, com està, talla, tanca, troba, treu i fora de servei.**",
+    "**Quatre T al mig.** Talla la tensió, Tanca l'armari, Troba la cabina i Treu la gent.",
+    "**Sempre talles abans de moure.**"
+   ],
    "trampa": "Durant tota la maniobra, parlar amb les persones atrapades."
   }
  ]

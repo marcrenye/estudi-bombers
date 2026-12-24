@@ -51,7 +51,12 @@
     "🛠️",
     "⛑️"
    ],
-   "truc": "Risc: pot passar. Dany: ja ha passat.",
+   "truc": [
+    "**Risc, pot passar; dany, ja ha passat.**",
+    "**Greu i imminent: molt i ara.** Les dues coses alhora.",
+    "**Equip, el que fas servir; EPI, el que portes posat.**",
+    "**Prevenció, tot el que fas perquè no passi.**"
+   ],
    "trampa": "La gravetat d'un risc surt de dues coses: probabilitat i severitat."
   },
   {
@@ -113,7 +118,12 @@
     "Estudiants de primària"
    ],
    "trampa": "Als bombers sí que se'ls aplica en general: l'excepció és el greu risc, la catàstrofe o la calamitat pública.",
-   "nota": "Des del setembre de 2022, el treball a la llar també té dret a protecció."
+   "nota": "Des del setembre de 2022, el treball a la llar també té dret a protecció.",
+   "truc": [
+    "**Si pot planificar-se, s'aplica.** Oficina, taller i parc de bombers en el dia a dia.",
+    "**Si cal arriscar-se per salvar gent, no.** Policia, exèrcit i protecció civil en catàstrofes: però inspira la seva norma.",
+    "**Presons i militars, a mitges.** Amb particularitats."
+   ]
   },
   {
    "id": "3pri",
@@ -168,7 +178,12 @@
     "Adaptar la persona a la feina"
    ],
    "ordre": "En l'ordre de la llei (article 15)",
-   "truc": "EV-AV-COM-AD-TEC-SU-PLA-COL-IN.",
+   "truc": [
+    "**EV-AV-COM-AD-TEC-SU-PLA-COL-IN.** Evitar, Avaluar, Combatre, Adaptar, Tècnica, Substituir, Planificar, Col·lectiva i Instruccions.",
+    "**Tres blocs de tres.** El risc (evitar, avaluar, combatre). La feina (adaptar, tècnica, substituir). L'empresa (planificar, col·lectiva, instruccions).",
+    "**Evitar primer, dir-ho l'últim.** Les instruccions són l'últim recurs.",
+    "**Barana abans que arnès.** Col·lectiva davant d'individual."
+   ],
    "trampa": "El primer sempre és EVITAR. L'EPI és l'últim recurs: ho han preguntat 3 vegades."
   },
   {
@@ -235,7 +250,15 @@
     "Vacances",
     "Dret de vaga"
    ],
-   "ordre": "Per article"
+   "ordre": "Per article",
+   "truc": [
+    "**14 dret, 15 principis i 16 pla.** El trio que més surt.",
+    "**17 EPI, 18 informo i 19 formo.** Et vesteixo, t'ho explico i t'ho ensenyo.",
+    "**20 emergència i 21 perill imminent.** Van junts.",
+    "**22, metge.** Dos ànecs que es miren l'un a l'altre: la revisió.",
+    "**29, tu.** Obligacions del treballador.",
+    "**35 delegats i 38 comitè.** Primer els tries i després es reuneixen."
+   ]
   },
   {
    "id": "3pla",
@@ -275,6 +298,12 @@
     "🔄",
     "👔",
     "📝"
+   ],
+   "truc": [
+    "**Mirar i fer.** Avaluació i planificació: els dos instruments.",
+    "**Canvia o fa mal, revisa.**",
+    "**1 dia de baixa.** Més d'1 dia, s'apunta.",
+    "**Sempre respon l'empresari.** Encara que ho encarregui a un altre."
    ]
   },
   {
@@ -316,7 +345,12 @@
     "⏰",
     "➖"
    ],
-   "trampa": "Preguntat dues vegades (81/19 i 81/21): contractació, canvi de funcions, noves tecnologies o equips nous."
+   "trampa": "Preguntat dues vegades (81/19 i 81/21): contractació, canvi de funcions, noves tecnologies o equips nous.",
+   "truc": [
+    "**En entrar i en canviar.** Contracte nou o feina nova.",
+    "**Llibre i mans.** Teòrica i pràctica.",
+    "**No et costa temps.** Dins de la jornada o te la descompten."
+   ]
   },
   {
    "id": "3gre",
@@ -355,6 +389,11 @@
     "🏃",
     "🗳️",
     "🏛️"
+   ],
+   "truc": [
+    "**Tu marxes tot sol; ells paren tothom.** El treballador surt. Els representants, per majoria, paralitzen.",
+    "**24 hores.** L'autoritat laboral ho ratifica o ho anul·la.",
+    "**L'empresari, informa i deixa parar.**"
    ]
   },
   {
@@ -412,7 +451,13 @@
     "🏢"
    ],
    "trampa": "ETT: forma i vigila la salut. Empresa usuària: respon de les condicions de treball.",
-   "nota": "El temari diu article 25 per a la maternitat; a la llei és l'article 26."
+   "nota": "El temari diu article 25 per a la maternitat; a la llei és l'article 26.",
+   "truc": [
+    "**Tu decideixes si et miren; ningú més no ho veu.** Consentiment i confidencialitat.",
+    "**Embaràs: adapto, canvio i suspenc.** Sempre en aquest ordre.",
+    "**9 mesos de lactància.** Els mateixos que l'embaràs.",
+    "**ETT forma; l'empresa protegeix igual.**"
+   ]
   },
   {
    "id": "3obl",
@@ -465,7 +510,11 @@
     "Comprar-se el casc",
     "Fer de metge"
    ],
-   "truc": "L'empresari dona; el treballador usa i avisa."
+   "truc": [
+    "**L'empresari dona; el treballador usa i avisa.**",
+    "**Verbs de l'empresari: donar, avaluar, formar i preparar.**",
+    "**Verbs del treballador: usar, avisar, vetllar i cooperar.**"
+   ]
   },
   {
    "id": "3mod",
@@ -510,7 +559,11 @@
     "🧑‍🔬",
     "🔍"
    ],
-   "truc": "10 en general, 25 si només hi ha un centre.",
+   "truc": [
+    "**10 i 25.** Ho pot fer ell mateix fins a 10; amb un sol centre, fins a 25.",
+    "**De casa a fora.** Jo, uns quants designats, un servei propi i un d'aliè.",
+    "**Si no contractes ningú de fora, t'examinen: auditoria.**"
+   ],
    "trampa": "Els treballadors designats no poden ser acomiadats per la seva funció fins a un any després d'acabar."
   },
   {
@@ -573,7 +626,12 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"10\" y=\"152\" width=\"42\" height=\"18\" rx=\"5\" fill=\"#1f7a3d\"/><text x=\"31\" y=\"144\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"60\" y=\"134\" width=\"42\" height=\"36\" rx=\"5\" fill=\"#1f7a3d\"/><text x=\"81\" y=\"126\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"110\" y=\"116\" width=\"42\" height=\"54\" rx=\"5\" fill=\"#8f6b00\"/><text x=\"131\" y=\"108\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"160\" y=\"98\" width=\"42\" height=\"72\" rx=\"5\" fill=\"#8f6b00\"/><text x=\"181\" y=\"90\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"210\" y=\"80\" width=\"42\" height=\"90\" rx=\"5\" fill=\"#b35300\"/><text x=\"231\" y=\"72\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"260\" y=\"62\" width=\"42\" height=\"108\" rx=\"5\" fill=\"#b35300\"/><text x=\"281\" y=\"54\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"310\" y=\"44\" width=\"42\" height=\"126\" rx=\"5\" fill=\"#c62828\"/><text x=\"331\" y=\"36\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"360\" y=\"26\" width=\"42\" height=\"144\" rx=\"5\" fill=\"#c62828\"/><text x=\"381\" y=\"18\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text></svg>",
    "ordre": "De menys a més",
-   "truc": "50-100, 2. 500, 3. 1.000, 4. I després, un més per cada 1.000.",
+   "truc": [
+    "**2, 3, 4: 100, 500 i 1.000.** Fins a 100 dos, fins a 500 tres i fins a 1.000 quatre.",
+    "**Després, un més cada 1.000.** 2.000 cinc, 3.000 sis i 4.000 set.",
+    "**Màxim, 8.** Més de 4.000.",
+    "**31 a 49, 1.** Encara no hi ha comitè."
+   ],
    "trampa": "Fins a 30 treballadors, ho és el mateix delegat de personal.",
    "nota": "El temari acaba a 5.000 treballadors; la llei diu 8 de 4.001 en endavant."
   },
@@ -635,7 +693,12 @@
    ],
    "ordre": "De menys a més",
    "trampa": "1.500 → 5 (81/21) i 2.501 → 6 (81/19) són preguntes oficials.",
-   "nota": "Els altres casos són inventats per practicar (Ampliació)."
+   "nota": "Els altres casos són inventats per practicar (Ampliació).",
+   "truc": [
+    "**Compte amb els finals.** 100 encara són 2; 101 ja són 3.",
+    "**Per sobre de 1.000: arrodoneix amunt els milers i suma'n 3.** 1.500 → 2 + 3 = 5. 3.200 → 4 + 3 = 7.",
+    "**6.000 no en són 9.** El màxim és 8."
+   ]
   },
   {
    "id": "3hor",
@@ -682,7 +745,11 @@
     8
    ],
    "ordre": "De menys a més",
-   "truc": "15, 20, 30, 35 i 40: falta el 25.",
+   "truc": [
+    "**15, 20, 30, 35 i 40: falta el 25.**",
+    "**Talls: 100, 250, 500 i 750.** Els tres últims pugen de 250 en 250.",
+    "**40 hores, una setmana sencera al mes.**"
+   ],
    "trampa": "Les reunions del comitè no gasten aquest crèdit."
   },
   {
@@ -735,7 +802,12 @@
     "🗣️",
     "📝"
    ],
-   "truc": "Membres del comitè = delegats × 2."
+   "truc": [
+    "**50, comitè.** A partir de 50 treballadors.",
+    "**Meitat i meitat.** Delegats × 2 = membres.",
+    "**Trimestre, com les notes.** Cada 3 mesos.",
+    "**15 dies per a l'informe.**"
+   ]
   },
   {
    "id": "3nep",
@@ -775,7 +847,11 @@
     "❌",
     "🔬"
    ],
-   "truc": "RD, ús. UE, fàbrica."
+   "truc": [
+    "**RD, usar-los; UE, fabricar-los.** Tu mires el 773; el fabricant, el 2016/425.",
+    "**Directiva 89, jubilada.** El reglament del 2016 la va substituir.",
+    "**EN, la prova.** Assajos i requisits."
+   ]
   },
   {
    "id": "3epi",
@@ -828,7 +904,12 @@
     "Escala de mà",
     "Extintor"
    ],
-   "truc": "La crema solar sí, encara que sembli mentida: és a l'annex I.",
+   "truc": [
+    "**Et protegeix a tu i d'un risc de la feina? EPI.**",
+    "**La crema solar, sí.** Sembla mentida, però surt a l'annex I.",
+    "**Avisar no és protegir.** El detector de gasos no ho és.",
+    "**Esport i militar, tampoc.**"
+   ],
    "trampa": "Un detector avisa del risc, però no et protegeix: no és un EPI."
   },
   {
@@ -869,7 +950,10 @@
     8
    ],
    "ordre": "De menys a més risc",
-   "truc": "I, lleu. III, letal."
+   "truc": [
+    "**I, lleu; III, letal; II, la resta.**",
+    "**Com més greu, més examen.** I, el fabricant es posa la nota. II, li fan un examen. III, li fan l'examen i el vigilen mentre fabrica."
+   ]
   },
   {
    "id": "3ris",
@@ -927,7 +1011,11 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🪚</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌳</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Tot el que pot matar un bomber és categoria III.",
+   "truc": [
+    "**Pot matar? III.** Alçada, serra, 100 °C i −50 °C.",
+    "**50 per sota i 100 per sobre.** Menys de 50 °C, I. 100 o més, III. Entremig, II.",
+    "**−50, tan fred que també mata.**"
+   ],
    "trampa": "També són III: falta d'oxigen, electricitat, ofegament, soroll nociu i radiacions."
   },
   {
@@ -962,7 +1050,10 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><g transform=\"translate(-26 0) scale(.86)\"><path d=\"M78 34A32 32 0 1 0 78 92\" fill=\"none\" stroke=\"#111\" stroke-width=\"13\"/><path d=\"M146 34A32 32 0 1 0 146 92M108 63H140\" fill=\"none\" stroke=\"#111\" stroke-width=\"13\"/></g><text x=\"112\" y=\"66\" font-size=\"30\" font-weight=\"800\" fill=\"#111\">0000</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Si porta número, el risc és seriós.",
+   "truc": [
+    "**CE sol, I i II; CE amb 4 xifres, III.**",
+    "**El número és el del vigilant.** L'organisme notificat que controla la producció."
+   ],
    "trampa": "Altura mínima de la marca: 5 mm. Ha de ser visible, llegible i indeleble.",
    "nota": "El 0000 és inventat: cada organisme té el seu número."
   },
@@ -1015,7 +1106,11 @@
     1
    ],
    "ordre": "De més a menys protecció",
-   "truc": "Gas, Gas, Raig, Esprai, Pols i Gotetes.",
+   "truc": [
+    "**Gas, Gas, Raig, Esprai, Pols i Gotetes.** De l'1 al 6.",
+    "**1 és el millor i 6 el pitjor.** Número baix, més protecció.",
+    "**1 hermètic i 2 ventilat.** És el que els separa."
+   ],
    "trampa": "1a: ERA per dins. 1b: ERA per fora. 1c: línia d'aire. Si és biològic, hi ha una B."
   },
   {
@@ -1067,7 +1162,13 @@
     8
    ],
    "ordre": "De menys a més protecció",
-   "nota": "Surt de la INT.SEGU.001. El temari mateix diu que no entra a les bases (Ampliació)."
+   "nota": "Surt de la INT.SEGU.001. El temari mateix diu que no entra a les bases (Ampliació).",
+   "truc": [
+    "**0, 0+, 1, 2 i 3: puges de roba.** Forestal o intervenció, mascareta, ERA, vestit químic i vestit hermètic.",
+    "**Compte: va al revés dels tipus.** El nivell 3 porta el tipus 1.",
+    "**1 = primer amb ERA.**",
+    "**El + és el kit de la covid.** FFP2, guants i ulleres."
+   ]
   }
  ]
 }

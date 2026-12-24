@@ -48,7 +48,11 @@
     8
    ],
    "ordre": "De davant a darrere",
-   "truc": "Alfabet, començant pel conductor: A, B, C i D.",
+   "truc": [
+    "**A, B, C i D, de davant a darrere.** L'abecedari comença al parabrisa.",
+    "**Cada porta, un muntant.** B després de la del davant i C després de la del darrere.",
+    "**D, només els familiars.** El maleter allargat."
+   ],
    "trampa": "El B ja va sortir a l'examen (81/24): és darrere de la porta del davant i hi pot anar ancorat el cinturó."
   },
   {
@@ -93,7 +97,10 @@
     "Seients",
     "Volant"
    ],
-   "truc": "El que només tapa, capó i parafangs, no aguanta res.",
+   "truc": [
+    "**Si el treus, el cotxe es doblega?** Muntants, travessers i sostre, sí.",
+    "**Capó i parafangs, només tapen.** La roba del cotxe."
+   ],
    "trampa": "El parabrisa es pot considerar part de l'estructura: aguanta la pressió de l'airbag."
   },
   {
@@ -134,7 +141,12 @@
     "<svg viewBox=\"0 0 180 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"16\" y=\"12\" width=\"148\" height=\"96\" rx=\"8\" fill=\"#cfe8f7\" stroke=\"#5b8db0\" stroke-width=\"4\"/><text x=\"90\" y=\"78\" text-anchor=\"middle\" font-size=\"46\">🔨</text><path d=\"M118 38l14-10M124 52h18\" stroke=\"#c62828\" stroke-width=\"4\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Laminat: làmina que el manté enganxat. Temperat: es trenca en trossets."
+   "truc": [
+    "**Laminat, làmina: es queda enganxat.** Parabrisa, com un entrepà de vidre i plàstic.",
+    "**Temperat, trossets.** Finestretes: un cop i cau tot.",
+    "**Policarbonat, rebota.** És plàstic: el martell no hi pot fer res.",
+    "**Laminat, el talles; temperat, el trenques.**"
+   ]
   },
   {
    "id": "32mov",
@@ -180,7 +192,12 @@
     "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"50\" y=\"46\" width=\"100\" height=\"50\" rx=\"14\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><rect x=\"108\" y=\"54\" width=\"14\" height=\"34\" rx=\"4\" fill=\"#e3f2fd\"/><path d=\"M40 30Q100 -8 160 30M146 32H162V16M160 112Q100 148 40 112M54 110H38V126\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "CAPcineig: mou el cap (el morro). Balanceig: com un bressol. Guinyada: gira com una baldufa."
+   "truc": [
+    "**CAPcineig, mou el CAP.** El morro diu que sí.",
+    "**Balanceig, bressol.** De costat a costat.",
+    "**Guinyada, baldufa.** Gira i diu que no.",
+    "**Longitudinal, el cotxe se'n va.** Endavant o endarrere."
+   ]
   },
   {
    "id": "32seg",
@@ -220,7 +237,11 @@
     0
    ],
    "ordre": "En l'ordre en què actuen",
-   "truc": "Abans, durant i després.",
+   "truc": [
+    "**Abans, durant i després.** Primària, secundària i terciària.",
+    "**Evita, protegeix i ajuda.** ABS, airbag i eCall.",
+    "**Compte: aquí l'eCall és terciària.** Al tema 19 surt com a passiva."
+   ],
    "trampa": "Ha caigut als exàmens: airbag, passiva; ABS, activa. Al tema 19, l'eCall surt com a passiva; aquí, com a terciària."
   },
   {
@@ -266,7 +287,12 @@
     "🔀",
     "💧"
    ],
-   "nota": "GLP: gas liquat del petroli, barreja de propà i butà (pregunta oficial 81/19). GNC: gas natural comprimit."
+   "nota": "GLP: gas liquat del petroli, barreja de propà i butà (pregunta oficial 81/19). GNC: gas natural comprimit.",
+   "truc": [
+    "**Bi-valent, dos combustibles.** Gasolina i gas. Híbrid, dos motors.",
+    "**Pila d'hidrogen, un elèctric que es fa el corrent.** Ajunta hidrogen i oxigen.",
+    "**Alt voltatge a tres.** Elèctric, híbrid i pila de combustible."
+   ]
   },
   {
    "id": "32bus",
@@ -318,6 +344,12 @@
     7,
     0,
     1
+   ],
+   "truc": [
+    "**4 d'alt, 2,55 d'ample i fins a 18,75 de llarg.** El més llarg és l'articulat.",
+    "**18 tones.** El mateix 18 que els metres del bus més llarg.",
+    "**R66, la Ruta 66.** Norma de bolcada, del 1994.",
+    "**Portes a la dreta.** La banda de la vorera."
    ]
   },
   {
@@ -357,7 +389,12 @@
     "💺",
     "🧳"
    ],
-   "trampa": "Bastidor: esquelet de sota, amb la mecànica. Superestructura: anells rígids que protegeixen els passatgers."
+   "trampa": "Bastidor: esquelet de sota, amb la mecànica. Superestructura: anells rígids que protegeixen els passatgers.",
+   "truc": [
+    "**autoCAR, CARretera; autoBUS, barri.** Lluny o a prop.",
+    "**Autocar, assegut i amb maletes a sota.** Per això és alt.",
+    "**Autobús, dret i amb pis baix.** Per pujar i baixar de pressa."
+   ]
   },
   {
    "id": "32cam",
@@ -397,7 +434,12 @@
     "<svg viewBox=\"0 0 240 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"6\" y=\"28\" width=\"78\" height=\"66\" fill=\"#ffcc80\" stroke=\"#546e7a\" stroke-width=\"2\"/><path d=\"M84 96h22\" stroke=\"#333\" stroke-width=\"6\"/><rect x=\"106\" y=\"28\" width=\"78\" height=\"66\" fill=\"#b0bec5\" stroke=\"#546e7a\" stroke-width=\"2\"/><rect x=\"106\" y=\"92\" width=\"100\" height=\"8\" fill=\"#333\"/><path d=\"M186 40h26l12 26v34h-38z\" fill=\"#1f5fbf\"/><path d=\"M194 47h14l8 18h-22z\" fill=\"#bbdefb\"/><circle cx=\"24\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"24\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"66\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"66\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"126\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"126\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"204\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"204\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><path d=\"M0 113h240\" stroke=\"#777\" stroke-width=\"3\"/></svg>"
    ],
    "disseny": "imatges",
-   "trampa": "El sistema elèctric d'un camió sovint és de 24 V, amb dues bateries."
+   "trampa": "El sistema elèctric d'un camió sovint és de 24 V, amb dues bateries.",
+   "truc": [
+    "**Un, un i mig, i dos.** Rígid, articulat i amb remolc.",
+    "**Articulat, com un colze.** El semiremolc es recolza al cap tractor.",
+    "**Remolc, camió sencer que n'arrossega un altre.**"
+   ]
   },
   {
    "id": "32tre",
@@ -453,7 +495,12 @@
     "🪚",
     "🚄"
    ],
-   "trampa": "Encara que el tren estigui aturat, en pot venir un altre."
+   "trampa": "Encara que el tren estigui aturat, en pot venir un altre.",
+   "truc": [
+    "**Abans d'entrar, truca.** Circulació tallada i sense corrent: les dues coses.",
+    "**Bogi, a baix; catenària, a dalt.** Rodes i cable.",
+    "**Un tren no frena per tu.** Li cal molta distància."
+   ]
   },
   {
    "id": "32pos",
@@ -493,7 +540,10 @@
     "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 118H200\" stroke=\"#777\" stroke-width=\"4\"/><g transform=\"translate(206 158) rotate(180)\"><path d=\"M34 94L38 76L68 70L88 48H138L160 70L172 76V94Z\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"98\" r=\"14\" fill=\"#222\"/><circle cx=\"70\" cy=\"98\" r=\"6.3\" fill=\"#bbb\"/><circle cx=\"142\" cy=\"98\" r=\"14\" fill=\"#222\"/><circle cx=\"142\" cy=\"98\" r=\"6.3\" fill=\"#bbb\"/></g></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Rodes a terra, rodes al costat o rodes enlaire."
+   "truc": [
+    "**De peus, de costat i de cap.** Tres posicions, com una persona.",
+    "**Roda, aixafa i llança.** De peus es mou. De costat pot aixafar algú. Bolcat del tot, pot haver llançat gent."
+   ]
   },
   {
    "id": "32imp",
@@ -538,7 +588,11 @@
     "🚶",
     "🛣️"
    ],
-   "truc": "Cop per darrere, coll que fa de fuet."
+   "truc": [
+    "**Frontal, tot el davant.** Cap, tòrax i cames: el més greu.",
+    "**Posterior, fuet.** El coll va enrere i endavant.",
+    "**Lateral, el costat que rep.** Hi ha molt poc cotxe entre el cop i tu."
+   ]
   },
   {
    "id": "32veh",
@@ -568,7 +622,10 @@
     8,
     7
    ],
-   "truc": "A d'Atrapats. S'estabilitza primer.",
+   "truc": [
+    "**A d'Atrapats.** Hi ha gent a dins: el primer.",
+    "**B de Buit.** Ningú a dins."
+   ],
    "trampa": "Si n'hi ha més d'un igual, s'hi afegeix el color o el model."
   },
   {
@@ -605,7 +662,11 @@
     8
    ],
    "ordre": "De menys a més greu",
-   "truc": "Mecànic, el cotxe. Físic 1, el cos. Físic 2, el cos i el cotxe."
+   "truc": [
+    "**Mecànic, el cotxe no obre.** La persona està bé.",
+    "**Físic 1, el cos; físic 2, el cos i el cotxe.** 1 cosa el reté o en són 2.",
+    "**De menys a més feina.** Mecànic, 1 i 2."
+   ]
   },
   {
    "id": "32ali",
@@ -645,7 +706,12 @@
     8
    ],
    "ordre": "De menys a més urgent",
-   "trampa": "El pla A i el pla B es preparen alhora: el B és per si la víctima empitjora."
+   "trampa": "El pla A i el pla B es preparen alhora: el B és per si la víctima empitjora.",
+   "truc": [
+    "**Tinc temps, tinc pressa i ara mateix.** Controlat, immediat i emergència.",
+    "**Rautek, el de l'aturada o el foc.** L'agafes per sota dels braços i surt.",
+    "**Com més pressa, menys espai fas.**"
+   ]
   },
   {
    "id": "32alt",
@@ -686,7 +752,11 @@
     "↔️",
     "⬇️"
    ],
-   "truc": "30 sense, 45 amb. 7 enllà, 3 avall.",
+   "truc": [
+    "**30 sense i 45 amb.** El cinturó et regala 15 km/h.",
+    "**7 enllà i 3 avall.** Metres desplaçat i metres de caiguda.",
+    "**3 m és una planta.**"
+   ],
    "nota": "També ho són: airbags activats, bolcada, víctima expulsada, habitacle deformat, trauma cranial greu i fractures."
   },
   {
@@ -752,7 +822,12 @@
      "s": "La massa no va al quadrat: × {r}"
     }
    ],
-   "truc": "La velocitat compta al quadrat: el doble de velocitat, quatre vegades l'energia.",
+   "truc": [
+    "**Primer, a m/s.** Divideix els km/h entre 3,6.",
+    "**Velocitat al quadrat.** El doble de velocitat, quatre vegades l'energia.",
+    "**Joules a kJ, treu tres zeros.**",
+    "**Exemple rodó: 1.000 kg a 20 m/s (72 km/h) són 200 kJ.**"
+   ],
    "nota": "Per passar de km/h a m/s, divideix per 3,6."
   },
   {
@@ -804,7 +879,12 @@
     "🗜️",
     "🌀"
    ],
-   "truc": "Torsió fa espiral. Compressió fa trossets (comminuta)."
+   "truc": [
+    "**Torsió, ESPIRal; compressió, trossets.** Espiroide i comminuta.",
+    "**Tracció, estrip.** Com una màniga estirada.",
+    "**Flexió, branca que es trenca recta.** Transversal.",
+    "**Extensió, luxació.** L'articulació se'n va enrere."
+   ]
   },
   {
    "id": "32eds",
@@ -844,7 +924,11 @@
     "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"46\" y=\"34\" width=\"108\" height=\"62\" rx=\"16\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><rect x=\"62\" y=\"42\" width=\"14\" height=\"46\" rx=\"4\" fill=\"#e3f2fd\"/><text x=\"100\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">davant, a l'esquerra</text><rect x=\"65\" y=\"23\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"121\" y=\"23\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"65\" y=\"93\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"121\" y=\"93\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"153\" y=\"58\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "3, 4 i 5 punts. La cinquena falca va al darrere, mai sota el para-xocs.",
+   "truc": [
+    "**3, 4 i 5.** Mínima, intermèdia i completa.",
+    "**Com una cadira.** Amb tres potes balla, amb quatre va bé i amb cinc no es mou gens.",
+    "**La cinquena, al darrere.** Aguanta quan estires la víctima. Mai sota el para-xocs."
+   ],
    "nota": "La posició exacta dels 3 punts és orientativa."
   },
   {
@@ -885,7 +969,12 @@
     1
    ],
    "ordre": "De més ràpida a més completa",
-   "trampa": "A la secundària, tots els elements han d'anar lligats entre ells."
+   "trampa": "A la secundària, tots els elements han d'anar lligats entre ells.",
+   "truc": [
+    "**Mans, fustes i puntals.** Manual, primària i secundària.",
+    "**4 bombers, 4 cantonades.** Manual, només si la víctima està inconscient i hi ha pressa.",
+    "**Secundària, quan està en una postura estranya.**"
+   ]
   },
   {
    "id": "32bol",
@@ -915,7 +1004,10 @@
     2,
     8
    ],
-   "truc": "De costat, B. Cap per avall, A.",
+   "truc": [
+    "**De costat, B; cap per avall, A.** El B és al mig del costat. L'A és el que toca terra quan bolca del tot.",
+    "**Lateral, per la banda del sostre.** És cap on cauria."
+   ],
    "trampa": "De costat és molt inestable: si es pot, estabilització secundària."
   },
   {
@@ -988,7 +1080,12 @@
     "Triatge",
     "Evacuació aèria"
    ],
-   "truc": "La quarta, que va primer, és l'estabilització.",
+   "truc": [
+    "**Entro, allibero i arreglo.** Abordatge, excarceració i complementàries.",
+    "**Desplaçar, excarceració.** Totes quatre comencen per aquest verb.",
+    "**Desmuntar i obrir, abordatge.**",
+    "**Estabilitzar, sempre abans.** És el quart tipus i el primer que es fa."
+   ],
    "trampa": "El manual deia tres tipus; la correcció oficial diu quatre."
   },
   {
@@ -1034,7 +1131,13 @@
     "🔶",
     "🏃"
    ],
-   "trampa": "La catalana és abatre el seient, no tallar-lo: ho va corregir la fe d'errades oficial."
+   "trampa": "La catalana és abatre el seient, no tallar-lo: ho va corregir la fe d'errades oficial.",
+   "truc": [
+    "**Llauna de sardines, enrotlles el sostre.** Amb serra de sabre.",
+    "**Catalana, el seient cau.** Correcció oficial: és l'abatiment de seient.",
+    "**Tenda, aixeques el sostre.** Amb el separador, com el pal del mig.",
+    "**Cinquena falca, el tac del darrere.** Rautek, l'estirada d'emergència."
+   ]
   },
   {
    "id": "32qui",
@@ -1079,7 +1182,11 @@
     "🧠",
     "🦶"
    ],
-   "trampa": "Moure el volant no serveix si el que està atrapat són les cames."
+   "trampa": "Moure el volant no serveix si el que està atrapat són les cames.",
+   "truc": [
+    "**Mira què toca el cos.** Volant, tors. Davantal, cames. Muntant B, braços. Sostre, cap. Pedals, peus.",
+    "**De dalt a baix.** Cap, braços, tors, cames i peus: sostre, B, volant, davantal i pedals."
+   ]
   },
   {
    "id": "32ago",
@@ -1130,7 +1237,12 @@
     9,
     1
    ],
-   "trampa": "Les tres àrees són entre la zona calenta i la tèbia."
+   "trampa": "Les tres àrees són entre la zona calenta i la tèbia.",
+   "truc": [
+    "**Calenta, mans; tèbia, eines; freda, mirons.**",
+    "**Eines i ferralla, separades.** El que faràs servir i el que ja has tret.",
+    "**SOS, a punt.** Bombers que esperen."
+   ]
   },
   {
    "id": "32ris",
@@ -1179,6 +1291,12 @@
     "🪟",
     "⚡",
     "🩸"
+   ],
+   "truc": [
+    "**Trànsit primer.** El que ve per la carretera et pot matar abans que el cotxe.",
+    "**FFP3 per al vidre.** Tallar laminat fa pols.",
+    "**Taronja, no toquis.** Els cables d'alt voltatge d'híbrids i elèctrics són taronja: guants aïllants.",
+    "**Bateria, sempre fora.**"
    ]
   }
  ]
