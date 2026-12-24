@@ -1,0 +1,417 @@
+{
+ "tema": 26,
+ "titol": "Incendis varis",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "26pro",
+   "bloc": "Vehicles",
+   "titol": "El perill de cada combustible",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Vehicle",
+    "Perill principal"
+   ],
+   "files": [
+    [
+     "=Gasolina",
+     "Vapors molt inflamables i foc ràpid"
+    ],
+    [
+     "=Dièsel",
+     "Foc persistent; vapors a més de 62 °C"
+    ],
+    [
+     "=GLP",
+     "BLEVE; gas pesant que baixa"
+    ],
+    [
+     "=GNC",
+     "Alta pressió i flama que pot ser invisible"
+    ],
+    [
+     "=GNL",
+     "Fred extrem i núvol inflamable"
+    ],
+    [
+     "=Hidrogen",
+     "Flama invisible i rang molt ampli"
+    ],
+    [
+     "=Elèctric o híbrid",
+     "Es torna a encendre hores després"
+    ]
+   ],
+   "trampes": [
+    "No crema mai",
+    "Només fa soroll"
+   ],
+   "ic": [
+    "⛽",
+    "🛢️",
+    "🔵",
+    "🟢",
+    "❄️",
+    "💧",
+    "🔋"
+   ],
+   "trampa": "BLEVE: només el GLP. La correcció oficial ha tret el GNC d'aquest risc.",
+   "truc": "C de Comprimit, pressió. L de Liquat, fred. P de Petroli, pesa."
+  },
+  {
+   "id": "26aig",
+   "bloc": "Vehicles",
+   "titol": "Aigua als dipòsits: sí o no?",
+   "p": "13-14",
+   "tipus": "taula",
+   "cols": [
+    "Vehicle",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=Gasolina i dièsel",
+     "Refredar el dipòsit i escuma al vessament"
+    ],
+    [
+     "=GLP",
+     "Refredar el dipòsit; la torxa no s'apaga"
+    ],
+    [
+     "=GNC",
+     "Aigua als cilindres, no: anul·la la vàlvula"
+    ],
+    [
+     "=GNL",
+     "Aigua als cilindres, no: risc criogènic"
+    ],
+    [
+     "=Hidrogen",
+     "Perímetre ampli i no atacar la flama"
+    ],
+    [
+     "=Elèctric",
+     "Refredar la bateria i vigilar-la 1 hora"
+    ]
+   ],
+   "trampes": [
+    "Obrir el capó de cop",
+    "Tapar-lo amb una lona i marxar"
+   ],
+   "ks": [
+    1,
+    1,
+    8,
+    8,
+    8,
+    1
+   ],
+   "truc": "Gas Natural, No aigua: GNC i GNL.",
+   "trampa": "A la bateria elèctrica, la vigilància és d'una hora com a mínim. Si no afecta l'entorn, es pot deixar cremar."
+  },
+  {
+   "id": "26apr",
+   "bloc": "Vehicles",
+   "titol": "Com t'hi acostes",
+   "p": "8 · 12",
+   "tipus": "taula",
+   "cols": [
+    "Vist de dalt (vermell, tu)",
+    "Bé o malament",
+    "Per què"
+   ],
+   "files": [
+    [
+     "=Bomber a la cantonada del cotxe",
+     "Bé: en diagonal",
+     "Lluny de les projeccions"
+    ],
+    [
+     "=Bomber just al davant del cotxe",
+     "Malament: de cara",
+     "Pot saltar el capó o un amortidor"
+    ],
+    [
+     "=Bomber just al costat de la roda",
+     "Malament: davant d'una roda",
+     "Pot petar el pneumàtic"
+    ]
+   ],
+   "trampes": [
+    "Bé: per sota del pendent",
+    "Fa ombra"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 220 160\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 0H220V160H0z\" fill=\"#cfd8dc\"/><rect x=\"62\" y=\"56\" width=\"92\" height=\"46\" rx=\"14\" fill=\"#1f5fbf\"/><rect x=\"112\" y=\"63\" width=\"14\" height=\"32\" rx=\"4\" fill=\"#e3f2fd\"/><path d=\"M92 86C80 74 88 64 94 54C98 64 110 68 106 80C104 86 98 88 92 86Z\" fill=\"#ff6d00\"/><circle cx=\"196\" cy=\"140\" r=\"11\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M184 130L158 108\" stroke=\"#111\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/></svg>",
+    "<svg viewBox=\"0 0 220 160\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 0H220V160H0z\" fill=\"#cfd8dc\"/><rect x=\"62\" y=\"56\" width=\"92\" height=\"46\" rx=\"14\" fill=\"#1f5fbf\"/><rect x=\"112\" y=\"63\" width=\"14\" height=\"32\" rx=\"4\" fill=\"#e3f2fd\"/><path d=\"M92 86C80 74 88 64 94 54C98 64 110 68 106 80C104 86 98 88 92 86Z\" fill=\"#ff6d00\"/><circle cx=\"206\" cy=\"79\" r=\"11\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M194 79L160 79\" stroke=\"#111\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/></svg>",
+    "<svg viewBox=\"0 0 220 160\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 0H220V160H0z\" fill=\"#cfd8dc\"/><rect x=\"62\" y=\"56\" width=\"92\" height=\"46\" rx=\"14\" fill=\"#1f5fbf\"/><rect x=\"112\" y=\"63\" width=\"14\" height=\"32\" rx=\"4\" fill=\"#e3f2fd\"/><path d=\"M92 86C80 74 88 64 94 54C98 64 110 68 106 80C104 86 98 88 92 86Z\" fill=\"#ff6d00\"/><circle cx=\"134\" cy=\"24\" r=\"11\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M134 36L134 52\" stroke=\"#111\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "En diagonal i amb el vent a l'esquena (sobrevent).",
+   "trampa": "En un pendent, el camió de bombers va a dalt, mai a sota."
+  },
+  {
+   "id": "26gas",
+   "bloc": "Vehicles",
+   "titol": "Els gasos d'un cotxe que crema",
+   "p": "7-8",
+   "tipus": "taula",
+   "cols": [
+    "Gas",
+    "D'on surt"
+   ],
+   "files": [
+    [
+     "=Monòxid de carboni (CO)",
+     "Combustió incompleta"
+    ],
+    [
+     "=Cianur d'hidrogen (HCN)",
+     "Escuma dels seients"
+    ],
+    [
+     "=Clorur d'hidrogen (HCl)",
+     "Plàstics"
+    ]
+   ],
+   "trampes": [
+    "Vidres",
+    "Aigua del radiador"
+   ],
+   "ic": [
+    "🫁",
+    "💺",
+    "🧴"
+   ],
+   "trampa": "Per això l'ERA és obligatori sempre, encara que el foc sigui petit.",
+   "nota": "L'origen del CO és coneixement general (Ampliació); el manual només diu que hi és."
+  },
+  {
+   "id": "26ide",
+   "bloc": "Vehicles",
+   "titol": "Reconèixer el combustible",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Pista",
+    "Vehicle"
+   ],
+   "files": [
+    [
+     "=Tapa amb E5, E10 o E85",
+     "Gasolina"
+    ],
+    [
+     "=Tapa amb B7, B10 o XTL",
+     "Dièsel"
+    ],
+    [
+     "=LPG, CNG o LNG i dues boques",
+     "Gas"
+    ],
+    [
+     "=Sense tub d'escapament",
+     "Elèctric"
+    ]
+   ],
+   "trampes": [
+    "Carbó",
+    "Vapor"
+   ],
+   "ic": [
+    "🟢",
+    "⬛",
+    "🔷",
+    "🔌"
+   ],
+   "truc": "E d'Etanol, gasolina. B de Biodièsel, dièsel.",
+   "trampa": "Boca estreta, gasolina. Boca ampla, dièsel."
+  },
+  {
+   "id": "26ext",
+   "bloc": "Vehicles",
+   "titol": "L'extinció estàndard",
+   "p": "12-13",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Com"
+   ],
+   "files": [
+    [
+     "=Mànega",
+     "25 mm, en alta pressió"
+    ],
+    [
+     "=Primer raig",
+     "Directe i des de lluny"
+    ],
+    [
+     "=Després",
+     "Con d'atac"
+    ],
+    [
+     "=Combustible vessat",
+     "Escuma de baixa expansió"
+    ],
+    [
+     "=El camió",
+     "Darrere i en diagonal"
+    ]
+   ],
+   "trampes": [
+    "70 mm, a baixa pressió",
+    "Escuma d'alta expansió"
+   ],
+   "ic": [
+    "🧵",
+    "➡️",
+    "🔺",
+    "🫧",
+    "🚒"
+   ]
+  },
+  {
+   "id": "26con",
+   "bloc": "Contenidors",
+   "titol": "Què hi ha dins i com crema",
+   "p": "17",
+   "tipus": "taula",
+   "cols": [
+    "Contenidor",
+    "Residu",
+    "Com crema"
+   ],
+   "files": [
+    [
+     "=Gris",
+     "Rebuig",
+     "Irregular i imprevisible"
+    ],
+    [
+     "=Marró",
+     "Orgànica",
+     "Poc, però fa molt fum"
+    ],
+    [
+     "=Groc",
+     "Envasos",
+     "Molt inflamable i amb molta calor"
+    ],
+    [
+     "=Blau",
+     "Paper i cartró",
+     "S'encén fàcil i crema de pressa"
+    ],
+    [
+     "=Verd",
+     "Vidre",
+     "No crema, però esclata en trossos"
+    ]
+   ],
+   "trampes": [
+    "Roba",
+    "Explota sempre"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 160 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M26 40H134L126 116H34Z\" fill=\"#90a4ae\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M20 40Q80 6 140 40Z\" fill=\"#90a4ae\" stroke=\"#263238\" stroke-width=\"3\"/><rect x=\"58\" y=\"50\" width=\"44\" height=\"12\" rx=\"5\" fill=\"#111\"/><circle cx=\"46\" cy=\"120\" r=\"7\" fill=\"#222\"/><circle cx=\"114\" cy=\"120\" r=\"7\" fill=\"#222\"/></svg>",
+    "<svg viewBox=\"0 0 160 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M26 40H134L126 116H34Z\" fill=\"#795548\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M20 40Q80 6 140 40Z\" fill=\"#795548\" stroke=\"#263238\" stroke-width=\"3\"/><rect x=\"58\" y=\"50\" width=\"44\" height=\"12\" rx=\"5\" fill=\"#111\"/><circle cx=\"46\" cy=\"120\" r=\"7\" fill=\"#222\"/><circle cx=\"114\" cy=\"120\" r=\"7\" fill=\"#222\"/></svg>",
+    "<svg viewBox=\"0 0 160 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M26 40H134L126 116H34Z\" fill=\"#fbc02d\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M20 40Q80 6 140 40Z\" fill=\"#fbc02d\" stroke=\"#263238\" stroke-width=\"3\"/><rect x=\"58\" y=\"50\" width=\"44\" height=\"12\" rx=\"5\" fill=\"#111\"/><circle cx=\"46\" cy=\"120\" r=\"7\" fill=\"#222\"/><circle cx=\"114\" cy=\"120\" r=\"7\" fill=\"#222\"/></svg>",
+    "<svg viewBox=\"0 0 160 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M26 40H134L126 116H34Z\" fill=\"#1e66d0\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M20 40Q80 6 140 40Z\" fill=\"#1e66d0\" stroke=\"#263238\" stroke-width=\"3\"/><rect x=\"58\" y=\"50\" width=\"44\" height=\"12\" rx=\"5\" fill=\"#111\"/><circle cx=\"46\" cy=\"120\" r=\"7\" fill=\"#222\"/><circle cx=\"114\" cy=\"120\" r=\"7\" fill=\"#222\"/></svg>",
+    "<svg viewBox=\"0 0 160 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M26 40H134L126 116H34Z\" fill=\"#2e7d32\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M20 40Q80 6 140 40Z\" fill=\"#2e7d32\" stroke=\"#263238\" stroke-width=\"3\"/><rect x=\"58\" y=\"50\" width=\"44\" height=\"12\" rx=\"5\" fill=\"#111\"/><circle cx=\"46\" cy=\"120\" r=\"7\" fill=\"#222\"/><circle cx=\"114\" cy=\"120\" r=\"7\" fill=\"#222\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "nota": "Els colors són els habituals a Catalunya; alguns municipis en fan servir d'altres."
+  },
+  {
+   "id": "26ris",
+   "bloc": "Contenidors",
+   "titol": "Riscos d'un contenidor",
+   "p": "15-19",
+   "tipus": "taula",
+   "cols": [
+    "Senyal o tipus",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=De plàstic",
+     "Degota encès i propaga"
+    ],
+    [
+     "=De metall",
+     "Aguanta més, però transmet calor"
+    ],
+    [
+     "=Soterrat",
+     "Cal elevar-lo amb la plataforma"
+    ],
+    [
+     "=Xiulets o crepitació",
+     "Explosió imminent: allunya't"
+    ],
+    [
+     "=Foc en somort",
+     "Es revifa si no el remous"
+    ],
+    [
+     "=Sospita de dissolvents",
+     "Escuma en lloc d'aigua"
+    ]
+   ],
+   "trampes": [
+    "Ja està apagat",
+    "No cal ERA"
+   ],
+   "ic": [
+    "🟨",
+    "⬜",
+    "🕳️",
+    "💥",
+    "🔥",
+    "🧪"
+   ]
+  },
+  {
+   "id": "26alt",
+   "bloc": "Altres focs urbans",
+   "titol": "Altres focs urbans",
+   "p": "20-22",
+   "tipus": "taula",
+   "cols": [
+    "Què crema",
+    "Com es tracta"
+   ],
+   "files": [
+    [
+     "=Pila de fusta o mobles",
+     "Aigua polvoritzada i humectants"
+    ],
+    [
+     "=Pneumàtics",
+     "Controlar que no s'estengui"
+    ],
+    [
+     "=Plàstics i gomes",
+     "Aigua polvoritzada amb escumogen"
+    ],
+    [
+     "=Abocador",
+     "Remoure amb màquines i mullar"
+    ]
+   ],
+   "trampes": [
+    "Sorra i esperar",
+    "Extintor de CO₂"
+   ],
+   "ic": [
+    "🪵",
+    "🛞",
+    "🧴",
+    "🗑️"
+   ],
+   "trampa": "Els pneumàtics cremen per dins durant hores o dies: de vegades es deixen consumir. A l'abocador, compte amb l'enfonsament i el risc biològic."
+  }
+ ]
+}
