@@ -91,6 +91,7 @@ table .fixa,table .forat{padding:7px 9px;font-size:15px}table .fixa:not(.resp){b
 .pista{display:block;font:700 18px/24px "Barlow Condensed",sans-serif;color:color-mix(in srgb,var(--c) 70%,var(--ink));padding-left:2px}
 .ar .ar>li.amb{padding-top:12px}.ar .ar>li.amb::before{top:58px}.ar .ar>li.amb:last-child::after{top:61px}
 .n0>li.amb::before{left:50%;height:13px}.n0>li.amb>.pista{text-align:center;font-size:21px;margin-bottom:4px}
+.truc p{margin:0}.truc p+p{margin-top:5px}.trampa{background:var(--kobg)}
 /* PC: les fitxes van a la dreta, i el tauler queda sencer a l'esquerra */
 @media(min-width:1000px) and (orientation:landscape){
 .lat main{max-width:none;padding-right:404px}

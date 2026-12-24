@@ -5,7 +5,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const NIV=[["Mirar","La làmina completa, per llegir-la"],["Arrossegar","Només les fitxes bones"],["Amb trampes","Hi sobren fitxes que es confonen"],["Escriure","De memòria, sense fitxes"]];
 /* Un color per branca, sempre el mateix */
-const COL=["#1f5fbf","#1f7a3d","#b35300","#7a3db8","#0b7285","#a8246a","#6b5a00","#455a75"];const ICO={};
+const COL=["#1f5fbf","#1f7a3d","#b35300","#7a3db8","#0b7285","#a8246a","#6b5a00","#455a75","#c62828","#5d4037"];const ICO={};
 const ic=t=>ICO[t]?`<i class="ic" aria-hidden="true">${ICO[t]}</i>`:"";
 const ajuda=()=>run.niv<2||run.fet;
 let TEMES=[],LAM={},run=null,vista="estudi",temaSel=null,confirma=false;
@@ -120,19 +120,20 @@ function casella(x){
   return `<button class="forat ${v?"ple":""}" data-s="${x.id}" aria-label="${v?esc(v):"Casella buida"}">${v?ic(v)+`<span>${esc(v)}</span>`:`<span class="ph">${m}</span>`}</button>`;
 }
 /* Pista: capçalera de grup (o pregunta) a sobre de la casella; als nivells sense ajuda només surt un cop corregit */
+const avis=(c,i,n,t)=>t?`<div class="${c}"><i class="ic" aria-hidden="true">${i}</i><span>${[].concat(t).map((x,k)=>`<p>${k?"":`<b>${n}</b> `}${esc(x)}</p>`).join("")}</span></div>`:"";
 const pista=(ns,i)=>{if(!ajuda())return"";const x=ns[i];if(run.niv<2)return x.pista&&x.pista!==ns[i-1]?.pista?x.pista:"";return(run.fet.get(x.id)?.x||x).pista||""};
 const arbre=(ns,n)=>`<ul class="ar n${n}">${ns.map((x,i)=>{const p=pista(ns,i);return `<li class="${mena(x).startsWith("Unitat")?"un":""} ${p?"amb":""}" style="--c:${ajuda()?COL[(run.fet?.get(x.id)?.x||x).c]:"var(--dash)"}">${p?`<small class="pista">${esc(p)}</small>`:""}${casella(x)}${x.f?arbre(x.f,n+1):""}</li>`}).join("")}</ul>`;
 function tauler(l){
   if(l.tipus==="arbre")return `<div class="arrel">${ic(l.arrel)}<span>${esc(l.arrel)}</span></div>${arbre(l.nodes,0)}`;
   const cap=(f,i)=>`<span class="cp">${ajuda()&&l.ic?`<i class="ic" aria-hidden="true">${l.ic[i]}</i>`:""}<span>${esc(f[0].t)}</span></span>`;
   if(l.disseny)return `<div class="${l.disseny} ${l.id}">${l.cel.map((f,i)=>{const p=l.pos?.[i];return `<section style="--c:${COL[l.disseny==="escala"?0:i%8]};--i:${i};${p?`grid-area:${p[0]}/${p[1]}/auto/span ${p[2]||1}`:""}"><h3>${cap(l.id==="sis"?[{t:"Nivell "+f[0].t}]:f,i)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</div></section>`}).join("")}</div>`;
-  return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${l.cel.map((f,i)=>`<tr style="--c:${COL[i%8]}">${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${cap(f,i)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${l.cel.map((f,i)=>`<tr style="--c:${COL[l.k??i%8]}">${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${cap(f,i)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
   app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${NIV[niv][0]}</p></div></div>
   ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
-  <div class="card tauler ${l.tipus}">${tauler(l)}</div>${l.truc&&(niv===0||fet)?`<div class="truc"><i class="ic" aria-hidden="true">🧠</i><span><b>Truc</b> ${esc(l.truc)}</span></div>`:""}${l.nota?`<p class="nota">${esc(l.nota)}</p>`:""}`;
+  <div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?avis("truc","🧠","Truc",l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${l.nota?`<p class="nota">${esc(l.nota)}</p>`:""}`;
   $("#surt").onclick=()=>pestanya(vista);
   $$("[data-bo]").forEach(b=>b.onclick=()=>daBona(b.dataset.bo));
   if(niv===3&&!fet)$$("input.esc").forEach((i,k,a)=>{i.oninput=()=>{run.val[i.dataset.s]=i.value.trim();peu(true)};i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();(a[k+1]||$("#cor")).focus()}}});

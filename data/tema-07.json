@@ -5,7 +5,7 @@
   {
    "id": "dep",
    "bloc": "Decret 12/2023",
-   "titol": "Departament d'Interior",
+   "titol": "Pis 1 · Departament d'Interior",
    "p": "137",
    "tipus": "arbre",
    "arrel": "Conseller o consellera d'Interior",
@@ -20,7 +20,7 @@
         "SG"
        ],
        "pista": "1 secretaria",
-       "k": 4
+       "k": 7
       },
       {
        "t": "Direcció General de la Policia",
@@ -44,7 +44,7 @@
         "DGPEIS"
        ],
        "pista": "2 d'emergències",
-       "k": 2
+       "k": 8
       },
       {
        "t": "Direcció General de Protecció Civil",
@@ -52,7 +52,7 @@
         "DGPC"
        ],
        "pista": "2 d'emergències",
-       "k": 2
+       "k": 8
       },
       {
        "t": "Direcció General dels Agents Rurals",
@@ -81,13 +81,15 @@
        "alt": [
         "SCT",
         "Servei Català de Trànsit"
-       ]
+       ],
+       "k": 7
       },
       {
        "t": "Institut de Seguretat Pública de Catalunya",
        "alt": [
         "ISPC"
-       ]
+       ],
+       "k": 7
       },
       {
        "t": "Centre d'Atenció i Gestió de Trucades 112",
@@ -95,7 +97,8 @@
         "112",
         "CAT112",
         "Centre d'Atenció i Gestió de Trucades d'Urgències 112"
-       ]
+       ],
+       "k": 7
       }
      ]
     }
@@ -107,12 +110,16 @@
     "Institut Català de Salvaments"
    ],
    "color": "fills",
-   "truc": "La Secretaria General i 6 direccions generals: 2 de policia, 2 d'emergències, 1 de bosc i 1 de despatx. A part, 3 organismes adscrits."
+   "truc": [
+    "«2 policies, 2 emergències, 1 bosc, 1 despatx».",
+    "Imagina la façana amb 6 portes: 2 de blaves, 2 de vermelles, 1 de verda i 1 de lila. Al costat, 3 cabines: Trànsit, ISPC i 112."
+   ],
+   "trampa": "(81/24) La «DG de Seguretat Ciutadana» no existeix. Si una opció no encaixa en policies, emergències, bosc o despatx, és falsa."
   },
   {
    "id": "dgpeis",
    "bloc": "Decret 12/2023",
-   "titol": "DGPEIS: subdireccions generals",
+   "titol": "Pis 2 · DGPEIS: subdireccions generals",
    "p": "137",
    "tipus": "arbre",
    "arrel": "Direcció General de Prevenció, Extinció d'Incendis i Salvaments",
@@ -122,36 +129,42 @@
      "alt": [
       "SGO"
      ],
-     "pista": "Qui actua?"
+     "pista": "Qui actua?",
+     "k": 2
     },
     {
      "t": "Subdirecció General Tècnica",
      "alt": [
       "SGT"
      ],
-     "pista": "Amb què?"
+     "pista": "Amb què?",
+     "k": 0
     },
     {
      "t": "Subdirecció General de Persones i Organització",
      "alt": [
       "SGPO"
      ],
-     "pista": "Amb qui?"
+     "pista": "Amb qui?",
+     "k": 1
     },
     {
      "t": "Subdirecció General de Contractació i Pressupost",
      "alt": [
       "SGCP"
      ],
-     "pista": "Quant costa?"
+     "pista": "Quant costa?",
+     "k": 9
     },
     {
      "t": "Subdirecció General d'Assumptes Jurídics i Institucionals",
-     "pista": "És legal?"
+     "pista": "És legal?",
+     "k": 3
     },
     {
      "t": "Àrea de Comunicació i Premsa",
-     "pista": "Qui ho explica?"
+     "pista": "Qui ho explica?",
+     "k": 7
     }
    ],
    "trampes": [
@@ -160,12 +173,16 @@
     "Subdirecció General de Prevenció",
     "Àrea de Relacions Institucionals"
    ],
-   "truc": "Sis preguntes en ordre: qui actua, amb què, amb qui, quant costa, és legal i qui ho explica."
+   "truc": [
+    "«Organitzem Tot Per Cada Jornada… i ho Publiquem»: Operativa, Tècnica, Persones, Contractació, Jurídics, Premsa.",
+    "Pensa en un camió de bombers: qui el condueix, el camió, la dotació, qui l'ha pagat, l'advocat i el periodista."
+   ],
+   "trampa": "Són 5 subdireccions i 1 àrea: una «Subdirecció de Comunicació» és falsa."
   },
   {
    "id": "sgo1",
    "bloc": "Decret 12/2023",
-   "titol": "SGO: divisions i els seus òrgans",
+   "titol": "Pis 3 · SGO: divisions i els seus òrgans",
    "p": "137-141",
    "tipus": "arbre",
    "arrel": "Subdirecció General Operativa (SGO)",
@@ -185,7 +202,9 @@
       {
        "t": "Àrea de Logística"
       }
-     ]
+     ],
+     "pista": "P · Recursos, Voluntaris i Logística",
+     "k": 9
     },
     {
      "t": "Divisió d'Emergències Climàtiques i Grups Operatius Especials",
@@ -214,24 +233,9 @@
         "Unitat del GEM"
        ]
       }
-     ]
-    },
-    {
-     "t": "Divisió d'Operacions",
-     "alt": [
-      "DO"
      ],
-     "f": [
-      {
-       "t": "Àrea d'Innovació i Desenvolupament Operatiu"
-      },
-      {
-       "t": "Àrea Tècnica d'Emergències"
-      },
-      {
-       "t": "Unitat de Prevenció Operativa"
-      }
-     ]
+     "pista": "E · FEMM + Gestió",
+     "k": 1
     },
     {
      "t": "Divisió de Coordinació d'Emergències",
@@ -248,6 +252,44 @@
       {
        "t": "Unitat de Suport Operatiu"
       }
+     ],
+     "pista": "C · Aire, Sala i Suport",
+     "k": 0
+    },
+    {
+     "t": "Divisió d'Operacions",
+     "alt": [
+      "DO"
+     ],
+     "f": [
+      {
+       "t": "Àrea d'Innovació i Desenvolupament Operatiu"
+      },
+      {
+       "t": "Àrea Tècnica d'Emergències"
+      },
+      {
+       "t": "Unitat de Prevenció Operativa"
+      }
+     ],
+     "pista": "O · Innovar, Tècnica i Prevenir",
+     "k": 2
+    },
+    {
+     "t": "Regions d'Emergències",
+     "alt": [
+      "8 regions d'emergències",
+      "Regions"
+     ],
+     "pista": "8 · Operacions i Gestió",
+     "k": 3,
+     "f": [
+      {
+       "t": "Àrea d'Operacions"
+      },
+      {
+       "t": "Àrea de Gestió"
+      }
      ]
     }
    ],
@@ -258,12 +300,17 @@
     "Unitat de Prevenció Tècnica",
     "Àrea de Mobilitat Operativa"
    ],
-   "truc": "Les inicials de les divisions fan P-E-O-C: Planificació, Emergències climàtiques, Operacions, Coordinació. Òrgans de cadascuna: 3-5-3-3."
+   "truc": [
+    "«PECO + 8 regions»: Planificació, Emergències climàtiques, Coordinació, Operacions.",
+    "DECGOE «FEMM» + Gestió: Forestal (GRAF), Especials (GRAE), Metge (GEM) i Meteo.",
+    "El parc: el despatx del cap (P), el pati de les especialitats (E), la sala de control (C) i l'aula (O). A la paret, el mapa amb les 8 regions."
+   ],
+   "trampa": "Si una opció diu «Servei de…» dins la SGO, desconfia: a la SGO i la SGT hi ha àrees i unitats; els serveis són de la SGPO i la SGCP."
   },
   {
    "id": "sgo2",
    "bloc": "Decret 12/2023",
-   "titol": "SGO: unitats de cada àrea",
+   "titol": "Pis 3 · SGO: unitats de cada àrea",
    "p": "137-141",
    "tipus": "arbre",
    "arrel": "Subdirecció General Operativa (SGO)",
@@ -284,7 +331,8 @@
         }
        ]
       }
-     ]
+     ],
+     "k": 9
     },
     {
      "t": "Divisió d'Emergències Climàtiques i Grups Operatius Especials (DECGOE)",
@@ -302,7 +350,8 @@
         }
        ]
       }
-     ]
+     ],
+     "k": 1
     },
     {
      "t": "Divisió d'Operacions (DO)",
@@ -335,7 +384,8 @@
         }
        ]
       }
-     ]
+     ],
+     "k": 2
     }
    ],
    "trampes": [
@@ -344,12 +394,15 @@
     "Unitat del Grup d'Emergències Mèdiques",
     "Unitat d'Incendis Forestals"
    ],
-   "truc": "Només 4 àrees tenen unitats: 2 + 2 + 2 + 3. Les de l'Àrea Tècnica fan R-I-C: Riscos, Incendis, Col·lapses."
+   "truc": [
+    "Les 3 de l'Àrea Tècnica: «Química, Ruïna i Foc» (riscos tecnològics, col·lapses, incendis estructurals).",
+    "Les del GRAE: muntanya i aigua."
+   ]
   },
   {
    "id": "sgo3",
    "bloc": "Decret 12/2023",
-   "titol": "SGO completa",
+   "titol": "Pis 3 · SGO completa",
    "p": "137-141",
    "tipus": "arbre",
    "arrel": "Subdirecció General Operativa (SGO)",
@@ -377,7 +430,9 @@
       {
        "t": "Àrea de Logística"
       }
-     ]
+     ],
+     "pista": "P · Recursos, Voluntaris i Logística",
+     "k": 9
     },
     {
      "t": "Divisió d'Emergències Climàtiques i Grups Operatius Especials",
@@ -414,7 +469,28 @@
         "Unitat del GEM"
        ]
       }
-     ]
+     ],
+     "pista": "E · FEMM + Gestió",
+     "k": 1
+    },
+    {
+     "t": "Divisió de Coordinació d'Emergències",
+     "alt": [
+      "DCE"
+     ],
+     "f": [
+      {
+       "t": "Àrea de Mitjans Aeris"
+      },
+      {
+       "t": "Àrea de la Sala Central de Coordinació d'Emergències"
+      },
+      {
+       "t": "Unitat de Suport Operatiu"
+      }
+     ],
+     "pista": "C · Aire, Sala i Suport",
+     "k": 0
     },
     {
      "t": "Divisió d'Operacions",
@@ -450,22 +526,38 @@
       {
        "t": "Unitat de Prevenció Operativa"
       }
-     ]
+     ],
+     "pista": "O · Innovar, Tècnica i Prevenir",
+     "k": 2
     },
     {
-     "t": "Divisió de Coordinació d'Emergències",
+     "t": "Regions d'Emergències",
      "alt": [
-      "DCE"
+      "8 regions d'emergències",
+      "Regions"
      ],
+     "pista": "8 · Operacions i Gestió",
+     "k": 3,
      "f": [
       {
-       "t": "Àrea de Mitjans Aeris"
+       "t": "Àrea d'Operacions",
+       "f": [
+        {
+         "t": "Unitats territorials"
+        },
+        {
+         "t": "Unitat de Sala Territorial de Coordinació d'Emergències",
+         "alt": [
+          "Unitat de Sala Territorial"
+         ]
+        },
+        {
+         "t": "Parcs de bombers"
+        }
+       ]
       },
       {
-       "t": "Àrea de la Sala Central de Coordinació d'Emergències"
-      },
-      {
-       "t": "Unitat de Suport Operatiu"
+       "t": "Àrea de Gestió"
       }
      ]
     }
@@ -477,7 +569,10 @@
     "Àrea de Mobilitat Operativa",
     "Unitat d'Incendis Forestals"
    ],
-   "truc": "Primer P-E-O-C, després 3-5-3-3 i, al final, les unitats."
+   "truc": [
+    "«PECO + 8 regions».",
+    "P: Recursos, Voluntaris i Logística · E: FEMM + Gestió · C: Aire, Sala i Suport · O: Innovar, Tècnica i Prevenir."
+   ]
   },
   {
    "id": "reg",
@@ -503,10 +598,12 @@
       {
        "t": "Parcs de bombers"
       }
-     ]
+     ],
+     "k": 3
     },
     {
-     "t": "Àrea de Gestió"
+     "t": "Àrea de Gestió",
+     "k": 3
     }
    ],
    "trampes": [
@@ -533,7 +630,20 @@
       {
        "t": "Unitat de Vestuari"
       }
-     ]
+     ],
+     "k": 0
+    },
+    {
+     "t": "Àrea de Tecnologia",
+     "k": 0
+    },
+    {
+     "t": "Àrea de Mobilitat Operativa",
+     "k": 0
+    },
+    {
+     "t": "Àrea d'Infraestructures i Sostenibilitat",
+     "k": 0
     },
     {
      "t": "Àrea de Prevenció i Inspecció d'Incendis",
@@ -544,16 +654,8 @@
       {
        "t": "Unitats territorials de prevenció"
       }
-     ]
-    },
-    {
-     "t": "Àrea de Tecnologia"
-    },
-    {
-     "t": "Àrea de Mobilitat Operativa"
-    },
-    {
-     "t": "Àrea d'Infraestructures i Sostenibilitat"
+     ],
+     "k": 0
     }
    ],
    "trampes": [
@@ -562,7 +664,7 @@
     "Àrea de Mitjans Aeris",
     "Unitat de Vehicles"
    ],
-   "truc": "Les 5 àrees fan P-E-T-I-M: Prevenció, Equipaments, Tecnologia, Infraestructures, Mobilitat. Només les dues primeres tenen unitats."
+   "truc": "«El Tècnic Mou Infraestructures i Prevé»: Equipaments, Tecnologia, Mobilitat, Infraestructures, Prevenció. Només la primera i l'última tenen unitats."
   },
   {
    "id": "ser",
@@ -577,10 +679,10 @@
      "fix": 1,
      "f": [
       {
-       "t": "Servei de Convocatòries"
+       "t": "Servei de Persones, Cura i Talent"
       },
       {
-       "t": "Servei de Persones, Cura i Talent"
+       "t": "Servei de Convocatòries"
       },
       {
        "t": "Serveis d'Administració de les regions d'emergències"
@@ -591,7 +693,8 @@
       {
        "t": "Servei d'Organització i Dades"
       }
-     ]
+     ],
+     "k": 1
     },
     {
      "t": "Subdirecció General de Contractació i Pressupost (SGCP)",
@@ -603,7 +706,8 @@
       {
        "t": "Servei de Gestió Econòmica i Pressupostària"
       }
-     ]
+     ],
+     "k": 9
     }
    ],
    "trampes": [
@@ -611,7 +715,10 @@
     "Servei de Logística",
     "Servei de Formació"
    ],
-   "truc": "5 serveis per a les persones i 2 per als diners."
+   "truc": [
+    "SGPO: «Persones Convocades, Administració ×2 i Organització».",
+    "SGCP: «Comprar i pagar», 2 serveis, com el nom de la subdirecció."
+   ]
   },
   {
    "id": "niv",
@@ -742,7 +849,11 @@
     "Suport de Girona",
     "REE"
    ],
-   "truc": "Tenen 3 unitats les dues metropolitanes i Girona; la resta, 2. Pirineus es recolza en Lleida per a tot, i Terres de l'Ebre en Tarragona només per a la sala.",
+   "truc": [
+    "«2 metros, 3 capitals, i Centre, Ebre i Pirineus».",
+    "3 unitats territorials: les 2 metros i Girona. La resta, 2.",
+    "Els petits s'arrepengen al gran del costat: Terres de l'Ebre en Tarragona (sala) i Pirineus en Lleida (sala i prevenció)."
+   ],
    "disseny": "mapa",
    "pos": [
     [
@@ -779,6 +890,169 @@
      2
     ]
    ]
+  },
+  {
+   "id": "penja",
+   "bloc": "Decret 12/2023",
+   "titol": "De qui penja?",
+   "p": "137-144",
+   "tipus": "taula",
+   "k": 7,
+   "cols": [
+    "Òrgan",
+    "Penja de"
+   ],
+   "files": [
+    [
+     "=Unitat de Suport Operatiu",
+     {
+      "t": "DCE",
+      "alt": [
+       "Divisió de Coordinació d'Emergències"
+      ]
+     }
+    ],
+    [
+     "=Àrea de Logística",
+     {
+      "t": "DPG",
+      "alt": [
+       "Divisió de Planificació i Gestió"
+      ]
+     }
+    ],
+    [
+     "=Unitat de Prevenció Tècnica",
+     {
+      "t": "SGT",
+      "alt": [
+       "Subdirecció General Tècnica"
+      ]
+     }
+    ],
+    [
+     "=Unitat d'Incendis Estructurals",
+     {
+      "t": "DO",
+      "alt": [
+       "Divisió d'Operacions"
+      ]
+     }
+    ],
+    [
+     "=Servei de Convocatòries",
+     {
+      "t": "SGPO",
+      "alt": [
+       "Subdirecció General de Persones i Organització"
+      ]
+     }
+    ],
+    [
+     "=Àrea de Mitjans Aeris",
+     {
+      "t": "DCE",
+      "alt": [
+       "Divisió de Coordinació d'Emergències"
+      ]
+     }
+    ],
+    [
+     "=Àrea de Bombers Voluntaris",
+     {
+      "t": "DPG",
+      "alt": [
+       "Divisió de Planificació i Gestió"
+      ]
+     }
+    ],
+    [
+     "=Unitat del Grup d'Emergències Mèdiques",
+     {
+      "t": "DECGOE",
+      "alt": [
+       "Divisió d'Emergències Climàtiques i Grups Operatius Especials"
+      ]
+     }
+    ],
+    [
+     "=Unitat de Prevenció Operativa",
+     {
+      "t": "DO",
+      "alt": [
+       "Divisió d'Operacions"
+      ]
+     }
+    ],
+    [
+     "=Àrea de Mobilitat Operativa",
+     {
+      "t": "SGT",
+      "alt": [
+       "Subdirecció General Tècnica"
+      ]
+     }
+    ],
+    [
+     "=Servei de Contractació i Patrimoni",
+     {
+      "t": "SGCP",
+      "alt": [
+       "Subdirecció General de Contractació i Pressupost"
+      ]
+     }
+    ],
+    [
+     "=Unitat Aquàtica i d'Incidents Marítims",
+     {
+      "t": "DECGOE",
+      "alt": [
+       "Divisió d'Emergències Climàtiques i Grups Operatius Especials"
+      ]
+     }
+    ],
+    [
+     "=Unitat de Riscos Tecnològics",
+     {
+      "t": "DO",
+      "alt": [
+       "Divisió d'Operacions"
+      ]
+     }
+    ],
+    [
+     "=Servei d'Organització i Dades",
+     {
+      "t": "SGPO",
+      "alt": [
+       "Subdirecció General de Persones i Organització"
+      ]
+     }
+    ]
+   ],
+   "ic": [
+    "⛺",
+    "📦",
+    "📏",
+    "🏢",
+    "📣",
+    "🚁",
+    "🙋",
+    "🚑",
+    "🚧",
+    "🚒",
+    "✍️",
+    "🌊",
+    "☣️",
+    "📊"
+   ],
+   "trampes": [
+    "DGPC",
+    "Regió",
+    "Secretaria General"
+   ],
+   "truc": "Primer mira la paraula: «Servei» és de la SGPO o la SGCP. Si és «Àrea» o «Unitat», busca-la a la SGO (PECO) o a la SGT.",
+   "nota": "Les dues de prevenció es confonen: l'Operativa és de la DO i la Tècnica, de la SGT."
   },
   {
    "id": "qui",
@@ -1078,16 +1352,29 @@
    "tipus": "taula",
    "cols": [
     "Grup",
-    "Grup de Recolzament…"
+    "Grup de Recolzament…",
+    "Divisió de la SGO"
    ],
    "files": [
     [
      "=GRAF",
-     "Actuacions Forestals"
+     "Actuacions Forestals",
+     {
+      "t": "DECGOE",
+      "alt": [
+       "Divisió d'Emergències Climàtiques i Grups Operatius Especials"
+      ]
+     }
     ],
     [
      "=GRAE",
-     "Actuacions Especials"
+     "Actuacions Especials",
+     {
+      "t": "DECGOE",
+      "alt": [
+       "Divisió d'Emergències Climàtiques i Grups Operatius Especials"
+      ]
+     }
     ],
     [
      "=GRIT",
@@ -1096,20 +1383,39 @@
       "alt": [
        "Incendis Tecnològics"
       ]
+     },
+     {
+      "t": "DO",
+      "alt": [
+       "Divisió d'Operacions"
+      ]
      }
     ],
     [
      "=GREC",
-     "Estructures Col·lapsades"
+     "Estructures Col·lapsades",
+     {
+      "t": "DO",
+      "alt": [
+       "Divisió d'Operacions"
+      ]
+     }
     ],
     [
      "=GROS",
-     "Operatiu de Suport"
+     "Operatiu de Suport",
+     {
+      "t": "DCE",
+      "alt": [
+       "Divisió de Coordinació d'Emergències"
+      ]
+     }
     ]
    ],
    "trampes": [
     "Incidents Territorials",
-    "Emergències Climàtiques"
+    "Emergències Climàtiques",
+    "DPG"
    ],
    "nota": "El tema 7 diu que GRIT és d'«Incendis Tecnològics», però el manual del tema 27 diu «Intervencions Tecnològiques». Escrivint, es donen per bones totes dues.",
    "ic": [
@@ -1118,7 +1424,8 @@
     "☣️",
     "🏚️",
     "📦"
-   ]
+   ],
+   "truc": "GRAF i GRAE són a la E. GRIT i GREC, a l'Àrea Tècnica de la O. GROS, a la Unitat de Suport Operatiu de la C."
   }
  ],
  "icones": {
@@ -1207,6 +1514,7 @@
   "Servei de Gestió Econòmica i Pressupostària": "💰",
   "Servei d'Inspecció i Disciplina": "🔎",
   "Servei de Logística": "📦",
-  "Servei de Formació": "🎓"
+  "Servei de Formació": "🎓",
+  "Regions d'Emergències": "🗺️"
  }
 }
