@@ -1,0 +1,895 @@
+{
+ "tema": 33,
+ "titol": "Rescat urbà",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "33nus",
+   "bloc": "Cordes, nusos i maniobres",
+   "titol": "Els nusos",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Nus",
+    "Per a què"
+   ],
+   "files": [
+    [
+     "=Corda taronja en forma de xifra, una sola volta",
+     "Vuit simple",
+     "Topall"
+    ],
+    [
+     "=Corda blava doble amb una gassa a sota",
+     "Vuit resseguit",
+     "Lligar-se a l'arnès o a un punt fix"
+    ],
+    [
+     "=Corda que fa dues voltes a una barra i s'encreua",
+     "Ballestrinca o pardal",
+     "Ancoratge ràpid i ajustable"
+    ],
+    [
+     "=Cordino verd enrotllat a una corda blanca",
+     "Machard",
+     "Autoblocant"
+    ]
+   ],
+   "trampes": [
+    "As de guia",
+    "Unir dues mànegues"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100.0 176.0L100.0 175.0L100.0 173.7L99.9 172.3L99.9 170.6L99.9 168.9L99.8 167.0L99.8 165.0L99.8 162.9L99.8 160.8L99.8 158.6L99.8 156.4L99.8 154.3L99.9 152.1L100.0 150.0L100.1 147.9L100.1 145.8L100.0 143.6L100.0 141.4L99.9 139.2L99.9 136.9L99.9 134.6L100.0 132.3L100.2 130.0L100.5 127.6L100.8 125.2L101.4 122.8L102.1 120.4L103.0 118.0L104.2 115.5L105.6 113.0L107.3 110.5L109.2 107.9L111.2 105.4L113.3 102.7L115.4 100.1L117.6 97.5L119.7 94.9L121.7 92.3L123.6 89.7L125.3 87.1L126.8 84.5L128.0 82.0L129.0 79.5L130.0 76.9L130.9 74.4L131.7 71.8L132.5 69.2L133.1 66.7L133.6 64.1L133.9 61.6L134.1 59.2L134.1 56.8L133.9 54.5L133.5 52.2L132.9 50.1L132.0 48.0L130.8 46.0L129.3 43.8L127.5 41.7L125.5 39.6L123.2 37.5L120.8 35.4L118.2 33.5L115.6 31.7L112.9 30.1L110.2 28.7L107.5 27.6L104.9 26.7L102.4 26.2L100.0 26.0L97.6 26.2L95.1 26.7L92.5 27.6L89.7 28.7L87.0 30.0L84.3 31.6L81.6 33.4L79.1 35.3L76.6 37.3L74.4 39.4L72.3 41.6L70.6 43.7L69.1 45.9L68.0 48.0L67.2 50.1L66.5 52.4L66.0 54.9L65.7 57.4L65.5 60.0L65.6 62.7L65.9 65.4L66.4 68.1L67.1 70.9L68.0 73.6L69.1 76.3L70.5 78.9L72.1 81.5L74.0 84.0L76.3 86.4L79.2 88.9L82.5 91.3L86.2 93.7L90.2 96.1L94.4 98.5L98.8 100.9L103.1 103.2L107.3 105.5L111.3 107.7L115.1 109.9L118.6 112.0L121.6 114.0L124.0 116.0L126.1 117.9L127.9 119.7L129.6 121.4L131.1 123.1L132.3 124.7L133.4 126.2L134.2 127.8L134.9 129.2L135.3 130.7L135.5 132.2L135.5 133.6L135.2 135.0L134.7 136.5L134.0 138.0L132.9 139.6L131.5 141.3L129.6 143.1L127.5 145.0L125.1 146.9L122.5 148.8L119.8 150.6L116.9 152.3L113.9 153.9L111.0 155.3L108.1 156.4L105.2 157.3L102.5 157.8L100.0 158.0L97.5 157.8L94.8 157.3L92.0 156.5L89.2 155.5L86.3 154.2L83.4 152.8L80.6 151.1L77.9 149.4L75.3 147.5L72.9 145.6L70.8 143.7L68.9 141.7L67.3 139.8L66.0 138.0L65.1 136.2L64.4 134.3L64.0 132.3L63.8 130.2L63.9 128.1L64.1 125.9L64.5 123.8L65.0 121.5L65.7 119.3L66.4 117.0L67.3 114.7L68.2 112.5L69.1 110.2L70.0 108.0L71.1 105.8L72.3 103.5L73.8 101.2L75.4 98.8L77.1 96.5L78.9 94.1L80.8 91.8L82.6 89.4L84.4 87.1L86.2 84.8L87.9 82.5L89.4 80.3L90.8 78.1L92.0 76.0L93.0 74.0L93.9 72.1L94.8 70.4L95.5 68.7L96.2 67.1L96.8 65.5L97.4 63.9L97.9 62.2L98.3 60.5L98.7 58.7L99.1 56.8L99.4 54.7L99.7 52.5L100.0 50.0L100.2 47.2L100.4 44.1L100.5 40.6L100.6 37.0L100.6 33.2L100.6 29.3L100.5 25.4L100.4 21.5L100.3 17.9L100.2 14.4L100.1 11.2L100.1 8.3L100.0 5.9L100.0 4.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M100.0 176.0L100.0 175.0L100.0 173.7L99.9 172.3L99.9 170.6L99.9 168.9L99.8 167.0L99.8 165.0L99.8 162.9L99.8 160.8L99.8 158.6L99.8 156.4L99.8 154.3L99.9 152.1L100.0 150.0L100.1 147.9L100.1 145.8L100.0 143.6L100.0 141.4L99.9 139.2L99.9 136.9L99.9 134.6L100.0 132.3L100.2 130.0L100.5 127.6L100.8 125.2L101.4 122.8L102.1 120.4L103.0 118.0L104.2 115.5L105.6 113.0L107.3 110.5L109.2 107.9L111.2 105.4L113.3 102.7L115.4 100.1L117.6 97.5L119.7 94.9L121.7 92.3L123.6 89.7L125.3 87.1L126.8 84.5L128.0 82.0L129.0 79.5L130.0 76.9L130.9 74.4L131.7 71.8L132.5 69.2L133.1 66.7L133.6 64.1L133.9 61.6L134.1 59.2L134.1 56.8L133.9 54.5L133.5 52.2L132.9 50.1L132.0 48.0L130.8 46.0L129.3 43.8L127.5 41.7L125.5 39.6L123.2 37.5L120.8 35.4L118.2 33.5L115.6 31.7L112.9 30.1L110.2 28.7L107.5 27.6L104.9 26.7L102.4 26.2L100.0 26.0L97.6 26.2L95.1 26.7L92.5 27.6L89.7 28.7L87.0 30.0L84.3 31.6L81.6 33.4L79.1 35.3L76.6 37.3L74.4 39.4L72.3 41.6L70.6 43.7L69.1 45.9L68.0 48.0L67.2 50.1L66.5 52.4L66.0 54.9L65.7 57.4L65.5 60.0L65.6 62.7L65.9 65.4L66.4 68.1L67.1 70.9L68.0 73.6L69.1 76.3L70.5 78.9L72.1 81.5L74.0 84.0L76.3 86.4L79.2 88.9L82.5 91.3L86.2 93.7L90.2 96.1L94.4 98.5L98.8 100.9L103.1 103.2L107.3 105.5L111.3 107.7L115.1 109.9L118.6 112.0L121.6 114.0L124.0 116.0L126.1 117.9L127.9 119.7L129.6 121.4L131.1 123.1L132.3 124.7L133.4 126.2L134.2 127.8L134.9 129.2L135.3 130.7L135.5 132.2L135.5 133.6L135.2 135.0L134.7 136.5L134.0 138.0L132.9 139.6L131.5 141.3L129.6 143.1L127.5 145.0L125.1 146.9L122.5 148.8L119.8 150.6L116.9 152.3L113.9 153.9L111.0 155.3L108.1 156.4L105.2 157.3L102.5 157.8L100.0 158.0L97.5 157.8L94.8 157.3L92.0 156.5L89.2 155.5L86.3 154.2L83.4 152.8L80.6 151.1L77.9 149.4L75.3 147.5L72.9 145.6L70.8 143.7L68.9 141.7L67.3 139.8L66.0 138.0L65.1 136.2L64.4 134.3L64.0 132.3L63.8 130.2L63.9 128.1L64.1 125.9L64.5 123.8L65.0 121.5L65.7 119.3L66.4 117.0L67.3 114.7L68.2 112.5L69.1 110.2L70.0 108.0L71.1 105.8L72.3 103.5L73.8 101.2L75.4 98.8L77.1 96.5L78.9 94.1L80.8 91.8L82.6 89.4L84.4 87.1L86.2 84.8L87.9 82.5L89.4 80.3L90.8 78.1L92.0 76.0L93.0 74.0L93.9 72.1L94.8 70.4L95.5 68.7L96.2 67.1L96.8 65.5L97.4 63.9L97.9 62.2L98.3 60.5L98.7 58.7L99.1 56.8L99.4 54.7L99.7 52.5L100.0 50.0L100.2 47.2L100.4 44.1L100.5 40.6L100.6 37.0L100.6 33.2L100.6 29.3L100.5 25.4L100.4 21.5L100.3 17.9L100.2 14.4L100.1 11.2L100.1 8.3L100.0 5.9L100.0 4.0\" stroke=\"#ef6c00\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M99.8 167.0L99.8 165.0L99.8 162.9L99.8 160.8L99.8 158.6L99.8 156.4L99.8 154.3L99.9 152.1L100.0 150.0L100.1 147.9\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M99.8 167.0L99.8 165.0L99.8 162.9L99.8 160.8L99.8 158.6L99.8 156.4L99.8 154.3L99.9 152.1L100.0 150.0L100.1 147.9\" stroke=\"#ef6c00\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M112.9 30.1L110.2 28.7L107.5 27.6L104.9 26.7L102.4 26.2L100.0 26.0L97.6 26.2L95.1 26.7L92.5 27.6L89.7 28.7\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M112.9 30.1L110.2 28.7L107.5 27.6L104.9 26.7L102.4 26.2L100.0 26.0L97.6 26.2L95.1 26.7L92.5 27.6L89.7 28.7\" stroke=\"#ef6c00\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M90.2 96.1L94.4 98.5L98.8 100.9L103.1 103.2L107.3 105.5L111.3 107.7L115.1 109.9L118.6 112.0L121.6 114.0L124.0 116.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M90.2 96.1L94.4 98.5L98.8 100.9L103.1 103.2L107.3 105.5L111.3 107.7L115.1 109.9L118.6 112.0L121.6 114.0L124.0 116.0\" stroke=\"#ef6c00\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M73.8 101.2L75.4 98.8L77.1 96.5L78.9 94.1L80.8 91.8L82.6 89.4L84.4 87.1L86.2 84.8L87.9 82.5L89.4 80.3\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M73.8 101.2L75.4 98.8L77.1 96.5L78.9 94.1L80.8 91.8L82.6 89.4L84.4 87.1L86.2 84.8L87.9 82.5L89.4 80.3\" stroke=\"#ef6c00\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M96 134C70 152 78 175 100 175C122 175 130 152 104 134\" stroke=\"#222\" stroke-width=\"12\" fill=\"none\"/><path d=\"M96 134C70 152 78 175 100 175C122 175 130 152 104 134\" stroke=\"#1e88e5\" stroke-width=\"7.5\" fill=\"none\"/><path d=\"M100.0 137.3L100.0 136.5L100.0 135.5L99.9 134.4L99.9 133.1L99.9 131.7L99.8 130.3L99.8 128.7L99.8 127.1L99.8 125.4L99.8 123.7L99.8 122.0L99.8 120.3L99.9 118.6L100.0 117.0L100.1 115.4L100.1 113.7L100.0 112.0L100.0 110.3L99.9 108.6L99.9 106.8L99.9 105.0L100.0 103.2L100.2 101.4L100.5 99.5L100.8 97.7L101.4 95.8L102.1 93.9L103.0 92.0L104.2 90.1L105.6 88.2L107.3 86.2L109.2 84.2L111.2 82.2L113.3 80.1L115.4 78.1L117.6 76.0L119.7 74.0L121.7 72.0L123.6 69.9L125.3 67.9L126.8 65.9L128.0 64.0L129.0 62.0L130.0 60.0L130.9 58.0L131.7 56.0L132.5 54.0L133.1 52.0L133.6 50.0L133.9 48.1L134.1 46.2L134.1 44.3L133.9 42.5L133.5 40.7L132.9 39.0L132.0 37.4L130.8 35.8L129.3 34.2L127.5 32.5L125.5 30.9L123.2 29.2L120.8 27.6L118.2 26.1L115.6 24.7L112.9 23.5L110.2 22.4L107.5 21.5L104.9 20.8L102.4 20.4L100.0 20.3L97.6 20.4L95.1 20.8L92.5 21.5L89.7 22.4L87.0 23.4L84.3 24.7L81.6 26.0L79.1 27.5L76.6 29.1L74.4 30.7L72.3 32.4L70.6 34.1L69.1 35.8L68.0 37.4L67.2 39.1L66.5 40.9L66.0 42.8L65.7 44.8L65.5 46.8L65.6 48.9L65.9 51.0L66.4 53.1L67.1 55.3L68.0 57.4L69.1 59.5L70.5 61.6L72.1 63.6L74.0 65.5L76.3 67.4L79.2 69.3L82.5 71.2L86.2 73.1L90.2 75.0L94.4 76.8L98.8 78.7L103.1 80.5L107.3 82.3L111.3 84.0L115.1 85.7L118.6 87.4L121.6 88.9L124.0 90.5L126.1 91.9L127.9 93.4L129.6 94.7L131.1 96.0L132.3 97.2L133.4 98.5L134.2 99.6L134.9 100.8L135.3 101.9L135.5 103.1L135.5 104.2L135.2 105.3L134.7 106.5L134.0 107.6L132.9 108.9L131.5 110.2L129.6 111.6L127.5 113.1L125.1 114.6L122.5 116.1L119.8 117.5L116.9 118.8L113.9 120.0L111.0 121.1L108.1 122.0L105.2 122.7L102.5 123.1L100.0 123.2L97.5 123.1L94.8 122.7L92.0 122.1L89.2 121.3L86.3 120.3L83.4 119.1L80.6 117.9L77.9 116.5L75.3 115.1L72.9 113.6L70.8 112.1L68.9 110.6L67.3 109.1L66.0 107.6L65.1 106.2L64.4 104.7L64.0 103.2L63.8 101.6L63.9 99.9L64.1 98.2L64.5 96.5L65.0 94.8L65.7 93.0L66.4 91.3L67.3 89.5L68.2 87.7L69.1 86.0L70.0 84.2L71.1 82.5L72.3 80.7L73.8 78.9L75.4 77.1L77.1 75.2L78.9 73.4L80.8 71.6L82.6 69.7L84.4 67.9L86.2 66.1L87.9 64.3L89.4 62.6L90.8 60.9L92.0 59.3L93.0 57.7L93.9 56.3L94.8 54.9L95.5 53.6L96.2 52.3L96.8 51.1L97.4 49.8L97.9 48.5L98.3 47.2L98.7 45.8L99.1 44.3L99.4 42.7L99.7 40.9L100.0 39.0L100.2 36.8L100.4 34.4L100.5 31.7L100.6 28.8L100.6 25.9L100.6 22.8L100.5 19.8L100.4 16.8L100.3 13.9L100.2 11.2L100.1 8.7L100.1 6.5L100.0 4.6L100.0 3.1\" stroke=\"#222\" stroke-width=\"19\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M100.0 137.3L100.0 136.5L100.0 135.5L99.9 134.4L99.9 133.1L99.9 131.7L99.8 130.3L99.8 128.7L99.8 127.1L99.8 125.4L99.8 123.7L99.8 122.0L99.8 120.3L99.9 118.6L100.0 117.0L100.1 115.4L100.1 113.7L100.0 112.0L100.0 110.3L99.9 108.6L99.9 106.8L99.9 105.0L100.0 103.2L100.2 101.4L100.5 99.5L100.8 97.7L101.4 95.8L102.1 93.9L103.0 92.0L104.2 90.1L105.6 88.2L107.3 86.2L109.2 84.2L111.2 82.2L113.3 80.1L115.4 78.1L117.6 76.0L119.7 74.0L121.7 72.0L123.6 69.9L125.3 67.9L126.8 65.9L128.0 64.0L129.0 62.0L130.0 60.0L130.9 58.0L131.7 56.0L132.5 54.0L133.1 52.0L133.6 50.0L133.9 48.1L134.1 46.2L134.1 44.3L133.9 42.5L133.5 40.7L132.9 39.0L132.0 37.4L130.8 35.8L129.3 34.2L127.5 32.5L125.5 30.9L123.2 29.2L120.8 27.6L118.2 26.1L115.6 24.7L112.9 23.5L110.2 22.4L107.5 21.5L104.9 20.8L102.4 20.4L100.0 20.3L97.6 20.4L95.1 20.8L92.5 21.5L89.7 22.4L87.0 23.4L84.3 24.7L81.6 26.0L79.1 27.5L76.6 29.1L74.4 30.7L72.3 32.4L70.6 34.1L69.1 35.8L68.0 37.4L67.2 39.1L66.5 40.9L66.0 42.8L65.7 44.8L65.5 46.8L65.6 48.9L65.9 51.0L66.4 53.1L67.1 55.3L68.0 57.4L69.1 59.5L70.5 61.6L72.1 63.6L74.0 65.5L76.3 67.4L79.2 69.3L82.5 71.2L86.2 73.1L90.2 75.0L94.4 76.8L98.8 78.7L103.1 80.5L107.3 82.3L111.3 84.0L115.1 85.7L118.6 87.4L121.6 88.9L124.0 90.5L126.1 91.9L127.9 93.4L129.6 94.7L131.1 96.0L132.3 97.2L133.4 98.5L134.2 99.6L134.9 100.8L135.3 101.9L135.5 103.1L135.5 104.2L135.2 105.3L134.7 106.5L134.0 107.6L132.9 108.9L131.5 110.2L129.6 111.6L127.5 113.1L125.1 114.6L122.5 116.1L119.8 117.5L116.9 118.8L113.9 120.0L111.0 121.1L108.1 122.0L105.2 122.7L102.5 123.1L100.0 123.2L97.5 123.1L94.8 122.7L92.0 122.1L89.2 121.3L86.3 120.3L83.4 119.1L80.6 117.9L77.9 116.5L75.3 115.1L72.9 113.6L70.8 112.1L68.9 110.6L67.3 109.1L66.0 107.6L65.1 106.2L64.4 104.7L64.0 103.2L63.8 101.6L63.9 99.9L64.1 98.2L64.5 96.5L65.0 94.8L65.7 93.0L66.4 91.3L67.3 89.5L68.2 87.7L69.1 86.0L70.0 84.2L71.1 82.5L72.3 80.7L73.8 78.9L75.4 77.1L77.1 75.2L78.9 73.4L80.8 71.6L82.6 69.7L84.4 67.9L86.2 66.1L87.9 64.3L89.4 62.6L90.8 60.9L92.0 59.3L93.0 57.7L93.9 56.3L94.8 54.9L95.5 53.6L96.2 52.3L96.8 51.1L97.4 49.8L97.9 48.5L98.3 47.2L98.7 45.8L99.1 44.3L99.4 42.7L99.7 40.9L100.0 39.0L100.2 36.8L100.4 34.4L100.5 31.7L100.6 28.8L100.6 25.9L100.6 22.8L100.5 19.8L100.4 16.8L100.3 13.9L100.2 11.2L100.1 8.7L100.1 6.5L100.0 4.6L100.0 3.1\" stroke=\"#1e88e5\" stroke-width=\"15\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M100.0 137.3L100.0 136.5L100.0 135.5L99.9 134.4L99.9 133.1L99.9 131.7L99.8 130.3L99.8 128.7L99.8 127.1L99.8 125.4L99.8 123.7L99.8 122.0L99.8 120.3L99.9 118.6L100.0 117.0L100.1 115.4L100.1 113.7L100.0 112.0L100.0 110.3L99.9 108.6L99.9 106.8L99.9 105.0L100.0 103.2L100.2 101.4L100.5 99.5L100.8 97.7L101.4 95.8L102.1 93.9L103.0 92.0L104.2 90.1L105.6 88.2L107.3 86.2L109.2 84.2L111.2 82.2L113.3 80.1L115.4 78.1L117.6 76.0L119.7 74.0L121.7 72.0L123.6 69.9L125.3 67.9L126.8 65.9L128.0 64.0L129.0 62.0L130.0 60.0L130.9 58.0L131.7 56.0L132.5 54.0L133.1 52.0L133.6 50.0L133.9 48.1L134.1 46.2L134.1 44.3L133.9 42.5L133.5 40.7L132.9 39.0L132.0 37.4L130.8 35.8L129.3 34.2L127.5 32.5L125.5 30.9L123.2 29.2L120.8 27.6L118.2 26.1L115.6 24.7L112.9 23.5L110.2 22.4L107.5 21.5L104.9 20.8L102.4 20.4L100.0 20.3L97.6 20.4L95.1 20.8L92.5 21.5L89.7 22.4L87.0 23.4L84.3 24.7L81.6 26.0L79.1 27.5L76.6 29.1L74.4 30.7L72.3 32.4L70.6 34.1L69.1 35.8L68.0 37.4L67.2 39.1L66.5 40.9L66.0 42.8L65.7 44.8L65.5 46.8L65.6 48.9L65.9 51.0L66.4 53.1L67.1 55.3L68.0 57.4L69.1 59.5L70.5 61.6L72.1 63.6L74.0 65.5L76.3 67.4L79.2 69.3L82.5 71.2L86.2 73.1L90.2 75.0L94.4 76.8L98.8 78.7L103.1 80.5L107.3 82.3L111.3 84.0L115.1 85.7L118.6 87.4L121.6 88.9L124.0 90.5L126.1 91.9L127.9 93.4L129.6 94.7L131.1 96.0L132.3 97.2L133.4 98.5L134.2 99.6L134.9 100.8L135.3 101.9L135.5 103.1L135.5 104.2L135.2 105.3L134.7 106.5L134.0 107.6L132.9 108.9L131.5 110.2L129.6 111.6L127.5 113.1L125.1 114.6L122.5 116.1L119.8 117.5L116.9 118.8L113.9 120.0L111.0 121.1L108.1 122.0L105.2 122.7L102.5 123.1L100.0 123.2L97.5 123.1L94.8 122.7L92.0 122.1L89.2 121.3L86.3 120.3L83.4 119.1L80.6 117.9L77.9 116.5L75.3 115.1L72.9 113.6L70.8 112.1L68.9 110.6L67.3 109.1L66.0 107.6L65.1 106.2L64.4 104.7L64.0 103.2L63.8 101.6L63.9 99.9L64.1 98.2L64.5 96.5L65.0 94.8L65.7 93.0L66.4 91.3L67.3 89.5L68.2 87.7L69.1 86.0L70.0 84.2L71.1 82.5L72.3 80.7L73.8 78.9L75.4 77.1L77.1 75.2L78.9 73.4L80.8 71.6L82.6 69.7L84.4 67.9L86.2 66.1L87.9 64.3L89.4 62.6L90.8 60.9L92.0 59.3L93.0 57.7L93.9 56.3L94.8 54.9L95.5 53.6L96.2 52.3L96.8 51.1L97.4 49.8L97.9 48.5L98.3 47.2L98.7 45.8L99.1 44.3L99.4 42.7L99.7 40.9L100.0 39.0L100.2 36.8L100.4 34.4L100.5 31.7L100.6 28.8L100.6 25.9L100.6 22.8L100.5 19.8L100.4 16.8L100.3 13.9L100.2 11.2L100.1 8.7L100.1 6.5L100.0 4.6L100.0 3.1\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><path d=\"M99.9 131.7L99.8 130.3L99.8 128.7L99.8 127.1L99.8 125.4L99.8 123.7L99.8 122.0L99.8 120.3L99.9 118.6L100.0 117.0L100.1 115.4L100.1 113.7\" stroke=\"#222\" stroke-width=\"19\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M99.9 131.7L99.8 130.3L99.8 128.7L99.8 127.1L99.8 125.4L99.8 123.7L99.8 122.0L99.8 120.3L99.9 118.6L100.0 117.0L100.1 115.4L100.1 113.7\" stroke=\"#1e88e5\" stroke-width=\"15\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M99.9 131.7L99.8 130.3L99.8 128.7L99.8 127.1L99.8 125.4L99.8 123.7L99.8 122.0L99.8 120.3L99.9 118.6L100.0 117.0L100.1 115.4L100.1 113.7\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><path d=\"M115.6 24.7L112.9 23.5L110.2 22.4L107.5 21.5L104.9 20.8L102.4 20.4L100.0 20.3L97.6 20.4L95.1 20.8L92.5 21.5L89.7 22.4L87.0 23.4\" stroke=\"#222\" stroke-width=\"19\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M115.6 24.7L112.9 23.5L110.2 22.4L107.5 21.5L104.9 20.8L102.4 20.4L100.0 20.3L97.6 20.4L95.1 20.8L92.5 21.5L89.7 22.4L87.0 23.4\" stroke=\"#1e88e5\" stroke-width=\"15\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M115.6 24.7L112.9 23.5L110.2 22.4L107.5 21.5L104.9 20.8L102.4 20.4L100.0 20.3L97.6 20.4L95.1 20.8L92.5 21.5L89.7 22.4L87.0 23.4\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><path d=\"M86.2 73.1L90.2 75.0L94.4 76.8L98.8 78.7L103.1 80.5L107.3 82.3L111.3 84.0L115.1 85.7L118.6 87.4L121.6 88.9L124.0 90.5L126.1 91.9\" stroke=\"#222\" stroke-width=\"19\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M86.2 73.1L90.2 75.0L94.4 76.8L98.8 78.7L103.1 80.5L107.3 82.3L111.3 84.0L115.1 85.7L118.6 87.4L121.6 88.9L124.0 90.5L126.1 91.9\" stroke=\"#1e88e5\" stroke-width=\"15\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M86.2 73.1L90.2 75.0L94.4 76.8L98.8 78.7L103.1 80.5L107.3 82.3L111.3 84.0L115.1 85.7L118.6 87.4L121.6 88.9L124.0 90.5L126.1 91.9\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><path d=\"M72.3 80.7L73.8 78.9L75.4 77.1L77.1 75.2L78.9 73.4L80.8 71.6L82.6 69.7L84.4 67.9L86.2 66.1L87.9 64.3L89.4 62.6L90.8 60.9\" stroke=\"#222\" stroke-width=\"19\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M72.3 80.7L73.8 78.9L75.4 77.1L77.1 75.2L78.9 73.4L80.8 71.6L82.6 69.7L84.4 67.9L86.2 66.1L87.9 64.3L89.4 62.6L90.8 60.9\" stroke=\"#1e88e5\" stroke-width=\"15\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M72.3 80.7L73.8 78.9L75.4 77.1L77.1 75.2L78.9 73.4L80.8 71.6L82.6 69.7L84.4 67.9L86.2 66.1L87.9 64.3L89.4 62.6L90.8 60.9\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"0\" y=\"62\" width=\"200\" height=\"46\" fill=\"#a1887f\" stroke=\"#5d4037\" stroke-width=\"3\"/><path d=\"M70.0 170.0L72.0 100.0L82.0 58.0\" stroke=\"#222\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M70.0 170.0L72.0 100.0L82.0 58.0\" stroke=\"#ef6c00\" stroke-width=\"11\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M118.0 112.0L128.0 62.0L132.0 0.0\" stroke=\"#222\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M118.0 112.0L128.0 62.0L132.0 0.0\" stroke=\"#ef6c00\" stroke-width=\"11\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M140.0 112.0L100.0 86.0L52.0 58.0\" stroke=\"#222\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M140.0 112.0L100.0 86.0L52.0 58.0\" stroke=\"#ef6c00\" stroke-width=\"11\" fill=\"none\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 0V180\" stroke=\"#222\" stroke-width=\"16\"/><path d=\"M100 0V180\" stroke=\"#eceff1\" stroke-width=\"12\"/><path d=\"M84.0 46.0L117.0 38.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 46.0L117.0 38.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 63.0L117.0 55.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 63.0L117.0 55.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 80.0L117.0 72.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 80.0L117.0 72.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 97.0L117.0 89.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 97.0L117.0 89.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 114.0L117.0 106.0\" stroke=\"#222\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 114.0L117.0 106.0\" stroke=\"#43a047\" stroke-width=\"9\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M118.0 38.0L142.0 50.0L150.0 100.0L142.0 150.0\" stroke=\"#222\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M118.0 38.0L142.0 50.0L150.0 100.0L142.0 150.0\" stroke=\"#43a047\" stroke-width=\"8\" fill=\"none\" stroke-linejoin=\"round\"/><path d=\"M84.0 114.0L96.0 124.0L126.0 130.0L140.0 150.0\" stroke=\"#222\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M84.0 114.0L96.0 124.0L126.0 130.0L140.0 150.0\" stroke=\"#43a047\" stroke-width=\"8\" fill=\"none\" stroke-linejoin=\"round\"/><ellipse cx=\"144\" cy=\"160\" rx=\"13\" ry=\"17\" fill=\"none\" stroke=\"#546e7a\" stroke-width=\"6\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Vuit, para. Resseguit, t'assegura. Ballestrinca, ràpida. Prusik i Machard, s'agafen sols.",
+   "trampa": "El Prusik també és autoblocant. I sempre un nus al final de la corda.",
+   "nota": "Dibuixos esquemàtics fets per a l'app: mira també les fotos de la pàgina 6 del manual."
+  },
+  {
+   "id": "33nor",
+   "bloc": "Alçada: normes i seguretat",
+   "titol": "Les normes",
+   "p": "4-5",
+   "tipus": "taula",
+   "cols": [
+    "Norma",
+    "Què regula"
+   ],
+   "files": [
+    [
+     "=Llei 31/1995",
+     "Prevenció de riscos laborals"
+    ],
+    [
+     "=RD 486/1997",
+     "Llocs de treball: caigudes de més de 2 m"
+    ],
+    [
+     "=RD 1215/1997",
+     "Equips de treball"
+    ],
+    [
+     "=RD 2177/2004",
+     "Treballs temporals en alçada"
+    ]
+   ],
+   "trampes": [
+    "Codi de circulació",
+    "Incendis forestals"
+   ],
+   "ordre": "Per any",
+   "ic": [
+    "⚖️",
+    "🏢",
+    "🧰",
+    "🧗"
+   ],
+   "truc": "Treball en alçada: a partir de 2 metres.",
+   "trampa": "La llei 31/1995 només pot cedir si hi ha una catàstrofe o un risc vital imminent."
+  },
+  {
+   "id": "33sis",
+   "bloc": "Alçada: normes i seguretat",
+   "titol": "Sistemes contra caigudes",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Sistema",
+    "Què fa"
+   ],
+   "files": [
+    [
+     "=Persona dreta en un terrat, lligada curt",
+     "Retenció",
+     "No et deixa arribar a la vora"
+    ],
+    [
+     "=Persona penjada d'una corda",
+     "Suspensió",
+     "Et sosté penjat"
+    ],
+    [
+     "=Persona que cau amb una corda vermella",
+     "Anticaigudes",
+     "Atura la caiguda i limita el xoc"
+    ]
+   ],
+   "trampes": [
+    "Ventilació",
+    "Et fa pujar"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 118H140V180H0z\" fill=\"#90a4ae\"/><circle cx=\"98\" cy=\"60\" r=\"9\" fill=\"#ffcc80\" stroke=\"#333\"/><path d=\"M98 69v26M98 76l-13 10M98 76l13 10M98 95l-10 20M98 95l10 20\" stroke=\"#c62828\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"104\" r=\"6\" fill=\"#222\"/><path d=\"M18 104Q50 112 98 88\" stroke=\"#1e88e5\" stroke-width=\"4\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 14H200\" stroke=\"#546e7a\" stroke-width=\"10\"/><path d=\"M100 18V92\" stroke=\"#1e88e5\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"66\" r=\"9\" fill=\"#ffcc80\" stroke=\"#333\"/><path d=\"M100 75v26M100 82l-13 10M100 82l13 10M100 101l-10 20M100 101l10 20\" stroke=\"#c62828\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 14H200\" stroke=\"#546e7a\" stroke-width=\"10\"/><path d=\"M92 18Q80 40 96 60T84 100\" stroke=\"#e53935\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"84\" cy=\"94\" r=\"9\" fill=\"#ffcc80\" stroke=\"#333\"/><path d=\"M84 103v26M84 110l-13 10M84 110l13 10M84 129l-10 20M84 129l10 20\" stroke=\"#c62828\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M128 70V140M118 128l10 12 10-12\" stroke=\"#fb8c00\" stroke-width=\"5\" fill=\"none\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Anticaigudes va a l'anella A de l'arnès.",
+   "trampa": "La suspensió sempre va amb un anticaigudes. I cal «alçada lliure» a sota."
+  },
+  {
+   "id": "33seg",
+   "bloc": "Alçada: normes i seguretat",
+   "titol": "Regles de seguretat",
+   "p": "7 · 12-13",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Regla"
+   ],
+   "files": [
+    [
+     "=Amb risc de caiguda",
+     "Ancorat a 2 punts"
+    ],
+    [
+     "=Punts mínims d'un SAS",
+     "Dos, de total garantia"
+    ],
+    [
+     "=Al final de la corda",
+     "Un nus"
+    ],
+    [
+     "=Per moure's pels trams de l'autoescala",
+     "Motor aturat i MGO"
+    ],
+    [
+     "=Eines a l'autoescala",
+     "En bosses penjades"
+    ],
+    [
+     "=Torreta de l'autoescala",
+     "Sempre un bomber al control"
+    ]
+   ],
+   "trampes": [
+    "Un sol punt",
+    "Agafades amb la mà"
+   ],
+   "ic": [
+    "⚓",
+    "2️⃣",
+    "🪢",
+    "🛑",
+    "👜",
+    "🕹️"
+   ],
+   "truc": "En alçada, el número és el 2: 2 metres, 2 punts i 2 cordes.",
+   "nota": "Tipus de SAS: simple, en línia, triangulat, de corda, amb vehicle i amb bomber."
+  },
+  {
+   "id": "33cor",
+   "bloc": "Cordes, nusos i maniobres",
+   "titol": "Tipus de cordes",
+   "p": "5-6",
+   "tipus": "taula",
+   "cols": [
+    "Corda",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Estàtica",
+     "Poc elàstica: rescat i ràpel"
+    ],
+    [
+     "=Dinàmica",
+     "Absorbeix una caiguda"
+    ],
+    [
+     "=Principal",
+     "Suspensió i tracció"
+    ],
+    [
+     "=Secundària",
+     "Seguretat o línia de vida"
+    ]
+   ],
+   "trampes": [
+    "De cotó",
+    "Només per remolcar"
+   ],
+   "ic": [
+    "➖",
+    "〰️",
+    "1️⃣",
+    "2️⃣"
+   ],
+   "trampa": "Les de Bombers tenen les dues homologacions: semiestàtica i dinàmica simple."
+  },
+  {
+   "id": "33man",
+   "bloc": "Cordes, nusos i maniobres",
+   "titol": "Maniobres en alçada",
+   "p": "8-11",
+   "tipus": "taula",
+   "cols": [
+    "Maniobra",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Retenció",
+     "Anella ventral de l'arnès"
+    ],
+    [
+     "=Progressió tipus escalada",
+     "Quan no es pot posar corda des de dalt"
+    ],
+    [
+     "=Ràpel",
+     "Baixar amb un dispositiu de fre"
+    ],
+    [
+     "=Ascens per corda fixa",
+     "Puny, pedal i arnès"
+    ],
+    [
+     "=MGO",
+     "Dos mosquetons grans, sempre un posat"
+    ],
+    [
+     "=Polispast",
+     "Menys esforç per moure càrregues"
+    ],
+    [
+     "=Ràpel del bomber",
+     "Un company fa de punt fix"
+    ]
+   ],
+   "trampes": [
+    "Pujar amb ascensor",
+    "Saltar amb matalàs"
+   ],
+   "ic": [
+    "🔗",
+    "🧗",
+    "⬇️",
+    "⬆️",
+    "🪝",
+    "⚙️",
+    "🧑‍🚒"
+   ],
+   "trampa": "El ràpel del bomber només és per a un risc vital imminent i sense cap ancoratge fiable."
+  },
+  {
+   "id": "33esc",
+   "bloc": "Cordes, nusos i maniobres",
+   "titol": "Escala de ganxos o colissa",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Escala",
+    "Com es col·loca"
+   ],
+   "files": [
+    [
+     "=Escala amb dos ferros corbats a dalt",
+     "De ganxos",
+     "Penjada"
+    ],
+    [
+     "=Escala de dos trams inclinada contra la paret",
+     "Colissa",
+     "Recolzada"
+    ]
+   ],
+   "trampes": [
+    "De cargol",
+    "Enterrada"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"0\" y=\"44\" width=\"70\" height=\"136\" fill=\"#b0bec5\"/><path d=\"M84 20V150M118 20V150\" stroke=\"#c62828\" stroke-width=\"7\"/><path d=\"M84 34h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 54h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 74h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 94h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 114h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 134h34\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M84 22Q56 6 40 30V44M118 22Q70 -8 30 30V44\" stroke=\"#37474f\" stroke-width=\"6\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"0\" y=\"0\" width=\"46\" height=\"180\" fill=\"#b0bec5\"/><path d=\"M0 176H200\" stroke=\"#777\" stroke-width=\"6\"/><g transform=\"rotate(16 110 170)\"><path d=\"M92 30V172M124 30V172\" stroke=\"#c62828\" stroke-width=\"6\"/><path d=\"M92 90h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M92 108h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M92 126h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M92 144h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M92 162h32\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M98 -10V110M118 -10V110\" stroke=\"#1e88e5\" stroke-width=\"5\"/><path d=\"M98 4h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 22h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 40h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 58h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 76h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/><path d=\"M98 94h20\" stroke=\"#1e88e5\" stroke-width=\"4\"/></g></svg>"
+   ],
+   "disseny": "imatges"
+  },
+  {
+   "id": "33pol",
+   "bloc": "Politges",
+   "titol": "Quant ajuda cada muntatge",
+   "p": "7 · 10",
+   "tipus": "taula",
+   "cols": [
+    "Muntatge",
+    "Nom",
+    "Força per a 100 kg"
+   ],
+   "files": [
+    [
+     "=Politja groga al sostre, es tira cap avall",
+     "Una de fixa",
+     "100 kg"
+    ],
+    [
+     "=Politja verda amb el pes penjat, es tira cap amunt",
+     "Una de mòbil",
+     "50 kg"
+    ],
+    [
+     "=Groga a dalt i verda a baix, corda lligada al sostre",
+     "Fixa i mòbil, corda al sostre",
+     "=50 kg"
+    ],
+    [
+     "=Groga a dalt i verda a baix, corda lligada a la càrrega",
+     "Fixa i mòbil, corda a la càrrega",
+     "33 kg"
+    ]
+   ],
+   "trampes": [
+    "75 kg",
+    "25 kg",
+    "Dues de fixes"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 10H190\" stroke=\"#455a64\" stroke-width=\"10\"/><path d=\"M90 12V44\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M70 140V46A20 20 0 0 1 110 46V120\" stroke=\"#1e88e5\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"90\" cy=\"46\" r=\"20\" fill=\"#fdd835\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"46\" r=\"4\" fill=\"#333\"/><rect x=\"52\" y=\"140\" width=\"36\" height=\"30\" rx=\"4\" fill=\"#6d4c41\"/><path d=\"M110 112V152M102 143L110 152L118 143\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 10H190\" stroke=\"#455a64\" stroke-width=\"10\"/><path d=\"M70 12V96A20 20 0 0 0 110 96V50\" stroke=\"#1e88e5\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"90\" cy=\"96\" r=\"20\" fill=\"#81c784\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"96\" r=\"4\" fill=\"#333\"/><path d=\"M90 100V132\" stroke=\"#333\" stroke-width=\"5\"/><rect x=\"72\" y=\"132\" width=\"36\" height=\"30\" rx=\"4\" fill=\"#6d4c41\"/><path d=\"M110 62V22M102 31L110 22L118 31\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 10H190\" stroke=\"#455a64\" stroke-width=\"10\"/><path d=\"M130 12V40\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M70 12V106A20 20 0 0 0 110 106V42A20 20 0 0 1 150 42V110\" stroke=\"#1e88e5\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"130\" cy=\"42\" r=\"20\" fill=\"#fdd835\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"42\" r=\"4\" fill=\"#333\"/><circle cx=\"90\" cy=\"106\" r=\"20\" fill=\"#81c784\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"106\" r=\"4\" fill=\"#333\"/><path d=\"M90 110V140\" stroke=\"#333\" stroke-width=\"5\"/><rect x=\"72\" y=\"140\" width=\"36\" height=\"30\" rx=\"4\" fill=\"#6d4c41\"/><path d=\"M150 104V148M142 139L150 148L158 139\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 10H190\" stroke=\"#455a64\" stroke-width=\"10\"/><path d=\"M90 12V40\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M90 100L70 42A20 20 0 0 1 110 42V112A20 20 0 0 1 70 112\" stroke=\"#1e88e5\" stroke-width=\"4\" fill=\"none\" opacity=\"0\"/><path d=\"M90 96L72 48A20 20 0 1 1 110 42V116A20 20 0 0 1 70 116L46 60\" stroke=\"#1e88e5\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"90\" cy=\"42\" r=\"20\" fill=\"#fdd835\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"42\" r=\"4\" fill=\"#333\"/><circle cx=\"90\" cy=\"116\" r=\"20\" fill=\"#81c784\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"116\" r=\"4\" fill=\"#333\"/><circle cx=\"90\" cy=\"96\" r=\"5\" fill=\"#c62828\"/><path d=\"M90 120V146\" stroke=\"#333\" stroke-width=\"5\"/><rect x=\"72\" y=\"146\" width=\"36\" height=\"30\" rx=\"4\" fill=\"#6d4c41\"/><path d=\"M50 70L34 30M31 44L34 30L46 38\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": [
+    "Compta quantes cordes aguanten la càrrega: aquest és l'avantatge.",
+    "Groga = fixa. Verda = mòbil, es mou amb el pes."
+   ],
+   "trampa": "Una politja fixa no estalvia força: només canvia la direcció.",
+   "nota": "Ampliació: el manual gairebé no ho explica, però ho pregunten molt als exàmens. Sense comptar el fregament."
+  },
+  {
+   "id": "33reg",
+   "bloc": "Politges",
+   "titol": "Regles que cauen a l'examen",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Pregunta",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Avantatge d'una politja fixa",
+     "1: només canvia la direcció"
+    ],
+    [
+     "=Avantatge d'una politja mòbil",
+     "2: meitat de força"
+    ],
+    [
+     "=Màxim amb una fixa i una mòbil",
+     "3: terç de la força"
+    ],
+    [
+     "=Tirar d'un mateix amb una politja fixa",
+     "La meitat del propi pes"
+    ],
+    [
+     "=Càrrega al sostre d'una politja fixa",
+     "El doble del pes"
+    ],
+    [
+     "=Angle on l'ancoratge pateix més",
+     "0°, cordes paral·leles"
+    ],
+    [
+     "=Nombre parell: la corda comença",
+     "A la càrrega"
+    ],
+    [
+     "=Nombre senar: la corda comença",
+     "Al punt fix"
+    ],
+    [
+     "=Per tenir el màxim avantatge",
+     "Com més politges mòbils, millor"
+    ]
+   ],
+   "trampes": [
+    "180°, cordes obertes",
+    "Cap força",
+    "4: quart de la força"
+   ],
+   "ic": [
+    "🟡",
+    "🟢",
+    "🧮",
+    "🧗",
+    "⚓",
+    "📐",
+    "2️⃣",
+    "3️⃣",
+    "🏆"
+   ],
+   "truc": "Parell–Pes: amb nombre parell, la corda comença al pes.",
+   "trampa": "Per fer la meitat de força n'hi ha prou amb UNA politja, si és mòbil (81/24).",
+   "nota": "Ampliació: gairebé totes surten de preguntes oficials (81/16 a 81/25 i 72/08)."
+  },
+  {
+   "id": "33cal",
+   "bloc": "Politges",
+   "titol": "Càlculs de politges",
+   "p": "7",
+   "tipus": "calcul",
+   "formules": [
+    "Força = pes / avantatge",
+    "Corda estirada = alçada × avantatge",
+    "Sostre d'una politja fixa = 2 × pes"
+   ],
+   "problemes": [
+    {
+     "k": "a",
+     "t": "Força amb polispast",
+     "v": {
+      "p": [
+       60,
+       90,
+       120,
+       180,
+       240
+      ],
+      "a": [
+       2,
+       3,
+       6
+      ]
+     },
+     "q": "Has d'aixecar {p} kg amb un avantatge mecànic de {a}. Quanta força cal, en kg?",
+     "f": "p/a",
+     "u": "kg",
+     "s": "{p} / {a} = {r} kg"
+    },
+    {
+     "k": "b",
+     "t": "Metres de corda",
+     "v": {
+      "h": [
+       3,
+       4,
+       5,
+       8
+      ],
+      "a": [
+       2,
+       3,
+       4,
+       8
+      ]
+     },
+     "q": "Vols pujar una càrrega {h} m amb un avantatge de {a}. Quants metres de corda has d'estirar?",
+     "f": "h*a",
+     "u": "m",
+     "s": "{h} × {a} = {r} m"
+    },
+    {
+     "k": "c",
+     "t": "Força al sostre",
+     "v": {
+      "p": [
+       300,
+       500,
+       700,
+       900
+      ]
+     },
+     "q": "Aguantes un pes de {p} N amb una politja fixa. Quants newtons aguanta el sostre?",
+     "f": "2*p",
+     "u": "N",
+     "s": "{p} del pes + {p} de la teva força = {r} N"
+    },
+    {
+     "k": "d",
+     "t": "Pujar-se un mateix",
+     "v": {
+      "p": [
+       60,
+       70,
+       80,
+       90
+      ]
+     },
+     "q": "Peses {p} kg i t'eleves tirant d'una politja fixa. Quina força fas, en kg?",
+     "f": "p/2",
+     "u": "kg",
+     "s": "Et reparteixes entre dues cordes: {p} / 2 = {r} kg"
+    }
+   ],
+   "truc": "El que guanyes en força, ho perds en metres de corda.",
+   "nota": "Sense comptar el fregament."
+  },
+  {
+   "id": "33asc",
+   "bloc": "Ascensors",
+   "titol": "Els 3 tipus d'ascensor",
+   "p": "14-17",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Tipus",
+    "On és el motor",
+    "Edificis"
+   ],
+   "files": [
+    [
+     "=Habitació groga a dalt de tot, cables i pes marró",
+     "D'adherència",
+     "A la cambra de màquines",
+     "Antics i de moltes plantes"
+    ],
+    [
+     "=Un pistó empeny la cabina des de sota",
+     "Hidràulic",
+     "Armari a la planta baixa",
+     "De poca alçada"
+    ],
+    [
+     "=Rodona vermella dins del forat i armari groc al costat",
+     "Sense cambra de màquines",
+     "Dins del forat, a dalt",
+     "Nous"
+    ]
+   ],
+   "trampes": [
+    "De vapor",
+    "Al sostre de la cabina"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"50\" y=\"2\" width=\"100\" height=\"24\" fill=\"#ffe082\" stroke=\"#546e7a\" stroke-width=\"3\"/><rect x=\"50\" y=\"24\" width=\"100\" height=\"150\" fill=\"#eceff1\" stroke=\"#546e7a\" stroke-width=\"4\"/><path d=\"M81 90V16M130 60V16\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M81 16H130\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"105\" cy=\"14\" r=\"9\" fill=\"#c62828\"/><rect x=\"58\" y=\"90\" width=\"46\" height=\"46\" rx=\"3\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"3\"/><text x=\"81\" y=\"122\" text-anchor=\"middle\" font-size=\"24\">🧍</text><rect x=\"120\" y=\"60\" width=\"20\" height=\"44\" fill=\"#6d4c41\"/></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"50\" y=\"24\" width=\"100\" height=\"150\" fill=\"#eceff1\" stroke=\"#546e7a\" stroke-width=\"4\"/><rect x=\"58\" y=\"70\" width=\"46\" height=\"46\" rx=\"3\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"3\"/><text x=\"81\" y=\"102\" text-anchor=\"middle\" font-size=\"24\">🧍</text><rect x=\"74\" y=\"116\" width=\"14\" height=\"50\" fill=\"#b0bec5\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"68\" y=\"146\" width=\"26\" height=\"28\" fill=\"#455a64\"/><path d=\"M94 164H164\" stroke=\"#fb8c00\" stroke-width=\"5\"/><rect x=\"160\" y=\"138\" width=\"34\" height=\"36\" fill=\"#ffe082\" stroke=\"#546e7a\" stroke-width=\"3\"/><text x=\"177\" y=\"163\" text-anchor=\"middle\" font-size=\"18\">🛢️</text></svg>",
+    "<svg viewBox=\"0 0 200 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"50\" y=\"24\" width=\"100\" height=\"150\" fill=\"#eceff1\" stroke=\"#546e7a\" stroke-width=\"4\"/><path d=\"M81 100V40H130V70\" stroke=\"#333\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"105\" cy=\"40\" r=\"10\" fill=\"#c62828\"/><rect x=\"58\" y=\"100\" width=\"46\" height=\"46\" rx=\"3\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"3\"/><text x=\"81\" y=\"132\" text-anchor=\"middle\" font-size=\"24\">🧍</text><rect x=\"120\" y=\"70\" width=\"20\" height=\"44\" fill=\"#6d4c41\"/><rect x=\"158\" y=\"34\" width=\"26\" height=\"38\" fill=\"#ffe082\" stroke=\"#546e7a\" stroke-width=\"3\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "El vermell és el motor.",
+   "trampa": "La correcció oficial diu que l'hidràulic generalment no necessita contrapès, però alguns en poden dur."
+  },
+  {
+   "id": "33par",
+   "bloc": "Ascensors",
+   "titol": "Les parts de l'ascensor d'adherència",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Part",
+    "Què fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Cabina",
+     "Porta les persones"
+    ],
+    [
+     "=2",
+     "Contrapès",
+     "Equilibra i va en sentit contrari"
+    ],
+    [
+     "=3",
+     "Cables d'acer",
+     "Uneixen 1 i 2"
+    ],
+    [
+     "=4",
+     "Politja d'adherència",
+     "La mou el motor i arrossega els cables"
+    ],
+    [
+     "=5",
+     "Cambra de màquines",
+     "Hi ha el motor i el quadre"
+    ],
+    [
+     "=6",
+     "Guies",
+     "Rails que marquen el camí"
+    ]
+   ],
+   "trampes": [
+    "Pistó",
+    "Bomba d'oli"
+   ],
+   "ks": [
+    0,
+    9,
+    7,
+    8,
+    10,
+    7
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 230\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"120\" y=\"4\" width=\"180\" height=\"46\" fill=\"#ffe082\" stroke=\"#546e7a\" stroke-width=\"3\"/><rect x=\"120\" y=\"50\" width=\"180\" height=\"172\" fill=\"#eceff1\" stroke=\"#546e7a\" stroke-width=\"4\"/><path d=\"M130 52V220M212 52V220M290 52V220\" stroke=\"#90a4ae\" stroke-width=\"4\"/><path d=\"M170 120V30M250 80V30\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"210\" cy=\"28\" r=\"17\" fill=\"#c62828\"/><path d=\"M170 28H250\" stroke=\"#333\" stroke-width=\"3\"/><rect x=\"138\" y=\"120\" width=\"66\" height=\"64\" rx=\"4\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"3\"/><rect x=\"234\" y=\"80\" width=\"32\" height=\"62\" fill=\"#6d4c41\"/><path d=\"M140 150L60 150\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"150\" r=\"14\" fill=\"#111\"/><text x=\"60\" y=\"156\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">1</text><path d=\"M264 110L360 110\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"110\" r=\"14\" fill=\"#111\"/><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">2</text><path d=\"M170 90L60 90\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"90\" r=\"14\" fill=\"#111\"/><text x=\"60\" y=\"96\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">3</text><path d=\"M226 28L360 28\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"28\" r=\"14\" fill=\"#111\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">4</text><path d=\"M124 24L60 24\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"24\" r=\"14\" fill=\"#111\"/><text x=\"60\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">5</text><path d=\"M290 180L360 180\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"360\" cy=\"180\" r=\"14\" fill=\"#111\"/><text x=\"360\" y=\"186\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">6</text></svg>"
+  },
+  {
+   "id": "33sgr",
+   "bloc": "Ascensors",
+   "titol": "Peces de seguretat i vocabulari",
+   "p": "14-17",
+   "tipus": "taula",
+   "cols": [
+    "Nom",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Limitador de velocitat",
+     "Activa el fre si va massa de pressa"
+    ],
+    [
+     "=Fre de seguretat",
+     "Bloqueja la cabina sense corrent"
+    ],
+    [
+     "=Quadre de maniobres",
+     "Governa trucades, portes i parades"
+    ],
+    [
+     "=Geared",
+     "Motor amb reductor"
+    ],
+    [
+     "=Gearless",
+     "Motor sense reductor"
+    ],
+    [
+     "=Funicular",
+     "Ascensor inclinat, a l'exterior"
+    ]
+   ],
+   "trampes": [
+    "Motor de gasoil",
+    "Fa sonar la música"
+   ],
+   "ic": [
+    "🏎️",
+    "🛑",
+    "🎛️",
+    "⚙️",
+    "🚫",
+    "⛰️"
+   ],
+   "truc": "«Less» = sense."
+  },
+  {
+   "id": "33hid",
+   "bloc": "Ascensors",
+   "titol": "Les parts de l'ascensor hidràulic",
+   "p": "16, correcció",
+   "tipus": "taula",
+   "cols": [
+    "Part",
+    "Què fa"
+   ],
+   "files": [
+    [
+     "=Pistó i cilindre",
+     "Converteix la pressió de l'oli en moviment"
+    ],
+    [
+     "=Dipòsit i conductes",
+     "Guarda i porta l'oli"
+    ],
+    [
+     "=Motor i bomba",
+     "Impulsa l'oli cap al cilindre"
+    ],
+    [
+     "=Vàlvules",
+     "Regulen cabal, pressió i velocitat"
+    ],
+    [
+     "=Cables i politges",
+     "Només si és d'accionament indirecte"
+    ]
+   ],
+   "trampes": [
+    "Fa girar el volant",
+    "Genera electricitat"
+   ],
+   "ic": [
+    "⬆️",
+    "🛢️",
+    "🔌",
+    "🚰",
+    "🪢"
+   ],
+   "nota": "Taula de la correcció oficial: la del manual era equivocada, perquè repetia les parts de l'ascensor d'adherència."
+  },
+  {
+   "id": "33tal",
+   "bloc": "Rescat en ascensors",
+   "titol": "Assegurar el tall elèctric",
+   "p": "19",
+   "tipus": "taula",
+   "cols": [
+    "Acció",
+    "On"
+   ],
+   "files": [
+    [
+     "=Obrir una porta",
+     "A qualsevol planta"
+    ],
+    [
+     "=Prémer el polsador del fossat",
+     "A baix de tot"
+    ],
+    [
+     "=Prémer l'aturada d'emergència",
+     "Sobre la cabina"
+    ],
+    [
+     "=Quantes n'has d'activar",
+     "Com a mínim 2"
+    ]
+   ],
+   "trampes": [
+    "Al terrat",
+    "Només 1"
+   ],
+   "ic": [
+    "🚪",
+    "🔴",
+    "🛗",
+    "2️⃣"
+   ],
+   "trampa": "Són a més de tallar la tensió des del quadre."
+  },
+  {
+   "id": "33res",
+   "bloc": "Rescat en ascensors",
+   "titol": "Com es treu la gent",
+   "p": "17-18",
+   "tipus": "taula",
+   "cols": [
+    "Ascensor",
+    "Clau de la maniobra",
+    "Cap on va"
+   ],
+   "files": [
+    [
+     "=D'adherència",
+     "Desbloquejar el fre i girar el volant",
+     "Fins a una planta segura"
+    ],
+    [
+     "=Hidràulic",
+     "Vàlvula de descàrrega manual",
+     "Només baixa"
+    ],
+    [
+     "=Sense cambra",
+     "Desbloqueig automàtic des de l'armari",
+     "=Fins a una planta segura"
+    ]
+   ],
+   "trampes": [
+    "Tallar els cables",
+    "Sempre puja"
+   ],
+   "ks": [
+    0,
+    2,
+    1
+   ],
+   "truc": "Volant, vàlvula o armari.",
+   "trampa": "A tots tres, primer es talla el corrent. L'hidràulic no pot pujar sense la bomba."
+  },
+  {
+   "id": "33sen",
+   "bloc": "Rescat en ascensors",
+   "titol": "Pujar o baixar la cabina?",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Sentit amb menys esforç"
+   ],
+   "files": [
+    [
+     "=Cabina de 4 places amb 1 persona",
+     "Cap amunt"
+    ],
+    [
+     "=Cabina de 4 places amb 2 persones",
+     "Equilibrada"
+    ],
+    [
+     "=Cabina de 4 places, plena",
+     "Cap avall"
+    ],
+    [
+     "=Cabina buida",
+     "Cap amunt, també"
+    ]
+   ],
+   "trampes": [
+    "Depèn del color",
+    "Cap als costats"
+   ],
+   "ic": [
+    "🧍",
+    "🧑‍🤝‍🧑",
+    "👨‍👩‍👧‍👦",
+    "⬜"
+   ],
+   "truc": "El contrapès pesa com la cabina i la meitat de la gent. Amb poca gent, guanya el contrapès i la cabina puja.",
+   "nota": "El primer cas és una pregunta oficial. Els altres apliquen la mateixa regla (Ampliació)."
+  },
+  {
+   "id": "33pas",
+   "bloc": "Rescat en ascensors",
+   "titol": "Rescat en ascensor, pas a pas",
+   "p": "18-20",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Identificar el tipus d'ascensor"
+    ],
+    [
+     "=2",
+     "Revisar portes, cables i fossat"
+    ],
+    [
+     "=3",
+     "Tallar la tensió"
+    ],
+    [
+     "=4",
+     "Bloquejar i senyalitzar l'armari"
+    ],
+    [
+     "=5",
+     "Localitzar la cabina"
+    ],
+    [
+     "=6",
+     "Obrir portes i treure la gent"
+    ],
+    [
+     "=7",
+     "Deixar-lo fora de servei"
+    ]
+   ],
+   "trampes": [
+    "Tornar-lo a posar en marxa",
+    "Trencar el sostre de la cabina"
+   ],
+   "ordre": "En ordre",
+   "truc": "Què és, com està, talla, tanca, troba, treu i fora de servei.",
+   "trampa": "Durant tota la maniobra, parlar amb les persones atrapades."
+  }
+ ]
+}
