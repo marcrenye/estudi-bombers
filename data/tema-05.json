@@ -53,7 +53,13 @@
     "📚"
    ],
    "trampa": "Pròpia n'hi ha una; oficials, dues.",
-   "nota": "Desenvolupa l'Estatut de 1979, que era el vigent el 1998 (Ampliació)."
+   "nota": "Desenvolupa l'Estatut de 1979, que era el vigent el 1998 (Ampliació).",
+   "truc": [
+    "**1/98, la primera de l'any.** 7 de gener: just després de Reis.",
+    "**3 i 3.** Desenvolupa l'article 3 de l'Estatut, i l'article 3 de la llei també parla de les llengües oficials.",
+    "**Pròpia, una; oficials, dues.** Català sol, i català i castellà.",
+    "**IEC, qui decideix com s'escriu.** Institut d'Estudis Catalans."
+   ]
   },
   {
    "id": "5art",
@@ -123,7 +129,14 @@
     "Les multes",
     "El transport"
    ],
-   "ordre": "Per article"
+   "ordre": "Per article",
+   "truc": [
+    "**1 per què, 2 pròpia, 3 oficials i 4 drets.** Van del poble a la persona.",
+    "**Pròpia abans que oficial.** 2 i 3: una llengua i després dues.",
+    "**8 publico, 9 administro i 11 em formo.** El DOGC, l'oficina i els treballadors.",
+    "**12 Estat i 13 jutges.** Els que no depenen de la Generalitat.",
+    "**14 notari, 16 conveni i 17 registre.** Els papers, tots al final."
+   ]
   },
   {
    "id": "5dre",
@@ -170,7 +183,13 @@
     "Pagar la traducció",
     "Parlar només una llengua"
    ],
-   "trampa": "Demanar la traducció no costa diners, no pot fer-te cap perjudici i no atura els terminis."
+   "trampa": "Demanar la traducció no costa diners, no pot fer-te cap perjudici i no atura els terminis.",
+   "truc": [
+    "**Tu tries; l'Administració s'adapta.** Resumeix les dues branques.",
+    "**Per dins, català; per a tu, la que vulguis.**",
+    "**Gratis, sense perjudici i sense aturar terminis.** Les tres condicions de la traducció.",
+    "**Per treballar-hi, cal acreditar català.** Oral i escrit."
+   ]
   },
   {
    "id": "5que",
@@ -229,6 +248,12 @@
     "💳",
     "🗂️",
     "🖊️"
+   ],
+   "truc": [
+    "**Llei, les dues alhora.** Tothom l'ha de poder llegir.",
+    "**Entre ells, català; amb tu, català si no dius res.**",
+    "**Banc i registre, com a mínim català.** Xecs i formularis.",
+    "**Contracte ja escrit, tria el consumidor.** El més feble decideix."
    ]
   },
   {
@@ -269,7 +294,11 @@
     2,
     8
    ],
-   "truc": "Si callen, català. Si discuteixen, totes dues.",
+   "truc": [
+    "**Si callen, català; si discuteixen, totes dues.**",
+    "**No triar no és no posar-se d'acord.** Aquí hi ha el parany.",
+    "**Conveni, dos exemplars.** Un en cada llengua, per separat."
+   ],
    "trampa": "No triar no és el mateix que no posar-se d'acord."
   }
  ]

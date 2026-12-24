@@ -40,7 +40,12 @@
     9,
     8
    ],
-   "truc": "GRM + GRS = GRAE: muntanya i subaquàtic es van ajuntar.",
+   "truc": [
+    "**GRM + GRS = GRAE.** Muntanya i subaquàtic es van ajuntar el 1997.",
+    "**La C de GRCR és Caní.** Des de 2007. Ara, a Lleida i a Vic.",
+    "**La M de GEM és Mèdiques.** Va amb el GRAE.",
+    "**Muntanya, 4 seus.** Cerdanyola, Olot, la Seu d'Urgell i Valls: una a prop de cada costat del mapa."
+   ],
    "trampa": "GRAE de muntanya: Cerdanyola, Olot, la Seu d'Urgell i Valls. El subaquàtic, a Cerdanyola."
   },
   {
@@ -85,7 +90,11 @@
     "🧑‍🚒",
     "❓"
    ],
-   "truc": "Guiatge, des de lluny. Acompanyament, al costat."
+   "truc": [
+    "**Ferit, rescat; encara sa, evacuació.** Un ja ha pres mal i l'altre en pot prendre.",
+    "**Guiatge, des de lluny; acompanyament, al costat.** Tots dos il·lesos.",
+    "**Parla? Guiatge. No contesta? Recerca.**"
+   ]
   },
   {
    "id": "31res",
@@ -131,7 +140,11 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏔️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">❄️</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Amb víctimes sota la neu: DVA, sonda, pala i gos."
+   "truc": [
+    "**Seca, molla, fosca i blanca.** Paret, barranc, cova i neu.",
+    "**Barranc, neoprè.** L'aigua freda et treu les forces.",
+    "**DVA, sonda i pala: busca, punxa i cava.** Sempre en aquest ordre."
+   ]
   },
   {
    "id": "31met",
@@ -176,7 +189,12 @@
     "💨",
     "🥵"
    ],
-   "trampa": "Sempre cal un pla B: una ruta alternativa per entrar i per sortir."
+   "trampa": "Sempre cal un pla B: una ruta alternativa per entrar i per sortir.",
+   "truc": [
+    "**Què li passa a l'helicòpter?** Boira, no hi veu. Vent, no pot. Els dos que el deixen a terra.",
+    "**Pluja, la muntanya baixa; neu, la neu baixa.** Esllavissades i allaus.",
+    "**Calor, aigua.** Deshidratació i cop de calor."
+   ]
   },
   {
    "id": "31cor",
@@ -222,7 +240,12 @@
     "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 104L200 84V140H0z\" fill=\"#795548\"/><path d=\"M14 66L186 44\" stroke=\"#1e88e5\" stroke-width=\"5\"/><circle cx=\"14\" cy=\"66\" r=\"7\" fill=\"#111\"/><circle cx=\"186\" cy=\"44\" r=\"7\" fill=\"#111\"/><circle cx=\"100\" cy=\"46\" r=\"8\" fill=\"#ffcc80\" stroke=\"#333\"/><path d=\"M100 54v22M100 59l-9 9M100 59l9 9M100 76l-7 14M100 76l7 14\" stroke=\"#c62828\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M100 62L112 54\" stroke=\"#111\" stroke-width=\"3\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "A la tirolina vas penjat; al passamans hi camines.",
+   "truc": [
+    "**Baixo, pujo, volo i camino.** Ràpel, corda fixa, tirolina i passamans.",
+    "**Tirolina, penjat; passamans, dret.** Totes dues són cordes horitzontals.",
+    "**Puny i pedal, la mà i el peu.** Es fan servir per pujar.",
+    "**Natural, ja hi era.** Arbre o roca. La resta, artificial."
+   ],
    "trampa": "Ancoratge natural: arbre o roca. Artificial: pitó, parabolt, espit, friend o tascó."
   },
   {
@@ -275,7 +298,12 @@
     "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><rect width=\"200\" height=\"140\" fill=\"#c8e6c9\"/><path d=\"M182.0 70.0L158.0 70.0\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"182.0\" cy=\"70.0\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M157.9827560572969 109.59797974644665L141.01219330881975 96.8700576850888\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"157.9827560572969\" cy=\"109.59797974644665\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M100.0 126.0L100.0 108.0\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"100.0\" cy=\"126.0\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M42.01724394270311 109.59797974644667L58.987806691180246 96.87005768508881\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"42.01724394270311\" cy=\"109.59797974644667\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M18.0 70.0L42.0 70.0\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"18.0\" cy=\"70.0\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M42.01724394270309 30.402020253553346L58.98780669118023 43.1299423149112\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"42.01724394270309\" cy=\"30.402020253553346\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M99.99999999999999 14.0L99.99999999999999 32.0\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"99.99999999999999\" cy=\"14.0\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M157.98275605729688 30.40202025355333L141.01219330881975 43.12994231491119\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"157.98275605729688\" cy=\"30.40202025355333\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Pel camí, vora del camí, en fila, a les cases o en rotllana."
+   "truc": [
+    "**Pel camí, per la vora, en fila, a les cases o en rotllana.** Extensiva, línies, sectors, punts i contenció.",
+    "**Es mou? Extensiva. Està quiet? Intensiva.**",
+    "**Nen petit, rotllana.** Es tanca del perímetre cap a dins.",
+    "**Punts probables, on aniria ell?** Masies i cases de colònies."
+   ]
   },
   {
    "id": "31com",
@@ -319,6 +347,11 @@
     4,
     3,
     2
+   ],
+   "truc": [
+    "**Com més gent, més a poc a poc i més bé.**",
+    "**Extensiva, xarxa grossa; sectors, colador fi.**",
+    "**De nit, línies i punts.** El sector no es veu bé i cansa molt."
    ]
   },
   {
@@ -358,7 +391,12 @@
     "👕",
     "📍"
    ],
-   "truc": "Rastreig, nas a terra. Venteig, nas al vent."
+   "truc": [
+    "**Rastreig, nas a terra; venteig, nas al vent.**",
+    "**Rastreig demana una peça de roba.** Cal saber quina olor busca.",
+    "**Venteig demana buidor.** Troba qualsevol persona: si n'hi ha més, es confon.",
+    "**No trepitgis l'UPA.** És on comença el rastre."
+   ]
   },
   {
    "id": "31org",
@@ -401,7 +439,13 @@
     "Esperar 48 hores"
    ],
    "ordre": "En ordre",
-   "trampa": "El comandament va a prop de la zona, però lluny de l'UPA: si s'hi passa, s'espatlla el rastre."
+   "trampa": "El comandament va a prop de la zona, però lluny de l'UPA: si s'hi passa, s'espatlla el rastre.",
+   "truc": [
+    "**Punt, taula, mapa, equips, ràdio i llibreta.** Sis passos, sis coses.",
+    "**UPA, Últim Punt d'Albirament.** El primer que es protegeix.",
+    "**Lluny de l'UPA, a prop de la zona.** On va el comandament.",
+    "**Tot el que no s'apunta, es torna a buscar.**"
+   ]
   }
  ]
 }

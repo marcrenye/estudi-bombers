@@ -48,7 +48,12 @@
     1
    ],
    "ordre": "En ordre, i torna a començar",
-   "truc": "Evitar, preparar, actuar i refer.",
+   "truc": [
+    "**Evitar, preparar, actuar i refer.** Reducció, preparació, resposta i recuperació.",
+    "**Re, Pre, Res i Re.** Només la segona no comença per «re»: preparació.",
+    "**Dues abans, una durant i una després.**",
+    "**És un cercle.** El que aprens al final serveix per reduir el risc la vegada següent."
+   ],
    "nota": "La correcció oficial ha tret l'expressió «les 4R» del manual, però les fases són les mateixes."
   },
   {
@@ -89,7 +94,11 @@
     "👥",
     "0️⃣"
    ],
-   "truc": "Risc = Perill × Vulnerabilitat × Exposició: P-V-E.",
+   "truc": [
+    "**P-V-E, multiplicant.** Perill, Vulnerabilitat i Exposició.",
+    "**Un zero ho anul·la tot.** Un volcà en una illa deserta no és un risc: ningú exposat.",
+    "**Llamp, casa de palla i quanta gent hi ha a dins.** Una imatge per a cada factor."
+   ],
    "trampa": "Un perill natural no es pot eliminar, però sí que es pot reduir la vulnerabilitat o l'exposició."
   },
   {
@@ -153,7 +162,12 @@
     "Eclipsi",
     "Loteria"
    ],
-   "trampa": "La pandèmia és un risc natural: és biològica."
+   "trampa": "La pandèmia és un risc natural: és biològica.",
+   "truc": [
+    "**Terra, màquina i gent.** Naturals, tecnològics i socials.",
+    "**La pandèmia és natural.** Ve d'un virus, no de la gent.",
+    "**L'autocar és social.** Hi ha una màquina, però el risc és la gent junta."
+   ]
   },
   {
    "id": "21aut",
@@ -199,7 +213,12 @@
     0
    ],
    "ordre": "De més petit a més gran",
-   "truc": "CECOPAL: PAL de municiPAL. CECAT: CAT de Catalunya.",
+   "truc": [
+    "**Alcalde, conseller i ministre.** Puja un pis i canvia el nom.",
+    "**CECOPAL, municiPAL; CECAT, CATalunya.**",
+    "**UME, exèrcit: de l'Estat.**",
+    "**ERCC, la E d'Europa.** El centre és a Brussel·les i el Mecanisme és del 2001."
+   ],
    "trampa": "Preguntes oficials: el CECAT és el centre superior de Catalunya, i els municipis són les entitats bàsiques de la protecció civil."
   },
   {
@@ -256,7 +275,14 @@
     "🔄",
     "🎧"
    ],
-   "nota": "Aquest manual diu que el Cos es crea el 1986; el dels incendis forestals (tema 25) parla de 1982. Si t'ho pregunten, mira de quin tema és."
+   "nota": "Aquest manual diu que el Cos es crea el 1986; el dels incendis forestals (tema 25) parla de 1982. Si t'ho pregunten, mira de quin tema és.",
+   "truc": [
+    "**4/97 protecció, 5/94 bombers i 17/2015 Estat.**",
+    "**17/2015, dues vegades.** L'estatal és del Sistema Nacional; la catalana del mateix número és la d'igualtat. No les confonguis.",
+    "**20.000 i 4 anys.** Servei obligatori i revisió dels plans.",
+    "**6 + 1 = 7.** Sales territorials i la central.",
+    "**PROCICAT 95, entre la llei de bombers i la de protecció civil.**"
+   ]
   },
   {
    "id": "21pla",
@@ -332,7 +358,11 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏔️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🎿</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "La primera part del nom és la pista: INcendis FOrestals, INUNdacions, NEU, VENT…",
+   "truc": [
+    "**Treu CAT i mira el que queda.** INFO, foc. INUN, aigua. NEU, VENT i SISMI, tal com sonen. AERO, avió.",
+    "**PLASEQ, químic a la fàbrica; TRANS, a la carretera.**",
+    "**CAM, mar; RAD, radiació; ALLAU, allau.**"
+   ],
    "trampa": "El FERROCAT s'ha suprimit a la correcció oficial: el tren va pel PROCICAT. El PLASEQTA és el químic de Tarragona."
   },
   {
@@ -390,7 +420,12 @@
     "PAI",
     "PLEGEM"
    ],
-   "truc": "General, per risc o per edifici.",
+   "truc": [
+    "**General, per risc o per edifici.**",
+    "**La P davant de tot: PROCICAT i PBEM, els territorials.**",
+    "**Si acaba en CAT i diu un risc, especial.** Compte: PROCICAT acaba en CAT però és per a tot.",
+    "**PAU, l'edifici.** Pla d'AUtoprotecció."
+   ],
    "trampa": "Pregunta oficial: territorials, especials i d'autoprotecció. Al municipi, tots junts són el DUPROCIM."
   },
   {
@@ -442,7 +477,12 @@
     2,
     7
    ],
-   "trampa": "Qui fa l'evacuació és el grup d'Ordre. Qui acull la gent és el Logístic. Coordina el CCA el cap del grup d'Intervenció, o el d'Ordre si és intencionat."
+   "trampa": "Qui fa l'evacuació és el grup d'Ordre. Qui acull la gent és el Logístic. Coordina el CCA el cap del grup d'Intervenció, o el d'Ordre si és intencionat.",
+   "truc": [
+    "**Bombers, metges, policia, magatzem i jutge.** Cinc grups, cinc amos.",
+    "**Intervenció, sobre el perill; sanitari, sobre el ferit; ordre, sobre el carrer.**",
+    "**Logístic, Protecció Civil.** Mantes, menjar i llits."
+   ]
   },
   {
    "id": "21pob",
@@ -487,7 +527,13 @@
     "⛺",
     "📱"
    ],
-   "trampa": "Quan evacues, la gent és més vulnerable: si no hi ha temps, millor confinar."
+   "trampa": "Quan evacues, la gent és més vulnerable: si no hi ha temps, millor confinar.",
+   "truc": [
+    "**No hi ha temps o l'aire mata? A dins.** Confinament.",
+    "**Hi ha temps? Marxem amb calma.** Preventiva.",
+    "**Ja és aquí? Correm.** Urgent.",
+    "**ES-Alert, el mòbil que xiscla.** Sona encara que estigui en silenci."
+   ]
   }
  ]
 }

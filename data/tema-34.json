@@ -53,7 +53,13 @@
     8,
     0
    ],
-   "trampa": "A l'aiguabarreig el cabal es pot multiplicar: és un punt crític."
+   "trampa": "A l'aiguabarreig el cabal es pot multiplicar: és un punt crític.",
+   "truc": [
+    "**Llera, llit.** On dorm el riu normalment.",
+    "**Marge, vorera. Terrassa, balcó.** La terrassa és elevada: refugi.",
+    "**Meandre, la corba.** Per fora l'aigua corre i menja terra. Per dins deixa sorra.",
+    "**AIGUA-barreig, dues aigües que es barregen.**"
+   ]
   },
   {
    "id": "34tra",
@@ -93,7 +99,11 @@
     0
    ],
    "ordre": "De la muntanya al mar",
-   "truc": "A dalt, cop. A baix, bassa."
+   "truc": [
+    "**A dalt, cop; a baix, bassa.** Minuts contra dies.",
+    "**Nen, adult i avi.** Corre, fa revolts i s'estén a poc a poc.",
+    "**El del mig depèn dels marges.** Si són fluixos, desborda."
+   ]
   },
   {
    "id": "34tip",
@@ -139,7 +149,12 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏙️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚰</text></svg>"
    ],
    "disseny": "imatges",
-   "trampa": "Una riera canalitzada dins la ciutat dona falsa seguretat."
+   "trampa": "Una riera canalitzada dins la ciutat dona falsa seguretat.",
+   "truc": [
+    "**Riu, muntanya, platja i carrer.** Fluvial, sobtada, costanera i urbana.",
+    "**Flash, com el d'una càmera.** Ràpida: la més perillosa.",
+    "**Urbana, el clavegueram no empassa.**"
+   ]
   },
   {
    "id": "34reg",
@@ -173,7 +188,11 @@
     4,
     8
    ],
-   "ordre": "De més a menys aigua habitual"
+   "ordre": "De més a menys aigua habitual",
+   "truc": [
+    "**Sempre, a temporades o de cop.** Permanent, intermitent i torrent.",
+    "**La riera seca enganya.** Gairebé mai porta aigua, i quan en porta, s'ho endú tot."
+   ]
   },
   {
    "id": "34ret",
@@ -220,7 +239,11 @@
     8
    ],
    "ordre": "De més a menys freqüent",
-   "truc": "Divideix 100 entre els anys i tens el tant per cent.",
+   "truc": [
+    "**100 ÷ anys = %.** 10 anys, 10 %. 50, 2 %. 500, 0,2 %.",
+    "**Freqüent, ocasional, ocasional i excepcional.** La del mig es repeteix.",
+    "**100 anys no vol dir un cop per segle.** Cada any hi ha un 1 % de possibilitats, també l'any vinent."
+   ],
    "trampa": "Entre 50 i 100 anys és zona OCASIONAL: ha sortit a l'examen. Freqüent és T10 o T25.",
    "nota": "És una freqüència estadística, no una predicció: una de 100 anys pot passar dos anys seguits."
   },
@@ -272,6 +295,11 @@
      "u": "anys",
      "s": "100 / {p} = {r} anys"
     }
+   ],
+   "truc": [
+    "**100 entre els anys, i ja està.**",
+    "**També va al revés.** Un 4 % són 100 ÷ 4 = 25 anys.",
+    "**Més anys, menys probable i més grossa.**"
    ]
   },
   {
@@ -316,6 +344,12 @@
     "🗺️",
     "📈",
     "🏞️"
+   ],
+   "truc": [
+    "**SMC, el cel; ACA, el riu; SAIH, l'Ebre; Protecció Civil, el mapa.**",
+    "**0 a 6.** Escala de perill del Meteocat.",
+    "**Intensitat, com de fort; acumulació, quant en total.** Un xàfec o tot el dia plovent.",
+    "**ACA, conques internes; l'Ebre va a part.**"
    ]
   },
   {
@@ -369,7 +403,11 @@
     "Asfaltar la llera",
     "Tallar el bosc"
    ],
-   "truc": "Si hi ha formigó, és estructural.",
+   "truc": [
+    "**Si hi ha formigó, és estructural.**",
+    "**Paper, arbres i alarmes, no estructural.** Mapes, plans, reforestació i avisos.",
+    "**Bassa de laminació, una banyera.** Guarda l'aigua i la deixa anar a poc a poc."
+   ],
    "trampa": "La més important per reduir el risc és no construir on s'inunda (cartografia i urbanisme)."
   },
   {
@@ -410,7 +448,12 @@
     "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 78H52V150H0z\" fill=\"#8d6e63\"/><path d=\"M52 104Q25 92 50 104T100 104T150 104T200 104V150H52z\" fill=\"#64b5f6\"/><circle cx=\"126\" cy=\"98\" r=\"11\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M114 95a12 12 0 0 1 24 0z\" fill=\"#c62828\"/><circle cx=\"156\" cy=\"98\" r=\"11\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Primer llança, després lliga't i només al final, neda.",
+   "truc": [
+    "**Llança, lliga't i, al final, neda.** Indirecta, combinada i directa.",
+    "**Els peus secs, sempre primer.** Com menys et mulles, millor.",
+    "**Indirecta demana ajuda.** La víctima ha de poder agafar la corda.",
+    "**Directa, sense corda i sense alternativa.**"
+   ],
    "trampa": "La directa demana formació, EPI aquàtic i suport a la vora."
   },
   {
@@ -460,6 +503,12 @@
     "🚤",
     "🐕",
     "🤿"
+   ],
+   "truc": [
+    "**Crida o sondeja.** Extensiva si pot contestar, intensiva si no.",
+    "**Motor lluny dels submergits.** L'hèlix talla i remou.",
+    "**Gossos també ensumen a l'aigua.** A la superfície o mig submergits.",
+    "**Subaquàtica, GRAE i amb indicis clars.** No es busca a cegues."
    ]
   },
   {
@@ -514,6 +563,12 @@
     "🧱",
     "🧺",
     "🚰"
+   ],
+   "truc": [
+    "**Clara, camió; fang, llots.** No facis passar fang per l'autobomba.",
+    "**Moto a fora, electro a dins.** La motobomba treu fum.",
+    "**Sac, un dia; gabió, un mes.** Contenció curta o llarga.",
+    "**Potabilitzar: primer clara, després neta.** Clarificar i desinfectar."
    ]
   },
   {
@@ -570,7 +625,13 @@
     "🦺",
     "🐢"
    ],
-   "truc": "Un dins, un fora. Mira amunt i recull avall."
+   "truc": [
+    "**Un dins, un fora.**",
+    "**Mira amunt i recull avall.** El guaita veu el que baixa. El recurs de recuperació agafa el que se t'escapa.",
+    "**2,5 i 3.** Metres d'onada i grau d'aigües braves.",
+    "**Desembragable, si s'enganxa la corda, et deixes anar.**",
+    "**Entra caminant.** No saltis mai: no saps què hi ha a sota."
+   ]
   },
   {
    "id": "34zon",
@@ -600,7 +661,11 @@
     2
    ],
    "trampa": "Totes dues són dins de la zona calenta.",
-   "nota": "Altres riscos: hipotèrmia i hidrocució, cables submergits, murs debilitats i aigua contaminada."
+   "nota": "Altres riscos: hipotèrmia i hidrocució, cables submergits, murs debilitats i aigua contaminada.",
+   "truc": [
+    "**Mullat o a punt de mullar-te.** Crítica, hi entres. Humida, hi pots caure.",
+    "**A la humida també armilla.** Marges i rampes rellisquen."
+   ]
   }
  ]
 }

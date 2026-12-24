@@ -57,7 +57,14 @@
     "🔋"
    ],
    "trampa": "BLEVE: només el GLP. La correcció oficial ha tret el GNC d'aquest risc.",
-   "truc": "C de Comprimit, pressió. L de Liquat, fred. P de Petroli, pesa."
+   "truc": [
+    "**C de Comprimit, pressió; N de gas Natural; L de Liquat; P de Petroli.** Llegeix les lletres: GNC, GNL i GLP.",
+    "**GLP, pesa i peta.** Baixa a terra i és l'únic amb BLEVE.",
+    "**GNL, gel.** Líquid molt fred que fa un núvol.",
+    "**Hidrogen, fantasma.** Flama que no es veu.",
+    "**Elèctric, zombi.** Es torna a encendre hores després.",
+    "**Dièsel, 62; gasolina, ja.** Un s'ha d'escalfar i l'altra no."
+   ]
   },
   {
    "id": "26aig",
@@ -107,7 +114,13 @@
     8,
     1
    ],
-   "truc": "Gas Natural, No aigua: GNC i GNL.",
+   "truc": [
+    "**Gas Natural, No aigua.** GNC i GNL: ni una gota als cilindres.",
+    "**GNC, la vàlvula ha de notar la calor.** Si la refredes, no s'obre i el dipòsit pot rebentar.",
+    "**GNL, aigua sobre fred extrem.** S'evapora de cop.",
+    "**GLP, refreda i deixa cremar.** Si apagues la torxa, el gas surt igual i s'acumula.",
+    "**Bateria, molta aigua i 1 hora de vigilància.**"
+   ],
    "trampa": "A la bateria elèctrica, la vigilància és d'una hora com a mínim. Si no afecta l'entorn, es pot deixar cremar."
   },
   {
@@ -148,7 +161,11 @@
     "<svg viewBox=\"0 0 220 160\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 0H220V160H0z\" fill=\"#cfd8dc\"/><rect x=\"62\" y=\"56\" width=\"92\" height=\"46\" rx=\"14\" fill=\"#1f5fbf\"/><rect x=\"112\" y=\"63\" width=\"14\" height=\"32\" rx=\"4\" fill=\"#e3f2fd\"/><path d=\"M92 86C80 74 88 64 94 54C98 64 110 68 106 80C104 86 98 88 92 86Z\" fill=\"#ff6d00\"/><circle cx=\"134\" cy=\"24\" r=\"11\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M134 36L134 52\" stroke=\"#111\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "En diagonal i amb el vent a l'esquena (sobrevent).",
+   "truc": [
+    "**Per la cantonada.** De cara salta el capó; de costat peta la roda.",
+    "**Vent a l'esquena.** El fum i la calor marxen de tu.",
+    "**45°, la diagonal.** Ni para-xocs ni roda."
+   ],
    "trampa": "En un pendent, el camió de bombers va a dalt, mai a sota."
   },
   {
@@ -185,7 +202,13 @@
     "🧴"
    ],
    "trampa": "Per això l'ERA és obligatori sempre, encara que el foc sigui petit.",
-   "nota": "L'origen del CO és coneixement general (Ampliació); el manual només diu que hi és."
+   "nota": "L'origen del CO és coneixement general (Ampliació); el manual només diu que hi és.",
+   "truc": [
+    "**CO, falta aire; HCN, seient; HCl, plàstic.**",
+    "**CN, el CoixíN.** El cianur surt de l'escuma dels seients.",
+    "**Cl de CLor.** Surt dels plàstics, com el PVC.",
+    "**Encara que sigui al carrer, ERA.** Els tres maten."
+   ]
   },
   {
    "id": "26ide",
@@ -225,7 +248,12 @@
     "🔷",
     "🔌"
    ],
-   "truc": "E d'Etanol, gasolina. B de Biodièsel, dièsel.",
+   "truc": [
+    "**E d'Etanol, gasolina; B de Biodièsel, dièsel.**",
+    "**Rodona i quadrada.** A la tapa, la gasolina porta un cercle, el dièsel un quadrat i el gas un rombe.",
+    "**G al final, gas.** LPG, CNG i LNG són GLP, GNC i GNL en anglès.",
+    "**No fa fum perquè no té tub: elèctric.**"
+   ],
    "trampa": "Boca estreta, gasolina. Boca ampla, dièsel."
   },
   {
@@ -270,6 +298,12 @@
     "🔺",
     "🫧",
     "🚒"
+   ],
+   "truc": [
+    "**25 mm, alta i de lluny.** Primer raig directe, després con.",
+    "**S'acosta i s'obre.** Com més a prop, més obert el raig.",
+    "**Bassal, escuma baixa.** S'escampa i el tapa.",
+    "**El camió també va en diagonal.** Al darrere i de biaix: et fa de barrera."
    ]
   },
   {
@@ -322,7 +356,13 @@
     "<svg viewBox=\"0 0 160 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M26 40H134L126 116H34Z\" fill=\"#2e7d32\" stroke=\"#263238\" stroke-width=\"3\"/><path d=\"M20 40Q80 6 140 40Z\" fill=\"#2e7d32\" stroke=\"#263238\" stroke-width=\"3\"/><rect x=\"58\" y=\"50\" width=\"44\" height=\"12\" rx=\"5\" fill=\"#111\"/><circle cx=\"46\" cy=\"120\" r=\"7\" fill=\"#222\"/><circle cx=\"114\" cy=\"120\" r=\"7\" fill=\"#222\"/></svg>"
    ],
    "disseny": "imatges",
-   "nota": "Els colors són els habituals a Catalunya; alguns municipis en fan servir d'altres."
+   "nota": "Els colors són els habituals a Catalunya; alguns municipis en fan servir d'altres.",
+   "truc": [
+    "**Els colors del carrer.** Gris rebuig, marró orgànica, groc envasos, blau paper i verd vidre.",
+    "**Groc, el pitjor.** Plàstic: molta calor.",
+    "**Marró, fum; blau, flama; verd, trossos.**",
+    "**Gris, sorpresa.** No saps què hi ha a dins."
+   ]
   },
   {
    "id": "26ris",
@@ -371,6 +411,13 @@
     "💥",
     "🔥",
     "🧪"
+   ],
+   "truc": [
+    "**Plàstic degota, metall crema les mans.**",
+    "**Soterrat, cal pujar-lo.** Amb la plataforma.",
+    "**Xiula? Fora.** Hi ha un esprai o una bombona a punt.",
+    "**Remou-lo o torna.** El somort es revifa.",
+    "**Dissolvent, escuma.** L'aigua l'escampa."
    ]
   },
   {
@@ -411,7 +458,13 @@
     "🧴",
     "🗑️"
    ],
-   "trampa": "Els pneumàtics cremen per dins durant hores o dies: de vegades es deixen consumir. A l'abocador, compte amb l'enfonsament i el risc biològic."
+   "trampa": "Els pneumàtics cremen per dins durant hores o dies: de vegades es deixen consumir. A l'abocador, compte amb l'enfonsament i el risc biològic.",
+   "truc": [
+    "**Pila, mulla per dins.** L'humectant fa que l'aigua hi entri.",
+    "**Pneumàtics, que no creixi.** No els apagaràs: controla'ls.",
+    "**Plàstic, aigua amb escumogen.** Plàstic i goma repel·leixen l'aigua sola.",
+    "**Abocador, excavadora.** Remoure i mullar."
+   ]
   }
  ]
 }

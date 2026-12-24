@@ -40,7 +40,12 @@
     "Córrer cap a ell"
    ],
    "ordre": "En ordre",
-   "truc": "Silenci, a poc a poc, amb calma i amb guants."
+   "truc": [
+    "**Silenci, a poc a poc, amb calma i amb guants.**",
+    "**El millor contacte és cap.** Obre-li una sortida i mira si marxa sol.",
+    "**L'EPI, just abans de tocar.**",
+    "**Mira la mida abans d'acostar-t'hi.** Força i pes."
+   ]
   },
   {
    "id": "16ani",
@@ -105,7 +110,14 @@
    ],
    "disseny": "imatges",
    "trampa": "El cavall fa coces enrere; el bestiar boví, també de costat.",
-   "nota": "Gat dalt d'un arbre: normalment baixa sol. S'hi va si fa almenys 24 hores que hi és."
+   "nota": "Gat dalt d'un arbre: normalment baixa sol. S'hi va si fa almenys 24 hores que hi és.",
+   "truc": [
+    "**Gos, llaç; gat, mai.** El gat s'escanya: tovallola i gàbia.",
+    "**Cavall, de costat.** Ni al darrere (coça) ni just al davant (no et veu).",
+    "**Porc i ovella, un passadís.** Si en va un, hi van tots.",
+    "**Ocell, a les fosques es calma.**",
+    "**Serp, eina llarga; tortuga, pels costats.** Sempre lluny de la boca."
+   ]
   },
   {
    "id": "16gos",
@@ -141,7 +153,11 @@
     8
    ],
    "ordre": "De menys a més perill",
-   "truc": "Com més greu és el so, més greu és la situació."
+   "truc": [
+    "**Com més greu el so, més greu la situació.**",
+    "**Fluix, dubta; agut, por; greu, va de debò.**",
+    "**El nerviós vol marxar.** Deixa-li una sortida."
+   ]
   },
   {
    "id": "16him",
@@ -186,7 +202,13 @@
    ],
    "disseny": "imatges",
    "trampa": "Només s'hi va si hi ha risc immediat per a tercers. Si no, serveis apícoles.",
-   "truc": "Feina apícola amb risc elevat: s'hi afegeix l'ERA."
+   "truc": [
+    "**Peluda, bona; llisa, dolenta.** L'abella és marró i peluda. La vespa, llisa i amb cintura.",
+    "**Asiàtica, vestida de negre amb un cinturó groc.** I els mitjons també grocs.",
+    "**Cera, paper petit i pilota gran.** Els tres nius.",
+    "**Pilota a dalt de l'arbre, asiàtica.**",
+    "**Risc elevat, ERA.** Protegeix la cara i no respires res."
+   ]
   },
   {
    "id": "16vet",
@@ -231,7 +253,12 @@
     "🥵",
     "🧗"
    ],
-   "trampa": "El manual hi posava alcohol per al cop de calor: la correcció oficial ho ha tret."
+   "trampa": "El manual hi posava alcohol per al cop de calor: la correcció oficial ho ha tret.",
+   "truc": [
+    "**Com una persona.** Fum, oxigen. Mullat, abric. Calor, ombra.",
+    "**Calor: ruixa i beure a glops.** Mai aigua gelada de cop.",
+    "**En alçada, mira les potes abans.** Pot tenir fractures."
+   ]
   },
   {
    "id": "16par",
@@ -283,7 +310,11 @@
     2,
     2
    ],
-   "truc": "Retrocés en anglès: kickback. El fre és el que et salva."
+   "truc": [
+    "**Espasa guia, cadena talla i fre salva.**",
+    "**Davant dirigeix; darrere, accelera.** Mà esquerra i mà dreta.",
+    "**Kickback, la coça.** La serra salta cap a tu i el fre l'atura."
+   ]
   },
   {
    "id": "16xif",
@@ -333,6 +364,13 @@
     "⛓️",
     "🧗",
     "😷"
+   ],
+   "truc": [
+    "**A d'Arbre, 2,5 vegades.** Alçada per dos i mig.",
+    "**B de Braç, 2 m.** Al voltant de qui talla.",
+    "**1 m de soca.** Es deixa el tronc a l'altura de la cintura.",
+    "**2 m, alçada.** El mateix de sempre: a partir d'aquí, lligat.",
+    "**Reblons: compta'n 3 i divideix entre 2.**"
    ]
   },
   {
@@ -364,6 +402,10 @@
      "u": "m",
      "s": "2,5 × {h} = {r} m"
     }
+   ],
+   "truc": [
+    "**El doble i la meitat més.** 10 m: 20 + 5 = 25.",
+    "**Compte amb edificis i cables.** El que hi ha dins del cercle pot rebre."
    ]
   },
   {
@@ -404,7 +446,12 @@
     "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"78\" y=\"4\" width=\"44\" height=\"140\" fill=\"#a1662f\" stroke=\"#5d3a16\" stroke-width=\"3\"/><path d=\"M122 84L96 96L122 108Z\" fill=\"#fff3e0\"/><path d=\"M78 90H92\" stroke=\"#111\" stroke-width=\"4\"/><path d=\"M130 60Q170 66 176 104M167 96l9 9 7-11\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\"/><path d=\"M40 146H170\" stroke=\"#6d4c41\" stroke-width=\"5\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Comença pel costat on la fusta s'aixafa: si no, t'atrapa l'espasa."
+   "truc": [
+    "**Comença on la fusta s'aixafa.** Si comences on s'obre, s'esqueixa.",
+    "**Pont, per dalt; trampolí, per baix.** Recolzat pels dos costats o només per un.",
+    "**Arbre dret: falca, frontissa i tall.** Cau cap a la falca.",
+    "**La frontissa mai es talla del tot.** És el que el fa caure recte."
+   ]
   },
   {
    "id": "16por",
@@ -445,7 +492,11 @@
     8
    ],
    "ordre": "De menys a més resistència",
-   "truc": "La blindada té metall; la cuirassada és metall.",
+   "truc": [
+    "**Cartró, tauló, tauló amb ferro i ferro.** Fullola, massissa, blindada i cuirassada.",
+    "**La blindada té metall; la cuirassada és metall.**",
+    "**De la més fàcil a la més difícil.**"
+   ],
    "trampa": "Pany encastat: dins de la porta. Pany sobreposat: es veu per la cara de dins."
   },
   {
@@ -486,7 +537,12 @@
     1,
     7
    ],
-   "ordre": "De més a menys urgent"
+   "ordre": "De més a menys urgent",
+   "truc": [
+    "**Inconscient, trenca; conscient, cura; ningú, espera.**",
+    "**S-R-T, de més a menys pressa.** Salvament, rescat i treball.",
+    "**Perill o jutge.** Els dos motius per entrar sense permís."
+   ]
   },
   {
    "id": "16alt",
@@ -530,6 +586,12 @@
     "🧱",
     "🛢️",
     "🗑️"
+   ],
+   "truc": [
+    "**Lladre, policia; foc, central.** Cada alarma té el seu amo.",
+    "**No toquis la central d'incendis.** L'ha de rearmar qui la porta.",
+    "**Façana, tanca i treu el que balla.**",
+    "**Absorbent brut = residu.** No el deixis a la cuneta."
    ]
   }
  ]

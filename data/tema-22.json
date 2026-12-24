@@ -47,7 +47,12 @@
     "🏙️",
     "📜"
    ],
-   "truc": "1970, 2010 i 2015."
+   "truc": [
+    "**70, 2010 i 2015.** Neix als Estats Units, arriba a Bombers i arriba a Barcelona.",
+    "**ICS, l'original; SISCOM, el d'aquí.**",
+    "**Neix d'un desastre.** Grans incendis i ningú no es coordinava.",
+    "**276/2016, l'any després de Barcelona.** El decret del comandament únic."
+   ]
   },
   {
    "id": "22com",
@@ -87,7 +92,12 @@
     "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"16\" y=\"40\" width=\"168\" height=\"74\" rx=\"14\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"64\" r=\"14\" fill=\"#1f5fbf\"/><path d=\"M30.5 104.6a17.5 21.0 0 0 1 35.0 0z\" fill=\"#1f5fbf\"/><circle cx=\"100\" cy=\"64\" r=\"14\" fill=\"#c62828\"/><path d=\"M82.5 104.6a17.5 21.0 0 0 1 35.0 0z\" fill=\"#c62828\"/><circle cx=\"152\" cy=\"64\" r=\"14\" fill=\"#1f7a3d\"/><path d=\"M134.5 104.6a17.5 21.0 0 0 1 35.0 0z\" fill=\"#1f7a3d\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Integrat: treballen junts, però n'hi ha un que porta la direcció. Unificat: manen tots alhora.",
+   "truc": [
+    "**Un, un amb ajuda, i tots.** Únic, integrat i unificat.",
+    "**INtegrat, un cap INclou els altres.** Diverses agències, però una dirigeix.",
+    "**UNificat, tots com a UN.** Comparteixen l'autoritat.",
+    "**Al dibuix, mira l'altura.** Tots al mateix nivell, unificat."
+   ],
    "trampa": "L'unificat és per a grans emergències que afecten territoris veïns."
   },
   {
@@ -138,7 +148,13 @@
     "🧩",
     "🖐️"
    ],
-   "truc": "+1/−1: un cap per sobre, i els teus per sota.",
+   "truc": [
+    "**Cadena, mano els meus; línia, tinc un sol cap.** Una mira avall i l'altra amunt.",
+    "**+1/−1.** Un graó cap amunt i un cap avall.",
+    "**3 a 5, com els dits d'una mà.** Ningú controla bé més de cinc persones.",
+    "**Modular, com un joc de construcció.** Només poses les peces que calen.",
+    "**PAI, el Pla d'Acció.** El fa el cap d'intervenció."
+   ],
    "trampa": "Les funcions que no es despleguen les assumeix el cap d'intervenció. I la cadena no impedeix parlar directament per demanar informació."
   },
   {
@@ -173,7 +189,11 @@
     2,
     1
    ],
-   "ordre": "De més curt a més llarg"
+   "ordre": "De més curt a més llarg",
+   "truc": [
+    "**Corre? Pocs. Calma? Més.** Com un mestre: a la piscina vigila menys nens que a classe.",
+    "**El normal, 3 a 5.**"
+   ]
   },
   {
    "id": "22fun",
@@ -218,7 +238,12 @@
     "📦",
     "🤝"
    ],
-   "truc": "Decideix, fa, pensa i porta.",
+   "truc": [
+    "**Decideix, fa, pensa i porta.** Comandament, operacions, planificació i logística.",
+    "**Suport = pensa + porta.** Engloba planificació i logística.",
+    "**Logística, menjar, roda i benzina.**",
+    "**Estratègia, a dalt; terreny, operacions.**"
+   ],
    "trampa": "L'ICS té una àrea de finances. Bombers no la fa servir."
   },
   {
@@ -271,7 +296,12 @@
     8
    ],
    "ordre": "De més petit a més gran, de baix a dalt",
-   "truc": "E-G-S-Z-À-C."
+   "truc": [
+    "**E-G-S-Z-À-C.** Equip, Grup, Sector, Zona, Àrea funcional i Comandament.",
+    "**Com un poble.** Persona, família, carrer, barri, districte i alcalde.",
+    "**Grup, per feina; sector, per lloc.** És la diferència que pregunten.",
+    "**Zona, diversos sectors.**"
+   ]
   }
  ]
 }

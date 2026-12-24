@@ -40,7 +40,12 @@
     "📅",
     "🎯"
    ],
-   "truc": "2015: dones i homes. 2020: totes les persones.",
+   "truc": [
+    "**2015, dones i homes; 2020, tothom.** La segona és més ampla.",
+    "**Juliol i desembre.** 21 de juliol i 30 de desembre: quan comencen les vacances d'estiu i les de Nadal.",
+    "**17 abans que 19.** El número petit és el de la llei més vella.",
+    "**Transversalitat, la paraula de la 17/2015.** El gènere travessa totes les polítiques."
+   ],
    "trampa": "Totes dues han sortit als exàmens. Principi de la 17/2015: transversalitat de la perspectiva de gènere."
   },
   {
@@ -97,7 +102,12 @@
     "🔄",
     "💼"
    ],
-   "truc": "Paritat: entre 40 i 60. Plans: 4 anys, menys els d'ocupació, 2."
+   "truc": [
+    "**Entre 40 i 60, cap al 50.** Representació paritària.",
+    "**4 anys, com un mandat.** Pla d'igualtat de tracte i avaluació dels plans.",
+    "**Biennal, feina.** Només els plans d'ocupació són de 2 anys.",
+    "**40 també a la recerca.** El mateix mínim de paritat."
+   ]
   },
   {
    "id": "4amb",
@@ -170,7 +180,12 @@
     "Vida privada a casa",
     "Fora de Catalunya"
    ],
-   "nota": "La llei els dedica els articles 6 a 21."
+   "nota": "La llei els dedica els articles 6 a 21.",
+   "truc": [
+    "**On vas durant el dia?** A la feina, a l'escola, al metge, a casa, al cinema i, si va malament, a la policia i al jutge.",
+    "**Públic i privat.** La llei val per als dos.",
+    "**Quatre calaixos.** Feina, serveis, vida social i seguretat."
+   ]
   },
   {
    "id": "4dis",
@@ -230,7 +245,13 @@
     "⚔️",
     "🔁"
    ],
-   "truc": "Directa, es veu. Indirecta, sembla neutra.",
+   "truc": [
+    "**Directa, es veu; indirecta, sembla neutra.**",
+    "**Associació, per qui m'acompanya; error, per qui es pensen que soc.**",
+    "**Múltiple, diversos motius alhora.**",
+    "**Segon ordre, defenso un altre; represàlia, he denunciat jo.**",
+    "**Victimització secundària, el sistema em torna a ferir.** Ha de repetir-ho tot deu vegades."
+   ],
    "trampa": "Segon ordre: defenses algú altre. Represàlia: has denunciat.",
    "nota": "Exemples inventats a partir de les definicions de la llei (Ampliació)."
   },
@@ -290,7 +311,12 @@
     "Persones altes",
     "Esportistes"
    ],
-   "truc": "Aporos, en grec, és «pobre». Xenos, «estranger»."
+   "truc": [
+    "**FÒBIA, aversió. La primera part diu a qui.** Homo, bi, trans i xeno.",
+    "**Áporos, pobre; xenos, estranger.** Són grecs.",
+    "**Edatisme, edat; capacitisme, capacitat; antisemitisme, jueus.** Els tres que acaben en -isme.",
+    "**Romafòbia, roma, no Roma.** Els «roma» són el poble gitano."
+   ]
   },
   {
    "id": "4def",
@@ -350,7 +376,14 @@
     "💶",
     "🏠"
    ],
-   "trampa": "Oficials: l'acció positiva dura mentre hi hagi la discriminació, i l'equitat de gènere és la distribució justa."
+   "trampa": "Oficials: l'acció positiva dura mentre hi hagi la discriminació, i l'equitat de gènere és la distribució justa.",
+   "truc": [
+    "**Acció positiva, l'escaló per a qui és més baix.** Dura mentre hi hagi la discriminació.",
+    "**Ajust raonable, la rampa.** Per a persones amb discapacitat i sense càrrega desproporcionada.",
+    "**EQUItat, EQUIlibri: repartir just. Igualtat, mateixes possibilitats.** És la confusió preferida.",
+    "**Mercat, cobro; cura, no cobro.**",
+    "**Coeducació, educar junts i igual de debò.**"
+   ]
   },
   {
    "id": "4ass",
@@ -390,7 +423,11 @@
     "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"44\" cy=\"66\" r=\"12\" fill=\"#c62828\"/><path d=\"M28 102a16 20 0 0 1 32 0z\" fill=\"#c62828\"/><circle cx=\"156\" cy=\"66\" r=\"12\" fill=\"#78909c\"/><path d=\"M140 102a16 20 0 0 1 32 0z\" fill=\"#78909c\"/><path d=\"M70 84H128M118 74L129 84L118 94\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Mira d'on surt la fletxa vermella.",
+   "truc": [
+    "**Mira d'on surt la fletxa vermella.** De dalt, descendent. De baix, ascendent. De costat, horitzontal.",
+    "**DEScendent, DES del cap.**",
+    "**Horitzontal, com l'horitzó.** Tots a la mateixa altura."
+   ],
    "trampa": "Un sol fet, si és prou greu, ja pot ser assetjament. També pot passar fora de la feina si hi té relació."
   },
   {
@@ -442,7 +479,14 @@
     "🩹",
     "👥"
    ],
-   "trampa": "Tot el procés és confidencial i ràpid, i cal el consentiment de la persona afectada."
+   "trampa": "Tot el procés és confidencial i ràpid, i cal el consentiment de la persona afectada.",
+   "truc": [
+    "**Escric, investiguen, informen i resolen.** Denúncia, Funció Pública, 15 dies i Secretaria General.",
+    "**15 dies hàbils: tres setmanes.** Sense comptar caps de setmana.",
+    "**Qui investiga no resol.** Funció Pública mira; la Secretaria General decideix.",
+    "**Dany a la salut, accident laboral.**",
+    "**2 reunions l'any i 1 informe.** La comissió de seguiment."
+   ]
   }
  ]
 }

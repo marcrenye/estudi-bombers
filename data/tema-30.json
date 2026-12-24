@@ -41,7 +41,11 @@
     "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 148L110.8 124.0L127.0 128.0L140.5 108L155.8 124.0L176.5 120.0L190 148Z\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><g transform=\"rotate(14 60 148)\"><rect x=\"34\" y=\"30\" width=\"60\" height=\"116\" fill=\"#cfd8dc\" stroke=\"#37474f\" stroke-width=\"3\"/></g><path d=\"M66 34l8 18-8 14 10 18\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M128 40Q152 50 154 78M146 70l8 10 8-12\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\"/><path d=\"M0 150H200\" stroke=\"#6d4c41\" stroke-width=\"6\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "El secundari avisa: cau pols, sorolls secs, runa que es mou i esquerdes que creixen.",
+   "truc": [
+    "**Tot, mig o després.** Total, parcial i secundari.",
+    "**Parcial enganya.** Per davant sembla sencer: fes-hi la volta.",
+    "**El secundari avisa.** Cau pols, fa sorolls secs, la runa es mou i les esquerdes creixen."
+   ],
    "trampa": "Causes humanes: reformes, incendis i explosions. Naturals: terratrèmols, aiguats i neu."
   },
   {
@@ -82,7 +86,12 @@
     1
    ],
    "ordre": "De més senzilla a més tècnica",
-   "truc": "Primer jo, després l'aparell i després el gos.",
+   "truc": [
+    "**Primer jo, després l'aparell i després el gos.**",
+    "**Física, Instrumental i Canina: F-I-C.**",
+    "**Crida i calla.** La recerca física serveix si després tothom fa silenci.",
+    "**El gos, al final i amb la zona buida.** Fa el venteig: olora l'aire."
+   ],
    "trampa": "En totes cal silenci i poca gent a la zona calenta. El manual posa clarament primer la física; les altres dues la complementen."
   },
   {
@@ -123,7 +132,12 @@
     "🔦",
     "🗺️"
    ],
-   "truc": "Els equips USAR són lleugers, mitjans o pesats."
+   "truc": [
+    "**GREC, Col·lapses.** La C del final. Des de 2021.",
+    "**USAR, qui busca; OSOCC, qui coordina; INSARAG, qui posa les normes.**",
+    "**OSOCC: On Site.** Vol dir «sobre el terreny».",
+    "**USAR: L, M i P.** Lleuger, mitjà i pesat, com els vehicles de comandament."
+   ]
   },
   {
    "id": "30apu",
@@ -163,7 +177,11 @@
     "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"160\" y=\"8\" width=\"16\" height=\"144\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><path d=\"M56 148L160 44M96 148L160 92\" stroke=\"#37474f\" stroke-width=\"13\"/><path d=\"M56 148L160 44M96 148L160 92\" stroke=\"#90a4ae\" stroke-width=\"9\"/><path d=\"M20 150H200\" stroke=\"#6d4c41\" stroke-width=\"5\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Mira cap on empeny: avall, als costats o en diagonal.",
+   "truc": [
+    "**Mira cap on vol caure.** Avall, vertical. Als costats, horitzontal. Endavant, inclinat.",
+    "**Sostre, rasa i façana.** Una imatge per a cada un.",
+    "**Inclinat, com un amic que t'aguanta l'esquena.**"
+   ],
    "trampa": "Una jàssera plana: vertical (pregunta oficial). Els tres tipus també han sortit a l'examen."
   },
   {
@@ -206,7 +224,11 @@
    ],
    "ordre": "De dalt a baix",
    "trampa": "El sotapont va al sostre, encara que el nom enganyi: ja ho han preguntat.",
-   "truc": "Sota el pont (el sostre), els puntals; i a terra, el jaç per dormir."
+   "truc": [
+    "**Sotapont, a SOTA del sostre.** Però és la peça de dalt de tot: compte.",
+    "**Puntals, potes.** Baixen la càrrega.",
+    "**Jaç, llit.** A terra, perquè no s'enfonsin."
+   ]
   },
   {
    "id": "30xif",
@@ -258,7 +280,12 @@
     "🟰",
     "📏"
    ],
-   "truc": "1 metre i 1 tona."
+   "truc": [
+    "**1 metre i 1 tona.** Un puntal cada metre, i cada un aguanta 1.000 kg.",
+    "**45-60, de biaix.** El mateix angle que el camió en un atrapament forestal.",
+    "**Aguanta, no arregles.** Mai intentis tornar la peça al seu lloc.",
+    "**Tots igual.** Si un treballa més, falla primer."
+   ]
   },
   {
    "id": "30vic",
@@ -304,7 +331,12 @@
     "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M40 16L84 96L128 16\" stroke=\"#e53935\" stroke-width=\"13\" fill=\"none\"/><text x=\"84\" y=\"128\" text-anchor=\"middle\" font-size=\"27\" font-weight=\"800\" fill=\"#c62828\">L-1</text><path d=\"M48 119H120\" stroke=\"#111\" stroke-width=\"5\"/><text x=\"84\" y=\"160\" text-anchor=\"middle\" font-size=\"27\" font-weight=\"800\" fill=\"#c62828\">D-1</text><path d=\"M48 151H120\" stroke=\"#111\" stroke-width=\"5\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "L de Live (viu), D de Dead (mort).",
+   "truc": [
+    "**L de Live, viu; D de Dead, mort.** El número diu quants.",
+    "**V sola, potser.** Encara no està confirmat.",
+    "**Ratllat, ja és fora.** Es ratlla i s'escriu a sota el que queda.",
+    "**Tot ratllat, buit.**"
+   ],
    "trampa": "La V fa uns 50 cm."
   },
   {
@@ -346,7 +378,12 @@
     "<svg viewBox=\"0 0 200 90\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"22\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"54\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"86\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"118\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"150\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><text x=\"168\" y=\"54\" font-size=\"28\" font-weight=\"800\">…</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Punt = toc curt. Ratlla = toc llarg.",
+   "truc": [
+    "**Tres tocs curts, fora!** Evacuació immediata.",
+    "**Un de llarg, quiets.** Silenci per escoltar víctimes.",
+    "**Llarg i curt, tornem-hi.**",
+    "**Molts de curts, socors.** Com un cor accelerat."
+   ],
    "trampa": "3 curts, fora. 1 llarg, quiet."
   },
   {
@@ -392,6 +429,11 @@
     7,
     0,
     2
+   ],
+   "truc": [
+    "**Semàfor.** Verd, passa. Vermell, perill. X, prohibit.",
+    "**2 edificis.** Deixa dos edificis sencers entre el camió i el mal.",
+    "**Carrer amb pendent, per dalt.** La runa rodola avall."
    ]
   },
   {
@@ -442,7 +484,12 @@
     "🛡️",
     "🚨"
    ],
-   "trampa": "Al foc forestal, l'ancoratge és un lloc que el foc no pot passar. Aquí és el punt d'entrada."
+   "trampa": "Al foc forestal, l'ancoratge és un lloc que el foc no pot passar. Aquí és el punt d'entrada.",
+   "truc": [
+    "**El mateix LACES del bosc.** Canvia què vigiles: l'estructura en lloc del fum.",
+    "**Refugi a dins, no a fora.** És la diferència amb el forestal.",
+    "**SOS, bombers per a bombers.** No busca víctimes."
+   ]
   },
   {
    "id": "30ris",
@@ -491,6 +538,12 @@
     "🧪",
     "🪜",
     "🔥"
+   ],
+   "truc": [
+    "**Pols, FFP3; amiant, ERA.** Si no saps què és, l'ERA.",
+    "**El primer que hi entra és el detector.** Pot haver-hi gas trencat.",
+    "**Terra amb claus, sola antiperforació.**",
+    "**Forjat danyat, lligat.** Tracta'l com si ja hagués caigut."
    ]
   }
  ]
