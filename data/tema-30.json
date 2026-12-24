@@ -1,0 +1,497 @@
+{
+ "tema": 30,
+ "titol": "Estructures col·lapsades",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "30tip",
+   "bloc": "Col·lapse i recerca",
+   "titol": "Tipus de col·lapse",
+   "p": "7-9",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Tipus",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Només queda una muntanya de runa",
+     "Total",
+     "Tot l'edifici, risc extrem"
+    ],
+    [
+     "=Mitja casa dreta i runa al costat",
+     "Parcial",
+     "Pot passar desapercebut"
+    ],
+    [
+     "=Runa i un altre tros que s'inclina i s'esquerda",
+     "Secundari",
+     "Ve després, de cop"
+    ]
+   ],
+   "trampes": [
+    "Horitzontal",
+    "Sense risc"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 148L39.2 112.0L68.0 118.0L92.0 88L119.2 112.0L156.0 106.0L180 148Z\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><path d=\"M0 150H200\" stroke=\"#6d4c41\" stroke-width=\"6\"/></svg>",
+    "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"44\" y=\"24\" width=\"66\" height=\"124\" fill=\"#cfd8dc\" stroke=\"#37474f\" stroke-width=\"3\"/><rect x=\"54\" y=\"40\" width=\"16\" height=\"16\" fill=\"#546e7a\"/><rect x=\"54\" y=\"76\" width=\"16\" height=\"16\" fill=\"#546e7a\"/><rect x=\"54\" y=\"112\" width=\"16\" height=\"16\" fill=\"#546e7a\"/><rect x=\"84\" y=\"40\" width=\"16\" height=\"16\" fill=\"#546e7a\"/><rect x=\"84\" y=\"76\" width=\"16\" height=\"16\" fill=\"#546e7a\"/><rect x=\"84\" y=\"112\" width=\"16\" height=\"16\" fill=\"#546e7a\"/><path d=\"M112 148L120.88 122.8L134.2 127.0L145.3 106L157.88 122.8L174.9 118.6L186 148Z\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><path d=\"M0 150H200\" stroke=\"#6d4c41\" stroke-width=\"6\"/></svg>",
+    "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 148L110.8 124.0L127.0 128.0L140.5 108L155.8 124.0L176.5 120.0L190 148Z\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><g transform=\"rotate(14 60 148)\"><rect x=\"34\" y=\"30\" width=\"60\" height=\"116\" fill=\"#cfd8dc\" stroke=\"#37474f\" stroke-width=\"3\"/></g><path d=\"M66 34l8 18-8 14 10 18\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M128 40Q152 50 154 78M146 70l8 10 8-12\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\"/><path d=\"M0 150H200\" stroke=\"#6d4c41\" stroke-width=\"6\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "El secundari avisa: cau pols, sorolls secs, runa que es mou i esquerdes que creixen.",
+   "trampa": "Causes humanes: reformes, incendis i explosions. Naturals: terratrèmols, aiguats i neu."
+  },
+  {
+   "id": "30rec",
+   "bloc": "Col·lapse i recerca",
+   "titol": "Recerca de víctimes, en ordre",
+   "p": "9-12",
+   "tipus": "taula",
+   "cols": [
+    "Ordre",
+    "Recerca",
+    "Amb què"
+   ],
+   "files": [
+    [
+     "=1",
+     "Física",
+     "Vista, oïda i crida i escolta"
+    ],
+    [
+     "=2",
+     "Instrumental",
+     "Geòfons i càmeres"
+    ],
+    [
+     "=3",
+     "Canina",
+     "Gossos que fan el venteig"
+    ]
+   ],
+   "trampes": [
+    "Aèria",
+    "Radar de trànsit"
+   ],
+   "ks": [
+    0,
+    4,
+    1
+   ],
+   "ordre": "De més senzilla a més tècnica",
+   "truc": "Primer jo, després l'aparell i després el gos.",
+   "trampa": "En totes cal silenci i poca gent a la zona calenta. El manual posa clarament primer la física; les altres dues la complementen."
+  },
+  {
+   "id": "30equ",
+   "bloc": "Col·lapse i recerca",
+   "titol": "Qui és qui",
+   "p": "4-6",
+   "tipus": "taula",
+   "cols": [
+    "Sigles",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=GREC",
+     "Bombers tècnics en estructures, des de 2021"
+    ],
+    [
+     "=INSARAG",
+     "Xarxa de Nacions Unides"
+    ],
+    [
+     "=USAR",
+     "Equips de recerca i rescat urbà"
+    ],
+    [
+     "=OSOCC",
+     "Centre que coordina sobre el terreny"
+    ]
+   ],
+   "trampes": [
+    "Policia científica",
+    "Fabricant de puntals"
+   ],
+   "ic": [
+    "🧑‍🚒",
+    "🇺🇳",
+    "🔦",
+    "🗺️"
+   ],
+   "truc": "Els equips USAR són lleugers, mitjans o pesats."
+  },
+  {
+   "id": "30apu",
+   "bloc": "Apuntalaments",
+   "titol": "Tipus d'apuntalament",
+   "p": "13-17",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Tipus",
+    "Per a què"
+   ],
+   "files": [
+    [
+     "=Tres puntals drets entre dos taulons",
+     "Vertical",
+     "Forjats, sostres i jàsseres"
+    ],
+    [
+     "=Dos puntals travessats entre dues parets",
+     "Horitzontal",
+     "Rases i murs enfrontats"
+    ],
+    [
+     "=Puntals en diagonal contra una paret",
+     "Inclinat o oblic",
+     "Murs que es desplomen"
+    ]
+   ],
+   "trampes": [
+    "Circular",
+    "Finestres"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"20\" y=\"14\" width=\"160\" height=\"14\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><rect x=\"44\" y=\"28\" width=\"10\" height=\"106\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"2\"/><rect x=\"95\" y=\"28\" width=\"10\" height=\"106\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"2\"/><rect x=\"146\" y=\"28\" width=\"10\" height=\"106\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"2\"/><rect x=\"20\" y=\"134\" width=\"160\" height=\"14\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/></svg>",
+    "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"26\" y=\"10\" width=\"16\" height=\"140\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><rect x=\"158\" y=\"10\" width=\"16\" height=\"140\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><rect x=\"42\" y=\"44\" width=\"116\" height=\"10\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"2\"/><rect x=\"42\" y=\"100\" width=\"116\" height=\"10\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"160\" y=\"8\" width=\"16\" height=\"144\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><path d=\"M56 148L160 44M96 148L160 92\" stroke=\"#37474f\" stroke-width=\"13\"/><path d=\"M56 148L160 44M96 148L160 92\" stroke=\"#90a4ae\" stroke-width=\"9\"/><path d=\"M20 150H200\" stroke=\"#6d4c41\" stroke-width=\"5\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Mira cap on empeny: avall, als costats o en diagonal.",
+   "trampa": "Una jàssera plana: vertical (pregunta oficial). Els tres tipus també han sortit a l'examen."
+  },
+  {
+   "id": "30par",
+   "bloc": "Apuntalaments",
+   "titol": "Les parts de l'apuntalament vertical",
+   "p": "13",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Nom",
+    "Què fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Sotapont",
+     "A dalt: reparteix l'esforç als puntals"
+    ],
+    [
+     "=2",
+     "Puntals",
+     "Baixen la càrrega"
+    ],
+    [
+     "=3",
+     "Jaç de taulons",
+     "A baix: reparteix el pes al terra"
+    ]
+   ],
+   "trampes": [
+    "Tornapunta",
+    "Tapa les esquerdes"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M60 12H330\" stroke=\"#78909c\" stroke-width=\"16\"/><rect x=\"70\" y=\"22\" width=\"250\" height=\"16\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><rect x=\"100\" y=\"38\" width=\"14\" height=\"114\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"2\"/><rect x=\"188\" y=\"38\" width=\"14\" height=\"114\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"2\"/><rect x=\"276\" y=\"38\" width=\"14\" height=\"114\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"2\"/><rect x=\"70\" y=\"152\" width=\"250\" height=\"16\" fill=\"#a1887f\" stroke=\"#4e342e\" stroke-width=\"3\"/><path d=\"M40 176H350\" stroke=\"#6d4c41\" stroke-width=\"8\"/><circle cx=\"356\" cy=\"30\" r=\"14\" fill=\"#c62828\"/><text x=\"356\" y=\"36\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">1</text><circle cx=\"230\" cy=\"92\" r=\"14\" fill=\"#c62828\"/><text x=\"230\" y=\"98\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">2</text><circle cx=\"356\" cy=\"158\" r=\"14\" fill=\"#c62828\"/><text x=\"356\" y=\"164\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">3</text></svg>",
+   "ks": [
+    9,
+    7,
+    9
+   ],
+   "ordre": "De dalt a baix",
+   "trampa": "El sotapont va al sostre, encara que el nom enganyi: ja ho han preguntat.",
+   "truc": "Sota el pont (el sostre), els puntals; i a terra, el jaç per dormir."
+  },
+  {
+   "id": "30xif",
+   "bloc": "Apuntalaments",
+   "titol": "Xifres i regles",
+   "p": "13-17",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Separació màxima entre puntals",
+     "1 m"
+    ],
+    [
+     "=Càrrega màxima d'un puntal",
+     "1.000 kg"
+    ],
+    [
+     "=Angle dels inclinats",
+     "45–60°"
+    ],
+    [
+     "=Tornar l'element al seu lloc",
+     "No s'intenta mai"
+    ],
+    [
+     "=Com es carreguen els puntals",
+     "Tots per igual"
+    ],
+    [
+     "=Puntal inclinat",
+     "Tornapunta"
+    ]
+   ],
+   "trampes": [
+    "2 m",
+    "5.000 kg",
+    "30°",
+    "Amb un cop fort"
+   ],
+   "ic": [
+    "↔️",
+    "⚖️",
+    "📐",
+    "🚫",
+    "🟰",
+    "📏"
+   ],
+   "truc": "1 metre i 1 tona."
+  },
+  {
+   "id": "30vic",
+   "bloc": "Marques i senyals",
+   "titol": "El marcatge de víctimes",
+   "p": "18-19",
+   "tipus": "taula",
+   "cols": [
+    "Marca",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=Una V sola",
+     "Potser hi ha una víctima, sense confirmar"
+    ],
+    [
+     "=V amb L-2 a sota",
+     "2 vives confirmades"
+    ],
+    [
+     "=V amb D-1 a sota",
+     "1 morta confirmada"
+    ],
+    [
+     "=L-2 ratllat i L-1 a sota",
+     "S'ha rescatat una viva i en queda una"
+    ],
+    [
+     "=L-1 i D-1 ratllats",
+     "Ja no queda ningú"
+    ]
+   ],
+   "trampes": [
+    "Sortida d'emergència",
+    "Material pesat"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M40 16L84 96L128 16\" stroke=\"#e53935\" stroke-width=\"13\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M40 16L84 96L128 16\" stroke=\"#e53935\" stroke-width=\"13\" fill=\"none\"/><text x=\"84\" y=\"128\" text-anchor=\"middle\" font-size=\"27\" font-weight=\"800\" fill=\"#c62828\">L-2</text></svg>",
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M40 16L84 96L128 16\" stroke=\"#e53935\" stroke-width=\"13\" fill=\"none\"/><text x=\"84\" y=\"128\" text-anchor=\"middle\" font-size=\"27\" font-weight=\"800\" fill=\"#c62828\">D-1</text></svg>",
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M40 16L84 96L128 16\" stroke=\"#e53935\" stroke-width=\"13\" fill=\"none\"/><text x=\"84\" y=\"128\" text-anchor=\"middle\" font-size=\"27\" font-weight=\"800\" fill=\"#c62828\">L-2</text><path d=\"M48 119H120\" stroke=\"#111\" stroke-width=\"5\"/><text x=\"84\" y=\"160\" text-anchor=\"middle\" font-size=\"27\" font-weight=\"800\" fill=\"#c62828\">L-1</text></svg>",
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M40 16L84 96L128 16\" stroke=\"#e53935\" stroke-width=\"13\" fill=\"none\"/><text x=\"84\" y=\"128\" text-anchor=\"middle\" font-size=\"27\" font-weight=\"800\" fill=\"#c62828\">L-1</text><path d=\"M48 119H120\" stroke=\"#111\" stroke-width=\"5\"/><text x=\"84\" y=\"160\" text-anchor=\"middle\" font-size=\"27\" font-weight=\"800\" fill=\"#c62828\">D-1</text><path d=\"M48 151H120\" stroke=\"#111\" stroke-width=\"5\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "L de Live (viu), D de Dead (mort).",
+   "trampa": "La V fa uns 50 cm."
+  },
+  {
+   "id": "30aco",
+   "bloc": "Marques i senyals",
+   "titol": "Els senyals acústics",
+   "p": "23",
+   "tipus": "taula",
+   "cols": [
+    "Tocs",
+    "Significa"
+   ],
+   "files": [
+    [
+     "=Tres punts",
+     "Evacuació immediata"
+    ],
+    [
+     "=Una ratlla",
+     "Aturar-ho tot i quedar-se quiet"
+    ],
+    [
+     "=Una ratlla i un punt",
+     "Reprendre la feina"
+    ],
+    [
+     "=Molts punts seguits",
+     "Socors"
+    ]
+   ],
+   "trampes": [
+    "Hora de dinar",
+    "Canvi de torn"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 90\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"60\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"100\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"140\" cy=\"45\" r=\"11\" fill=\"#c62828\"/></svg>",
+    "<svg viewBox=\"0 0 200 90\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"65\" y=\"35\" width=\"70\" height=\"20\" rx=\"10\" fill=\"#1f5fbf\"/></svg>",
+    "<svg viewBox=\"0 0 200 90\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"40\" y=\"35\" width=\"70\" height=\"20\" rx=\"10\" fill=\"#1f5fbf\"/><circle cx=\"145\" cy=\"45\" r=\"11\" fill=\"#c62828\"/></svg>",
+    "<svg viewBox=\"0 0 200 90\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"22\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"54\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"86\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"118\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><circle cx=\"150\" cy=\"45\" r=\"11\" fill=\"#c62828\"/><text x=\"168\" y=\"54\" font-size=\"28\" font-weight=\"800\">…</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Punt = toc curt. Ratlla = toc llarg.",
+   "trampa": "3 curts, fora. 1 llarg, quiet."
+  },
+  {
+   "id": "30mar",
+   "bloc": "Marques i senyals",
+   "titol": "Colors i vehicles",
+   "p": "17-20",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Verd",
+     "Ruta transitable"
+    ],
+    [
+     "=Vermell",
+     "Perill"
+    ],
+    [
+     "=Una X",
+     "Prohibit passar"
+    ],
+    [
+     "=Distància dels vehicles",
+     "2 edificis no afectats"
+    ],
+    [
+     "=En un carrer amb pendent",
+     "Per sobre de l'edifici"
+    ]
+   ],
+   "trampes": [
+    "Aparcament",
+    "Just davant",
+    "Per sota de l'edifici"
+   ],
+   "ks": [
+    1,
+    8,
+    7,
+    0,
+    2
+   ]
+  },
+  {
+   "id": "30seg",
+   "bloc": "Seguretat",
+   "titol": "LACES i equip SOS",
+   "p": "20-22",
+   "tipus": "taula",
+   "cols": [
+    "Element",
+    "En un col·lapse"
+   ],
+   "files": [
+    [
+     "=L: guaita",
+     "Vigila l'estructura i la runa"
+    ],
+    [
+     "=A: ancoratge",
+     "Punt d'entrada controlat"
+    ],
+    [
+     "=C: comunicacions",
+     "Contacte continu"
+    ],
+    [
+     "=E: escapament",
+     "Rutes senyalitzades"
+    ],
+    [
+     "=S: seguretat",
+     "Refugi dins de l'escenari"
+    ],
+    [
+     "=Equip SOS",
+     "Només rescata bombers"
+    ]
+   ],
+   "trampes": [
+    "Punt per lligar la corda",
+    "També desenruna"
+   ],
+   "ic": [
+    "👁️",
+    "🚪",
+    "📻",
+    "🏃",
+    "🛡️",
+    "🚨"
+   ],
+   "trampa": "Al foc forestal, l'ancoratge és un lloc que el foc no pot passar. Aquí és el punt d'entrada."
+  },
+  {
+   "id": "30ris",
+   "bloc": "Seguretat",
+   "titol": "Riscos i EPI",
+   "p": "21-24",
+   "tipus": "taula",
+   "cols": [
+    "Risc",
+    "Mesura"
+   ],
+   "files": [
+    [
+     "=Pols",
+     "Mascareta FFP3"
+    ],
+    [
+     "=Amiant o tòxics",
+     "Respiració autònoma (ERA)"
+    ],
+    [
+     "=Terra amb punxes",
+     "Botes amb sola antiperforació"
+    ],
+    [
+     "=Atmosfera desconeguda",
+     "Detector de gasos abans d'entrar"
+    ],
+    [
+     "=Forjat danyat",
+     "Línia de vida o arnès"
+    ],
+    [
+     "=Foc latent sota la runa",
+     "Càmera tèrmica i extintors"
+    ]
+   ],
+   "trampes": [
+    "Mocador humit",
+    "Sabates lleugeres"
+   ],
+   "ic": [
+    "🌫️",
+    "☠️",
+    "🥾",
+    "🧪",
+    "🪜",
+    "🔥"
+   ]
+  }
+ ]
+}
