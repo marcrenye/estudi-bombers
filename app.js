@@ -68,7 +68,7 @@ const col=p=>p==null?"var(--mute)":p>=85?"var(--ok)":p>=60?"var(--mid)":"var(--k
 
 /* ---------- VISTES ---------- */
 const app=$("#app"),bar=$("#bar");
-function pestanya(v){vista=v;run=null;confirma=false;$$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));bar.hidden=true;document.body.classList.remove("fent","lat");document.body.style.paddingBottom="";$("#syncTop").hidden=false;v==="estudi"?vEstudi():vStats();scrollTo(0,0)}
+function pestanya(v){vista=v;run=null;confirma=false;$$("button.tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));bar.hidden=true;document.body.classList.remove("fent","lat");document.body.style.paddingBottom="";$("#syncTop").hidden=false;v==="estudi"?vEstudi():vStats();scrollTo(0,0)}
 function vEstudi(){
   const T=TEMES.find(t=>t.tema===temaSel)||TEMES[0];temaSel=T.tema;
   const blocs=[...new Set(T.lamines.map(l=>l.bloc))];
@@ -209,6 +209,6 @@ function setSync(m){syncMsg=m;const w=sync.last?new Date(sync.last).toLocaleStri
     if(window.DADES){idx=DADES.idx;fs=DADES.temes}
     else{const j=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});idx=await j("data/index.json");fs=await Promise.all(idx.temes.map(t=>j("data/"+t.fitxer)))}
     TEMES=fs;fs.forEach(t=>t.lamines.forEach(l=>{l.tema=t.tema;prepara(l)}));$("#ver").textContent="v"+idx.versio;
-    $$(".tab").forEach(t=>t.onclick=()=>pestanya(t.dataset.v));setSync(syncMsg);pestanya("estudi");
+    $$("button.tab").forEach(t=>t.onclick=()=>pestanya(t.dataset.v));setSync(syncMsg);pestanya("estudi");
   }catch(e){console.error(e);app.innerHTML=`<div class="card empty">No s'han pogut carregar les làmines. Torna a carregar la pàgina.</div>`}
 })();
