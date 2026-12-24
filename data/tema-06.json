@@ -41,7 +41,12 @@
     "🤝",
     "🏘️"
    ],
-   "truc": "Bombers, el 4 de maig del 94. Protecció civil, el 20 de maig del 97. Totes dues, al maig."
+   "truc": [
+    "**Totes dues, al maig.** Bombers, 4 de maig del 94. Protecció Civil, 20 de maig del 97.",
+    "**5/94 bombers, 4/97 protecció civil.** Compte enrere: el 5 abans que el 4.",
+    "**4 de maig = Sant Florià.** És el patró dels bombers: la llei du la seva data.",
+    "**Reglaments: 2014 municipis, 2015 voluntaris.** M va abans que V a l'abecedari."
+   ]
   },
   {
    "id": "6est",
@@ -97,7 +102,12 @@
     "💶"
    ],
    "ordre": "En l'ordre de la llei",
-   "nota": "Té 79 articles, 7 títols, 11 disposicions addicionals i 14 transitòries."
+   "nota": "Té 79 articles, 7 títols, 11 disposicions addicionals i 14 transitòries.",
+   "truc": [
+    "**Generalitat, municipis, voluntaris i empresa.** Els títols II a V van del cos més gran al més petit.",
+    "**Comença amb generals i acaba amb diners.** I és disposicions; VII, finançament.",
+    "**VI, l'escola.** Primer dius qui són els bombers i després on s'ensenyen."
+   ]
   },
   {
    "id": "6spe",
@@ -148,7 +158,12 @@
     "Protecció civil",
     "Agents rurals"
    ],
-   "trampa": "(81/16) Ha sortit a l'examen. L'entitat local amb bombers propis és l'Ajuntament de Barcelona."
+   "trampa": "(81/16) Ha sortit a l'examen. L'entitat local amb bombers propis és l'Ajuntament de Barcelona.",
+   "truc": [
+    "**2 + 2 + 1.** Dos de professionals, dos que no ho són i un de suport.",
+    "**Professionals: Generalitat i ajuntaments.** Pensa en Bombers de la Generalitat i Bombers de Barcelona.",
+    "**Voluntaris i empresa: la V i la E.** Uns ho fan per altruisme i els altres, per a la seva fàbrica."
+   ]
   },
   {
    "id": "6esc",
@@ -195,7 +210,12 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M180 2L240 2L272 46H148Z\" fill=\"#c62828\"/><text x=\"210\" y=\"31\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\">A1</text><path d=\"M146 48L274 48L306 92H114Z\" fill=\"#b35300\"/><text x=\"210\" y=\"77\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\">A2</text><path d=\"M112 94L308 94L340 138H80Z\" fill=\"#1f5fbf\"/><text x=\"210\" y=\"123\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\">C1</text><path d=\"M78 140L342 140L374 184H46Z\" fill=\"#6d6466\"/><text x=\"210\" y=\"169\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\">bàsica</text></svg>",
    "ordre": "De dalt a baix",
-   "truc": "S-E-T-B: Superior, Executiva, Tècnica i Bàsica.",
+   "truc": [
+    "**S-E-T-B, de dalt a baix.** Superior, Executiva, Tècnica i Bàsica.",
+    "**Inspector mana sotsinspector.** Superior, inspector; executiva, el «sots».",
+    "**Tècnica: O-S-C-1.** Oficial, sergent, caporal i bomber de primera. És l'única amb quatre categories.",
+    "**Bàsica, a extingir.** Bomber sense «de primera»."
+   ],
    "trampa": "(81/19 i 81/19.2) El sotsinspector és de l'escala executiva. (65/05) De cap de guàrdia, només la superior i l'executiva.",
    "nota": "També hi ha l'escala de suport. La Llei encara diu grup B per al sotsinspector, però avui s'entén A2. Des de la 81/23 s'entra directament com a bomber/a de 1a."
   },
@@ -237,7 +257,11 @@
     "📦",
     "🌲"
    ],
-   "truc": "COR de COoRdinació, OV d'Operacions de Vol, LOG de LOGística i AF d'Activa Forestal."
+   "truc": [
+    "**Llegeix la sigla.** COR, COoRdinació de sala. OV, Operacions de Vol. LOG, LOGística. AF, Activa Forestal.",
+    "**Ràdio, helicòpter, magatzem i bosc.** Una imatge per a cada una, en el mateix ordre.",
+    "**Els TE són tècnics; l'EPAF és auxiliar.**"
+   ]
   },
   {
    "id": "6acc",
@@ -283,7 +307,12 @@
     "👴",
     "🩺"
    ],
-   "trampa": "(81/25) Dones: ni menys del 25 % ni més del 40 % de les places convocades."
+   "trampa": "(81/25) Dones: ni menys del 25 % ni més del 40 % de les places convocades.",
+   "truc": [
+    "**65 dues vegades.** 65 % de places per a promoció i 65 anys per jubilar-se.",
+    "**25 a 40 per a dones.** El mateix 40 que surt a la llei d'igualtat com a mínim de paritat.",
+    "**3 i 3.** Tres anys d'antiguitat i tres metges al tribunal."
+   ]
   },
   {
    "id": "6trr",
@@ -320,7 +349,11 @@
     "🗺️"
    ],
    "ordre": "De més petit a més gran, de baix a dalt",
-   "truc": "Les 8 regions: 2 metros, 3 capitals, i Centre, Ebre i Pirineus.",
+   "truc": [
+    "**P-A-R: Parc, Àrea i Regió.** De petit a gran. El PAR sempre comença al parc.",
+    "**Municipi, comarca i província.** Més o menys, és la mida de cada un.",
+    "**Les 8 regions.** «2 metros, 3 capitals, i Centre, Ebre i Pirineus»."
+   ],
    "trampa": "(41/98) Parcs, àrees regionals i regions d'emergències."
   },
   {
@@ -361,7 +394,11 @@
     "💶",
     "🏔️"
    ],
-   "truc": "20.000 és la xifra que es repeteix a les dues lleis."
+   "truc": [
+    "**Més de 20.000, obligat.** És la xifra que es repeteix a les dues lleis.",
+    "**Si no ho fas, pagues.** La Generalitat ho fa i el municipi hi posa els diners.",
+    "**Aran, a part.** Té el seu govern, el Conselh Generau, i els seus bombers."
+   ]
   },
   {
    "id": "6com",
@@ -400,7 +437,12 @@
     "🫡",
     "🎓"
    ],
-   "trampa": "(72/08) Qui té habilitació per fer de bomber a la seva empresa: bomber d'empresa."
+   "trampa": "(72/08) Qui té habilitació per fer de bomber a la seva empresa: bomber d'empresa.",
+   "truc": [
+    "**Voluntari, el cor; empresa, el contracte.** Uns no són ni funcionaris ni laborals. Els altres depenen de qui els paga.",
+    "**Quan arriba Bombers de la Generalitat, mana Bombers.** Fins i tot dins de la fàbrica.",
+    "**L'ISPC sempre hi és.** Forma els voluntaris i acredita els d'empresa."
+   ]
   },
   {
    "id": "6dre",
@@ -454,7 +496,12 @@
     "💶",
     "📚"
    ],
-   "trampa": "(81/25) Portar l'uniforme és un deure específic. Obeir no obliga a complir ordres delictives."
+   "trampa": "(81/25) Portar l'uniforme és un deure específic. Obeir no obliga a complir ordres delictives.",
+   "truc": [
+    "**Dret, em cuiden; deure, compleixo.** Defensa, assegurança i sou: drets. Uniforme, revisions, relleu i cursos: deures.",
+    "**La revisió mèdica enganya.** Sembla un dret, però és un deure: hi has d'anar.",
+    "**Sense relleu no marxes.** És un deure encara que s'hagi acabat la guàrdia."
+   ]
   },
   {
    "id": "6fal",
@@ -524,7 +571,12 @@
     1
    ],
    "ordre": "De més a menys greu",
-   "truc": "Estant de servei, molt greu. Estant lliure, greu.",
+   "truc": [
+    "**De servei, molt greu; lliure, greu.** No anar a un sinistre: depèn de si estaves treballant.",
+    "**Molt greu: desobeir, no anar-hi, beure, robar i cobrar.** Les cinc que trenquen la confiança.",
+    "**Lleu: l'aspecte.** Anar sense uniforme o deixat.",
+    "**Uniforme: portar-lo fora, greu; no portar-lo a dins, lleu.** Compte, és l'intercanvi preferit."
+   ],
    "trampa": "(81/24) Insubordinació: molt greu. (81/21) Uniforme en situacions alienes: greu. (68/06) Compte amb estar de servei o no.",
    "nota": "Consumir begudes alcohòliques, sense arribar a embriagar-se, consta com a falta greu."
   },
@@ -561,7 +613,11 @@
     "⚖️",
     "🏛️"
    ],
-   "truc": "El director obre sempre; el conseller només tanca les molt greus.",
+   "truc": [
+    "**El director obre sempre.** Sigui lleu, greu o molt greu.",
+    "**El conseller només tanca les molt greus.** Com un jutge superior.",
+    "**Falta grossa, cap gros.** Lleu i greu, director; molt greu, conseller."
+   ],
    "trampa": "(81/21) La incoació correspon a la direcció general."
   },
   {
@@ -613,7 +669,11 @@
     "📢"
    ],
    "ordre": "En ordre: abans, durant i després",
-   "truc": "Tres P, després I, R, I: Previsió, Prevenció, Planificació; Intervenció, Rehabilitació i Informació.",
+   "truc": [
+    "**P-P-P, I, R, I.** Previsió, Prevenció, Planificació; Intervenció, Rehabilitació i Informació.",
+    "**Veig, evito, preparo; actuo, reparo i explico.** Un verb per a cada una.",
+    "**Previsió no és prevenció.** Preveure és mirar; prevenir és fer alguna cosa."
+   ],
    "trampa": "Previsió és saber què pot passar. Prevenció és fer que passi menys."
   },
   {
@@ -691,7 +751,12 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌪️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌳</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Treu el CAT i surt el risc: INFO de foc, INUN d'inundació, SISMI de sisme, CAM de contaminació marina.",
+   "truc": [
+    "**Treu CAT i surt el risc.** INFO, foc. INUN, inundació. NEU, neu. SISMI, sisme. VENT, vent. AERO, avió.",
+    "**CAM, Contaminació de les Aigües Marines.**",
+    "**ALLAU, la neu que baixa; NEU, la que cau.**",
+    "**Fàbrica, PLASEQ; camió, TRANS; font radioactiva, RAD.** Els tres dels productes perillosos."
+   ],
    "trampa": "(81/18) Accident greu en un nucli industrial: PLASEQCAT. Una central nuclear és el PENTA, que és de l'Estat."
   },
   {
@@ -731,7 +796,12 @@
     "🎯",
     "🏥"
    ],
-   "trampa": "(81/16) Territorials, especials i d'autoprotecció. (81/19) El que integra els altres plans és el PROCICAT."
+   "trampa": "(81/16) Territorials, especials i d'autoprotecció. (81/19) El que integra els altres plans és el PROCICAT.",
+   "truc": [
+    "**Lloc, risc i edifici.** Territorial, un lloc. Especial, un risc. Autoprotecció, un edifici.",
+    "**PROCICAT, el comodí.** Serveix quan no hi ha pla especial.",
+    "**Auto = un mateix.** El fa la mateixa empresa o l'hospital."
+   ]
   },
   {
    "id": "6tra",
@@ -774,7 +844,11 @@
     "🏘️",
     "🏥"
    ],
-   "truc": "Homologa sempre el de sobre: els municipals, Catalunya; els catalans, l'Estat.",
+   "truc": [
+    "**Homologa sempre el pis de sobre.** Els municipals, Catalunya (CPCC). Els catalans, l'Estat (Comissió Nacional).",
+    "**Aprova qui mana al lloc.** Generalitat, Govern. Municipi, Ple.",
+    "**Tres verbs en ordre: informa, aprova i homologa.** Com un treball: te'l miren, l'entregues i te'l segellen."
+   ],
    "trampa": "(41/98) El PBEM l'aprova el Ple, no l'alcalde. (68/06) El PROCICAT, el Govern.",
    "nota": "CPCC: Comissió de Protecció Civil de Catalunya. PBEM: pla bàsic. PAM: aplica un pla especial. PEM: risc concret sense pla especial."
   },
@@ -832,7 +906,12 @@
     "🕐",
     "🤝"
    ],
-   "truc": "PBEM, 20.000. Comissió, 50.000.",
+   "truc": [
+    "**20 i 50.** PBEM a partir de 20.000 habitants; comissió, a partir de 50.000.",
+    "**4 anys, com un mandat.** Els plans es revisen a cada legislatura.",
+    "**Una vegada l'any: l'escola i el Parlament.** Simulacre i informe.",
+    "**Una sola associació per municipi.**"
+   ],
    "trampa": "També estan obligats els municipis turístics i els de risc especial, encara que siguin petits."
   },
   {
@@ -888,7 +967,12 @@
     "📟",
     "🗳️"
    ],
-   "trampa": "(81/19) El centre superior és el CECAT. (63/03) Les entitats bàsiques són els municipis."
+   "trampa": "(81/19) El centre superior és el CECAT. (63/03) Les entitats bàsiques són els municipis.",
+   "truc": [
+    "**Conseller a Catalunya, alcalde al poble.** Autoritat superior i autoritat local superior.",
+    "**CECAT acaba en CAT; CECOPAL, en municiPAL.** Els dos centres de coordinació.",
+    "**CPCC, la Comissió: aconsella i homologa.** No mana en l'emergència."
+   ]
   },
   {
    "id": "6alc",
@@ -941,7 +1025,11 @@
     "Aprovar el PROCICAT",
     "Declarar l'interès de Catalunya"
    ],
-   "truc": "El que és de cada dia es delega. Manar, sancionar i presentar plans, no.",
+   "truc": [
+    "**Delega el que fa cada dia.** Activar plans, dirigir el CECOPAL, demanar ajuda i presidir la comissió.",
+    "**No delega el que és del càrrec.** Presentar al Ple, mantenir el catàleg, manar i sancionar.",
+    "**Compte: presidir sí, presentar no.** Comencen igual i són al revés."
+   ],
    "trampa": "(81/19.2) Dirigir el CECOPAL sí que es pot delegar."
   },
   {
@@ -982,7 +1070,11 @@
     "📣",
     "✅"
    ],
-   "truc": "Activa qui dirigeix. Si se'n va de les mans, puja un pis."
+   "truc": [
+    "**Activa qui dirigeix, i desactiva el mateix.**",
+    "**Si no hi ha pla, l'alcalde.** Algú ho ha de fer.",
+    "**Si se'n va de les mans, puja un pis.** Emergència d'interès de Catalunya: el conseller."
+   ]
   },
   {
    "id": "6ciu",
@@ -1012,7 +1104,9 @@
     "🙋",
     "🚜"
    ],
-   "truc": "Els braços, gratis. Les coses, es paguen.",
+   "truc": [
+    "**Els braços, gratis; les coses, es paguen.** Ajudar no s'indemnitza. Si et prenen el cotxe, sí."
+   ],
    "trampa": "(55/00) Hi ha l'obligació de col·laborar personalment i materialment. Els mitjans de comunicació difonen els avisos gratis."
   },
   {
@@ -1053,7 +1147,12 @@
     8
    ],
    "ordre": "De menys a més greu",
-   "truc": "6, 150, 600 mil. Dues lleus en 2 anys fan una greu; dues greus, una molt greu.",
+   "truc": [
+    "**6, 150 i 600 mil.** Lleu, greu i molt greu.",
+    "**6.010 i 601.012: les mateixes xifres amb més zeros.** Ve de les pessetes: 1 milió i 100 milions.",
+    "**De la mandra al perill.** Passar d'un simulacre, lleu. No voler ajudar, greu. No tenir pla, molt greu.",
+    "**Dues fan la següent.** Dues lleus en 2 anys fan una greu; dues greus, una molt greu."
+   ],
    "trampa": "(81/19.2) En un simulacre, lleu. (81/24) Negar-se a les prestacions personals és infracció greu."
   },
   {
@@ -1090,7 +1189,11 @@
    ],
    "disseny": "escala",
    "ordre": "De menys a més, de baix a dalt",
-   "truc": "El conseller arriba a les greus; el Govern, a les molt greus."
+   "truc": [
+    "**12, 60, 150 i 600.** Alcalde petit, alcalde gran, conseller i Govern.",
+    "**De petit a gran, 5 vegades més.** De 12.020 a 60.101: els alcaldes de més de 20.000 en poden posar cinc cops més.",
+    "**Conseller, fins a les greus; Govern, fins a les molt greus.** Són els mateixos imports que els màxims de les faltes."
+   ]
   }
  ]
 }

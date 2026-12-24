@@ -51,7 +51,14 @@
     "🪑",
     "👨‍👩‍👧"
    ],
-   "truc": "21/87, dos llocs a la vegada, no. 243, el del càstig. 123, u-dos-tres i canvi de cadira.",
+   "truc": [
+    "**TREBEP, per a Tots.** La T de tots els empleats públics d'Espanya.",
+    "**1/1997, la de casa.** La funció pública de la Generalitat.",
+    "**21, dos en un: incompatibles.** 2 i 1: dues feines per a una persona, no.",
+    "**243, compte enrere que acaba malament.** Règim disciplinari.",
+    "**123, u-dos-tres, canvi de cadira.** Provisió de llocs i promoció.",
+    "**8 ajagut, infinit: la família és per sempre.** Llei 8/2006, conciliació."
+   ],
    "trampa": "(81/16) La Llei 21/1987 regula les incompatibilitats."
   },
   {
@@ -97,7 +104,12 @@
     "📝",
     "🤝"
    ],
-   "truc": "El directiu professional treballa a l'administració, però NO és empleat públic.",
+   "truc": [
+    "**Carrera, interí, laboral i eventual.** Per sempre, mentre calgui, amb contracte i a dit.",
+    "**Contracte = laboral.** És l'únic que en té. Els altres, nomenament.",
+    "**Eventual, l'amic del càrrec.** Confiança: entra i surt amb qui l'ha nomenat.",
+    "**El directiu professional no hi és.** Treballa a l'administració, però no és empleat públic."
+   ],
    "trampa": "(81/18) Són 4 classes. (81/19.2) Vinculat per nomenament i amb caràcter permanent: funcionari de carrera."
   },
   {
@@ -138,7 +150,12 @@
     "🚪",
     "🏅"
    ],
-   "trampa": "Abans eren 6 mesos en 12: la Llei 20/2021 ho va canviar a 9 en 18."
+   "trampa": "Abans eren 6 mesos en 12: la Llei 20/2021 ho va canviar a 9 en 18.",
+   "truc": [
+    "**3 anys i 12 mesos més.** Programa temporal: com a molt, 4 anys.",
+    "**9 de 18: la meitat.** Excés de feina: 9 mesos en un any i mig.",
+    "**L'eventual no guanya res.** Marxa amb el cap i no li compta com a mèrit."
+   ]
   },
   {
    "id": "2adq",
@@ -179,7 +196,11 @@
     "🪑"
    ],
    "ordre": "En ordre, com ha sortit a l'examen",
-   "truc": "Aprovo, em nomenen, prometo i m'assec.",
+   "truc": [
+    "**«Aprovo, em nomenen, prometo i m'assec».** Els quatre passos, en ordre.",
+    "**La cadira és l'última.** Fins que no prens possessió, no ets funcionari.",
+    "**El diari va abans que la promesa.** Primer es publica i després acates."
+   ],
    "trampa": "(81/19) Els requisits són successius."
   },
   {
@@ -233,7 +254,12 @@
     "Canvi de destinació",
     "Baixa mèdica"
    ],
-   "truc": "Renunciar deixa tornar a presentar-s'hi. La separació del servei és definitiva.",
+   "truc": [
+    "**Perds si marxes, et fas vell, et fan fora, et condemnen o canvies de país.** Cinc causes.",
+    "**Definitiu o pausa?** Excedència i suspensió són pauses: no la perds.",
+    "**Parcial, no; absoluta, ja és una altra cosa.** Amb incapacitat parcial encara treballes.",
+    "**Renunciar no et tanca la porta.** T'hi pots tornar a presentar. Separat del servei, no."
+   ],
    "trampa": "(81/19.2) La incapacitat permanent PARCIAL no fa perdre la condició."
   },
   {
@@ -279,7 +305,11 @@
     "📂",
     "🎓"
    ],
-   "trampa": "(81/19.2) Tenir 18 anys no és el que exigeix el TREBEP: en demana 16."
+   "trampa": "(81/19.2) Tenir 18 anys no és el que exigeix el TREBEP: en demana 16.",
+   "truc": [
+    "**16 a Espanya, 18 a Catalunya.** El TREBEP és més baix.",
+    "**La resta, iguals.** Només canvia l'edat mínima."
+   ]
   },
   {
    "id": "2dre",
@@ -341,7 +371,11 @@
     "Exemplaritat",
     "Austeritat"
    ],
-   "truc": "Si per fer-ho cal ser més d'un, és col·lectiu.",
+   "truc": [
+    "**Si cal ser més d'un, col·lectiu.** No et pots reunir tot sol ni fer una vaga d'un.",
+    "**Individual, em toca a mi.** Sou, vacances, defensa, formació i jubilació.",
+    "**Llibertat sindical, col·lectiva.** Encara que t'afiliïs tu sol, s'exerceix en grup."
+   ],
    "trampa": "Exemplaritat i austeritat no són drets: són principis dels deures."
   },
   {
@@ -382,7 +416,12 @@
     "🪜",
     "🔀"
    ],
-   "trampa": "Per a la promoció interna calen almenys 2 anys de servei actiu al grup inferior."
+   "trampa": "Per a la promoció interna calen almenys 2 anys de servei actiu al grup inferior.",
+   "truc": [
+    "**Carrera = lloc o grau. Promoció = grup o cos.** Primera pregunta que t'has de fer.",
+    "**Vertical, puges; horitzontal, et quedes a la mateixa alçada.** Val per a totes dues.",
+    "**Carrera horitzontal: mateixa cadira, més galons.** Puges de grau sense canviar de lloc."
+   ]
   },
   {
    "id": "2sou",
@@ -432,6 +471,11 @@
     "🧗",
     "⏰",
     "🎄"
+   ],
+   "truc": [
+    "**Bàsic, per ser qui ets; complementari, pel que fas.** Grup i anys, bàsic. Lloc i hores, complementari.",
+    "**TRIenni, 3 anys.** Cada tres, una mica més.",
+    "**Extra, dues: estiu i Nadal.** Bàsiques només segons el DL 1/1997."
    ]
   },
   {
@@ -491,7 +535,12 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏖️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">☀️</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Mudança, 1. Propis, 6. Boda, 15. Bebè, 16 setmanes. Vacances, 22.",
+   "truc": [
+    "**1, 6, 15, 16 i 22.** Mudança, propis, casament, fill i vacances. Tots de menys a més.",
+    "**Casament 15 dies; fill 16 setmanes.** Compte amb la unitat: dies contra setmanes.",
+    "**22 hàbils, un mes sense caps de setmana.**",
+    "**Lactància, 1 hora fins als 12 mesos.**"
+   ],
    "trampa": "Segons el DL 1/1997, les vacances són un mes. (81/16) El moment de fer-les depèn de les necessitats del servei."
   },
   {
@@ -525,7 +574,11 @@
     "👪",
     "👵"
    ],
-   "truc": "Fora de la localitat, sempre 2 més.",
+   "truc": [
+    "**3 i 2; fora, dos més.** Primer grau, 3 dies. Segon grau, 2. Si és en una altra localitat, 5 i 4.",
+    "**1r grau, un pas; 2n grau, dos passos.** Pares i fills són a un pas. Germans, avis i nets, a dos.",
+    "**El germà és de 2n.** Puges al pare i tornes a baixar: dos passos."
+   ],
    "nota": "Són dies hàbils. Les xifres són les del temari; si la norma canvia, mana la vigent."
   },
   {
@@ -581,7 +634,13 @@
     "🚪",
     "⏳"
    ],
-   "trampa": "(81/19) Els assumptes propis no retribuïts NO són una situació administrativa. De baixa o de vacances, segueixes en servei actiu."
+   "trampa": "(81/19) Els assumptes propis no retribuïts NO són una situació administrativa. De baixa o de vacances, segueixes en servei actiu.",
+   "truc": [
+    "**Serveis especials, és polític o internacional.** Serveis en altres administracions, canvia d'ajuntament.",
+    "**Voluntària, ho demana ell; forçosa, no hi ha lloc.**",
+    "**Expectativa, sala d'espera.** Li han suprimit la cadira i n'espera una altra.",
+    "**Suspensió, càstig.** És l'única que ve d'una sanció."
+   ]
   },
   {
    "id": "2exv",
@@ -632,7 +691,13 @@
     "🚫",
     "💰"
    ],
-   "truc": "Particular: 5 anys abans. Incentivada: 5 anys fora. Fill: 3 anys.",
+   "truc": [
+    "**5 abans, 5 fora i 3 pel fill.** Interès particular, incentivada i cura.",
+    "**Particular = perds la plaça.** Marxes perquè vols: no te la guarden.",
+    "**Fill o familiar, te la guarden tota l'estona.**",
+    "**Violència de gènere: 2 cobrant, 6 de reserva i fins a 18.** 6 × 3 = 18.",
+    "**Incompatibilitat, automàtica i sense premi.** Ni reserva ni triennis."
+   ],
    "trampa": "(81/21) Cessament temporal, a petició seva i sense cobrar: excedència voluntària."
   },
   {
@@ -678,7 +743,12 @@
     "💶",
     "📌"
    ],
-   "trampa": "(81/25) Reducció de llocs i no és possible mantenir-los en actiu: excedència forçosa."
+   "trampa": "(81/25) Reducció de llocs i no és possible mantenir-los en actiu: excedència forçosa.",
+   "truc": [
+    "**Expectativa, 1 any d'espera; si s'acaba, forçosa.** Una porta a l'altra.",
+    "**Expectativa cobra més.** Bàsiques, destinació i la meitat de l'específic. Forçosa, bàsiques i ajut familiar.",
+    "**Acceptar o presentar-s'hi.** En expectativa acceptes el que t'ofereixin; en forçosa, vas a tots els concursos."
+   ]
   },
   {
    "id": "2pro",
@@ -737,7 +807,12 @@
     "Oposició lliure",
     "Sorteig"
    ],
-   "truc": "Ordinaris, només dos: concurs i lliure designació. Tota la resta, extraordinaris.",
+   "truc": [
+    "**Ordinaris: concurs i a dit.** Concurs (general i específic) i lliure designació. Tota la resta, extraordinaris.",
+    "**Dos concursos: general i específic.** L'específic és per a llocs de comandament o molt concrets.",
+    "**Si sona a provisional, extraordinari.** Comissió, encàrrec, acumulació, adscripció.",
+    "**Efectius, moure gent.** Redistribució i reassignació."
+   ],
    "trampa": "(81/16) Encàrrec de funcions i acumulació de tasques són extraordinaris."
   },
   {
@@ -783,7 +858,12 @@
     "📎",
     "🔄"
    ],
-   "truc": "L'acumulació de tasques suma el 50 % del sou base."
+   "truc": [
+    "**2 anys, 6 mesos i 1 any.** Comissió, encàrrec i adscripció.",
+    "**Encàrrec: 6 + 6.** Amb la pròrroga, un any.",
+    "**Permuta, 2 i 3.** 2 anys al lloc i més de 3 per jubilar-se: que cap dels dos no marxi l'endemà.",
+    "**Acumulació de tasques, mitja feina més: 50 %.** Del sou base."
+   ]
   },
   {
    "id": "2cmp",
@@ -833,7 +913,13 @@
     "💼",
     "🏢"
    ],
-   "trampa": "(81/25) Un segon lloc, públic o privat, requereix sempre autorització expressa prèvia."
+   "trampa": "(81/25) Un segon lloc, públic o privat, requereix sempre autorització expressa prèvia.",
+   "truc": [
+    "**El que és teu i ocasional, compatible.** Patrimoni, llibres i tribunals.",
+    "**75 hores de cursos.** Tres quarts de 100.",
+    "**Segona feina, demana-ho abans.** Autorització prèvia i expressa.",
+    "**Més del 10 % de l'empresa, no.** Si contracta amb l'administració, no hi pots tenir tant."
+   ]
   },
   {
    "id": "2rem",
@@ -873,7 +959,11 @@
    ],
    "disseny": "escala",
    "ordre": "Del grup més alt al més baix, de baix a dalt",
-   "truc": "Comença a 30 i puja de 5 en 5. Com menys cobres, més et deixen sumar."
+   "truc": [
+    "**30 i puja de 5 en 5.** A 30, B 35, C 40, D 45 i E 50.",
+    "**Com menys cobres, més et deixen sumar.** L'A cobra més i té menys marge.",
+    "**C, el del mig: 40.** Si dubtes, comença per aquí."
+   ]
   },
   {
    "id": "2fal",
@@ -953,7 +1043,13 @@
     1
    ],
    "ordre": "De més a menys greu",
-   "truc": "Drets fonamentals, molt greu. Mal ambient, greu. Badada, lleu.",
+   "truc": [
+    "**Drets, molt greu; mal ambient, greu; badada, lleu.**",
+    "**10 hores en un mes, greu; 1 dia, lleu.**",
+    "**Tres greus en un any fan una molt greu.**",
+    "**Abús d'autoritat, només greu.** Sembla molt greu i no ho és: compte.",
+    "**Tolerar, també greu.** El cap que mira cap a una altra banda."
+   ],
    "trampa": "(81/24) Tolerar les faltes greus dels subordinats és falta greu. Abandonar el servei no és el mateix que faltar un dia."
   },
   {
@@ -1025,7 +1121,13 @@
     "📉",
     "🗣️"
    ],
-   "trampa": "No es pot castigar mai traient vacances ni amb multes al sou."
+   "trampa": "No es pot castigar mai traient vacances ni amb multes al sou.",
+   "truc": [
+    "**Suspensió: 15 dies i 1 any són les fronteres.** Lleu fins a 15 dies, greu fins a 1 any i molt greu fins a 6.",
+    "**Separació, només la pitjor.** Amonestació, només la més petita.",
+    "**Trasllat: lluny si és molt greu; a prop si és greu.** Amb canvi de residència o sense.",
+    "**Comandament: 3 i 2 anys.** Un any menys si és greu."
+   ]
   },
   {
    "id": "2qui",
@@ -1070,7 +1172,11 @@
     1
    ],
    "ordre": "De més a menys greu",
-   "truc": "3, 2 i mig. La sanció lleu és l'única diferent: 1 any.",
+   "truc": [
+    "**3, 2 i mig.** Prescripció de la falta: 3 anys, 2 anys i 6 mesos.",
+    "**La sanció és igual, menys la lleu: 1 any.** És el parany.",
+    "**Titular, secretari i directors.** Com més greu, més amunt."
+   ],
    "trampa": "L'expedient dura com a màxim 6 mesos. Per separar del servei cal l'informe de la Comissió Tècnica de la Funció Pública."
   }
  ]

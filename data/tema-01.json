@@ -61,8 +61,11 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 432 94\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"6\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#455a75\"/><text x=\"32.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"32.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Preàm.</text><rect x=\"63\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#7a3db8\"/><text x=\"89.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"89.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Prelim.</text><rect x=\"120\" y=\"16\" width=\"78\" height=\"62\" rx=\"9\" fill=\"#c62828\"/><text x=\"159.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"159.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Títols</text><rect x=\"203\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#1f5fbf\"/><text x=\"229.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"229.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Addic.</text><rect x=\"260\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#1f7a3d\"/><text x=\"286.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"286.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Trans.</text><rect x=\"317\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#111\"/><text x=\"343.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"343.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Derog.</text><rect x=\"374\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#b35300\"/><text x=\"400.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"400.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Finals</text></svg>",
    "truc": [
-    "Constitució: 1-1-10-4-9-1-1, en l'ordre del dibuix.",
-    "Estatut: 1-1-7-15-2-1-4."
+    "**Constitució, 169; Estatut, 223.** L'Estatut és més llarg, encara que sigui de rang més baix.",
+    "**10 títols i 7 títols.** A tots dos hi has de sumar el preliminar.",
+    "**Constitució: 4-9-1-1.** Addicionals, transitòries, derogatòria i final.",
+    "**Estatut: 15-2-1-4.** Moltes addicionals i poques transitòries: al revés que la Constitució.",
+    "**Derogatòria, sempre una.**"
    ],
    "trampa": "Van girades: la Constitució té 9 transitòries i 4 addicionals; l'Estatut, 15 addicionals i 2 transitòries."
   },
@@ -139,7 +142,12 @@
     "170–175"
    ],
    "ordre": "Per número de títol",
-   "truc": "Drets, Corona, Corts, Govern, Relacions, Jutges, Diners, Territori, Tribunal i Reforma.",
+   "truc": [
+    "**Drets, Corona, Corts, Govern, Relacions, Jutges, Diners, Territori, Tribunal i Reforma.** Repeteix-ho com una cantarella.",
+    "**Tres poders, seguits.** Corts (III), Govern (IV) i jutges (VI), amb les relacions (V) al mig.",
+    "**Del 10 al 55, els drets.** El títol més llarg i el que més pregunten.",
+    "**Comença amb principis i acaba amb reforma.** L'últim article és el 169."
+   ],
    "trampa": "Part dogmàtica = preliminar + títol I. La resta és la part orgànica."
   },
   {
@@ -181,7 +189,12 @@
     "👑",
     "✅"
    ],
-   "truc": "El 6 de desembre és festa pel referèndum, no per l'entrada en vigor."
+   "truc": [
+    "**31, 6, 27 i 29.** Corts a l'octubre; la resta, al desembre.",
+    "**Aprovar, votar, signar i publicar.** Corts, poble, Rei i entrada en vigor.",
+    "**6 de desembre, festa pel referèndum.** No per l'entrada en vigor: és el parany.",
+    "**Rei i vigor, dos dies de diferència.** 27 i 29."
+   ]
   },
   {
    "id": "1val",
@@ -232,7 +245,12 @@
     "República",
     "La sobirania és del Rei"
    ],
-   "truc": "LLI-JU-I-PLU: els 4 valors.",
+   "truc": [
+    "**LLI-JU-I-PLU.** Llibertat, Justícia, Igualtat i Pluralisme polític.",
+    "**Social i democràtic de dret.** Tres paraules, sempre en aquest ordre.",
+    "**Sobirania, del poble.** El Rei és cap de l'Estat, però no és sobirà.",
+    "**La solidaritat no hi és.** Si la veus entre els quatre valors, és falsa."
+   ],
    "trampa": "L'Estatut en diu 3: llibertat, justícia i igualtat, sense el pluralisme."
   },
   {
@@ -318,7 +336,13 @@
     "Medi ambient"
    ],
    "ordre": "Per article",
-   "truc": "Protecció màxima: del 14 al 29, més el 30.2.",
+   "truc": [
+    "**Del 14 al 29, més el 30.2: màxima protecció.** Poden anar a empara.",
+    "**15 viure, 17 lliure, 18 a casa.** Vida, llibertat i domicili.",
+    "**20 parlo, 21 em reuneixo i 22 m'associo.** Primer sol, després un dia i al final per sempre.",
+    "**27 escola, 28 sindicat i 29 vaga.** El sindicat va abans que la vaga.",
+    "**33 propietat i 35 treball: secció 2a.** Són drets, però sense empara."
+   ],
    "trampa": "El treball i la propietat són de la secció 2a: no tenen recurs d'empara."
   },
   {
@@ -357,6 +381,12 @@
     "⚖️",
     "✍️",
     "🛡️"
+   ],
+   "truc": [
+    "**Llei dolenta, inconstitucionalitat; persona ferida, empara.**",
+    "**50 i 50.** Diputats i senadors.",
+    "**Empara, tu.** Qualsevol persona i el Ministeri Fiscal.",
+    "**El Defensor del Poble, tots dos.** És l'únic que surt a les dues columnes."
    ]
   },
   {
@@ -398,7 +428,11 @@
     "🥉",
     "🥇"
    ],
-   "truc": "Al Congrés: absoluta, 176; 3/5, 210; 2/3, 234 (sobre 350).",
+   "truc": [
+    "**Simple, dels que hi són. Absoluta, de tots.** És la diferència més important.",
+    "**3/5 és 60 % i 2/3, 66 %.** La reforçada és una mica més.",
+    "**Congrés: 176, 210 i 234.** Sobre 350."
+   ],
    "nota": "Aplicació a 350 diputats calculada (Ampliació). Per la simple, el manual diu «la meitat més un dels assistents»."
   },
   {
@@ -455,7 +489,12 @@
     8
    ],
    "ordre": "De menys a més exigent",
-   "trampa": "La confiança la demana el president. La censura, el Congrés: 1/10 dels diputats i amb candidat."
+   "trampa": "La confiança la demana el president. La censura, el Congrés: 1/10 dels diputats i amb candidat.",
+   "truc": [
+    "**Confiança, simple; censura, absoluta.** És més fàcil quedar-se que fer fora.",
+    "**Orgànica, absoluta.** Totes dues tenen més pes.",
+    "**3/5: el Defensor i la reforma petita.** 2/3, la reforma grossa."
+   ]
   },
   {
    "id": "1ref",
@@ -500,7 +539,11 @@
     "🏛️",
     "✅"
    ],
-   "truc": "El que és sagrat (principis, drets fonamentals i Rei) costa el doble."
+   "truc": [
+    "**El que és sagrat costa el doble.** Preliminar, drets fonamentals i Corona: 2/3 dues vegades.",
+    "**La grossa té quatre passos.** Votar, dissoldre, tornar a votar i referèndum.",
+    "**Petita, 3/5 i referèndum si ho demanen.** 1/10 dels diputats o senadors, en 15 dies."
+   ]
   },
   {
    "id": "1ale",
@@ -540,7 +583,12 @@
     8
    ],
    "ordre": "De menys a més greu",
-   "truc": "A-E-S: per ordre alfabètic i de gravetat.",
+   "truc": [
+    "**A-E-S: abecedari i gravetat.** Alarma, excepció i setge.",
+    "**15, 30 i el que calgui.** El doble a cada pas.",
+    "**El Congrés cada cop hi mana més.** Alarma, l'avisen. Excepció, dona permís. Setge, ho decideix.",
+    "**Alarma, la covid.** L'exemple que recordes."
+   ],
    "trampa": "Durant aquests estats, el Congrés no es pot dissoldre."
   },
   {
@@ -586,7 +634,11 @@
     "🪑",
     "📜"
    ],
-   "truc": "Projecte = Govern. Proposició = Parlament o poble."
+   "truc": [
+    "**500.000 i 50.000: un zero menys a Catalunya.**",
+    "**Estatut, 300.000.** Canviar-lo costa molt més que una llei.",
+    "**Projecte, Govern; proposició, parlamentaris.** El Govern té projectes; els altres proposen."
+   ]
   },
   {
    "id": "1nor",
@@ -631,7 +683,12 @@
     "⚡",
     "🧩"
    ],
-   "truc": "LegislatIU = l'encàrrec és previ. Decret LLEI = corre pressa."
+   "truc": [
+    "**LegislatIU, encàrrec previ; decret LLEI, llisca de pressa.** El primer te'l demanen. El segon el fas i després te'l validen.",
+    "**30 dies per validar.** Només el decret llei.",
+    "**Orgànica, òrgans vitals.** Drets fonamentals i estatuts.",
+    "**Reglament, el manual d'instruccions de la llei.**"
+   ]
   },
   {
    "id": "1tea",
@@ -691,7 +748,11 @@
     "224–230"
    ],
    "ordre": "Per número de títol",
-   "truc": "Drets, Institucions, Jutges, Competències, Relacions, Diners i Reforma."
+   "truc": [
+    "**Drets, Institucions, Jutges, Competències, Relacions, Diners i Reforma.** Set, com els dies de la setmana.",
+    "**El més llarg, competències: 110 a 173.** És el que pot fer la Generalitat.",
+    "**Reforma, només dos articles.** 222 i 223, els últims."
+   ]
   },
   {
    "id": "1dea",
@@ -742,7 +803,12 @@
     "👑",
     "✅"
    ],
-   "truc": "Parlament, Congrés, Senat, poble i Rei."
+   "truc": [
+    "**Parlament, Congrés, Senat, poble i Rei.** De Barcelona a Madrid i de tornada.",
+    "**30 i 30.** 30 de setembre del 2005 al Parlament i 30 de març del 2006 al Congrés: sis mesos justos.",
+    "**18 de juny, referèndum.** A prop de Sant Joan.",
+    "**9 d'agost, en vigor.** Tres setmanes després del Rei (19 de juliol)."
+   ]
   },
   {
    "id": "1pre",
@@ -808,7 +874,13 @@
     "⚖️",
     "🏘️"
    ],
-   "trampa": "L'organització territorial bàsica són municipis i vegueries, no comarques."
+   "trampa": "L'organització territorial bàsica són municipis i vegueries, no comarques.",
+   "truc": [
+    "**1 qui som i 2 què és la Generalitat.**",
+    "**6 llengua, 8 símbols, 9 territori i 10 capital.** Parla, penja la bandera, mira el mapa i ves a Barcelona.",
+    "**11, Aran.** Just després de la capital.",
+    "**76, el Consell que vigila; 83, els pobles.**"
+   ]
   },
   {
    "id": "1com",
@@ -848,7 +920,12 @@
     0
    ],
    "ordre": "De més a menys poder",
-   "truc": "Les emergències són exclusives: ho pot fer tot."
+   "truc": [
+    "**Exclusiva, tot; compartida, a mitges; executiva, només fer-ho.**",
+    "**Emergències, exclusiva.** Protecció civil: la Generalitat ho pot fer tot.",
+    "**Presons, executiva.** La llei és de l'Estat; les claus, de la Generalitat.",
+    "**Medi ambient, compartit.** L'Estat fa les bases i Catalunya, la resta."
+   ]
   },
   {
    "id": "1rea",
@@ -898,6 +975,12 @@
     "⏳",
     "✍️",
     "🪑"
+   ],
+   "truc": [
+    "**2/3, com la reforma grossa de la Constitució.**",
+    "**Parlament, Corts i poble.** Tres sís.",
+    "**1 any de càstig.** Si no surt, no es torna a provar abans.",
+    "**300.000 signatures o 1/5 dels diputats.** Per als títols I i II."
    ]
   },
   {
@@ -949,7 +1032,12 @@
     "🛎️",
     "🤝"
    ],
-   "truc": "Per fer grup: 15, 10 i 5, de més gran a més petit.",
+   "truc": [
+    "**350, 265 i 135.** De més gran a més petita.",
+    "**Grup: 15, 10 i 5.** Baixen de 5 en 5.",
+    "**Mesa: 9, 7 i 7.** Només el Congrés en té més.",
+    "**Permanent: 21, 21 i 23.** El Parlament, que és el més petit, té la més gran."
+   ],
    "trampa": "Al Congrés hi ha 4 vicepresidents; al Senat i al Parlament, només 2."
   },
   {
@@ -992,7 +1080,11 @@
     2
    ],
    "ordre": "De més a menys",
-   "truc": "85 a Barcelona i després 18, 17 i 15. Sumen 135."
+   "truc": [
+    "**85, 18, 17 i 15.** Un de gran i tres de petits.",
+    "**T-G-L: 18, 17 i 15.** Tarragona, Girona i Lleida. Compte: no hi ha cap 16.",
+    "**Suma-ho: 135.** 85 + 50."
+   ]
   },
   {
    "id": "1moc",
@@ -1030,6 +1122,11 @@
     "🪑",
     "🗳️",
     "🙋"
+   ],
+   "truc": [
+    "**1/10 a Madrid i 1/5 a Barcelona.** 35 diputats o 27.",
+    "**A Catalunya també ho poden fer dos grups.**",
+    "**Sempre absoluta i amb un candidat nou.** No es pot fer fora sense proposar algú: constructiva."
    ]
   },
   {
@@ -1081,7 +1178,13 @@
     "🧠",
     "👨‍⚖️"
    ],
-   "trampa": "El Síndic de Greuges defensa persones. La Sindicatura de Comptes mira diners."
+   "trampa": "El Síndic de Greuges defensa persones. La Sindicatura de Comptes mira diners.",
+   "truc": [
+    "**Defensor i Síndic; Tribunal i Sindicatura.** Els catalans porten «síndic».",
+    "**Constitucional, Garanties.** Tots dos vigilen que la llei hi encaixi.",
+    "**Consell d'Estat, Comissió Jurídica Assessora.** Donen consells.",
+    "**Suprem, Superior.** El de Catalunya, una mica més avall."
+   ]
   },
   {
    "id": "1man",
@@ -1139,7 +1242,13 @@
     2,
     4
    ],
-   "truc": "Els garants duren 9 anys. El Tribunal Constitucional i el Consell de Garanties renoven un terç cada 3.",
+   "truc": [
+    "**9 anys, els que garanteixen.** Síndic, Constitucional i Garanties.",
+    "**5 anys, els de Madrid.** Defensor i Poder Judicial.",
+    "**6, els comptes.** Sindicatura, 7 membres i 6 anys.",
+    "**12, 9 i 20.** Constitucional com els mesos; Garanties, 9 membres i 9 anys; Poder Judicial, 20 i el president.",
+    "**Un terç cada 3 anys.** 9 ÷ 3: així es renoven el Constitucional i el Consell de Garanties."
+   ],
    "nota": "Tribunal Constitucional: 4 del Congrés, 4 del Senat, 2 del Govern i 2 del Poder Judicial."
   },
   {
@@ -1190,7 +1299,10 @@
     "Tribunal Suprem",
     "Defensor del Poble"
    ],
-   "truc": "Les tres P-P-G manen; les altres quatre vigilen."
+   "truc": [
+    "**P-P-G manen; la resta vigilen.** Parlament, Presidència i Govern.",
+    "**Vigilen quatre coses.** Drets (Síndic), lleis (Garanties), diners (Sindicatura) i tele (Audiovisual)."
+   ]
   },
   {
    "id": "1org",
@@ -1250,7 +1362,11 @@
     "Diputats",
     "Alcaldes"
    ],
-   "truc": "De dalt a baix: política, confiança i ofici."
+   "truc": [
+    "**Política, confiança i ofici.** Superiors, alts càrrecs i funcionaris de carrera.",
+    "**«Subdirector» ja és funcionari.** La ratlla és entre director general i subdirector general.",
+    "**Servei, secció i negociat: de gran a petit.** Són els de baix de tot."
+   ]
   },
   {
    "id": "1fun",
@@ -1305,7 +1421,13 @@
     "💶",
     "🧑‍💻"
    ],
-   "trampa": "El nombre de departaments, el president. L'estructura de dins, el Govern."
+   "trampa": "El nombre de departaments, el president. L'estructura de dins, el Govern.",
+   "truc": [
+    "**El president crea i el Govern estructura.** Primer la casa i després les habitacions.",
+    "**Secretari general, la gent.** Cap superior del personal.",
+    "**Director general, la seva direcció.** Conseller, tot el departament.",
+    "**Els diners, el Parlament.** Aprova els pressupostos."
+   ]
   }
  ]
 }

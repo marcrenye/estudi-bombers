@@ -41,7 +41,12 @@
     8
    ],
    "ordre": "De menys a més risc",
-   "truc": "Semàfor: I verd, II groc, III vermell.",
+   "truc": [
+    "**Semàfor: I verd, II groc i III vermell.**",
+    "**III, tres creus.** Risc greu o mortal: ERA, arnès i electricitat.",
+    "**I, el que compres al supermercat.** Ulleres de sol i folre polar.",
+    "**II, el que no és ni I ni III.** Calçat de seguretat i taps."
+   ],
    "trampa": "També és categoria III tot el que protegeix de més de 100 °C o de menys de −50 °C.",
    "nota": "La majoria d'EPI dels bombers són de categoria III."
   },
@@ -106,7 +111,13 @@
     "Rellotge",
     "Motxilla"
    ],
-   "trampa": "La mascareta autofiltrant sembla poca cosa, però és categoria III: protegeix d'atmosferes nocives."
+   "trampa": "La mascareta autofiltrant sembla poca cosa, però és categoria III: protegeix d'atmosferes nocives.",
+   "truc": [
+    "**Pregunta: si falla, em mor?** Sí, III. Em faig mal, II. Em molesta, I.",
+    "**Jardí i plats, I.** Els guants de casa.",
+    "**Forestal, II; estructural, III.** El vestit lleuger és II i el pesant, III.",
+    "**La mascareta autofiltrant també és III.** Sembla poca cosa, però protegeix els pulmons."
+   ]
   },
   {
    "id": "20nor",
@@ -162,7 +173,12 @@
     "🧗"
    ],
    "ordre": "Per número",
-   "truc": "Tres xifres, foc estructural: 443 cap, 469 cos, 659 mans. Cinc xifres començant per 16, cascos lleugers: 71 forestal i 73 rescat.",
+   "truc": [
+    "**443 cap, 469 cos i 659 mans.** De dalt a baix, els números pugen.",
+    "**15090, botes.** El número més llarg, per a la peça més avall.",
+    "**16, casc lleuger.** 16471 forestal i 16473 rescat. 1 és el bosc i 3 ve després, com el rescat.",
+    "**ISO, forestal: 15384.** L'únic amb ISO. És la correcció oficial: ja no és l'EN 15614."
+   ],
    "trampa": "16471 i 16473 només canvien l'última xifra.",
    "nota": "El manual diu EN 15614 per al vestit forestal, però la correcció oficial diu EN ISO 15384."
   },
@@ -206,7 +222,11 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 420 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"40\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#b71c1c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"78\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">1</text><rect x=\"126\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#1f7fd0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"164\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">2</text><rect x=\"212\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#ef6c00\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"250\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">3</text><rect x=\"298\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#6d6466\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"336\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">4</text><g font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"40\" y=\"142\">fora 🔥</text><text x=\"330\" y=\"142\">🧍 dins</text></g></svg>",
    "ordre": "De fora a dins",
-   "truc": "Primer para el foc, després l'aigua, després la calor.",
+   "truc": [
+    "**Foc, aigua, calor i pell.** De fora cap a dins, cada capa para una cosa.",
+    "**Les dues barreres, al mig.** Impermeable i tèrmica.",
+    "**El folre et toca a tu.** És l'última."
+   ],
    "nota": "La norma EN 469 parla d'aquests 4 components. El vestit del Cos es descriu com a conjunt de 3 capes. El forestal (EN ISO 15384) és d'una sola capa."
   },
   {
@@ -252,7 +272,12 @@
     "🧤",
     "🥾"
    ],
-   "trampa": "El casc lleuger no aguanta flames intenses. El guant de cuir no es renta mai a màquina."
+   "trampa": "El casc lleuger no aguanta flames intenses. El guant de cuir no es renta mai a màquina.",
+   "truc": [
+    "**Pesant, armadura; lleuger, xandall.** Un aguanta i l'altre es mou.",
+    "**Pesant III, lleuger II.** La categoria va amb el risc.",
+    "**Tancat o ventilat.** Casc amb pantalla i clatellera, o casc amb ulleres."
+   ]
   },
   {
    "id": "20epi",
@@ -291,7 +316,11 @@
     8,
     0
    ],
-   "truc": "Lleuger, per moure's. Pesant, per aguantar. Aquàtic, per surar."
+   "truc": [
+    "**Moure's, aguantar i surar.** Lleuger, pesant i aquàtic.",
+    "**Lleuger és el de cada dia.** Bosc, trànsit i assistència tècnica.",
+    "**Pesant, foc a dins d'un edifici.**"
+   ]
   },
   {
    "id": "20bot",
@@ -326,7 +355,11 @@
     "📌",
     "⚡"
    ],
-   "truc": "F de Foc, P de Punxa, A d'Antiestàtica."
+   "truc": [
+    "**F de Foc, P de Punxa i A d'Antiestàtica.**",
+    "**P de Plantilla.** El clau no la travessa.",
+    "**Bota FPA: les tres juntes.**"
+   ]
   },
   {
    "id": "20ris",
@@ -396,7 +429,11 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🛟</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Primer tries l'EPI (lleuger, pesant o aquàtic) i després hi afegeixes el complement."
+   "truc": [
+    "**Primer l'EPI, després l'afegit.** Lleuger, pesant o aquàtic, i a sobre el complement.",
+    "**El complement surt sol del risc.** Talla, antitall. Crema, botxí. Taca, vestit químic i ERA. Encomana, guants d'un sol ús. Enrampa, dielèctrics.",
+    "**Aigua, dues coses.** Surar i que no se t'emporti."
+   ]
   },
   {
    "id": "20par",
@@ -454,7 +491,12 @@
     "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"66\" y=\"10\" width=\"68\" height=\"110\" rx=\"14\" fill=\"#37474f\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M66 24Q24 44 50 96M134 24Q176 44 150 96\" fill=\"none\" stroke=\"#ffd54f\" stroke-width=\"10\"/><path d=\"M50 108H150\" stroke=\"#ffd54f\" stroke-width=\"10\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Segueix l'aire: ampolla, manoreductor, regulador, màscara i pulmons.",
+   "truc": [
+    "**Segueix l'aire: ampolla, manoreductor, regulador, màscara i pulmons.**",
+    "**Manoreductor, redueix.** De 300 bar a una pressió que puguis fer servir.",
+    "**Manòmetre, mesura.** És el rellotge del dipòsit.",
+    "**Regulador, a demanda.** Només dona aire quan inspires."
+   ],
    "trampa": "El manoreductor BAIXA la pressió; el regulador DONA l'aire a demanda."
   },
   {
@@ -496,7 +538,12 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"60\" y=\"12\" width=\"46\" height=\"72\" fill=\"#1f7a3a\"/><rect x=\"60\" y=\"84\" width=\"46\" height=\"33\" fill=\"#f9a825\"/><rect x=\"60\" y=\"117\" width=\"46\" height=\"28\" fill=\"#ef6c00\"/><rect x=\"60\" y=\"144\" width=\"46\" height=\"33\" fill=\"#c62828\"/><rect x=\"60\" y=\"12\" width=\"46\" height=\"165\" fill=\"none\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M106 12h26\" stroke=\"var(--ink)\" stroke-width=\"3\"/><text x=\"140\" y=\"18\" font-size=\"18\" font-weight=\"700\" fill=\"var(--ink)\">300 bar · plena</text><path d=\"M106 84h26\" stroke=\"var(--ink)\" stroke-width=\"3\"/><text x=\"140\" y=\"90\" font-size=\"18\" font-weight=\"700\" fill=\"var(--ink)\">170 bar 🔔</text><path d=\"M106 117h26\" stroke=\"var(--ink)\" stroke-width=\"3\"/><text x=\"140\" y=\"123\" font-size=\"18\" font-weight=\"700\" fill=\"var(--ink)\">110 bar 🔔🔔</text><path d=\"M106 144h26\" stroke=\"var(--ink)\" stroke-width=\"3\"/><text x=\"140\" y=\"150\" font-size=\"18\" font-weight=\"700\" fill=\"var(--ink)\">60 bar 🚨</text></svg>",
    "ordre": "A mesura que es buida",
-   "truc": "170 avisa, 110 surt, 60 fora. Van de 60 en 60 i de 50 en 50: 170, 110, 60.",
+   "truc": [
+    "**170 avisa, 110 surt i 60 fora.** Repeteix-ho com una cançó.",
+    "**Baixen de 60 en 60, i després 50.** 170 − 60 = 110 i 110 − 50 = 60.",
+    "**Un bip, dos bips i continu.** Com més insisteix, més pressa.",
+    "**60 bar, la reserva.** No és per treballar, és per sortir viu."
+   ],
    "trampa": "La reserva és el 25 % de l'ampolla. No hi has d'arribar dins la zona calenta.",
    "nota": "El manual parla d'aproximadament el 25 % i de 60 bar en ampolles de 300. El 25 % exacte serien 75 bar."
   },
@@ -533,7 +580,11 @@
     "🚨",
     "🔘"
    ],
-   "truc": "30 i 10: als 40 segons, ja no s'atura sola."
+   "truc": [
+    "**30 i 10: als 40, fixada.** Mig minut quiet i avisa. Deu segons més i ja no s'atura sola.",
+    "**Si és un ensurt, mou-te.** Entre els 30 i els 40 encara s'apaga movent-te.",
+    "**Fixada, botó.** Només a mà."
+   ]
   },
   {
    "id": "20cap",
@@ -573,7 +624,11 @@
     "📉",
     "🏃"
    ],
-   "trampa": "No és per a un ús prolongat: només per evacuar."
+   "trampa": "No és per a un ús prolongat: només per evacuar.",
+   "truc": [
+    "**La víctima respira del teu aire.** L'ampolla es buida més de pressa: surt de seguida.",
+    "**Caputxa posada, sortida.** No es continua buscant."
+   ]
   },
   {
    "id": "20for",
@@ -625,7 +680,12 @@
     "😮‍💨",
     "⏳"
    ],
-   "truc": "Exemple del manual: 6,8 L a 300 bar són 2.040 L.",
+   "truc": [
+    "**Aire = litres d'ampolla × bars.** 6,8 × 300 = 2.040 L.",
+    "**Reserva, un quart.** 25 %: divideix entre 4.",
+    "**Autonomia = el que pots gastar ÷ el que gastes.** Com els quilòmetres d'un dipòsit.",
+    "**Consum = el que ha baixat × litres ÷ minuts.**"
+   ],
    "nota": "Pi i Pf són la pressió inicial i la final."
   },
   {
@@ -746,6 +806,11 @@
      "u": "min",
      "s": "(300 − 110) × {v} ÷ {c} = {r} min"
     }
+   ],
+   "truc": [
+    "**No oblidis la reserva.** És l'error que busquen: 2.040 L totals, però només 1.530 per treballar.",
+    "**Consum: resta primer les pressions.** De 300 a 200 són 100 bar gastats.",
+    "**Tres passos: total, menys un quart, entre consum.**"
    ]
   },
   {
@@ -785,6 +850,11 @@
     "🔎",
     "🤝",
     "📝"
+   ],
+   "truc": [
+    "**Re-Ri-Re-Tra.** Regularitat, Rigor, Responsabilitat i Traçabilitat.",
+    "**Cada dia, amb fitxa, entre tots i apuntat.** Què vol dir cada una, en el mateix ordre.",
+    "**Supervisa el cap, respon cadascú.** L'EPI és teu."
    ]
   },
   {
@@ -825,7 +895,11 @@
     8
    ],
    "ordre": "De menys a més contaminat",
-   "truc": "Allà, al parc, enfora.",
+   "truc": [
+    "**Allà, al parc i enfora.** In situ, a parc i avançada.",
+    "**Com més brut, més lluny va.**",
+    "**In situ sempre és el primer.** No pugis al camió brut."
+   ],
    "trampa": "Els contaminants són invisibles i duren dies o setmanes. Si no es pot netejar, s'encapsula; i mai es toca sense guants."
   }
  ]

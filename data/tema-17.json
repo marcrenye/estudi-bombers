@@ -52,7 +52,11 @@
     "🌍"
    ],
    "dibuix": "<svg viewBox=\"0 0 420 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"8\" y=\"30\" width=\"86\" height=\"50\" rx=\"10\" fill=\"#1f5fbf\"/><text x=\"51\" y=\"66\" text-anchor=\"middle\" font-size=\"26\">🗣️</text><path d=\"M96 55h12M103 49l6 6-6 6\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><rect x=\"111\" y=\"30\" width=\"86\" height=\"50\" rx=\"10\" fill=\"#b35300\"/><text x=\"154\" y=\"66\" text-anchor=\"middle\" font-size=\"26\">💬</text><path d=\"M199 55h12M206 49l6 6-6 6\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><rect x=\"214\" y=\"30\" width=\"86\" height=\"50\" rx=\"10\" fill=\"#7a3db8\"/><text x=\"257\" y=\"66\" text-anchor=\"middle\" font-size=\"26\">📻</text><path d=\"M302 55h12M309 49l6 6-6 6\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><rect x=\"317\" y=\"30\" width=\"86\" height=\"50\" rx=\"10\" fill=\"#1f7a3d\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-size=\"26\">👂</text></svg>",
-   "truc": "E-M-C-C-R-C: algú diu alguna cosa per un canal, amb un codi, a algú, en una situació."
+   "truc": [
+    "**Una carta.** Qui l'escriu, què diu, el correu, l'idioma, qui la llegeix i per què s'envia. Són els sis, en ordre.",
+    "**Canal, per on; codi, com.** L'aire és el canal i l'idioma, el codi.",
+    "**E i R als extrems.** Emissor i receptor."
+   ]
   },
   {
    "id": "17bon",
@@ -97,7 +101,12 @@
     "🧱",
     "✅"
    ],
-   "trampa": "Sense confirmació, el missatge no és complet."
+   "trampa": "Sense confirmació, el missatge no és complet.",
+   "truc": [
+    "**«Clara Prefereix Bombers En Camions».** Clara, Precisa, Breu, Estructurada i Confirmada.",
+    "**Confirmada, sempre l'última.** Sense «rebut», no saps si t'han sentit.",
+    "**Clara no és precisa.** Clara: no es pot entendre de dues maneres. Precisa: porta dades."
+   ]
   },
   {
    "id": "17pri",
@@ -133,7 +142,11 @@
     7
    ],
    "ordre": "De més a menys urgent",
-   "truc": "Persones, feina i paperassa. Jerarquia +1/−1: informo el de dalt i mano els de baix.",
+   "truc": [
+    "**Persones, feina i paperassa.**",
+    "**+1 i −1.** Informo un de dalt i mano un de baix: no et saltis cap graó.",
+    "**Si dubtes, seguretat.** Sempre passa davant."
+   ],
    "trampa": "Un nivell només es pot saltar si hi ha un aspecte crític operatiu o de seguretat."
   },
   {
@@ -179,7 +192,11 @@
     "«Canvi, canvi»"
    ],
    "ordre": "En ordre",
-   "truc": "Primer dius a qui truques i després qui ets.",
+   "truc": [
+    "**Primer a qui, després qui.** «Control, per 10.40»: com quan crides algú pel nom.",
+    "**Truco, em contesten, ho dic, em confirmen i tanco.** Cinc passos.",
+    "**«Canvi», et toca; «canvi i tallo», s'ha acabat.**"
+   ],
    "trampa": "Al primer missatge no cal dir «canvi»."
   },
   {
@@ -238,7 +255,15 @@
     "🔢"
    ],
    "trampa": "Si parles massa aviat, d'«afirmatiu» només s'escolta «tiu».",
-   "nota": "El manual diu un parell de segons en un apartat i 1 segon en un altre."
+   "nota": "El manual diu un parell de segons en un apartat i 1 segon en un altre.",
+   "truc": [
+    "**2-3 cm, dos dits.** Micròfon a la boca.",
+    "**1-2 segons abans de parlar.** Si no, es menja la primera paraula.",
+    "**30 segons per repetir.**",
+    "**Directe, 500 m a 1 km.** El que veus caminant uns minuts.",
+    "**SDS, 120 caràcters.** Més curt que un SMS (160).",
+    "**Xifra a xifra.** U-cinc-zero, mai «cent cinquanta»."
+   ]
   },
   {
    "id": "17mar",
@@ -313,7 +338,14 @@
     "📢",
     "🟥"
    ],
-   "trampa": "«Sí» i «no» es diuen «afirmatiu» i «negatiu»."
+   "trampa": "«Sí» i «no» es diuen «afirmatiu» i «negatiu».",
+   "truc": [
+    "**Endavant, parla; canvi, et toca; canvi i tallo, adeu.** Les tres del torn de paraula.",
+    "**Rectifico, m'he equivocat; interrogo, pregunto.**",
+    "**Transmet, fes-ho córrer.** Un altre porta el teu missatge.",
+    "**Prioritari és urgent; codi vermell és perill de vida.** No són el mateix.",
+    "**Recepció negativa, no t'entenc.** No vol dir «no»."
+   ]
   },
   {
    "id": "17sen",
@@ -360,7 +392,11 @@
     1
    ],
    "ordre": "De pitjor a millor, de baix a dalt",
-   "truc": "Cinc sobre cinc: perfecte."
+   "truc": [
+    "**Com les notes: 5 perfecte i 1 inútil.**",
+    "**3, l'aprovat just.** S'entén, però costa.",
+    "**2, va i ve.** Intermitent."
+   ]
   },
   {
    "id": "17ab1",
@@ -457,7 +493,11 @@
     "Dinamarca",
     "Itàlia"
    ],
-   "truc": "Repeteix-lo de 4 en 4: Alfa Bravo Charlie Delta · Echo Foxtrot Golf Hotel · Índia Juliet Kilo Lima · Mike."
+   "truc": [
+    "**De 4 en 4, amb ritme.** Alfa Bravo Charlie Delta · Echo Foxtrot Golf Hotel · Índia Juliet Kilo Lima · Mike.",
+    "**Fes-ne una història.** L'Alfa aplaudeix (Bravo) en Charlie, que vola amb Delta. L'Eco balla Foxtrot al camp de Golf de l'Hotel.",
+    "**I acaba així.** A l'Índia, la Juliet compra un Kilo de Llimes (Lima) per a en Mike."
+   ]
   },
   {
    "id": "17ab2",
@@ -538,7 +578,11 @@
     "Tarragona",
     "París"
    ],
-   "truc": "November Oscar Papa · Quebec Romeo Sierra Tango · Uniform Victor Whiskey · X-ray Yankee Zulu."
+   "truc": [
+    "**De grup en grup.** November Oscar Papa · Quebec Romeo Sierra Tango · Uniform Victor Whiskey · X-ray Yankee Zulu.",
+    "**Fes-ne una història.** Al Novembre, l'Òscar visita el Papa al Quebec. En Romeo puja a la Serra i balla un Tango.",
+    "**I acaba així.** Amb Uniforme, en Víctor beu Whiskey, es fa una radiografia (X-ray) i el Ianqui parla Zulu."
+   ]
   },
   {
    "id": "17ab3",
@@ -670,7 +714,11 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💃</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🕺</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Si veus la imatge, et ve la paraula."
+   "truc": [
+    "**Si veus la imatge, et ve la paraula.** Bravo, aplaudiments. Delta, el riu. Echo, el ressò. Kilo, la balança.",
+    "**Els balls: Foxtrot i Tango.** Foxtrot té «fox», guineu.",
+    "**La inicial és la lletra.** Digues la paraula i queda't amb el primer so."
+   ]
   },
   {
    "id": "17llt",
@@ -709,7 +757,12 @@
     "Mike Mike"
    ],
    "trampa": "La B i la D, i la M i la N, són les que més es confonen: per això existeix l'alfabet.",
-   "nota": "Exemples fets amb la taula del manual."
+   "nota": "Exemples fets amb la taula del manual.",
+   "truc": [
+    "**Lletra a lletra i sense pressa.** No diguis mai «be» o «de»: per ràdio sonen igual.",
+    "**Practica amb el teu nom.** Marc: Mike Alfa Romeo Charlie.",
+    "**I amb les matrícules del carrer.** Tres lletres cada vegada."
+   ]
   },
   {
    "id": "17zul",
@@ -764,7 +817,11 @@
     8,
     9
    ],
-   "truc": "Papa de Policia, Mike de Metge, Delta de Delicte. 5 és greu; doble 5, és un dels nostres.",
+   "truc": [
+    "**Papa, Policia; Mike, Metge; Delta, Delicte; Alfa, Autòlisi.** La inicial és la pista.",
+    "**5 greu, 6 mort.** Un número més, molt pitjor.",
+    "**55, un dels nostres.** El doble 5 és un bomber ferit greu."
+   ],
    "trampa": "ZULU 5 és ferit; ZULU 6, èxitus."
   },
   {
@@ -800,7 +857,11 @@
     "🧑‍🚒",
     "🚁"
    ],
-   "truc": "El principal és el de l'agrupació de parcs."
+   "truc": [
+    "**Tres canals: tots, els meus i els especials.** Agrupació, directe i grups especials.",
+    "**Agrupació, el principal.** Vehicles, parcs, sala i comandaments.",
+    "**Directe, el binomi i el seu cap.**"
+   ]
   },
   {
    "id": "17gra",
@@ -840,7 +901,11 @@
     "🧩",
     "🤝"
    ],
-   "truc": "El del servei és la columna vertebral.",
+   "truc": [
+    "**Vinc, mano, treballo i toco.** Trànsit, servei, sector i directe.",
+    "**Servei, la columna vertebral.** Cap d'intervenció i CCA.",
+    "**De lluny a prop.** Primer els que hi van, al final els que es veuen les cares."
+   ],
    "trampa": "El canvi de canal és un moment crític: qui no canvia, queda aïllat. Cal fer-lo com més aviat millor i confirmar-lo."
   },
   {
@@ -886,7 +951,11 @@
     "📍",
     "🎯"
    ],
-   "truc": "Xarxa, lluny i amb tot. Directe, a prop i només veu.",
+   "truc": [
+    "**Xarxa, WhatsApp; directe, walkie-talkie.** Un necessita antena i l'altre no.",
+    "**Directe, només veu.** Ni GPS ni missatges.",
+    "**Dins d'un soterrani, directe.** Allà no hi arriba el repetidor."
+   ],
    "trampa": "L'emergència en mode directe NO arriba a la sala de control."
   },
   {
@@ -937,7 +1006,12 @@
     "🔘",
     "✉️"
    ],
-   "trampa": "Mentre fas una trucada individual o telefònica, no sents el canal. Mai durant una maniobra."
+   "trampa": "Mentre fas una trucada individual o telefònica, no sents el canal. Mai durant una maniobra.",
+   "truc": [
+    "**De canal, tots; individual, dos.**",
+    "**Emergència, passa davant de tot.**",
+    "**Estat, una tecla; SDS, un text.** La tecla 0 diu on ets."
+   ]
   },
   {
    "id": "17pon",
@@ -974,7 +1048,11 @@
     "<svg viewBox=\"0 0 230 120\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M54 60H90\" stroke=\"#1f7a3a\" stroke-width=\"5\" stroke-dasharray=\"8 6\"/><path d=\"M140 60H176\" stroke=\"#1f7a3a\" stroke-width=\"5\" stroke-dasharray=\"8 6\"/><circle cx=\"30\" cy=\"60\" r=\"24\" fill=\"#c8e6c9\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"30\" y=\"70\" text-anchor=\"middle\" font-size=\"26\">🧑‍🚒</text><circle cx=\"115\" cy=\"60\" r=\"24\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"115\" y=\"70\" text-anchor=\"middle\" font-size=\"26\">📻</text><circle cx=\"200\" cy=\"60\" r=\"24\" fill=\"#c8e6c9\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"200\" y=\"70\" text-anchor=\"middle\" font-size=\"26\">🧑‍🚒</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "El pont uneix dues ribes diferents. El repetidor allarga la mateixa.",
+   "truc": [
+    "**El pont uneix dues ribes diferents.** Directe amb xarxa. Només passa el missatge: no hi pots parlar.",
+    "**El repetidor allarga la mateixa riba.** Directe amb directe. Hi pots parlar i escoltar.",
+    "**Pont mut, repetidor que parla.**"
+   ],
    "trampa": "Només n'hi pot haver un per canal i zona, i no es poden combinar."
   },
   {
@@ -1024,6 +1102,12 @@
     "🔋",
     "📱",
     "🚚"
+   ],
+   "truc": [
+    "**RESCAT porta CAT: és de la Generalitat.**",
+    "**TETRA, digital.** Quatre converses alhora per canal: tetra vol dir quatre.",
+    "**No cau quan cauen els mòbils.** Té corrent propi i no se satura.",
+    "**Compartida.** Bombers, Mossos i SEM poden parlar entre ells."
    ]
   }
  ]
