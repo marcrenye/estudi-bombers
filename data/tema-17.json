@@ -1,0 +1,1030 @@
+{
+ "tema": 17,
+ "titol": "Comunicacions per ràdio",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "17ele",
+   "bloc": "Parlar per ràdio",
+   "titol": "Els 6 elements de la comunicació",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Element",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Emissor",
+     "Qui emet el missatge"
+    ],
+    [
+     "=Missatge",
+     "El contingut"
+    ],
+    [
+     "=Canal",
+     "El mitjà físic"
+    ],
+    [
+     "=Codi",
+     "Els signes i les regles"
+    ],
+    [
+     "=Receptor",
+     "Qui el rep"
+    ],
+    [
+     "=Context",
+     "La situació"
+    ]
+   ],
+   "trampes": [
+    "El volum",
+    "La distància"
+   ],
+   "ic": [
+    "🗣️",
+    "💬",
+    "📻",
+    "🔣",
+    "👂",
+    "🌍"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"8\" y=\"30\" width=\"86\" height=\"50\" rx=\"10\" fill=\"#1f5fbf\"/><text x=\"51\" y=\"66\" text-anchor=\"middle\" font-size=\"26\">🗣️</text><path d=\"M96 55h12M103 49l6 6-6 6\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><rect x=\"111\" y=\"30\" width=\"86\" height=\"50\" rx=\"10\" fill=\"#b35300\"/><text x=\"154\" y=\"66\" text-anchor=\"middle\" font-size=\"26\">💬</text><path d=\"M199 55h12M206 49l6 6-6 6\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><rect x=\"214\" y=\"30\" width=\"86\" height=\"50\" rx=\"10\" fill=\"#7a3db8\"/><text x=\"257\" y=\"66\" text-anchor=\"middle\" font-size=\"26\">📻</text><path d=\"M302 55h12M309 49l6 6-6 6\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><rect x=\"317\" y=\"30\" width=\"86\" height=\"50\" rx=\"10\" fill=\"#1f7a3d\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-size=\"26\">👂</text></svg>",
+   "truc": "E-M-C-C-R-C: algú diu alguna cosa per un canal, amb un codi, a algú, en una situació."
+  },
+  {
+   "id": "17bon",
+   "bloc": "Parlar per ràdio",
+   "titol": "Com és una bona comunicació",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Qualitat",
+    "Vol dir"
+   ],
+   "files": [
+    [
+     "=Clara",
+     "Sense dobles interpretacions"
+    ],
+    [
+     "=Precisa",
+     "Amb dades concretes"
+    ],
+    [
+     "=Breu",
+     "Mínimes paraules, màxima informació"
+    ],
+    [
+     "=Estructurada",
+     "Segueix una pauta coneguda"
+    ],
+    [
+     "=Confirmada",
+     "El receptor respon «rebut»"
+    ]
+   ],
+   "trampes": [
+    "Amb tots els detalls possibles",
+    "Amistosa i relaxada"
+   ],
+   "ic": [
+    "💡",
+    "🎯",
+    "✂️",
+    "🧱",
+    "✅"
+   ],
+   "trampa": "Sense confirmació, el missatge no és complet."
+  },
+  {
+   "id": "17pri",
+   "bloc": "Parlar per ràdio",
+   "titol": "Què té prioritat",
+   "p": "8",
+   "tipus": "taula",
+   "cols": [
+    "Prioritat",
+    "Missatge"
+   ],
+   "files": [
+    [
+     "=1a",
+     "Seguretat de les persones"
+    ],
+    [
+     "=2a",
+     "Aspectes operatius"
+    ],
+    [
+     "=3a",
+     "Gestions no operatives"
+    ]
+   ],
+   "trampes": [
+    "El comandament més alt",
+    "L'ordre d'arribada"
+   ],
+   "ks": [
+    8,
+    2,
+    7
+   ],
+   "ordre": "De més a menys urgent",
+   "truc": "Persones, feina i paperassa. Jerarquia +1/−1: informo el de dalt i mano els de baix.",
+   "trampa": "Un nivell només es pot saltar si hi ha un aspecte crític operatiu o de seguretat."
+  },
+  {
+   "id": "17con",
+   "bloc": "Parlar per ràdio",
+   "titol": "Una conversa pas a pas",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Qui parla",
+    "Què diu"
+   ],
+   "files": [
+    [
+     "=1",
+     "Qui truca",
+     "«Control, per 10.40»"
+    ],
+    [
+     "=2",
+     "Control",
+     "«Endavant 10.40»"
+    ],
+    [
+     "=3",
+     "Qui truca, amb el missatge",
+     "Diu el missatge i acaba amb «canvi»"
+    ],
+    [
+     "=4",
+     "Control, que confirma",
+     "«Rebut per Control» i un resum"
+    ],
+    [
+     "=5",
+     "Qui tanca",
+     "«Canvi i tallo»"
+    ]
+   ],
+   "trampes": [
+    "«Hola, soc jo»",
+    "«Canvi, canvi»"
+   ],
+   "ordre": "En ordre",
+   "truc": "Primer dius a qui truques i després qui ets.",
+   "trampa": "Al primer missatge no cal dir «canvi»."
+  },
+  {
+   "id": "17xif",
+   "bloc": "Parlar per ràdio",
+   "titol": "Xifres de la ràdio",
+   "p": "7-21",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Quant"
+   ],
+   "files": [
+    [
+     "=Distància del micròfon a la boca",
+     "2–3 cm"
+    ],
+    [
+     "=Espera després de prémer el PTT",
+     "1–2 segons"
+    ],
+    [
+     "=Espera abans de repetir la crida",
+     "30 segons"
+    ],
+    [
+     "=Abast del mode directe",
+     "500 m – 1 km"
+    ],
+    [
+     "=Text màxim d'un SDS",
+     "120 caràcters"
+    ],
+    [
+     "=Prémer la tecla d'un missatge d'estat",
+     "Un parell de segons"
+    ],
+    [
+     "=El número 150 es diu",
+     "U-cinc-zero"
+    ]
+   ],
+   "trampes": [
+    "10 cm",
+    "160 caràcters",
+    "5 km",
+    "Cent cinquanta"
+   ],
+   "ic": [
+    "🎙️",
+    "⏱️",
+    "🔁",
+    "📡",
+    "✉️",
+    "🔘",
+    "🔢"
+   ],
+   "trampa": "Si parles massa aviat, d'«afirmatiu» només s'escolta «tiu».",
+   "nota": "El manual diu un parell de segons en un apartat i 1 segon en un altre."
+  },
+  {
+   "id": "17mar",
+   "bloc": "Parlar per ràdio",
+   "titol": "Els marcadors",
+   "p": "26-27",
+   "tipus": "taula",
+   "cols": [
+    "Quan vols…",
+    "Dius"
+   ],
+   "files": [
+    [
+     "=Dir que estàs a punt per escoltar",
+     "Endavant"
+    ],
+    [
+     "=Cedir la paraula",
+     "Canvi"
+    ],
+    [
+     "=Acabar la conversa",
+     "Canvi i tallo"
+    ],
+    [
+     "=Corregir una dada errònia",
+     "Rectifico"
+    ],
+    [
+     "=Fer una pregunta",
+     "Interrogo"
+    ],
+    [
+     "=Demanar que passin el missatge a un altre",
+     "Transmet"
+    ],
+    [
+     "=Avisar que és urgent",
+     "Prioritari"
+    ],
+    [
+     "=Dir que no s'ha entès",
+     "Recepció negativa"
+    ],
+    [
+     "=Dir que la dada està pendent de comprovar",
+     "Avaluant"
+    ],
+    [
+     "=Parlar a tothom del canal",
+     "A tota la malla"
+    ],
+    [
+     "=Avisar d'un problema crític de seguretat",
+     "Codi vermell"
+    ]
+   ],
+   "trampes": [
+    "Socors",
+    "D'acord"
+   ],
+   "ic": [
+    "👂",
+    "🔁",
+    "✋",
+    "✏️",
+    "❓",
+    "📨",
+    "⚡",
+    "🙉",
+    "🔎",
+    "📢",
+    "🟥"
+   ],
+   "trampa": "«Sí» i «no» es diuen «afirmatiu» i «negatiu»."
+  },
+  {
+   "id": "17sen",
+   "bloc": "Parlar per ràdio",
+   "titol": "La qualitat del senyal",
+   "p": "12-13",
+   "tipus": "taula",
+   "cols": [
+    "Valor",
+    "Com se sent"
+   ],
+   "files": [
+    [
+     "=1",
+     "Inintel·ligible"
+    ],
+    [
+     "=2",
+     "Intermitent"
+    ],
+    [
+     "=3",
+     "S'entén amb dificultat"
+    ],
+    [
+     "=4",
+     "S'entén amb claredat"
+    ],
+    [
+     "=5",
+     "Fort i clar, perfecte"
+    ]
+   ],
+   "trampes": [
+    "Amb eco",
+    "Sense so"
+   ],
+   "disseny": "escala",
+   "ks": [
+    8,
+    2,
+    10,
+    1,
+    1
+   ],
+   "ordre": "De pitjor a millor, de baix a dalt",
+   "truc": "Cinc sobre cinc: perfecte."
+  },
+  {
+   "id": "17ab1",
+   "bloc": "Alfabet i codis",
+   "titol": "L'alfabet: de la A a la M",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Lletra",
+    "Paraula"
+   ],
+   "files": [
+    [
+     "=A",
+     {
+      "t": "Alfa",
+      "alt": [
+       "Alpha"
+      ]
+     }
+    ],
+    [
+     "=B",
+     "Bravo"
+    ],
+    [
+     "=C",
+     {
+      "t": "Charlie",
+      "alt": [
+       "Charly"
+      ]
+     }
+    ],
+    [
+     "=D",
+     "Delta"
+    ],
+    [
+     "=E",
+     {
+      "t": "Echo",
+      "alt": [
+       "Eco"
+      ]
+     }
+    ],
+    [
+     "=F",
+     "Foxtrot"
+    ],
+    [
+     "=G",
+     "Golf"
+    ],
+    [
+     "=H",
+     "Hotel"
+    ],
+    [
+     "=I",
+     "Índia"
+    ],
+    [
+     "=J",
+     {
+      "t": "Juliet",
+      "alt": [
+       "Juliett",
+       "Julieta"
+      ]
+     }
+    ],
+    [
+     "=K",
+     {
+      "t": "Kilo",
+      "alt": [
+       "Quilo"
+      ]
+     }
+    ],
+    [
+     "=L",
+     "Lima"
+    ],
+    [
+     "=M",
+     "Mike"
+    ]
+   ],
+   "trampes": [
+    "Barcelona",
+    "Dinamarca",
+    "Itàlia"
+   ],
+   "truc": "Repeteix-lo de 4 en 4: Alfa Bravo Charlie Delta · Echo Foxtrot Golf Hotel · Índia Juliet Kilo Lima · Mike."
+  },
+  {
+   "id": "17ab2",
+   "bloc": "Alfabet i codis",
+   "titol": "L'alfabet: de la N a la Z",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Lletra",
+    "Paraula"
+   ],
+   "files": [
+    [
+     "=N",
+     "November"
+    ],
+    [
+     "=O",
+     "Oscar"
+    ],
+    [
+     "=P",
+     "Papa"
+    ],
+    [
+     "=Q",
+     "Quebec"
+    ],
+    [
+     "=R",
+     "Romeo"
+    ],
+    [
+     "=S",
+     "Sierra"
+    ],
+    [
+     "=T",
+     "Tango"
+    ],
+    [
+     "=U",
+     "Uniform"
+    ],
+    [
+     "=V",
+     "Victor"
+    ],
+    [
+     "=W",
+     {
+      "t": "Whiskey",
+      "alt": [
+       "Whisky"
+      ]
+     }
+    ],
+    [
+     "=X",
+     {
+      "t": "X-ray",
+      "alt": [
+       "Xray"
+      ]
+     }
+    ],
+    [
+     "=Y",
+     "Yankee"
+    ],
+    [
+     "=Z",
+     "Zulu"
+    ]
+   ],
+   "trampes": [
+    "Navarra",
+    "Tarragona",
+    "París"
+   ],
+   "truc": "November Oscar Papa · Quebec Romeo Sierra Tango · Uniform Victor Whiskey · X-ray Yankee Zulu."
+  },
+  {
+   "id": "17ab3",
+   "bloc": "Alfabet i codis",
+   "titol": "L'alfabet amb dibuixos",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Paraula",
+    "Lletra"
+   ],
+   "files": [
+    [
+     "=Mans que aplaudeixen",
+     "Bravo",
+     "B"
+    ],
+    [
+     "=Un triangle i la desembocadura d'un riu",
+     "Delta",
+     "D"
+    ],
+    [
+     "=Una veu que rebota a la muntanya",
+     {
+      "t": "Echo",
+      "alt": [
+       "Eco"
+      ]
+     },
+     "E"
+    ],
+    [
+     "=Una guineu que balla",
+     "Foxtrot",
+     "F"
+    ],
+    [
+     "=Un forat amb bandera",
+     "Golf",
+     "G"
+    ],
+    [
+     "=Un edifici per dormir",
+     "Hotel",
+     "H"
+    ],
+    [
+     "=Una balança amb una poma",
+     {
+      "t": "Kilo",
+      "alt": [
+       "Quilo"
+      ]
+     },
+     "K"
+    ],
+    [
+     "=Un micròfon",
+     "Mike",
+     "M"
+    ],
+    [
+     "=Un premi de cinema",
+     "Oscar",
+     "O"
+    ],
+    [
+     "=Muntanyes",
+     "Sierra",
+     "S"
+    ],
+    [
+     "=Persones amb roba de treball",
+     "Uniform",
+     "U"
+    ],
+    [
+     "=Un got amb gel",
+     {
+      "t": "Whiskey",
+      "alt": [
+       "Whisky"
+      ]
+     },
+     "W"
+    ],
+    [
+     "=Una radiografia",
+     {
+      "t": "X-ray",
+      "alt": [
+       "Xray"
+      ]
+     },
+     "X"
+    ],
+    [
+     "=L'estàtua de la llibertat",
+     "Yankee",
+     "Y"
+    ],
+    [
+     "=Una parella que balla",
+     "Tango",
+     "T"
+    ]
+   ],
+   "trampes": [
+    "Ballet",
+    "Barra"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">👏</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🎭</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔺</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏞️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🗣️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⛰️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🦊</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💃</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⛳</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏌️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏨</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🛎️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⚖️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🍎</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🎤</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🎶</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏆</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🎬</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⛰️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏔️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">👮</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">👨‍✈️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🥃</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🧊</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🩻</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🦴</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🗽</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌆</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💃</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🕺</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Si veus la imatge, et ve la paraula."
+  },
+  {
+   "id": "17llt",
+   "bloc": "Alfabet i codis",
+   "titol": "Lletrejar una matrícula",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Lletres",
+    "Es diu"
+   ],
+   "files": [
+    [
+     "=B D",
+     "Bravo Delta"
+    ],
+    [
+     "=M N",
+     "Mike November"
+    ],
+    [
+     "=S A L",
+     "Sierra Alfa Lima"
+    ],
+    [
+     "=P T V",
+     "Papa Tango Victor"
+    ],
+    [
+     "=Q R J",
+     "Quebec Romeo Juliet"
+    ]
+   ],
+   "trampes": [
+    "Bravo Tango",
+    "Mike Mike"
+   ],
+   "trampa": "La B i la D, i la M i la N, són les que més es confonen: per això existeix l'alfabet.",
+   "nota": "Exemples fets amb la taula del manual."
+  },
+  {
+   "id": "17zul",
+   "bloc": "Alfabet i codis",
+   "titol": "Els codis ZULU",
+   "p": "28",
+   "tipus": "taula",
+   "cols": [
+    "Codi",
+    "Vol dir"
+   ],
+   "files": [
+    [
+     "=ZULU PAPA",
+     "Policia"
+    ],
+    [
+     "=ZULU MIKE",
+     "Serveis sanitaris"
+    ],
+    [
+     "=ZULU DELTA",
+     "Situació delictiva"
+    ],
+    [
+     "=ZULU ALFA",
+     "Intent d'autòlisi"
+    ],
+    [
+     "=ZULU 5",
+     "Ferit greu"
+    ],
+    [
+     "=ZULU 55",
+     "Bomber ferit greu"
+    ],
+    [
+     "=ZULU 6",
+     "Persona morta"
+    ]
+   ],
+   "trampes": [
+    "Incendi estabilitzat",
+    "Fals avís"
+   ],
+   "ks": [
+    0,
+    1,
+    7,
+    3,
+    2,
+    8,
+    9
+   ],
+   "truc": "Papa de Policia, Mike de Metge, Delta de Delicte. 5 és greu; doble 5, és un dels nostres.",
+   "trampa": "ZULU 5 és ferit; ZULU 6, èxitus."
+  },
+  {
+   "id": "17hab",
+   "bloc": "Canals",
+   "titol": "Canals d'una intervenció habitual",
+   "p": "14-15",
+   "tipus": "taula",
+   "cols": [
+    "Canal",
+    "Per a què"
+   ],
+   "files": [
+    [
+     "=D'agrupació",
+     "Vehicles, parcs, sala i comandaments"
+    ],
+    [
+     "=Mode directe",
+     "Bombers del mateix equip i el seu cap"
+    ],
+    [
+     "=Grups especials",
+     "Mitjans aeris i marítims"
+    ]
+   ],
+   "trampes": [
+    "Parlar amb la premsa",
+    "Trucar a casa"
+   ],
+   "ic": [
+    "📻",
+    "🧑‍🚒",
+    "🚁"
+   ],
+   "truc": "El principal és el de l'agrupació de parcs."
+  },
+  {
+   "id": "17gra",
+   "bloc": "Canals",
+   "titol": "Canals d'una gran emergència",
+   "p": "15-16",
+   "tipus": "taula",
+   "cols": [
+    "Canal",
+    "Qui hi parla"
+   ],
+   "files": [
+    [
+     "=Trànsit",
+     "Els que hi van de camí"
+    ],
+    [
+     "=Servei",
+     "Cap d'intervenció i CCA"
+    ],
+    [
+     "=Sector",
+     "Cada sector, amb el seu responsable"
+    ],
+    [
+     "=Directe",
+     "Equips que són a prop"
+    ]
+   ],
+   "trampes": [
+    "Tothom alhora",
+    "Només la sala central"
+   ],
+   "ic": [
+    "🚒",
+    "🎖️",
+    "🧩",
+    "🤝"
+   ],
+   "truc": "El del servei és la columna vertebral.",
+   "trampa": "El canvi de canal és un moment crític: qui no canvia, queda aïllat. Cal fer-lo com més aviat millor i confirmar-lo."
+  },
+  {
+   "id": "17mod",
+   "bloc": "La xarxa RESCAT",
+   "titol": "Mode xarxa o mode directe",
+   "p": "19-20",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Mode xarxa",
+    "Mode directe"
+   ],
+   "files": [
+    [
+     "=Com va el senyal",
+     "Per un repetidor",
+     "De terminal a terminal"
+    ],
+    [
+     "=Necessita cobertura",
+     "Sí",
+     "No"
+    ],
+    [
+     "=GPS i missatges SDS",
+     "En té",
+     "No en té"
+    ],
+    [
+     "=Per a què va bé",
+     "Parlar amb la sala",
+     "Interiors i maniobres"
+    ]
+   ],
+   "trampes": [
+    "Per satèl·lit",
+    "Només de nit"
+   ],
+   "ic": [
+    "📡",
+    "📶",
+    "📍",
+    "🎯"
+   ],
+   "truc": "Xarxa, lluny i amb tot. Directe, a prop i només veu.",
+   "trampa": "L'emergència en mode directe NO arriba a la sala de control."
+  },
+  {
+   "id": "17tru",
+   "bloc": "La xarxa RESCAT",
+   "titol": "Tipus de trucada",
+   "p": "20-22",
+   "tipus": "taula",
+   "cols": [
+    "Trucada",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=De canal",
+     "Parla un i escolten tots"
+    ],
+    [
+     "=D'emergència en xarxa",
+     "Interromp qualsevol comunicació"
+    ],
+    [
+     "=Individual",
+     "Privada entre dos portàtils"
+    ],
+    [
+     "=Telefònica",
+     "Amb un fix o un mòbil"
+    ],
+    [
+     "=Missatge d'estat",
+     "Una sola tecla; la 0 envia la posició"
+    ],
+    [
+     "=SDS",
+     "Text escrit, com un SMS"
+    ]
+   ],
+   "trampes": [
+    "Es grava en vídeo",
+    "Arriba als mitjans"
+   ],
+   "ic": [
+    "📻",
+    "🚨",
+    "🔒",
+    "☎️",
+    "🔘",
+    "✉️"
+   ],
+   "trampa": "Mentre fas una trucada individual o telefònica, no sents el canal. Mai durant una maniobra."
+  },
+  {
+   "id": "17pon",
+   "bloc": "La xarxa RESCAT",
+   "titol": "Pont ràdio o repetidor",
+   "p": "22-24",
+   "tipus": "taula",
+   "cols": [
+    "Esquema",
+    "Nom",
+    "Què uneix",
+    "Pot parlar"
+   ],
+   "files": [
+    [
+     "=Un portàtil entre un bomber i una torre de repetidors",
+     "Pont ràdio",
+     "Mode directe amb mode xarxa",
+     "No, només retransmet"
+    ],
+    [
+     "=Un portàtil entre dos bombers que no s'arriben",
+     "Repetidor",
+     "Mode directe amb mode directe",
+     "Sí, parla i escolta"
+    ]
+   ],
+   "trampes": [
+    "Antena mòbil",
+    "Dues xarxes diferents"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 230 120\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M54 60H90\" stroke=\"#1f7a3a\" stroke-width=\"5\" stroke-dasharray=\"8 6\"/><path d=\"M140 60H176\" stroke=\"#1f5fbf\" stroke-width=\"5\" stroke-dasharray=\"8 6\"/><circle cx=\"30\" cy=\"60\" r=\"24\" fill=\"#c8e6c9\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"30\" y=\"70\" text-anchor=\"middle\" font-size=\"26\">🧑‍🚒</text><circle cx=\"115\" cy=\"60\" r=\"24\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"115\" y=\"70\" text-anchor=\"middle\" font-size=\"26\">📻</text><circle cx=\"200\" cy=\"60\" r=\"24\" fill=\"#bbdefb\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"200\" y=\"70\" text-anchor=\"middle\" font-size=\"26\">🗼</text></svg>",
+    "<svg viewBox=\"0 0 230 120\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M54 60H90\" stroke=\"#1f7a3a\" stroke-width=\"5\" stroke-dasharray=\"8 6\"/><path d=\"M140 60H176\" stroke=\"#1f7a3a\" stroke-width=\"5\" stroke-dasharray=\"8 6\"/><circle cx=\"30\" cy=\"60\" r=\"24\" fill=\"#c8e6c9\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"30\" y=\"70\" text-anchor=\"middle\" font-size=\"26\">🧑‍🚒</text><circle cx=\"115\" cy=\"60\" r=\"24\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"115\" y=\"70\" text-anchor=\"middle\" font-size=\"26\">📻</text><circle cx=\"200\" cy=\"60\" r=\"24\" fill=\"#c8e6c9\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"200\" y=\"70\" text-anchor=\"middle\" font-size=\"26\">🧑‍🚒</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "El pont uneix dues ribes diferents. El repetidor allarga la mateixa.",
+   "trampa": "Només n'hi pot haver un per canal i zona, i no es poden combinar."
+  },
+  {
+   "id": "17res",
+   "bloc": "La xarxa RESCAT",
+   "titol": "La xarxa RESCAT",
+   "p": "17-18",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Tecnologia",
+     "TETRA, digital"
+    ],
+    [
+     "=Qui la gestiona",
+     "La Generalitat"
+    ],
+    [
+     "=Qui la comparteix",
+     "Bombers, Mossos, SEM i altres"
+    ],
+    [
+     "=Si se'n va la llum",
+     "Té alimentació alternativa"
+    ],
+    [
+     "=Si el mòbil se satura",
+     "No li afecta"
+    ],
+    [
+     "=Punt sense cobertura",
+     "Es desplega un repetidor mòbil"
+    ]
+   ],
+   "trampes": [
+    "GSM",
+    "L'Estat"
+   ],
+   "ic": [
+    "📶",
+    "🏛️",
+    "🤝",
+    "🔋",
+    "📱",
+    "🚚"
+   ]
+  }
+ ]
+}
