@@ -101,11 +101,13 @@ function ordenaTemes(T){
   /* sense dada, sempre al final; si empaten, primer el que més surt a l'examen */
   return T.slice().sort((a,b)=>{const x=k(a),y=k(b);return (x==null)-(y==null)||(x==null?0:s*(x-y))||(b.pes??-1)-(a.pes??-1)||a.tema-b.tema});
 }
+/* Progrés d'un tema: làmines corregides almenys un cop i encerts del que ja s'ha fet */
+function progres(t){const fets=new Set(runs().map(r=>r.l)),L=t.lamines,fetes=L.filter(l=>fets.has(l.id)).length;
+  return{L,fetes,prog:fetes/L.length,p:pct(L.flatMap(l=>l.items.flatMap(x=>histo(x.id).slice(-5))))}}
 function llistaTemes(){
-  const fets=new Set(runs().map(r=>r.l));
   const T=CAT.map(c=>{const t=TEMES.find(t=>t.tema===c.tema);if(!t)return c;
-    const L=t.lamines,fetes=L.filter(l=>fets.has(l.id)).length;
-    return{...c,titol:t.titol,L,fetes,prog:fetes/L.length,fl:L.reduce((a,l)=>a+fluixos(l).length,0),p:pct(L.flatMap(l=>l.items.flatMap(x=>histo(x.id).slice(-5))))}});
+    
+    return{...c,...progres(t),titol:t.titol,fl:t.lamines.reduce((a,l)=>a+fluixos(l).length,0)}});
   const pes=t=>t.pes==null?"Sense dades d'exàmens":`${t.pes} preguntes d'examen`;
   const targeta=t=>t.L?`<button class="card temac" data-t="${t.tema}"><span class="tn">${t.tema}</span><span class="tt"><b>${esc(t.titol)}</b><small>${pes(t)}${t.fl?` · <em>${t.fl} casell${t.fl===1?"a fluixa":"es fluixes"}</em>`:""}</small><span class="trk tpr"><i style="width:${100*t.prog}%"></i></span><small>${t.fetes} de ${t.L.length} làmines treballades</small></span><span class="tp" style="color:${col(t.p)}">${t.p==null?"–":`${t.p}%<small>encerts</small>`}</span><span class="ta" aria-hidden="true">›</span></button>`
     :`<div class="card temac buit"><span class="tn">${t.tema}</span><span class="tt"><b>${esc(t.titol)}</b><small>${pes(t)} · Encara sense làmines</small></span></div>`;
@@ -125,8 +127,9 @@ function vEstudi(){
     return;
   }
   /* Nivell 2: dins el tema */
-  const blocs=[...new Set(T.lamines.map(l=>l.bloc))];
-  app.innerHTML=`<div class="cap"><button class="btn s torna" id="temes">‹ Temes</button><div><h2>Tema ${T.tema} · ${esc(T.titol)}</h2><p class="hint">${T.lamines.length} làmin${T.lamines.length===1?"a":"es"}</p></div></div>`+
+  const blocs=[...new Set(T.lamines.map(l=>l.bloc))],g=progres(T);
+  app.innerHTML=`<div class="cap"><button class="btn s torna" id="temes">‹ Temes</button><div><h2>Tema ${T.tema} · ${esc(T.titol)}</h2></div></div>
+  <div class="card ptema"><div class="pt"><div class="ptl"><b>${g.fetes} de ${g.L.length}</b> làmines fetes<span>${Math.round(100*g.prog)}%</span></div><div class="trk"><i style="width:${100*g.prog}%"></i></div></div><div class="ptp" style="color:${col(g.p)}"><b>${g.p==null?"–":g.p+"%"}</b><small>${g.p==null?"sense dades":"d'encerts"}</small></div></div>`+
   blocs.map(b=>`<section class="sec"><h2>${esc(b)}</h2><div class="lams">${T.lamines.filter(l=>l.bloc===b).map(l=>{const f=fluixos(l).length;return `<article class="card lam"><h3>${esc(l.titol)}</h3><p class="hint">${l.items.length} ${l.tipus==="calcul"?"càlculs":"caselles"} · pàg. ${l.p}</p><div class="nivs">${NIV.map((n,i)=>{if(l.tipus==="calcul"&&(i===1||i===2))return"";const d=i?darrer(l,i):null;return `<button class="niv" data-l="${l.id}" data-n="${i}" title="${l.tipus==="calcul"&&i?"Problemes amb números nous cada cop":n[1]}">${nomNiv(l,i)}${i?`<small style="color:${col(d)}">${d==null?"–":d+"%"}</small>`:"<small>&nbsp;</small>"}</button>`}).join("")}</div>${f?`<button class="lnk" data-rep="${l.id}">Repassa ${f===1?"la casella fluixa":`les ${f} caselles fluixes`}</button>`:""}</article>`}).join("")}</div></section>`).join("");
   $("#temes").onclick=()=>{temaSel=null;try{localStorage.removeItem(KEY+"_tema")}catch(e){}vEstudi();scrollTo(0,0)};
   lligaLams();
