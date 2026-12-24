@@ -1,0 +1,536 @@
+{
+ "tema": 16,
+ "titol": "Assistències tècniques",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "16pre",
+   "bloc": "Animals",
+   "titol": "Abans de tocar l'animal",
+   "p": "4",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Buscar una opció sense contacte"
+    ],
+    [
+     "=2",
+     "Treure sorolls i sirenes"
+    ],
+    [
+     "=3",
+     "Acostar-se a poc a poc"
+    ],
+    [
+     "=4",
+     "Valorar la força i el pes"
+    ],
+    [
+     "=5",
+     "Protegir-se amb l'EPI"
+    ]
+   ],
+   "trampes": [
+    "Mirar-lo fix als ulls",
+    "Córrer cap a ell"
+   ],
+   "ordre": "En ordre",
+   "truc": "Silenci, a poc a poc, amb calma i amb guants."
+  },
+  {
+   "id": "16ani",
+   "bloc": "Animals",
+   "titol": "Com s'agafa cada animal",
+   "p": "5-8",
+   "tipus": "taula",
+   "cols": [
+    "Animal",
+    "Com",
+    "Compte amb…"
+   ],
+   "files": [
+    [
+     "=Un gos",
+     "Llaç i morrió",
+     "Mossegades, sobretot dins del cotxe"
+    ],
+    [
+     "=Un gat",
+     "Tovallola i gàbia",
+     "Mai llaç: s'asfixia"
+    ],
+    [
+     "=Un porc i una ovella",
+     "Tanques i passadissos",
+     "L'estampida del grup"
+    ],
+    [
+     "=Un cavall i una vaca",
+     "Acostar-se pel costat",
+     "Les coces"
+    ],
+    [
+     "=Un ocell",
+     "Tovallola i lloc fosc",
+     "Ales molt fràgils"
+    ],
+    [
+     "=Una serp",
+     "Ganxo o pinces",
+     "Escurçons verinosos"
+    ],
+    [
+     "=Una tortuga",
+     "Pels costats de la closca",
+     "La boca"
+    ]
+   ],
+   "trampes": [
+    "Per la cua",
+    "Sirena per espantar-lo"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"100\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🐕</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"100\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🐈</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🐖</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🐑</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🐎</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🐄</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"100\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🐦</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"100\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🐍</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"100\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🐢</text></svg>"
+   ],
+   "disseny": "imatges",
+   "trampa": "El cavall fa coces enrere; el bestiar boví, també de costat.",
+   "nota": "Gat dalt d'un arbre: normalment baixa sol. S'hi va si fa almenys 24 hores que hi és."
+  },
+  {
+   "id": "16gos",
+   "bloc": "Animals",
+   "titol": "Què diu el lladruc",
+   "p": "5",
+   "tipus": "taula",
+   "cols": [
+    "Lladruc",
+    "Vol dir"
+   ],
+   "files": [
+    [
+     "=Feble i espaiat",
+     "Dubta"
+    ],
+    [
+     "=Agut i repetitiu",
+     "Està nerviós: deixa-li sortida"
+    ],
+    [
+     "=Greu i mantingut",
+     "Està segur i es defensarà"
+    ]
+   ],
+   "trampes": [
+    "Té gana",
+    "Vol jugar"
+   ],
+   "ks": [
+    1,
+    10,
+    8
+   ],
+   "ordre": "De menys a més perill",
+   "truc": "Com més greu és el so, més greu és la situació."
+  },
+  {
+   "id": "16him",
+   "bloc": "Animals",
+   "titol": "Abella, vespa o asiàtica",
+   "p": "8-10",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Insecte",
+    "Niu",
+    "Caràcter"
+   ],
+   "files": [
+    [
+     "=Insecte marró i pelut",
+     "Abella",
+     "De cera, amb hexàgons",
+     "Tranquil·la"
+    ],
+    [
+     "=Insecte llis groc i negre amb cintura",
+     "Vespa",
+     "De fibra, com una bola petita",
+     "Més agressiva"
+    ],
+    [
+     "=Insecte gros i fosc amb una franja groga",
+     "Vespa asiàtica",
+     "Gran, esfèric i a dalt",
+     "Molt defensiva"
+    ]
+   ],
+   "trampes": [
+    "Borinot",
+    "Sota l'aigua"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 120\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"80\" cy=\"40\" rx=\"34\" ry=\"16\" fill=\"#e3f2fd\" stroke=\"#90a4ae\" transform=\"rotate(-25 80 40)\"/><ellipse cx=\"124\" cy=\"66\" rx=\"42\" ry=\"25\" fill=\"#a1662f\"/><path d=\"M106 44V88M124 41V91M142 45V87\" stroke=\"#5d3a16\" stroke-width=\"8\"/><circle cx=\"74\" cy=\"66\" r=\"20\" fill=\"#8d5524\"/><path d=\"M58 50l-8-9M66 46l-4-11M88 48l5-9M60 84l-8 7M76 88v9M90 84l6 8\" stroke=\"#5d3a16\" stroke-width=\"3\"/></svg>",
+    "<svg viewBox=\"0 0 200 120\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"84\" cy=\"36\" rx=\"36\" ry=\"13\" fill=\"#e3f2fd\" stroke=\"#90a4ae\" transform=\"rotate(-25 84 36)\"/><path d=\"M92 62Q130 28 176 66Q130 96 92 62Z\" fill=\"#fdd835\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M116 48V77M134 44V80M152 50V74\" stroke=\"#111\" stroke-width=\"7\"/><circle cx=\"72\" cy=\"62\" r=\"17\" fill=\"#fdd835\" stroke=\"#111\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 200 120\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"78\" cy=\"32\" rx=\"40\" ry=\"14\" fill=\"#cfd8dc\" stroke=\"#607d8b\" transform=\"rotate(-25 78 32)\"/><path d=\"M88 62Q132 16 190 68Q132 106 88 62Z\" fill=\"#2b1d14\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M158 42Q166 66 158 90L176 82Q182 68 174 54Z\" fill=\"#f9a825\"/><circle cx=\"66\" cy=\"62\" r=\"22\" fill=\"#1b1310\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "trampa": "Només s'hi va si hi ha risc immediat per a tercers. Si no, serveis apícoles.",
+   "truc": "Feina apícola amb risc elevat: s'hi afegeix l'ERA."
+  },
+  {
+   "id": "16vet",
+   "bloc": "Animals",
+   "titol": "Emergències veterinàries",
+   "p": "10",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Prioritat"
+   ],
+   "files": [
+    [
+     "=Atrapat",
+     "Immobilitzar i hidratar"
+    ],
+    [
+     "=Intoxicat per fum",
+     "Treure'l i donar oxigen"
+    ],
+    [
+     "=Tret de l'aigua",
+     "Evitar la hipotèrmia"
+    ],
+    [
+     "=Cop de calor",
+     "Ruixar amb aigua, ombra i beure a poc a poc"
+    ],
+    [
+     "=En alçada",
+     "Arnès, i mirar si té fractures"
+    ]
+   ],
+   "trampes": [
+    "Alcohol a la pell",
+    "Donar-li menjar"
+   ],
+   "ic": [
+    "🪤",
+    "💨",
+    "🌊",
+    "🥵",
+    "🧗"
+   ],
+   "trampa": "El manual hi posava alcohol per al cop de calor: la correcció oficial ho ha tret."
+  },
+  {
+   "id": "16par",
+   "bloc": "Motoserra",
+   "titol": "Les parts de la motoserra",
+   "p": "12-14",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Part",
+    "Què fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Espasa",
+     "Guia la cadena"
+    ],
+    [
+     "=2",
+     "Cadena",
+     "Talla"
+    ],
+    [
+     "=3",
+     "Fre de cadena",
+     "L'atura si hi ha retrocés"
+    ],
+    [
+     "=4",
+     "Empunyadura davantera",
+     "Guia el tall"
+    ],
+    [
+     "=5",
+     "Empunyadura del darrere",
+     "Hi ha l'accelerador"
+    ]
+   ],
+   "trampes": [
+    "Carburador",
+    "Refreda l'aigua"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 424 170\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"60\" y=\"56\" width=\"110\" height=\"70\" rx=\"12\" fill=\"#ef6c00\"/><path d=\"M28 72Q8 100 34 126H66V108H44Q38 94 60 88\" fill=\"#37474f\"/><path d=\"M96 58Q100 18 160 24L166 60\" fill=\"none\" stroke=\"#37474f\" stroke-width=\"11\"/><path d=\"M176 26L186 60\" stroke=\"#c62828\" stroke-width=\"12\"/><rect x=\"170\" y=\"84\" width=\"220\" height=\"28\" rx=\"14\" fill=\"#b0bec5\" stroke=\"#263238\" stroke-width=\"5\" stroke-dasharray=\"9 5\"/><circle cx=\"300\" cy=\"98\" r=\"13\" fill=\"#111\"/><text x=\"300\" y=\"103\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">1</text><circle cx=\"376\" cy=\"66\" r=\"13\" fill=\"#111\"/><text x=\"376\" y=\"71\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">2</text><path d=\"M376 78V86\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"212\" cy=\"34\" r=\"13\" fill=\"#111\"/><text x=\"212\" y=\"39\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">3</text><path d=\"M200 36H188\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"18\" r=\"13\" fill=\"#111\"/><text x=\"120\" y=\"23\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">4</text><circle cx=\"20\" cy=\"146\" r=\"13\" fill=\"#111\"/><text x=\"20\" y=\"151\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">5</text><path d=\"M24 134L32 122\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+   "ks": [
+    7,
+    7,
+    8,
+    2,
+    2
+   ],
+   "truc": "Retrocés en anglès: kickback. El fre és el que et salva."
+  },
+  {
+   "id": "16xif",
+   "bloc": "Motoserra",
+   "titol": "Distàncies i xifres",
+   "p": "15-18",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Zona A: al voltant de l'arbre que cau",
+     "2,5 vegades la seva alçada"
+    ],
+    [
+     "=Zona B: al voltant de qui talla",
+     "2 m"
+    ],
+    [
+     "=Alçada de tronc que es deixa",
+     "1 m"
+    ],
+    [
+     "=Pas de cadena",
+     "Distància entre 3 reblons, dividida per 2"
+    ],
+    [
+     "=Protecció contra caigudes, des de",
+     "2 m d'alçada"
+    ],
+    [
+     "=Pols de fusta",
+     "Mascareta FFP3"
+    ]
+   ],
+   "trampes": [
+    "10 vegades l'alçada",
+    "50 cm",
+    "Tallar arran de terra"
+   ],
+   "ic": [
+    "🌲",
+    "⭕",
+    "🪵",
+    "⛓️",
+    "🧗",
+    "😷"
+   ]
+  },
+  {
+   "id": "16cal",
+   "bloc": "Motoserra",
+   "titol": "Calcula la zona de seguretat",
+   "p": "15",
+   "tipus": "calcul",
+   "formules": [
+    "Zona A = 2,5 × alçada de l'arbre"
+   ],
+   "problemes": [
+    {
+     "k": "a",
+     "t": "Radi segons l'arbre",
+     "v": {
+      "h": [
+       4,
+       6,
+       8,
+       10,
+       12,
+       14,
+       20
+      ]
+     },
+     "q": "Has de fer caure un arbre de {h} m. Quants metres ha de tenir el perímetre?",
+     "f": "2.5*h",
+     "u": "m",
+     "s": "2,5 × {h} = {r} m"
+    }
+   ]
+  },
+  {
+   "id": "16tal",
+   "bloc": "Motoserra",
+   "titol": "Per on es comença a tallar",
+   "p": "15-17",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Primer tall",
+    "Segon tall"
+   ],
+   "files": [
+    [
+     "=Tronc recolzat pels dos costats",
+     "Per dalt",
+     "Per baix"
+    ],
+    [
+     "=Tronc que surt a l'aire per un costat",
+     "Per baix, primer",
+     "Per dalt, després"
+    ],
+    [
+     "=Arbre dret amb una falca",
+     "Falca, al costat on caurà",
+     "Pel costat oposat, deixant frontissa"
+    ]
+   ],
+   "trampes": [
+    "Pel mig",
+    "Tots dos alhora"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"10\" y=\"50\" width=\"180\" height=\"26\" rx=\"8\" fill=\"#a1662f\" stroke=\"#5d3a16\" stroke-width=\"3\"/><path d=\"M12 112L28 78L44 112Z\" fill=\"#78909c\"/><path d=\"M156 112L172 78L188 112Z\" fill=\"#78909c\"/><path d=\"M100 48V78\" stroke=\"#111\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"10\" y=\"50\" width=\"180\" height=\"26\" rx=\"8\" fill=\"#a1662f\" stroke=\"#5d3a16\" stroke-width=\"3\"/><path d=\"M24 112L40 78L56 112Z\" fill=\"#78909c\"/><path d=\"M60 112L76 78L92 112Z\" fill=\"#78909c\"/><path d=\"M140 48V78\" stroke=\"#111\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"78\" y=\"4\" width=\"44\" height=\"140\" fill=\"#a1662f\" stroke=\"#5d3a16\" stroke-width=\"3\"/><path d=\"M122 84L96 96L122 108Z\" fill=\"#fff3e0\"/><path d=\"M78 90H92\" stroke=\"#111\" stroke-width=\"4\"/><path d=\"M130 60Q170 66 176 104M167 96l9 9 7-11\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\"/><path d=\"M40 146H170\" stroke=\"#6d4c41\" stroke-width=\"5\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Comença pel costat on la fusta s'aixafa: si no, t'atrapa l'espasa."
+  },
+  {
+   "id": "16por",
+   "bloc": "Portes",
+   "titol": "Tipus de porta",
+   "p": "20-21",
+   "tipus": "taula",
+   "cols": [
+    "Porta",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=Fullola",
+     "Interior i feble"
+    ],
+    [
+     "=Fusta massissa",
+     "Exterior, amb diversos tancaments"
+    ],
+    [
+     "=Blindada",
+     "Fusta amb reforços de metall"
+    ],
+    [
+     "=Cuirassada",
+     "Estructura tota de metall"
+    ]
+   ],
+   "trampes": [
+    "De vidre",
+    "De cartró pedra"
+   ],
+   "ks": [
+    1,
+    10,
+    2,
+    8
+   ],
+   "ordre": "De menys a més resistència",
+   "truc": "La blindada té metall; la cuirassada és metall.",
+   "trampa": "Pany encastat: dins de la porta. Pany sobreposat: es veu per la cara de dins."
+  },
+  {
+   "id": "16urg",
+   "bloc": "Portes",
+   "titol": "Quina urgència hi ha",
+   "p": "19-20",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Com s'obre"
+   ],
+   "files": [
+    [
+     "=Salvament: persona inconscient",
+     "Immediata, trencant si cal"
+    ],
+    [
+     "=Rescat: atrapada, però conscient",
+     "Ràpida, amb el mínim dany"
+    ],
+    [
+     "=Treball: ningú en risc",
+     "Sense trencar res"
+    ],
+    [
+     "=Entrar sense permís és legal si…",
+     "Hi ha perill o ordre judicial"
+    ]
+   ],
+   "trampes": [
+    "Si ho demana un veí",
+    "Esperar 24 hores"
+   ],
+   "ks": [
+    8,
+    2,
+    1,
+    7
+   ],
+   "ordre": "De més a menys urgent"
+  },
+  {
+   "id": "16alt",
+   "bloc": "Altres serveis",
+   "titol": "Alarmes, façanes i vessaments",
+   "p": "22-25",
+   "tipus": "taula",
+   "cols": [
+    "Servei",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Alarma antirobatori",
+     "Només amb la policia present"
+    ],
+    [
+     "=Alarma d'incendi sense foc",
+     "No tocar-la: avisar la central"
+    ],
+    [
+     "=Façana amb peces soltes",
+     "Delimitar i retirar el que balla"
+    ],
+    [
+     "=Vessament a la calçada",
+     "Absorbent"
+    ],
+    [
+     "=Absorbent ja usat",
+     "Contamina igual: s'ha de recollir"
+    ]
+   ],
+   "trampes": [
+    "Llençar-ho a la claveguera",
+    "Tallar tota la llum"
+   ],
+   "ic": [
+    "🚨",
+    "🔥",
+    "🧱",
+    "🛢️",
+    "🗑️"
+   ]
+  }
+ ]
+}
