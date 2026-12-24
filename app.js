@@ -90,15 +90,37 @@ const col=p=>p==null?"var(--mute)":p>=85?"var(--ok)":p>=60?"var(--mid)":"var(--k
 /* ---------- VISTES ---------- */
 const app=$("#app"),bar=$("#bar");
 function pestanya(v){vista=v;run=null;confirma=false;$$("button.tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));bar.hidden=true;document.body.classList.remove("fent","lat");document.body.style.paddingBottom="";$("#syncTop").hidden=false;v==="estudi"?vEstudi():vStats();scrollTo(0,0)}
+/* Llista de temes: grups, ordre i sentit (es recorden al dispositiu) */
+const GRUPS=[["molt","Molt vàlids"],["mig","Mig vàlids"],["poc","No recomanats"]];
+const ORDRES={tema:["Número de tema","De l'1 al 34","Del 34 a l'1"],pes:["Pes a l'examen","De menys a més preguntat","De més a menys preguntat"],feina:["Treballat","De menys a més treballat","De més a menys treballat"]};
+let CAT=[],ll={grup:"tots",per:"tema",desc:false};
+try{const v=JSON.parse(localStorage.getItem(KEY+"_llista"));if(v&&ORDRES[v.per]&&["tots","molt","mig"].includes(v.grup))ll={grup:v.grup,per:v.per,desc:!!v.desc}}catch(e){}
+function ordenaTemes(T){
+  const s=ll.desc?-1:1,k={tema:t=>t.tema,pes:t=>t.pes,feina:t=>t.L?t.prog:null}[ll.per];
+  /* sense dada, sempre al final; si empaten, primer el que més surt a l'examen */
+  return T.slice().sort((a,b)=>{const x=k(a),y=k(b);return (x==null)-(y==null)||(x==null?0:s*(x-y))||(b.pes??-1)-(a.pes??-1)||a.tema-b.tema});
+}
+function llistaTemes(){
+  const fets=new Set(runs().map(r=>r.l));
+  const T=CAT.map(c=>{const t=TEMES.find(t=>t.tema===c.tema);if(!t)return c;
+    const L=t.lamines,fetes=L.filter(l=>fets.has(l.id)).length;
+    return{...c,titol:t.titol,L,fetes,prog:fetes/L.length,fl:L.reduce((a,l)=>a+fluixos(l).length,0),p:pct(L.flatMap(l=>l.items.flatMap(x=>histo(x.id).slice(-5))))}});
+  const pes=t=>t.pes==null?"Sense dades d'exàmens":`${t.pes} preguntes d'examen`;
+  const targeta=t=>t.L?`<button class="card temac" data-t="${t.tema}"><span class="tn">${t.tema}</span><span class="tt"><b>${esc(t.titol)}</b><small>${pes(t)}${t.fl?` · <em>${t.fl} casell${t.fl===1?"a fluixa":"es fluixes"}</em>`:""}</small><span class="trk tpr"><i style="width:${100*t.prog}%"></i></span><small>${t.fetes} de ${t.L.length} làmines treballades</small></span><span class="tp" style="color:${col(t.p)}">${t.p==null?"–":`${t.p}%<small>encerts</small>`}</span><span class="ta" aria-hidden="true">›</span></button>`
+    :`<div class="card temac buit"><span class="tn">${t.tema}</span><span class="tt"><b>${esc(t.titol)}</b><small>${pes(t)} · Encara sense làmines</small></span></div>`;
+  const tria=(n,o,v)=>`<div class="tria" role="group" aria-label="${n}">${o.map(([k,e])=>`<button data-${v}="${k}" aria-pressed="${ll[v]===k}">${e}</button>`).join("")}</div>`;
+  app.innerHTML=`<div class="card ord"><div class="ordf"><span>Mostra</span>${tria("Mostra",[["tots","Tots"],["molt","Molt vàlids"],["mig","Mig vàlids"]],"grup")}</div><div class="ordf"><span>Ordena per</span>${tria("Ordena per",Object.entries(ORDRES).map(([k,o])=>[k,o[0]]),"per")}<button class="btn s" id="sentit" title="Canvia el sentit"><b aria-hidden="true">${ll.desc?"↓":"↑"}</b> ${ORDRES[ll.per][ll.desc?2:1]}</button></div></div>`+
+    GRUPS.filter(g=>ll.grup==="tots"||ll.grup===g[0]).map(([g,n])=>`<section class="sec"><h2>${n}</h2><div class="temesg">${ordenaTemes(T.filter(t=>t.grup===g)).map(targeta).join("")}</div></section>`).join("");
+  const posa=o=>{ll={...ll,...o};try{localStorage.setItem(KEY+"_llista",JSON.stringify(ll))}catch(e){}llistaTemes()};
+  $$("[data-grup]").forEach(b=>b.onclick=()=>posa({grup:b.dataset.grup}));
+  $$("[data-per]").forEach(b=>b.onclick=()=>{if(ll.per!==b.dataset.per)posa({per:b.dataset.per,desc:b.dataset.per==="pes"})});
+  $("#sentit").onclick=()=>posa({desc:!ll.desc});
+  $$("[data-t]").forEach(b=>b.onclick=()=>{temaSel=+b.dataset.t;try{localStorage.setItem(KEY+"_tema",temaSel)}catch(e){}vEstudi();scrollTo(0,0)});
+}
 function vEstudi(){
   const T=TEMES.find(t=>t.tema===temaSel);
   if(!T){ /* Nivell 1: llista de temes */
-    temaSel=null;
-    app.innerHTML=`<section class="sec"><h2>Temes</h2><p class="hint" style="margin:-4px 0 12px">Tria un tema per veure'n les làmines.</p><div class="temesg">${TEMES.map(t=>{
-      const L=t.lamines,fetes=L.filter(l=>runs().some(r=>r.l===l.id)).length,fl=L.reduce((a,l)=>a+fluixos(l).length,0);
-      const h=L.flatMap(l=>l.items.flatMap(x=>histo(x.id).slice(-5))),p=pct(h);
-      return `<button class="card temac" data-t="${t.tema}"><span class="tn">${t.tema}</span><span class="tt"><b>${esc(t.titol)}</b><small>${L.length} làmin${L.length===1?"a":"es"} · ${fetes} practicad${fetes===1?"a":"es"}${fl?` · <em>${fl} casell${fl===1?"a fluixa":"es fluixes"}</em>`:""}</small></span><span class="tp" style="color:${col(p)}">${p==null?"–":p+"%"}</span><span class="ta" aria-hidden="true">›</span></button>`}).join("")}</div></section>`;
-    $$("[data-t]").forEach(b=>b.onclick=()=>{temaSel=+b.dataset.t;try{localStorage.setItem(KEY+"_tema",temaSel)}catch(e){}vEstudi();scrollTo(0,0)});
+    temaSel=null;llistaTemes();
     return;
   }
   /* Nivell 2: dins el tema */
@@ -262,7 +284,7 @@ function setSync(m){syncMsg=m;const w=sync.last?new Date(sync.last).toLocaleStri
     let idx,fs;
     if(window.DADES){idx=DADES.idx;fs=DADES.temes}
     else{const j=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});idx=await j("data/index.json");fs=await Promise.all(idx.temes.map(t=>j("data/"+t.fitxer)))}
-    TEMES=fs;fs.forEach(t=>Object.assign(ICO,t.icones));fs.forEach(t=>t.lamines.forEach(l=>{l.tema=t.tema;prepara(l)}));$("#ver").textContent="Versió "+idx.versio+" · "+Object.values(LAM).length+" làmines";
+    TEMES=fs;CAT=idx.cataleg;fs.forEach(t=>Object.assign(ICO,t.icones));fs.forEach(t=>t.lamines.forEach(l=>{l.tema=t.tema;prepara(l)}));$("#ver").textContent="Versió "+idx.versio+" · "+Object.values(LAM).length+" làmines";
     $$("button.tab").forEach(t=>t.onclick=()=>pestanya(t.dataset.v));setSync(syncMsg);pestanya("estudi");
   }catch(e){console.error(e);app.innerHTML=`<div class="card empty">No s'han pogut carregar les làmines. Torna a carregar la pàgina.</div>`}
 })();

@@ -139,3 +139,12 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .taula :is(.barres,.mapa,.escala) .forat{height:auto}
 .val{margin-left:auto;font:700 18px/1 "Barlow Condensed",Barlow,sans-serif;white-space:nowrap}.ordre{font-weight:600}
 .rang{border-top:4px solid var(--card);height:20px}
+
+/* Llista de temes: selector, ordre i progrés */
+.ord{display:grid;gap:12px;margin-bottom:24px}.ordf{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap}.ordf>span{min-width:86px;font-weight:600}
+.tria{display:flex;flex-wrap:wrap;gap:6px}.tria button{border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:inherit;font:inherit;padding:9px 14px;min-height:46px;cursor:pointer}
+.tria button:hover{border-color:var(--mute)}.tria button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink);font-weight:600}
+.temac .tpr{display:block;height:9px;margin-top:9px}.temac .tpr i{background:var(--ok)}
+.temac .tp{text-align:center;min-width:52px}.temac .tp small{display:block;font:500 13px/1.3 Barlow,system-ui,sans-serif;color:var(--mute)}
+.temac.buit{cursor:default;background:none;border-style:dashed}.temac.buit:hover{border-color:var(--line)}.temac.buit .tn{color:var(--mute)}
+@media(max-width:680px){.ordf>span{flex-basis:100%}.tria button{padding:9px 11px}}

@@ -1,5 +1,5 @@
 {
- "versio": "1.14",
+ "versio": "1.15",
  "temes": [
   {
    "tema": 7,
@@ -48,6 +48,212 @@
   {
    "tema": 28,
    "fitxer": "tema-28.json"
+  }
+ ],
+ "cataleg": [
+  {
+   "tema": 1,
+   "titol": "Constitució i Estatut",
+   "grup": "mig",
+   "pes": 14
+  },
+  {
+   "tema": 2,
+   "titol": "Funció pública",
+   "grup": "mig",
+   "pes": 17
+  },
+  {
+   "tema": 3,
+   "titol": "PRL i EPI",
+   "grup": "mig",
+   "pes": 25
+  },
+  {
+   "tema": 4,
+   "titol": "Igualtat: Llei 19/2020 i Llei 17/2015",
+   "grup": "poc",
+   "pes": null
+  },
+  {
+   "tema": 5,
+   "titol": "Política lingüística (Llei 1/1998)",
+   "grup": "poc",
+   "pes": null
+  },
+  {
+   "tema": 6,
+   "titol": "Llei de Bombers i Llei de Protecció Civil",
+   "grup": "mig",
+   "pes": 20
+  },
+  {
+   "tema": 7,
+   "titol": "Decret de guàrdia i Decret d'Interior",
+   "grup": "molt",
+   "pes": 15
+  },
+  {
+   "tema": 8,
+   "titol": "Teoria del foc i agents extintors",
+   "grup": "molt",
+   "pes": 89
+  },
+  {
+   "tema": 9,
+   "titol": "Física",
+   "grup": "molt",
+   "pes": 82
+  },
+  {
+   "tema": 10,
+   "titol": "Química",
+   "grup": "molt",
+   "pes": 41
+  },
+  {
+   "tema": 11,
+   "titol": "Electricitat",
+   "grup": "molt",
+   "pes": 41
+  },
+  {
+   "tema": 12,
+   "titol": "Instal·lacions",
+   "grup": "molt",
+   "pes": 59
+  },
+  {
+   "tema": 13,
+   "titol": "Hidràulica, bombes i instal·lacions",
+   "grup": "molt",
+   "pes": 35
+  },
+  {
+   "tema": 14,
+   "titol": "Cartografia i orientació",
+   "grup": "molt",
+   "pes": 29
+  },
+  {
+   "tema": 15,
+   "titol": "Construcció",
+   "grup": "molt",
+   "pes": 78
+  },
+  {
+   "tema": 16,
+   "titol": "Assistències tècniques",
+   "grup": "poc",
+   "pes": null
+  },
+  {
+   "tema": 17,
+   "titol": "Comunicacions per ràdio",
+   "grup": "mig",
+   "pes": null
+  },
+  {
+   "tema": 18,
+   "titol": "Vehicles d'intervenció",
+   "grup": "mig",
+   "pes": null
+  },
+  {
+   "tema": 19,
+   "titol": "Conducció i mecànica",
+   "grup": "mig",
+   "pes": 50
+  },
+  {
+   "tema": 20,
+   "titol": "EPI d'intervenció en emergències",
+   "grup": "mig",
+   "pes": null
+  },
+  {
+   "tema": 21,
+   "titol": "Gestió d'emergències i protecció civil",
+   "grup": "poc",
+   "pes": null
+  },
+  {
+   "tema": 22,
+   "titol": "Sistema de Comandament (SISCOM)",
+   "grup": "poc",
+   "pes": null
+  },
+  {
+   "tema": 23,
+   "titol": "Prevenció bàsica d'incendis",
+   "grup": "molt",
+   "pes": 43
+  },
+  {
+   "tema": 24,
+   "titol": "Intervenció en incendis estructurals",
+   "grup": "mig",
+   "pes": null
+  },
+  {
+   "tema": 25,
+   "titol": "Intervenció bàsica en incendis forestals",
+   "grup": "mig",
+   "pes": 27
+  },
+  {
+   "tema": 26,
+   "titol": "Intervenció bàsica en incendis varis",
+   "grup": "poc",
+   "pes": null
+  },
+  {
+   "tema": 27,
+   "titol": "Intervenció bàsica en riscos NRBQ",
+   "grup": "molt",
+   "pes": 45
+  },
+  {
+   "tema": 28,
+   "titol": "Assistència sanitària bàsica",
+   "grup": "molt",
+   "pes": 56
+  },
+  {
+   "tema": 29,
+   "titol": "Incidents de múltiples víctimes (IMV)",
+   "grup": "mig",
+   "pes": null
+  },
+  {
+   "tema": 30,
+   "titol": "Estructures col·lapsades",
+   "grup": "poc",
+   "pes": null
+  },
+  {
+   "tema": 31,
+   "titol": "Salvaments en el medi natural terrestre",
+   "grup": "poc",
+   "pes": null
+  },
+  {
+   "tema": 32,
+   "titol": "Accidents de mobilitat viària",
+   "grup": "mig",
+   "pes": null
+  },
+  {
+   "tema": 33,
+   "titol": "Intervenció bàsica en rescat urbà",
+   "grup": "mig",
+   "pes": null
+  },
+  {
+   "tema": 34,
+   "titol": "Intervenció bàsica en inundacions",
+   "grup": "poc",
+   "pes": null
   }
  ]
 }
