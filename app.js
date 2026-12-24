@@ -208,7 +208,7 @@ function setSync(m){syncMsg=m;const w=sync.last?new Date(sync.last).toLocaleStri
     let idx,fs;
     if(window.DADES){idx=DADES.idx;fs=DADES.temes}
     else{const j=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});idx=await j("data/index.json");fs=await Promise.all(idx.temes.map(t=>j("data/"+t.fitxer)))}
-    TEMES=fs;fs.forEach(t=>t.lamines.forEach(l=>{l.tema=t.tema;prepara(l)}));$("#ver").textContent="v"+idx.versio;
+    TEMES=fs;fs.forEach(t=>t.lamines.forEach(l=>{l.tema=t.tema;prepara(l)}));$("#ver").textContent="Versió "+idx.versio+" · "+Object.values(LAM).length+" làmines";
     $$("button.tab").forEach(t=>t.onclick=()=>pestanya(t.dataset.v));setSync(syncMsg);pestanya("estudi");
   }catch(e){console.error(e);app.innerHTML=`<div class="card empty">No s'han pogut carregar les làmines. Torna a carregar la pàgina.</div>`}
 })();
