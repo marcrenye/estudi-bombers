@@ -70,4 +70,4 @@ table .fixa,table .forat{padding:7px 9px;font-size:15px}table .fixa:not(.resp){b
 .lat .bar{inset:0 0 0 auto;width:384px;border-top:0;border-left:1px solid var(--line);box-shadow:none;padding:16px}
 .lat #barIn{height:100%;display:flex;flex-direction:column}.lat .pool{flex:1;max-height:none;align-content:flex-start}.lat .acc .btn{flex:1 1 100%}
 }
-.anar{margin-left:auto;flex:none;display:flex;align-items:center;padding:0 14px;text-decoration:none;color:#fff}.anar:hover{text-decoration:underline}
+.anar{margin-left:auto;display:flex;align-items:center;min-height:44px;padding:0 10px;color:#fff;font-weight:600;text-decoration:none}.anar:hover{text-decoration:underline}.anar+#ver{margin-left:0}
