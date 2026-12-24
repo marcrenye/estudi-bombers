@@ -1,0 +1,831 @@
+{
+ "tema": 20,
+ "titol": "EPI d'intervenció en emergències",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "20cat",
+   "bloc": "Categories i normes",
+   "titol": "Les 3 categories d'EPI",
+   "p": "4",
+   "tipus": "taula",
+   "cols": [
+    "Categoria",
+    "Risc",
+    "Exemples"
+   ],
+   "files": [
+    [
+     "=I",
+     "Mínim, danys lleus",
+     "Folre polar i ulleres de sol"
+    ],
+    [
+     "=II",
+     "Mitjà",
+     "Calçat de seguretat i protecció auditiva"
+    ],
+    [
+     "=III",
+     "Greu o mortal",
+     "ERA, arnesos i guants dielèctrics"
+    ]
+   ],
+   "trampes": [
+    "Cap risc",
+    "Roba de carrer"
+   ],
+   "ks": [
+    1,
+    10,
+    8
+   ],
+   "ordre": "De menys a més risc",
+   "truc": "Semàfor: I verd, II groc, III vermell.",
+   "trampa": "També és categoria III tot el que protegeix de més de 100 °C o de menys de −50 °C.",
+   "nota": "La majoria d'EPI dels bombers són de categoria III."
+  },
+  {
+   "id": "20qui",
+   "bloc": "Categories i normes",
+   "titol": "De quina categoria és",
+   "p": "4 i 7-8",
+   "tipus": "arbre",
+   "arrel": "EPI",
+   "nodes": [
+    {
+     "t": "Categoria I",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Guants de jardineria"
+      },
+      {
+       "t": "Guants rentavaixelles"
+      }
+     ]
+    },
+    {
+     "t": "Categoria II",
+     "fix": 1,
+     "k": 10,
+     "f": [
+      {
+       "t": "Jaqueta d'alta visibilitat"
+      },
+      {
+       "t": "Vestit lleuger"
+      },
+      {
+       "t": "Guants de vegetació"
+      }
+     ]
+    },
+    {
+     "t": "Categoria III",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Jaquetó i sobrepantalons"
+      },
+      {
+       "t": "Guants d'intervenció pesants"
+      },
+      {
+       "t": "Vestit de protecció química"
+      },
+      {
+       "t": "Mascareta autofiltrant"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Rellotge",
+    "Motxilla"
+   ],
+   "trampa": "La mascareta autofiltrant sembla poca cosa, però és categoria III: protegeix d'atmosferes nocives."
+  },
+  {
+   "id": "20nor",
+   "bloc": "Categories i normes",
+   "titol": "Les normes EN",
+   "p": "5-6",
+   "tipus": "taula",
+   "cols": [
+    "Norma",
+    "Què regula"
+   ],
+   "files": [
+    [
+     "=EN 443",
+     "Casc d'incendi estructural"
+    ],
+    [
+     "=EN 469",
+     "Vestit d'incendi estructural"
+    ],
+    [
+     "=EN 659",
+     "Guants"
+    ],
+    [
+     "=EN 15090",
+     "Botes"
+    ],
+    [
+     "=EN 15614",
+     "Vestit forestal"
+    ],
+    [
+     "=EN 16471",
+     "Casc forestal"
+    ],
+    [
+     "=EN 16473",
+     "Casc de rescat tècnic"
+    ]
+   ],
+   "trampes": [
+    "Ulleres de sol",
+    "Ampolles d'aire"
+   ],
+   "ic": [
+    "⛑️",
+    "🧥",
+    "🧤",
+    "🥾",
+    "🌲",
+    "🪖",
+    "🧗"
+   ],
+   "ordre": "Per número",
+   "truc": "Tres xifres, foc estructural: 443 cap, 469 cos, 659 mans. Cinc xifres començant per 16, cascos lleugers: 71 forestal i 73 rescat.",
+   "trampa": "16471 i 16473 només canvien l'última xifra."
+  },
+  {
+   "id": "20mul",
+   "bloc": "Categories i normes",
+   "titol": "Les capes del vestit estructural",
+   "p": "5",
+   "tipus": "taula",
+   "cols": [
+    "Capa",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=1",
+     "Capa exterior"
+    ],
+    [
+     "=2",
+     "Barrera impermeable"
+    ],
+    [
+     "=3",
+     "Barrera tèrmica"
+    ],
+    [
+     "=4",
+     "Folre interior"
+    ]
+   ],
+   "trampes": [
+    "Capa reflectant",
+    "Capa d'aire comprimit"
+   ],
+   "ks": [
+    8,
+    0,
+    2,
+    7
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"40\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#b71c1c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"78\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">1</text><rect x=\"126\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#1f7fd0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"164\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">2</text><rect x=\"212\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#ef6c00\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"250\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">3</text><rect x=\"298\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#6d6466\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"336\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">4</text><g font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"40\" y=\"142\">fora 🔥</text><text x=\"330\" y=\"142\">🧍 dins</text></g></svg>",
+   "ordre": "De fora a dins",
+   "truc": "Primer para el foc, després l'aigua, després la calor.",
+   "nota": "La norma EN 469 parla d'aquests 4 components. El vestit del Cos es descriu com a conjunt de 3 capes. El forestal (EN 15614) és d'una sola capa."
+  },
+  {
+   "id": "20pes",
+   "bloc": "Les peces de l'EPI",
+   "titol": "Pesant o lleuger",
+   "p": "6-9",
+   "tipus": "taula",
+   "cols": [
+    "Peça",
+    "Pesant",
+    "Lleuger"
+   ],
+   "files": [
+    [
+     "=Casc",
+     "Tancat, amb pantalla i clatellera",
+     "Ventilat, amb ulleres"
+    ],
+    [
+     "=Vestit",
+     "3 capes, categoria III",
+     "Transpirable, categoria II"
+    ],
+    [
+     "=Guants",
+     "Cuir amb aramida i Kevlar",
+     "Teixit ignífug"
+    ],
+    [
+     "=Botes",
+     "Pell hidròfuga i GORE-TEX",
+     "Flexibles, per caminar"
+    ]
+   ],
+   "trampes": [
+    "Cartró premsat",
+    "Sola de fusta"
+   ],
+   "ic": [
+    "⛑️",
+    "🧥",
+    "🧤",
+    "🥾"
+   ],
+   "trampa": "El casc lleuger no aguanta flames intenses. El guant de cuir no es renta mai a màquina."
+  },
+  {
+   "id": "20epi",
+   "bloc": "Les peces de l'EPI",
+   "titol": "Els 3 EPI del Cos",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "EPI",
+    "Per a què",
+    "Risc principal"
+   ],
+   "files": [
+    [
+     "=Lleuger",
+     "Forestal, trànsit i assistència tècnica",
+     "Mecànic moderat i calor puntual"
+    ],
+    [
+     "=Pesant",
+     "Incendis estructurals",
+     "Tèrmic molt alt"
+    ],
+    [
+     "=Aquàtic",
+     "Rius, llacs i mar",
+     "Ofegament i hipotèrmia"
+    ]
+   ],
+   "trampes": [
+    "Oficina",
+    "Radiació ionitzant"
+   ],
+   "ks": [
+    1,
+    8,
+    0
+   ],
+   "truc": "Lleuger, per moure's. Pesant, per aguantar. Aquàtic, per surar."
+  },
+  {
+   "id": "20bot",
+   "bloc": "Les peces de l'EPI",
+   "titol": "Les lletres de les botes",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Lletra",
+    "Vol dir"
+   ],
+   "files": [
+    [
+     "=F",
+     "Resisteix el foc"
+    ],
+    [
+     "=P",
+     "Plantilla antiperforació"
+    ],
+    [
+     "=A",
+     "Antiestàtica"
+    ]
+   ],
+   "trampes": [
+    "Resisteix el fred",
+    "Aïllant de la pluja"
+   ],
+   "ic": [
+    "🔥",
+    "📌",
+    "⚡"
+   ],
+   "truc": "F de Foc, P de Punxa, A d'Antiestàtica."
+  },
+  {
+   "id": "20ris",
+   "bloc": "Les peces de l'EPI",
+   "titol": "Quin risc és i què hi afegeixes",
+   "p": "12-16",
+   "tipus": "taula",
+   "cols": [
+    "Risc",
+    "Nom",
+    "Complement"
+   ],
+   "files": [
+    [
+     "=Serra i runa",
+     "Mecànic",
+     "Arnesos i protecció antitall"
+    ],
+    [
+     "=Flames i calor",
+     "Tèrmic",
+     "Botxí ignífug i guants de calor"
+    ],
+    [
+     "=Productes químics",
+     "Químic",
+     "Vestit químic i ERA"
+    ],
+    [
+     "=Sang i microbis",
+     "Biològic",
+     "Guants d'un sol ús i granota"
+    ],
+    [
+     "=Llamp i endoll",
+     "Elèctric",
+     "Guants dielèctrics i catifa aïllant"
+    ],
+    [
+     "=Pluja i vent",
+     "Meteorològic",
+     "Impermeable i roba tèrmica"
+    ],
+    [
+     "=Persona que respira fum",
+     "Vies aèries",
+     "ERA o màscara filtrant"
+    ],
+    [
+     "=Onades i flotador",
+     "Medi aquàtic",
+     "Flotabilitat i retenció"
+    ]
+   ],
+   "trampes": [
+    "Sonor",
+    "Ulleres de sol"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🪚</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🧱</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔥</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌡️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🧪</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💧</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🦠</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🩸</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⚡</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔌</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌧️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌬️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">😮‍💨</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌫️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🛟</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Primer tries l'EPI (lleuger, pesant o aquàtic) i després hi afegeixes el complement."
+  },
+  {
+   "id": "20par",
+   "bloc": "L'ERA",
+   "titol": "Les parts de l'ERA",
+   "p": "17-19",
+   "tipus": "taula",
+   "cols": [
+    "Peça",
+    "Nom",
+    "Funció"
+   ],
+   "files": [
+    [
+     "=Una bombona allargada amb una aixeta a dalt",
+     "Ampolla",
+     "Guarda l'aire, a 300 bar"
+    ],
+    [
+     "=Una peça on entra molta pressió i en surt poca",
+     "Manoreductor",
+     "Passa d'alta a baixa pressió"
+    ],
+    [
+     "=Una esfera amb una agulla",
+     "Manòmetre",
+     "Diu la pressió que queda"
+    ],
+    [
+     "=Una peça rodona amb una mànega",
+     "Regulador",
+     "Dona aire quan inspires"
+    ],
+    [
+     "=Una careta amb un visor gran",
+     "Màscara facial",
+     "Segella la cara"
+    ],
+    [
+     "=Una placa amb corretges per a l'esquena",
+     "Espatllera",
+     "Reparteix el pes"
+    ]
+   ],
+   "trampes": [
+    "Detector de gasos",
+    "Escalfa l'aire"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"66\" y=\"26\" width=\"52\" height=\"98\" rx=\"24\" fill=\"#ffd54f\" stroke=\"#333\" stroke-width=\"4\"/><rect x=\"82\" y=\"8\" width=\"20\" height=\"20\" fill=\"#90a4ae\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M102 14h26\" stroke=\"#333\" stroke-width=\"7\"/></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"60\" y=\"42\" width=\"66\" height=\"44\" rx=\"8\" fill=\"#90a4ae\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M12 64H58M46 52l13 12-13 12\" stroke=\"#c62828\" stroke-width=\"13\" fill=\"none\"/><path d=\"M128 64H188M178 56l10 8-10 8\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"100\" cy=\"66\" r=\"50\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M62 90A44 44 0 1 1 138 90\" fill=\"none\" stroke=\"#1f7a3a\" stroke-width=\"8\"/><path d=\"M62 90A44 44 0 0 1 57 58\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"8\"/><path d=\"M100 66L128 42\" stroke=\"#333\" stroke-width=\"6\"/><circle cx=\"100\" cy=\"66\" r=\"7\" fill=\"#333\"/></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"86\" cy=\"62\" r=\"34\" fill=\"#37474f\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"86\" cy=\"62\" r=\"14\" fill=\"#ffd54f\"/><path d=\"M118 74Q150 84 150 126\" fill=\"none\" stroke=\"#333\" stroke-width=\"13\"/></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M48 24Q100 2 152 24Q164 82 124 106Q100 126 76 106Q36 82 48 24Z\" fill=\"#37474f\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M60 32Q100 16 140 32Q146 64 118 78H82Q54 64 60 32Z\" fill=\"#b3e5fc\"/><circle cx=\"100\" cy=\"96\" r=\"13\" fill=\"#90a4ae\" stroke=\"#333\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"66\" y=\"10\" width=\"68\" height=\"110\" rx=\"14\" fill=\"#37474f\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M66 24Q24 44 50 96M134 24Q176 44 150 96\" fill=\"none\" stroke=\"#ffd54f\" stroke-width=\"10\"/><path d=\"M50 108H150\" stroke=\"#ffd54f\" stroke-width=\"10\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Segueix l'aire: ampolla, manoreductor, regulador, màscara i pulmons.",
+   "trampa": "El manoreductor BAIXA la pressió; el regulador DONA l'aire a demanda."
+  },
+  {
+   "id": "20avi",
+   "bloc": "L'ERA",
+   "titol": "Els avisos de pressió",
+   "p": "19",
+   "tipus": "taula",
+   "cols": [
+    "Pressió",
+    "So",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=170 bar",
+     "Un bip-bip",
+     "Meitat del temps de treball"
+    ],
+    [
+     "=110 bar",
+     "Dos bip-bip seguits",
+     "Comença a sortir"
+    ],
+    [
+     "=60 bar",
+     "So continu",
+     "Reserva: abandona la zona"
+    ]
+   ],
+   "trampes": [
+    "Silenci",
+    "Canvia d'ampolla a dins"
+   ],
+   "ks": [
+    10,
+    2,
+    8
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"60\" y=\"12\" width=\"46\" height=\"72\" fill=\"#1f7a3a\"/><rect x=\"60\" y=\"84\" width=\"46\" height=\"33\" fill=\"#f9a825\"/><rect x=\"60\" y=\"117\" width=\"46\" height=\"28\" fill=\"#ef6c00\"/><rect x=\"60\" y=\"144\" width=\"46\" height=\"33\" fill=\"#c62828\"/><rect x=\"60\" y=\"12\" width=\"46\" height=\"165\" fill=\"none\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M106 12h26\" stroke=\"var(--ink)\" stroke-width=\"3\"/><text x=\"140\" y=\"18\" font-size=\"18\" font-weight=\"700\" fill=\"var(--ink)\">300 bar · plena</text><path d=\"M106 84h26\" stroke=\"var(--ink)\" stroke-width=\"3\"/><text x=\"140\" y=\"90\" font-size=\"18\" font-weight=\"700\" fill=\"var(--ink)\">170 bar 🔔</text><path d=\"M106 117h26\" stroke=\"var(--ink)\" stroke-width=\"3\"/><text x=\"140\" y=\"123\" font-size=\"18\" font-weight=\"700\" fill=\"var(--ink)\">110 bar 🔔🔔</text><path d=\"M106 144h26\" stroke=\"var(--ink)\" stroke-width=\"3\"/><text x=\"140\" y=\"150\" font-size=\"18\" font-weight=\"700\" fill=\"var(--ink)\">60 bar 🚨</text></svg>",
+   "ordre": "A mesura que es buida",
+   "truc": "170 avisa, 110 surt, 60 fora. Van de 60 en 60 i de 50 en 50: 170, 110, 60.",
+   "trampa": "La reserva és el 25 % de l'ampolla. No hi has d'arribar dins la zona calenta.",
+   "nota": "El manual parla d'aproximadament el 25 % i de 60 bar en ampolles de 300. El 25 % exacte serien 75 bar."
+  },
+  {
+   "id": "20mor",
+   "bloc": "L'ERA",
+   "titol": "L'alarma d'home mort",
+   "p": "20",
+   "tipus": "taula",
+   "cols": [
+    "Temps",
+    "Què passa"
+   ],
+   "files": [
+    [
+     "=30 segons sense moure's",
+     "Salta el primer avís"
+    ],
+    [
+     "=10 segons més sense moure's",
+     "L'alarma queda fixada"
+    ],
+    [
+     "=Per aturar-la un cop fixada",
+     "Botó manual del control electrònic"
+    ]
+   ],
+   "trampes": [
+    "Es torna a posar a zero sola",
+    "Es talla l'aire"
+   ],
+   "ic": [
+    "⏱️",
+    "🚨",
+    "🔘"
+   ],
+   "truc": "30 i 10: als 40 segons, ja no s'atura sola."
+  },
+  {
+   "id": "20cap",
+   "bloc": "L'ERA",
+   "titol": "La caputxa de rescat",
+   "p": "22",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Per a qui és",
+     "Una víctima sense ERA"
+    ],
+    [
+     "=D'on treu l'aire",
+     "De l'ERA del bomber"
+    ],
+    [
+     "=Què li passa a la teva autonomia",
+     "Baixa: compartiu l'aire"
+    ],
+    [
+     "=Després de posar-la",
+     "Sortir immediatament"
+    ]
+   ],
+   "trampes": [
+    "D'una ampolla pròpia",
+    "Continuar la feina"
+   ],
+   "ic": [
+    "🧎",
+    "🫁",
+    "📉",
+    "🏃"
+   ],
+   "trampa": "No és per a un ús prolongat: només per evacuar."
+  },
+  {
+   "id": "20for",
+   "bloc": "L'ERA",
+   "titol": "Les fórmules de l'aire",
+   "p": "20-22",
+   "tipus": "taula",
+   "cols": [
+    "Què busques",
+    "Fórmula"
+   ],
+   "files": [
+    [
+     "=Aire total de l'ampolla",
+     {
+      "t": "Volum × pressió",
+      "alt": [
+       "VxP",
+       "V·P",
+       "volum per pressió"
+      ]
+     }
+    ],
+    [
+     "=Reserva",
+     "25 % de l'aire total"
+    ],
+    [
+     "=Consum personal",
+     {
+      "t": "(Pi − Pf) × volum / minuts",
+      "alt": [
+       "(Pi-Pf)·V/t"
+      ]
+     }
+    ],
+    [
+     "=Autonomia",
+     "Aire útil / consum"
+    ]
+   ],
+   "trampes": [
+    "Només la pressió",
+    "50 % de l'aire total"
+   ],
+   "ic": [
+    "🫙",
+    "🚨",
+    "😮‍💨",
+    "⏳"
+   ],
+   "truc": "Exemple del manual: 6,8 L a 300 bar són 2.040 L.",
+   "nota": "Pi i Pf són la pressió inicial i la final."
+  },
+  {
+   "id": "20cal",
+   "bloc": "L'ERA",
+   "titol": "Càlculs: aire i autonomia",
+   "p": "20-22",
+   "tipus": "calcul",
+   "formules": [
+    "Aire (L) = volum × pressió",
+    "Reserva = 25 %",
+    "Consum = (P inicial − P final) × volum ÷ minuts",
+    "Autonomia = (aire total − reserva) ÷ consum"
+   ],
+   "problemes": [
+    {
+     "k": "air",
+     "t": "Aire de l'ampolla",
+     "v": {
+      "v": [
+       6,
+       6.8,
+       9
+      ],
+      "p": [
+       200,
+       250,
+       300
+      ]
+     },
+     "q": "Quants litres d'aire hi ha en una ampolla de {v} L a {p} bar?",
+     "f": "v*p",
+     "u": "L",
+     "s": "{v} × {p} = {r} L"
+    },
+    {
+     "k": "res",
+     "t": "Reserva",
+     "v": {
+      "v": [
+       6,
+       6.8,
+       9
+      ],
+      "p": [
+       200,
+       300
+      ]
+     },
+     "q": "Quants litres són la reserva (25 %) d'una ampolla de {v} L a {p} bar?",
+     "f": "v*p*0.25",
+     "u": "L",
+     "s": "{v} × {p} × 0,25 = {r} L"
+    },
+    {
+     "k": "con",
+     "t": "Consum personal",
+     "v": {
+      "v": [
+       6,
+       6.8
+      ],
+      "a": [
+       300,
+       280
+      ],
+      "b": [
+       250,
+       240,
+       230
+      ],
+      "m": [
+       5,
+       10
+      ]
+     },
+     "q": "Fas {m} minuts d'exercici amb una ampolla de {v} L i passes de {a} a {b} bar. Quants litres per minut consumeixes?",
+     "f": "(a-b)*v/m",
+     "u": "L/min",
+     "s": "({a} − {b}) × {v} ÷ {m} = {r} L/min"
+    },
+    {
+     "k": "aut",
+     "t": "Autonomia sense la reserva",
+     "v": {
+      "v": [
+       6,
+       6.8,
+       9
+      ],
+      "c": [
+       40,
+       50,
+       60
+      ]
+     },
+     "q": "Tens una ampolla de {v} L a 300 bar i consumeixes {c} L/min. Quants minuts pots treballar sense tocar la reserva del 25 %?",
+     "f": "v*300*0.75/c",
+     "u": "min",
+     "s": "{v} × 300 × 0,75 ÷ {c} = {r} min"
+    },
+    {
+     "k": "sor",
+     "t": "Fins a l'avís de sortida",
+     "v": {
+      "v": [
+       6,
+       6.8
+      ],
+      "c": [
+       40,
+       50,
+       60
+      ]
+     },
+     "q": "Entres amb 300 bar, una ampolla de {v} L i un consum de {c} L/min. Quants minuts tardaràs a sentir l'avís de 110 bar?",
+     "f": "(300-110)*v/c",
+     "u": "min",
+     "s": "(300 − 110) × {v} ÷ {c} = {r} min"
+    }
+   ]
+  },
+  {
+   "id": "20rev",
+   "bloc": "Manteniment",
+   "titol": "Els principis de la revisió diària",
+   "p": "23",
+   "tipus": "taula",
+   "cols": [
+    "Principi",
+    "Vol dir"
+   ],
+   "files": [
+    [
+     "=Regularitat",
+     "Cada dia i sistemàtica"
+    ],
+    [
+     "=Rigor",
+     "Seguir les fitxes, no una ullada"
+    ],
+    [
+     "=Responsabilitat compartida",
+     "Supervisa el cap de torn, respon cadascú"
+    ],
+    [
+     "=Traçabilitat",
+     "Anotar revisions i incidències"
+    ]
+   ],
+   "trampes": [
+    "Només quan falla",
+    "Ho fa una empresa externa"
+   ],
+   "ic": [
+    "📆",
+    "🔎",
+    "🤝",
+    "📝"
+   ]
+  },
+  {
+   "id": "20con",
+   "bloc": "Manteniment",
+   "titol": "On es neteja l'EPI brut",
+   "p": "24-26",
+   "tipus": "taula",
+   "cols": [
+    "Gestió",
+    "On",
+    "Quan"
+   ],
+   "files": [
+    [
+     "=In situ",
+     "Al lloc de la intervenció",
+     "Sempre primer, en acabar"
+    ],
+    [
+     "=A parc",
+     "A la zona bruta",
+     "Si amb la d'allà no n'hi ha prou"
+    ],
+    [
+     "=Avançada",
+     "Fora del parc",
+     "Màscares o jaquetó molt contaminats"
+    ]
+   ],
+   "trampes": [
+    "A casa",
+    "A la zona neta"
+   ],
+   "ks": [
+    1,
+    10,
+    8
+   ],
+   "ordre": "De menys a més contaminat",
+   "truc": "Allà, al parc, enfora.",
+   "trampa": "Els contaminants són invisibles i duren dies o setmanes. Si no es pot netejar, s'encapsula; i mai es toca sense guants."
+  }
+ ]
+}
