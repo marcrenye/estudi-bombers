@@ -19,7 +19,7 @@ const save=()=>{desa();if(sync.linked&&tokenOk()){clearTimeout(pushT);pushT=setT
 const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 function prepara(l){
   l.items=[];
-  const visita=(ns,cami,c)=>ns.forEach((x,i)=>{x.c=c??(l.color==="fills"&&x.f?7:i%8);x.id=l.id+":"+slug(x.t);x.cami=cami;if(!x.fix)l.items.push(x);if(x.f)l.color==="fills"?x.f.forEach((y,j)=>visita([y],x.t,j%7)):visita(x.f,x.t,x.c)});
+  const visita=(ns,cami,c)=>ns.forEach((x,i)=>{x.c=x.k??c??(l.color==="fills"&&x.f?7:i%8);x.id=l.id+":"+slug(x.t);x.cami=cami;if(!x.fix)l.items.push(x);if(x.f)l.color==="fills"?x.f.forEach((y,j)=>visita([y],x.t,j%7)):visita(x.f,x.t,x.c)});
   if(l.tipus==="arbre")visita(l.nodes,l.arrel);
   else l.cel=l.files.map((f,r)=>f.map((c,k)=>{
     if(typeof c==="string"&&c[0]==="=")return{t:c.slice(1),fix:1,c:r%8};
@@ -43,7 +43,7 @@ const igual=(v,x)=>!v?false:run.niv===3?igualEscrit(v,x):v===x.t;
 /* ---------- CORRECCIÓ: els germans iguals es poden posar en qualsevol ordre ---------- */
 const obert=x=>run.buits.has(x.id);
 const mena=x=>(x.t.match(/^(Subdirecció General|Direcció General|Secretaria General|Àrea|Unitats?|Divisió|Serveis?|Parcs)/)||[""])[0].replace("Unitats","Unitat").replace("Serveis","Servei");
-const forma=x=>(obert(x)?"?"+mena(x):"="+x.t)+"("+(x.f||[]).map(forma).sort().join(",")+")";
+const forma=x=>(run.niv<2?x.pista||"":"")+(obert(x)?"?"+mena(x):"="+x.t)+"("+(x.f||[]).map(forma).sort().join(",")+")";
 function perms(a){if(a.length<2)return[a];return a.flatMap((x,i)=>perms([...a.slice(0,i),...a.slice(i+1)]).map(p=>[x,...p]))}
 function encaixa(S,T){ /* S: forats, T: respostes; retorna {n, m:[[forat,resposta,bé]]} */
   const out={n:0,m:[]},gs={},gt={};
@@ -119,7 +119,9 @@ function casella(x){
   if(run.niv===3)return `<input class="forat esc" data-s="${x.id}" value="${esc(v)}" placeholder="${m?m+"…":""}" aria-label="${esc(x.cami||"Casella")}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
   return `<button class="forat ${v?"ple":""}" data-s="${x.id}" aria-label="${v?esc(v):"Casella buida"}">${v?ic(v)+`<span>${esc(v)}</span>`:`<span class="ph">${m}</span>`}</button>`;
 }
-const arbre=(ns,n)=>`<ul class="ar n${n}">${ns.map(x=>`<li class="${mena(x).startsWith("Unitat")?"un":""}" style="--c:${ajuda()?COL[(run.fet?.get(x.id)?.x||x).c]:"var(--dash)"}">${casella(x)}${x.f?arbre(x.f,n+1):""}</li>`).join("")}</ul>`;
+/* Pista: capçalera de grup (o pregunta) a sobre de la casella; als nivells sense ajuda només surt un cop corregit */
+const pista=(ns,i)=>{if(!ajuda())return"";const x=ns[i];if(run.niv<2)return x.pista&&x.pista!==ns[i-1]?.pista?x.pista:"";return(run.fet.get(x.id)?.x||x).pista||""};
+const arbre=(ns,n)=>`<ul class="ar n${n}">${ns.map((x,i)=>{const p=pista(ns,i);return `<li class="${mena(x).startsWith("Unitat")?"un":""} ${p?"amb":""}" style="--c:${ajuda()?COL[(run.fet?.get(x.id)?.x||x).c]:"var(--dash)"}">${p?`<small class="pista">${esc(p)}</small>`:""}${casella(x)}${x.f?arbre(x.f,n+1):""}</li>`}).join("")}</ul>`;
 function tauler(l){
   if(l.tipus==="arbre")return `<div class="arrel">${ic(l.arrel)}<span>${esc(l.arrel)}</span></div>${arbre(l.nodes,0)}`;
   const cap=(f,i)=>`<span class="cp">${ajuda()&&l.ic?`<i class="ic" aria-hidden="true">${l.ic[i]}</i>`:""}<span>${esc(f[0].t)}</span></span>`;

@@ -18,43 +18,57 @@
        "t": "Secretaria General",
        "alt": [
         "SG"
-       ]
+       ],
+       "pista": "1 secretaria",
+       "k": 4
       },
       {
        "t": "Direcció General de la Policia",
        "alt": [
         "DGP"
-       ]
-      },
-      {
-       "t": "Direcció General de Prevenció, Extinció d'Incendis i Salvaments",
-       "alt": [
-        "DGPEIS"
-       ]
-      },
-      {
-       "t": "Direcció General dels Agents Rurals",
-       "alt": [
-        "DGAR"
-       ]
+       ],
+       "pista": "2 de policia",
+       "k": 0
       },
       {
        "t": "Direcció General de Coordinació de les Policies Locals",
        "alt": [
         "DGCPL"
-       ]
+       ],
+       "pista": "2 de policia",
+       "k": 0
       },
       {
-       "t": "Direcció General d'Administració de Seguretat",
+       "t": "Direcció General de Prevenció, Extinció d'Incendis i Salvaments",
        "alt": [
-        "DGAS"
-       ]
+        "DGPEIS"
+       ],
+       "pista": "2 d'emergències",
+       "k": 2
       },
       {
        "t": "Direcció General de Protecció Civil",
        "alt": [
         "DGPC"
-       ]
+       ],
+       "pista": "2 d'emergències",
+       "k": 2
+      },
+      {
+       "t": "Direcció General dels Agents Rurals",
+       "alt": [
+        "DGAR"
+       ],
+       "pista": "1 de bosc",
+       "k": 1
+      },
+      {
+       "t": "Direcció General d'Administració de Seguretat",
+       "alt": [
+        "DGAS"
+       ],
+       "pista": "1 de despatx",
+       "k": 3
       }
      ]
     },
@@ -93,7 +107,7 @@
     "Institut Català de Salvaments"
    ],
    "color": "fills",
-   "truc": "1 secretaria + 6 direccions generals, i 3 adscrits al costat."
+   "truc": "La Secretaria General i 6 direccions generals: 2 de policia, 2 d'emergències, 1 de bosc i 1 de despatx. A part, 3 organismes adscrits."
   },
   {
    "id": "dgpeis",
@@ -107,31 +121,37 @@
      "t": "Subdirecció General Operativa",
      "alt": [
       "SGO"
-     ]
+     ],
+     "pista": "Qui actua?"
     },
     {
      "t": "Subdirecció General Tècnica",
      "alt": [
       "SGT"
-     ]
+     ],
+     "pista": "Amb què?"
     },
     {
      "t": "Subdirecció General de Persones i Organització",
      "alt": [
       "SGPO"
-     ]
+     ],
+     "pista": "Amb qui?"
     },
     {
      "t": "Subdirecció General de Contractació i Pressupost",
      "alt": [
       "SGCP"
-     ]
+     ],
+     "pista": "Quant costa?"
     },
     {
-     "t": "Subdirecció General d'Assumptes Jurídics i Institucionals"
+     "t": "Subdirecció General d'Assumptes Jurídics i Institucionals",
+     "pista": "És legal?"
     },
     {
-     "t": "Àrea de Comunicació i Premsa"
+     "t": "Àrea de Comunicació i Premsa",
+     "pista": "Qui ho explica?"
     }
    ],
    "trampes": [
@@ -139,7 +159,8 @@
     "Subdirecció General de Coordinació d'Emergències",
     "Subdirecció General de Prevenció",
     "Àrea de Relacions Institucionals"
-   ]
+   ],
+   "truc": "Sis preguntes en ordre: qui actua, amb què, amb qui, quant costa, és legal i qui ho explica."
   },
   {
    "id": "sgo1",
