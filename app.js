@@ -24,7 +24,7 @@ function prepara(l){
   else if(l.tipus==="arbre")visita(l.nodes,l.arrel);
   else l.cel=l.files.map((f,r)=>f.map((c,k)=>{
     if(typeof c==="string"&&c[0]==="=")return{t:c.slice(1),fix:1,c:r%8};
-    const x=typeof c==="string"?{t:c}:Object.assign({},c);x.c=r%8;x.id=l.id+":"+r+"-"+k;x.cami=f[0].slice(1)+(l.cols.length>2?" · "+l.cols[k]:"");l.items.push(x);return x}));
+    const x=typeof c==="string"?{t:c}:Object.assign({},c);x.c=r%8;x.id=l.id+":"+(l.idf?.[r]??r)+"-"+k;x.cami=f[0].slice(1)+(l.cols.length>2?" · "+l.cols[k]:"");l.items.push(x);return x}));
   LAM[l.id]=l;
 }
 /* Càlculs: cada intent tria dades noves de les llistes de l'enunciat */
@@ -121,9 +121,9 @@ function comenca(l,niv,nomes){
   $("#syncTop").hidden=true;document.body.classList.add("fent");vRun();scrollTo(0,0);
 }
 function casella(x){
-  if(!obert(x))return `<div class="fixa ${x.id&&run.niv===0?"resp":""}" style="--c:${COL[x.c]}">${ic(x.t)}<span>${esc(x.t)}</span></div>`;
+  if(!obert(x))return `<div class="fixa ${x.id&&run.niv===0?"resp":""}" style="--c:${COL[x.c]}">${ic(x.t)}<span>${esc(x.t)}</span>${x.val&&run.niv===0?`<small class="val">${esc(x.val)}</small>`:""}</div>`;
   const v=run.val[x.id]||"",r=run.fet&&run.fet.get(x.id),m=mena(x);
-  if(r)return `<div class="forat ${r.ok?"ok":"ko"}" style="--c:${COL[r.x.c]}">${r.ok?ic(r.x.t):""}<span class="mk" aria-hidden="true">${r.ok?"✓":"✗"}</span><span>${r.ok?esc(r.x.t):`${v?`<s>${esc(v)}</s>`:"<em>Buida</em>"}<b>${esc(r.x.t)}</b>${v&&run.niv===3?`<button class="lnk" data-bo="${x.id}">La meva era bona</button>`:""}`}</span></div>`;
+  if(r)return `<div class="forat ${r.ok?"ok":"ko"}" style="--c:${COL[r.x.c]}">${r.ok?ic(r.x.t):""}<span class="mk" aria-hidden="true">${r.ok?"✓":"✗"}</span><span>${r.ok?esc(r.x.t):`${v?`<s>${esc(v)}</s>`:"<em>Buida</em>"}<b>${esc(r.x.t)}</b>${v&&run.niv===3?`<button class="lnk" data-bo="${x.id}">La meva era bona</button>`:""}`}</span>${r.x.val?`<small class="val">${esc(r.x.val)}</small>`:""}</div>`;
   if(run.niv===3)return `<input class="forat esc" data-s="${x.id}" value="${esc(v)}" placeholder="${m?m+"…":""}" aria-label="${esc(x.cami||"Casella")}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
   return `<button class="forat ${v?"ple":""}" data-s="${x.id}" aria-label="${v?esc(v):"Casella buida"}">${v?ic(v)+`<span>${esc(v)}</span>`:`<span class="ph">${m}</span>`}</button>`;
 }
@@ -148,7 +148,7 @@ function tauler(l){
 }
 function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
-  app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p></div></div>
+  app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p>${l.ordre?`<p class="hint ordre">↕ ${esc(l.ordre)}</p>`:""}</div></div>
   ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
   ${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?avis("truc","🧠","Truc",l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${l.nota?`<p class="nota">${esc(l.nota)}</p>`:""}`;
   $("#surt").onclick=()=>pestanya(vista);

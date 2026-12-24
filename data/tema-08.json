@@ -129,7 +129,8 @@
     "🔥",
     "💥"
    ],
-   "truc": "De menys a més temperatura. Entre inflamació i combustió només hi ha uns pocs graus; l'autoignició és molt més alta."
+   "truc": "De menys a més temperatura. Entre inflamació i combustió només hi ha uns pocs graus; l'autoignició és molt més alta.",
+   "ordre": "De menys a més temperatura, de baix a dalt"
   },
   {
    "id": "8tem",
@@ -200,7 +201,8 @@
     "🥤"
    ],
    "truc": "Estan ordenades per punt d'inflamació: com més baix, més fàcil d'encendre.",
-   "trampa": "La gasolina s'inflama a menys de –20 °C, però s'autoencén a 220: molt abans que l'alcohol (370) o l'acetona (465)."
+   "trampa": "La gasolina s'inflama a menys de –20 °C, però s'autoencén a 220: molt abans que l'alcohol (370) o l'acetona (465).",
+   "ordre": "Per punt d'inflamació, de menys a més"
   },
   {
    "id": "8tga",
@@ -242,7 +244,8 @@
     "220",
     "600"
    ],
-   "truc": "Els gasos no tenen punt d'inflamació ni de combustió: ja són vapor. Butà, propà i metà van de menys a més."
+   "truc": "Els gasos no tenen punt d'inflamació ni de combustió: ja són vapor. Butà, propà i metà van de menys a més.",
+   "ordre": "De menys a més temperatura"
   },
   {
    "id": "8lim",
@@ -258,28 +261,10 @@
    ],
    "files": [
     [
-     "=Hidrogen",
-     "4",
-     "75",
-     "71"
-    ],
-    [
-     "=Monòxid de carboni",
-     "12,5",
-     "74",
-     "61,5"
-    ],
-    [
-     "=Metà",
-     "5",
-     "15",
-     "10"
-    ],
-    [
-     "=Propà",
-     "2,1",
-     "9,5",
-     "7,4"
+     "=Gasolina",
+     "1,4",
+     "7,6",
+     "6,2"
     ],
     [
      "=Butà",
@@ -288,10 +273,28 @@
      "6,6"
     ],
     [
-     "=Gasolina",
-     "1,4",
-     "7,6",
-     "6,2"
+     "=Propà",
+     "2,1",
+     "9,5",
+     "7,4"
+    ],
+    [
+     "=Hidrogen",
+     "4",
+     "75",
+     "71"
+    ],
+    [
+     "=Metà",
+     "5",
+     "15",
+     "10"
+    ],
+    [
+     "=Monòxid de carboni",
+     "12,5",
+     "74",
+     "61,5"
     ]
    ],
    "trampes": [
@@ -302,9 +305,18 @@
    "disseny": "barres",
    "truc": [
     "Rang = LSI − LII. Com més ample, més perill: l'hidrogen guanya de molt.",
-    "Per LII, de menys a més: gasolina, butà, propà, hidrogen, metà i CO."
+    "Dels tres gasos de casa, per LII: butà, propà i metà."
    ],
-   "trampa": "(81/25) El LII més alt és el del CO (12,5 %)."
+   "trampa": "(81/25) El LII més alt és el del CO (12,5 %).",
+   "idf": [
+    5,
+    4,
+    3,
+    0,
+    2,
+    1
+   ],
+   "ordre": "Per LII, de menys a més"
   },
   {
    "id": "8den",
@@ -319,10 +331,12 @@
      "fix": 1,
      "f": [
       {
-       "t": "Hidrogen"
+       "t": "Hidrogen",
+       "val": "0,07"
       },
       {
-       "t": "Metà"
+       "t": "Metà",
+       "val": "0,55"
       }
      ],
      "k": 0
@@ -335,7 +349,8 @@
        "t": "Monòxid de carboni",
        "alt": [
         "CO"
-       ]
+       ],
+       "val": "0,97"
       }
      ],
      "k": 7
@@ -345,19 +360,24 @@
      "fix": 1,
      "f": [
       {
-       "t": "Propà"
+       "t": "Propà",
+       "val": "1,55"
       },
       {
-       "t": "Butà"
+       "t": "Butà",
+       "val": "2,0"
       },
       {
-       "t": "Vapors de gasolina"
+       "t": "Acetona",
+       "val": "2,0"
       },
       {
-       "t": "Acetona"
+       "t": "Toluè",
+       "val": "3,1"
       },
       {
-       "t": "Toluè"
+       "t": "Vapors de gasolina",
+       "val": "3–4"
       }
      ],
      "k": 2
@@ -366,7 +386,8 @@
    "trampes": [
     "Aire"
    ],
-   "truc": "Pugen els dos més lleugers, hidrogen i metà. Baixen el propà, el butà i els vapors dels líquids, que s'acumulen a soterranis i fosses."
+   "truc": "Pugen els dos més lleugers, hidrogen i metà. Baixen el propà, el butà i els vapors dels líquids, que s'acumulen a soterranis i fosses.",
+   "ordre": "De més lleuger a més pesant"
   },
   {
    "id": "8dev",
@@ -417,7 +438,8 @@
     "0,79"
    ],
    "truc": "El butà pesa el doble que l'aire i el metà, la meitat.",
-   "trampa": "(81/24) De més dens a menys: butà, propà, aire i gas natural."
+   "trampa": "(81/24) De més dens a menys: butà, propà, aire i gas natural.",
+   "ordre": "De més lleuger a més pesant"
   },
   {
    "id": "8oxi",
@@ -464,7 +486,8 @@
     "No hi ha cap risc"
    ],
    "disseny": "escala",
-   "trampa": "Que no hi hagi flama no vol dir que estigui apagat: amb un 5–8 % encara hi pot haver brases."
+   "trampa": "Que no hi hagi flama no vol dir que estigui apagat: amb un 5–8 % encara hi pot haver brases.",
+   "ordre": "De menys a més oxigen, de baix a dalt"
   },
   {
    "id": "8com",
@@ -510,7 +533,8 @@
     "💨",
     "💥"
    ],
-   "truc": "Deflagració i detonació són explosions. La detonació trona: va més de pressa que el so."
+   "truc": "Deflagració i detonació són explosions. La detonació trona: va més de pressa que el so.",
+   "ordre": "De més lenta a més ràpida, de baix a dalt"
   },
   {
    "id": "8cvi",
@@ -657,7 +681,8 @@
     "30",
     "75"
    ],
-   "truc": "L'hidrogen es dispara (120), la fusta es queda enrere (18,5) i la resta va del 43 al 50."
+   "truc": "L'hidrogen es dispara (120), la fusta es queda enrere (18,5) i la resta va del 43 al 50.",
+   "ordre": "De més a menys energia"
   },
   {
    "id": "8ign",
@@ -980,7 +1005,8 @@
     "🛁",
     "🏭"
    ],
-   "truc": "Els talls són 20 i 200."
+   "truc": "Els talls són 20 i 200.",
+   "ordre": "De menys a més expansió, de baix a dalt"
   },
   {
    "id": "8sig",
