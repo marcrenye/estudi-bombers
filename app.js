@@ -36,6 +36,7 @@ const llegeix=s=>parseFloat(String(s).replace(/\s/g,"").replace(/\.(?=\d{3}(\D|$
 const TIPUS=/^(subdireccio general|direccio general|area|unitats?|divisio|serveis?|grup de recolzament|grup)\s+/;
 const norm=s=>s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/l·l|l\.l/g,"ll").replace(/['’`]/g," ").replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(w=>!/^(de|del|dels|d|la|les|el|els|l|i|en|a)$/.test(w)).join(" ");
 function dist(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(q[j-1]+1,p[j]+1,p[j-1]+(a[i-1]!==b[j-1]));p=q}return p[b.length]}
+const ALTRES=x=>{const l=LAM[x.id.split(":")[0]];return l?l.escrits??=new Set([...(l.items||[]).map(y=>y.t),...(l.trampes||[])].map(norm)):new Set()};
 function igualEscrit(v,x){
   /* sigles i valors curts: exactes, però amb els separadors lliures */
   const curt=s=>(/^[<>≈\s]*[-–−]\s*\d/.test(s)?"m":"")+s.replace(/[µμ]/g,"u").replace(/[ΩΩω]/g,"ohm").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/(\d)\.(\d{3})(?!\d)/g,"$1$2").replace(/(\d)[.,](\d)/g,(m,a,b)=>a+"d"+b).replace(/d0+(?!\d)/g,"").replace(/[^a-z0-9]+/g,"");
@@ -50,7 +51,9 @@ function igualEscrit(v,x){
     if(/^\s*[÷\/]/.test(v))return false;
     if(t.length<=7||/^[A-F](, | i )/.test(t)){const sg=s=>/[<≤]/.test(s)?1:/[>≥]/.test(s)?2:0;return curt(t)===curt(v)&&(!sg(t)||!sg(v)||sg(t)===sg(v))}
     let b=norm(t);if(!TIPUS.test(a+" "))b=b.replace(TIPUS,"");
-    const xf=t=>(t.match(/\d+/g)||[]).join();return a===b||xf(a)===xf(b)&&dist(a,b)<=Math.min(3,Math.floor(b.length*.12))});
+    const xf=t=>(t.match(/\d+/g)||[]).join();if(a===b)return true;
+    /* si és, lletra per lletra, una altra resposta de la làmina, no és un error de tecleig */
+    if(ALTRES(x).has(a))return false;return xf(a)===xf(b)&&dist(a,b)<=Math.min(3,Math.floor(b.length*.12))});
 }
 const igual=(v,x)=>!v?false:run.niv===3?igualEscrit(v,x):v===x.t;
 /* ---------- CORRECCIÓ: els germans iguals es poden posar en qualsevol ordre ---------- */
