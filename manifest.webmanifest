@@ -1,0 +1,35 @@
+{
+ "id": "/estudi-bombers/",
+ "name": "Estudi Bombers",
+ "short_name": "Estudi Bombers",
+ "description": "Taules, esquemes, fórmules i números de l'oposició de Bombers de la Generalitat",
+ "lang": "ca",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#c8102e",
+ "theme_color": "#c8102e",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icona-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
