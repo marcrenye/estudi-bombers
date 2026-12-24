@@ -104,3 +104,12 @@ body:not(.fent) :is(main,#syncTop){padding-inline:max(4vw,14px)}
 .hdr-r{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}
 a.estudi{color:#fff;text-decoration:none;font-weight:600;font-size:14px;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:4px 12px;white-space:nowrap}
 a.estudi:hover{background:rgba(255,255,255,.15)}
+
+/* Llista de temes (nivell 1) */
+.temesg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:10px}
+.temac{display:flex;align-items:center;gap:14px;text-align:left;cursor:pointer;width:100%;font:inherit;color:inherit}
+.temac:hover{border-color:var(--mute)}
+.temac .tn{font:700 34px/1 "Barlow Condensed",sans-serif;color:var(--redd);min-width:40px;text-align:center}
+.temac .tt{flex:1;min-width:0}.temac .tt b{display:block;font-size:18px;line-height:1.25}
+.temac .tt small{display:block;color:var(--mute);font-size:14px;margin-top:3px}.temac .tt em{font-style:normal;color:var(--ko);font-weight:600}
+.temac .tp{font:700 22px/1 "Barlow Condensed",sans-serif}.temac .ta{font-size:26px;color:var(--mute)}

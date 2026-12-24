@@ -9,6 +9,7 @@ const COL=["#1f5fbf","#1f7a3d","#b35300","#7a3db8","#0b7285","#a8246a","#6b5a00"
 const ic=t=>ICO[t]?`<i class="ic" aria-hidden="true">${ICO[t]}</i>`:"";
 const ajuda=()=>run.niv<2||run.fet;
 let TEMES=[],LAM={},run=null,vista="estudi",temaSel=null,confirma=false;
+try{const v=+localStorage.getItem(KEY+"_tema");if(v)temaSel=v}catch(e){}
 let store={runs:[],clr:0};
 try{store=Object.assign(store,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
 const desa=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}};
@@ -74,11 +75,21 @@ const col=p=>p==null?"var(--mute)":p>=85?"var(--ok)":p>=60?"var(--mid)":"var(--k
 const app=$("#app"),bar=$("#bar");
 function pestanya(v){vista=v;run=null;confirma=false;$$("button.tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));bar.hidden=true;document.body.classList.remove("fent","lat");document.body.style.paddingBottom="";$("#syncTop").hidden=false;v==="estudi"?vEstudi():vStats();scrollTo(0,0)}
 function vEstudi(){
-  const T=TEMES.find(t=>t.tema===temaSel)||TEMES[0];temaSel=T.tema;
+  const T=TEMES.find(t=>t.tema===temaSel);
+  if(!T){ /* Nivell 1: llista de temes */
+    temaSel=null;
+    app.innerHTML=`<section class="sec"><h2>Temes</h2><p class="hint" style="margin:-4px 0 12px">Tria un tema per veure'n les làmines.</p><div class="temesg">${TEMES.map(t=>{
+      const L=t.lamines,fetes=L.filter(l=>runs().some(r=>r.l===l.id)).length,fl=L.reduce((a,l)=>a+fluixos(l).length,0);
+      const h=L.flatMap(l=>l.items.flatMap(x=>histo(x.id).slice(-5))),p=pct(h);
+      return `<button class="card temac" data-t="${t.tema}"><span class="tn">${t.tema}</span><span class="tt"><b>${esc(t.titol)}</b><small>${L.length} làmin${L.length===1?"a":"es"} · ${fetes} practicad${fetes===1?"a":"es"}${fl?` · <em>${fl} casell${fl===1?"a fluixa":"es fluixes"}</em>`:""}</small></span><span class="tp" style="color:${col(p)}">${p==null?"–":p+"%"}</span><span class="ta" aria-hidden="true">›</span></button>`}).join("")}</div></section>`;
+    $$("[data-t]").forEach(b=>b.onclick=()=>{temaSel=+b.dataset.t;try{localStorage.setItem(KEY+"_tema",temaSel)}catch(e){}vEstudi();scrollTo(0,0)});
+    return;
+  }
+  /* Nivell 2: dins el tema */
   const blocs=[...new Set(T.lamines.map(l=>l.bloc))];
-  app.innerHTML=`<section class="sec"><h2>Tema</h2><div class="temes">${TEMES.map(t=>`<button class="tema" data-t="${t.tema}" aria-pressed="${t===T}"><b>${t.tema}</b><span>${esc(t.titol)}</span></button>`).join("")}</div></section>`+
+  app.innerHTML=`<div class="cap"><button class="btn s torna" id="temes">‹ Temes</button><div><h2>Tema ${T.tema} · ${esc(T.titol)}</h2><p class="hint">${T.lamines.length} làmin${T.lamines.length===1?"a":"es"}</p></div></div>`+
   blocs.map(b=>`<section class="sec"><h2>${esc(b)}</h2><div class="lams">${T.lamines.filter(l=>l.bloc===b).map(l=>{const f=fluixos(l).length;return `<article class="card lam"><h3>${esc(l.titol)}</h3><p class="hint">${l.items.length} caselles · pàg. ${l.p}</p><div class="nivs">${NIV.map((n,i)=>{const d=i?darrer(l,i):null;return `<button class="niv" data-l="${l.id}" data-n="${i}" title="${n[1]}">${n[0]}${i?`<small style="color:${col(d)}">${d==null?"–":d+"%"}</small>`:"<small>&nbsp;</small>"}</button>`}).join("")}</div>${f?`<button class="lnk" data-rep="${l.id}">Repassa ${f===1?"la casella fluixa":`les ${f} caselles fluixes`}</button>`:""}</article>`}).join("")}</div></section>`).join("");
-  $$("[data-t]").forEach(b=>b.onclick=()=>{temaSel=+b.dataset.t;vEstudi()});
+  $("#temes").onclick=()=>{temaSel=null;try{localStorage.removeItem(KEY+"_tema")}catch(e){}vEstudi();scrollTo(0,0)};
   lligaLams();
 }
 function lligaLams(){$$("[data-l]").forEach(b=>b.onclick=()=>comenca(LAM[b.dataset.l],+b.dataset.n));$$("[data-rep]").forEach(b=>b.onclick=()=>{const l=LAM[b.dataset.rep];comenca(l,1,fluixos(l).map(x=>x.id))})}
