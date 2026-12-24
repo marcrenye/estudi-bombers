@@ -1,0 +1,881 @@
+{
+ "tema": 15,
+ "titol": "Construcció",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "15acc",
+   "bloc": "Accions i esforços",
+   "titol": "Les accions sobre l'edifici",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Exemples"
+   ],
+   "files": [
+    [
+     "=Permanents",
+     "El pes propi de l'edifici"
+    ],
+    [
+     "=Variables",
+     "Persones, mobiliari, vent i neu"
+    ],
+    [
+     "=Accidentals",
+     "Explosions, impactes i sismes"
+    ]
+   ],
+   "trampes": [
+    "Els fonaments i els pilars",
+    "Les reaccions dels suports"
+   ],
+   "ic": [
+    "🏛️",
+    "👥",
+    "💥"
+   ],
+   "truc": "Sempre hi és, va i ve, o arriba de cop.",
+   "trampa": "(81/18) Es classifiquen per la seva variació en el temps. (81/19.2) El pes propi és permanent."
+  },
+  {
+   "id": "15cad",
+   "bloc": "Accions i esforços",
+   "titol": "De l'acció al col·lapse",
+   "p": "5-7",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=1. Acció",
+     "Força externa sobre l'edifici"
+    ],
+    [
+     "=2. Reacció",
+     "Resposta als suports"
+    ],
+    [
+     "=3. Esforç",
+     "Força interna dins del material"
+    ],
+    [
+     "=4. Deformació",
+     "El material canvia de forma"
+    ],
+    [
+     "=5. Lesió",
+     "Es passa el límit: patologia"
+    ],
+    [
+     "=6. Col·lapse",
+     "S'arriba al límit de resistència"
+    ]
+   ],
+   "trampes": [
+    "Es reforça l'edifici sol",
+    "Pes de la neu"
+   ],
+   "ks": [
+    1,
+    0,
+    10,
+    2,
+    8,
+    9
+   ],
+   "ordre": "En ordre",
+   "truc": "Les reaccions es veuen als extrems de bigues i als peus dels pilars: són els punts clau per apuntalar.",
+   "trampa": "(81/16) Les accions generen esforços, i els esforços, tensions."
+  },
+  {
+   "id": "15esf",
+   "bloc": "Accions i esforços",
+   "titol": "Els 6 esforços",
+   "p": "7-9",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Esforç",
+    "Què fa",
+    "On es troba"
+   ],
+   "files": [
+    [
+     "=Fletxes que estiren una peça pels dos extrems",
+     "Tracció",
+     "Estira",
+     "Tirants i cables"
+    ],
+    [
+     "=Fletxes que empenyen una peça per dalt i per baix",
+     "Compressió",
+     "Aixafa",
+     "Pilars, arcs i fonaments"
+    ],
+    [
+     "=Una peça sobre dos suports que es corba pel mig",
+     "Flexió",
+     "Corba: tracció i compressió alhora",
+     "Bigues i balcons"
+    ],
+    [
+     "=Una peça que gira en sentits contraris als dos extrems",
+     "Torsió",
+     "Retorça",
+     "Pals i mastelers"
+    ],
+    [
+     "=Dues meitats que llisquen l'una sobre l'altra",
+     "Tallant",
+     "Fa lliscar una part sobre l'altra",
+     "Unions cargolades i mènsules"
+    ],
+    [
+     "=Una peça llarga i prima que es corba de costat en comprimir-la",
+     "Vinclament",
+     "Es desvia de costat de cop",
+     "Pilars prims i parets altes"
+    ]
+   ],
+   "trampes": [
+    "Fregament",
+    "Fa girar tot l'edifici"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"62\" y=\"48\" width=\"86\" height=\"34\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M54 65H12M24 53L10 65l14 12M156 65H198M186 53l14 12-14 12\" stroke=\"#c62828\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"88\" y=\"36\" width=\"34\" height=\"58\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M105 4V28M93 18l12 12 12-12M105 126V102M93 112l12-12 12 12\" stroke=\"#c62828\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M22 58Q105 118 188 58\" fill=\"none\" stroke=\"#37474f\" stroke-width=\"16\"/><path d=\"M30 78l-16 28h32zM180 78l-16 28h32z\" fill=\"#546e7a\"/><path d=\"M105 8V62M92 50l13 14 13-14\" stroke=\"#c62828\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"46\" y=\"46\" width=\"118\" height=\"38\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M66 84Q90 65 94 46M96 84Q120 65 124 46M126 84Q150 65 154 46\" fill=\"none\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M30 34q-20 31 0 62M20 86l11 12 8-14M180 96q20-31 0-62M190 44l-11-12-8 14\" stroke=\"#c62828\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"34\" y=\"34\" width=\"106\" height=\"28\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"70\" y=\"66\" width=\"106\" height=\"28\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M4 48H26M16 38l12 10-12 10M206 80H184M194 70l-12 10 12 10\" stroke=\"#c62828\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 26Q142 65 100 106\" fill=\"none\" stroke=\"#37474f\" stroke-width=\"13\"/><path d=\"M100 26V106\" stroke=\"#90a4ae\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><path d=\"M100 2V20M90 12l10 10 10-10M100 129V113M90 121l10-10 10 10\" stroke=\"#c62828\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Vinclament, com quan prems un espagueti pels extrems.",
+   "trampa": "(81/24) Una biga carregada treballa a flexió. (81/21 i 81/19) Peça llarga i comprimida que es corba de costat: vinclament."
+  },
+  {
+   "id": "15mat",
+   "bloc": "Accions i esforços",
+   "titol": "Quin material resisteix bé",
+   "p": "8",
+   "tipus": "taula",
+   "cols": [
+    "Esforç",
+    "Materials que hi van bé"
+   ],
+   "files": [
+    [
+     "=Tracció",
+     "Acer i fusta"
+    ],
+    [
+     "=Compressió",
+     "Pedra, ceràmica i formigó"
+    ],
+    [
+     "=Flexió",
+     "Acer, fusta i formigó armat"
+    ],
+    [
+     "=Torsió",
+     "Acer, i fusta segons la secció"
+    ]
+   ],
+   "trampes": [
+    "Vidre i guix",
+    "Pedra i vidre"
+   ],
+   "ic": [
+    "↔️",
+    "⬇️",
+    "🌉",
+    "🌀"
+   ],
+   "truc": "L'acer va bé per a tot. La pedra, només per aguantar pes.",
+   "trampa": "(81/19) El formigó en massa va bé a compressió i malament a tracció: per això s'arma. (81/18) A compressió, l'acer és el més resistent."
+  },
+  {
+   "id": "15mes",
+   "bloc": "Materials",
+   "titol": "Pasta, morter i formigó",
+   "p": "10",
+   "tipus": "taula",
+   "cols": [
+    "Mescla",
+    "Porta aigua, conglomerant i…"
+   ],
+   "files": [
+    [
+     "=Pasta",
+     "Res més"
+    ],
+    [
+     "=Morter",
+     "Sorra"
+    ],
+    [
+     "=Formigó",
+     "Àrids: grava i sorra"
+    ]
+   ],
+   "trampes": [
+    "Barres d'acer",
+    "Fibres de vidre"
+   ],
+   "ic": [
+    "🥣",
+    "🏖️",
+    "🪨"
+   ],
+   "ordre": "De menys a més ingredients",
+   "truc": "Conglomerant: guix, calç o ciment.",
+   "trampa": "(81/19) Formigó: ciment pòrtland, àrids i aigua. L'acer només és al formigó armat.",
+   "nota": "El detall de grava i sorra surt de l'examen oficial."
+  },
+  {
+   "id": "15mao",
+   "bloc": "Materials",
+   "titol": "Els maons",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Maó",
+    "Nom",
+    "On es fa servir"
+   ],
+   "files": [
+    [
+     "=Un maó ple, sense forats",
+     "Maó massís",
+     "Parets de càrrega antigues"
+    ],
+    [
+     "=Un maó amb molts forats rodons per la cara gran",
+     "Maó calat (gero)",
+     "Parets de càrrega actuals"
+    ],
+    [
+     "=Un maó amb pocs forats grans i quadrats pel costat",
+     "Maó foradat (totxana)",
+     "Envans i tancaments"
+    ]
+   ],
+   "trampes": [
+    "Rajola",
+    "Bigues"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"24\" y=\"24\" width=\"152\" height=\"62\" fill=\"#d1693f\" stroke=\"#7a3216\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"24\" y=\"14\" width=\"152\" height=\"82\" fill=\"#d1693f\" stroke=\"#7a3216\" stroke-width=\"4\"/><circle cx=\"44\" cy=\"34\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"44\" cy=\"55\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"44\" cy=\"76\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"72\" cy=\"34\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"72\" cy=\"55\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"72\" cy=\"76\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"100\" cy=\"34\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"100\" cy=\"55\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"100\" cy=\"76\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"128\" cy=\"34\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"128\" cy=\"55\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"128\" cy=\"76\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"156\" cy=\"34\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"156\" cy=\"55\" r=\"7\" fill=\"#4e1f0d\"/><circle cx=\"156\" cy=\"76\" r=\"7\" fill=\"#4e1f0d\"/></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"24\" y=\"16\" width=\"152\" height=\"78\" fill=\"#d1693f\" stroke=\"#7a3216\" stroke-width=\"4\"/><rect x=\"34\" y=\"25\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"34\" y=\"59\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"81\" y=\"25\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"81\" y=\"59\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"128\" y=\"25\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"128\" y=\"59\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Gero, molts forats i aguanta. Totxana, forats grossos i no aguanta.",
+   "trampa": "(81/21) Una paret de peu i mig fa uns 45 cm.",
+   "nota": "L'ús de cada maó és una orientació (Ampliació): el manual en dona els noms i diu que llegir el gruix ajuda a saber si la paret és portant."
+  },
+  {
+   "id": "15per",
+   "bloc": "Materials",
+   "titol": "Perfils d'acer laminat",
+   "p": "14",
+   "tipus": "taula",
+   "cols": [
+    "Secció",
+    "Lletra",
+    "Nom comercial"
+   ],
+   "files": [
+    [
+     "=Perfil més alt que ample",
+     "I",
+     {
+      "t": "IPE",
+      "alt": [
+       "IPN",
+       "IPE i IPN"
+      ]
+     }
+    ],
+    [
+     "=Perfil tan alt com ample",
+     "H",
+     "HEB"
+    ],
+    [
+     "=Perfil obert per un costat",
+     "U",
+     "UPN"
+    ],
+    [
+     "=Perfil en angle",
+     "L",
+     "Angular"
+    ],
+    [
+     "=Perfil amb un sol peu central",
+     "T",
+     "Perfil en te"
+    ]
+   ],
+   "trampes": [
+    "O",
+    "Barra corrugada"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 150 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M45 14H105V28H82V102H105V116H45V102H68V28H45Z\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 150 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M22 14H36V56H114V14H128V116H114V74H36V116H22Z\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 150 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M48 14H108V30H66V100H108V116H48Z\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 150 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M40 14H58V98H112V116H40Z\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 150 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M26 18H124V36H84V114H66V36H26Z\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "HEB, tan ample com alt: per a pilars. IPE, alt i prim: per a bigues.",
+   "trampa": "(81/25) HEB i (81/21) UPN són perfils d'acer.",
+   "nota": "El manual només dona les lletres (I, H, L, U, T). Els noms comercials surten a l'examen (Ampliació)."
+  },
+  {
+   "id": "15for",
+   "bloc": "Materials",
+   "titol": "Formats dels materials",
+   "p": "11-15",
+   "tipus": "arbre",
+   "arrel": "Materials",
+   "nodes": [
+    {
+     "t": "Pedra",
+     "fix": 1,
+     "k": 7,
+     "f": [
+      {
+       "t": "Carreus"
+      },
+      {
+       "t": "Lloses"
+      }
+     ]
+    },
+    {
+     "t": "Ceràmica",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Teules"
+      },
+      {
+       "t": "Revoltons"
+      },
+      {
+       "t": "Rajoles"
+      }
+     ]
+    },
+    {
+     "t": "Fusta",
+     "fix": 1,
+     "k": 9,
+     "f": [
+      {
+       "t": "Aglomerat"
+      },
+      {
+       "t": "DM"
+      },
+      {
+       "t": "Laminada"
+      }
+     ]
+    },
+    {
+     "t": "Acer",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Barres corrugades"
+      },
+      {
+       "t": "Xapa grecada"
+      }
+     ]
+    },
+    {
+     "t": "Aïllaments",
+     "fix": 1,
+     "k": 10,
+     "f": [
+      {
+       "t": "Llana de roca"
+      },
+      {
+       "t": "XPS i EPS"
+      },
+      {
+       "t": "Cel·lulosa"
+      }
+     ]
+    },
+    {
+     "t": "Impermeabilitzants",
+     "fix": 1,
+     "k": 3,
+     "f": [
+      {
+       "t": "Làmina de PVC"
+      },
+      {
+       "t": "Tela bituminosa"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Guix",
+    "Formigó armat"
+   ],
+   "trampa": "(81/23) El revoltó ceràmic es fa servir en forjats unidireccionals."
+  },
+  {
+   "id": "15foc",
+   "bloc": "Materials",
+   "titol": "Com aguanten el foc",
+   "p": "21-31",
+   "tipus": "taula",
+   "cols": [
+    "Element",
+    "Amb el foc"
+   ],
+   "files": [
+    [
+     "=Forjat de fusta",
+     "Molt vulnerable, pot fallar ràpid"
+    ],
+    [
+     "=Forjat metàl·lic amb revoltons",
+     "Es dilata i en poden caure trossos"
+    ],
+    [
+     "=Forjat de formigó armat",
+     "Aguanta bé si té prou recobriment"
+    ],
+    [
+     "=Pòrtic metàl·lic",
+     "Perd resistència molt de pressa"
+    ],
+    [
+     "=Pòrtic de fusta laminada",
+     "Comportament més previsible"
+    ],
+    [
+     "=Tirants i cables",
+     "S'allarguen i perden tensió"
+    ]
+   ],
+   "trampes": [
+    "No li passa res mai",
+    "Es torna més dur"
+   ],
+   "ic": [
+    "🪵",
+    "🔩",
+    "🧱",
+    "🏭",
+    "🏟️",
+    "🪢"
+   ],
+   "truc": "L'acer avisa poc. La fusta gruixuda avisa més.",
+   "trampa": "Una jàssera metàl·lica sense protegir pot provocar un col·lapse progressiu."
+  },
+  {
+   "id": "15fon",
+   "bloc": "Elements de l'edifici",
+   "titol": "Els fonaments",
+   "p": "16-17",
+   "tipus": "taula",
+   "cols": [
+    "Fonament",
+    "Nom",
+    "On va"
+   ],
+   "files": [
+    [
+     "=Un pilar sobre un bloc de formigó",
+     "Sabata aïllada",
+     "Sota de cada pilar"
+    ],
+    [
+     "=Un mur llarg sobre una base contínua",
+     "Sabata correguda",
+     "Sota d'un mur de càrrega"
+    ],
+    [
+     "=Diversos pilars sobre una sola placa",
+     "Llosa",
+     "A tota la planta, en terreny fluix"
+    ],
+    [
+     "=Un bloc que uneix dos pals clavats a terra",
+     "Encepat",
+     "Uneix pilots i dona rigidesa"
+    ],
+    [
+     "=Pals llargs que arriben a la capa dura",
+     "Pilots",
+     "Arriben a capes fondes i dures"
+    ],
+    [
+     "=Una paret vertical que aguanta terres",
+     "Pantalla o mur de contenció",
+     "Reté terres i fa soterranis"
+    ]
+   ],
+   "trampes": [
+    "Pilastra",
+    "Sobre el forjat"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 52H206\" stroke=\"#6d4c41\" stroke-width=\"5\"/><rect x=\"4\" y=\"54\" width=\"202\" height=\"74\" fill=\"#d7ccc8\"/><rect x=\"92\" y=\"6\" width=\"26\" height=\"72\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"62\" y=\"74\" width=\"86\" height=\"28\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 52H206\" stroke=\"#6d4c41\" stroke-width=\"5\"/><rect x=\"4\" y=\"54\" width=\"202\" height=\"74\" fill=\"#d7ccc8\"/><path d=\"M22 24L42 6H200L180 24Z\" fill=\"#b0bec5\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"22\" y=\"24\" width=\"158\" height=\"54\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"10\" y=\"78\" width=\"182\" height=\"26\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 52H206\" stroke=\"#6d4c41\" stroke-width=\"5\"/><rect x=\"4\" y=\"54\" width=\"202\" height=\"74\" fill=\"#d7ccc8\"/><rect x=\"32\" y=\"6\" width=\"20\" height=\"60\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"95\" y=\"6\" width=\"20\" height=\"60\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"158\" y=\"6\" width=\"20\" height=\"60\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"12\" y=\"64\" width=\"186\" height=\"26\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 52H206\" stroke=\"#6d4c41\" stroke-width=\"5\"/><rect x=\"4\" y=\"54\" width=\"202\" height=\"74\" fill=\"#d7ccc8\"/><rect x=\"92\" y=\"6\" width=\"26\" height=\"52\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"52\" y=\"56\" width=\"106\" height=\"24\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"64\" y=\"80\" width=\"16\" height=\"46\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"130\" y=\"80\" width=\"16\" height=\"46\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 52H206\" stroke=\"#6d4c41\" stroke-width=\"5\"/><rect x=\"4\" y=\"54\" width=\"202\" height=\"74\" fill=\"#d7ccc8\"/><path d=\"M46 40V118l9 9 9-9V40Z\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M96 40V118l9 9 9-9V40Z\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M146 40V118l9 9 9-9V40Z\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"4\" y=\"112\" width=\"202\" height=\"16\" fill=\"#8d6e63\" fill-opacity=\".55\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 24H206V128H4V98H100Z\" fill=\"#d7ccc8\"/><path d=\"M100 24H206M4 98H84\" stroke=\"#6d4c41\" stroke-width=\"5\"/><rect x=\"80\" y=\"12\" width=\"22\" height=\"114\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Pilar, sabata sola. Mur, sabata llarga. Terreny fluix, llosa. Molt fluix, pilots.",
+   "trampa": "(81/25) Els pilots NO són fonament superficial: són profunds, com les pantalles."
+  },
+  {
+   "id": "15jer",
+   "bloc": "Elements de l'edifici",
+   "titol": "El camí de les càrregues",
+   "p": "26-27",
+   "tipus": "taula",
+   "cols": [
+    "Ordre",
+    "Element"
+   ],
+   "files": [
+    [
+     "=1",
+     "Forjat i biguetes"
+    ],
+    [
+     "=2",
+     "Bigues"
+    ],
+    [
+     "=3",
+     "Jàsseres"
+    ],
+    [
+     "=4",
+     "Pilars o murs"
+    ],
+    [
+     "=5",
+     "Fonaments"
+    ],
+    [
+     "=6",
+     "Terreny"
+    ]
+   ],
+   "trampes": [
+    "Envans",
+    "Falsos sostres"
+   ],
+   "ic": [
+    "⬜",
+    "➖",
+    "🟰",
+    "🏛️",
+    "🧱",
+    "🌍"
+   ],
+   "ordre": "De dalt a baix",
+   "truc": "Com més avall, més pes acumula i més greu és si falla.",
+   "trampa": "(81/19.2) Els fonaments reparteixen les càrregues al terreny."
+  },
+  {
+   "id": "15est",
+   "bloc": "Elements de l'edifici",
+   "titol": "Estructural o no",
+   "p": "18-24",
+   "tipus": "arbre",
+   "arrel": "Elements",
+   "nodes": [
+    {
+     "t": "Verticals, estructurals",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Mur de càrrega"
+      },
+      {
+       "t": "Pilar"
+      },
+      {
+       "t": "Pantalla"
+      }
+     ]
+    },
+    {
+     "t": "Horitzontals, estructurals",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Forjat"
+      },
+      {
+       "t": "Biga"
+      },
+      {
+       "t": "Jàssera"
+      },
+      {
+       "t": "Llosa"
+      }
+     ]
+    },
+    {
+     "t": "No estructurals",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Envà"
+      },
+      {
+       "t": "Fals sostre"
+      },
+      {
+       "t": "Revestiment"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Moble",
+    "Extintor"
+   ],
+   "truc": "Si el treus i res no baixa, no era estructural.",
+   "trampa": "(81/19.2 i 81/16) L'envà no és estructural."
+  },
+  {
+   "id": "15ver",
+   "bloc": "Elements de l'edifici",
+   "titol": "Els elements verticals",
+   "p": "19-20",
+   "tipus": "taula",
+   "cols": [
+    "Element",
+    "Com és",
+    "Compte amb"
+   ],
+   "files": [
+    [
+     "=Mur de càrrega",
+     "Continu, de 20 a 60 cm",
+     "Reformes que n'han tret un tros"
+    ],
+    [
+     "=Pilar",
+     "Puntual, el més crític del porticat",
+     "La unió amb el forjat"
+    ],
+    [
+     "=Pantalla",
+     "Mur prim de formigó armat contra vent i sisme",
+     "Esquerdes de tracció o flexió"
+    ],
+    [
+     "=Pilastra",
+     "Reforç puntual dins d'un mur",
+     "Falsa sensació de seguretat"
+    ]
+   ],
+   "trampes": [
+    "Forats al paviment",
+    "Una placa de guix"
+   ],
+   "ic": [
+    "🧱",
+    "🏛️",
+    "🛡️",
+    "📌"
+   ]
+  },
+  {
+   "id": "15hor",
+   "bloc": "Elements de l'edifici",
+   "titol": "Els elements horitzontals",
+   "p": "21-23",
+   "tipus": "taula",
+   "cols": [
+    "Element",
+    "Funció"
+   ],
+   "files": [
+    [
+     "=Forjat",
+     "Fa el sostre i el paviment"
+    ],
+    [
+     "=Biga",
+     "Recull la càrrega del forjat"
+    ],
+    [
+     "=Jàssera",
+     "Biga principal: agrupa la d'altres bigues"
+    ],
+    [
+     "=Llosa",
+     "Placa contínua, sense biguetes"
+    ]
+   ],
+   "trampes": [
+    "Separa habitacions",
+    "Reté terres"
+   ],
+   "ic": [
+    "⬜",
+    "➖",
+    "🟰",
+    "▭"
+   ],
+   "truc": "Jàssera, la cap de les bigues."
+  },
+  {
+   "id": "15sis",
+   "bloc": "Sistemes constructius",
+   "titol": "Els sistemes estructurals",
+   "p": "27-32",
+   "tipus": "taula",
+   "cols": [
+    "Sistema",
+    "Nom",
+    "Llum",
+    "On"
+   ],
+   "files": [
+    [
+     "=Parets gruixudes que aguanten els sostres",
+     "Murs de càrrega",
+     "4–8 m",
+     "Cases de cos i edificis antics"
+    ],
+    [
+     "=Pilars prims i plaques horitzontals",
+     "Pilars i forjats",
+     "4–8 m",
+     "Edificis des dels anys 70"
+    ],
+    [
+     "=Una nau ampla amb coberta inclinada i sense pilars al mig",
+     "Pòrtics",
+     "Més de 8 m",
+     "Naus i pavellons"
+    ]
+   ],
+   "trampes": [
+    "2–3 m",
+    "Volta de canó"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 124H206\" stroke=\"#37474f\" stroke-width=\"5\"/><rect x=\"16\" y=\"12\" width=\"26\" height=\"110\" fill=\"#bc8f7f\" stroke=\"#5d4037\" stroke-width=\"4\"/><rect x=\"92\" y=\"12\" width=\"26\" height=\"110\" fill=\"#bc8f7f\" stroke=\"#5d4037\" stroke-width=\"4\"/><rect x=\"168\" y=\"12\" width=\"26\" height=\"110\" fill=\"#bc8f7f\" stroke=\"#5d4037\" stroke-width=\"4\"/><path d=\"M42 20H92M118 20H168\" stroke=\"#5d4037\" stroke-width=\"7\"/><path d=\"M42 68H92M118 68H168\" stroke=\"#5d4037\" stroke-width=\"7\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 124H206\" stroke=\"#37474f\" stroke-width=\"5\"/><rect x=\"22\" y=\"14\" width=\"12\" height=\"108\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"74\" y=\"14\" width=\"12\" height=\"108\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"126\" y=\"14\" width=\"12\" height=\"108\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"178\" y=\"14\" width=\"12\" height=\"108\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"10\" y=\"8\" width=\"192\" height=\"12\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/><rect x=\"10\" y=\"62\" width=\"192\" height=\"12\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 124H206\" stroke=\"#37474f\" stroke-width=\"5\"/><path d=\"M28 122V54L105 16L182 54V122\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"13\" stroke-linejoin=\"round\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "La llum és la distància entre suports.",
+   "trampa": "(81/21) L'estructura porticada substitueix els murs per pilars i jàsseres."
+  },
+  {
+   "id": "15pun",
+   "bloc": "Sistemes constructius",
+   "titol": "El punt feble de cada sistema",
+   "p": "28-32",
+   "tipus": "taula",
+   "cols": [
+    "Sistema",
+    "Punt crític"
+   ],
+   "files": [
+    [
+     "=Murs de càrrega",
+     "Obertures i reformes al mur"
+    ],
+    [
+     "=Pilars i forjats",
+     "La unió entre pilar i forjat"
+    ],
+    [
+     "=Pòrtic metàl·lic",
+     "L'acer calent col·lapsa de cop"
+    ],
+    [
+     "=Pòrtic prefabricat de formigó",
+     "Els suports i les unions"
+    ]
+   ],
+   "trampes": [
+    "Els envans interiors",
+    "La pintura de la façana"
+   ],
+   "ic": [
+    "🧱",
+    "🏛️",
+    "🏭",
+    "🏗️"
+   ],
+   "trampa": "En un pòrtic, si falla un sol element pot caure tota la coberta."
+  },
+  {
+   "id": "15prt",
+   "bloc": "Sistemes constructius",
+   "titol": "Les tres parts d'un edifici",
+   "p": "25",
+   "tipus": "taula",
+   "cols": [
+    "Part",
+    "Funció",
+    "Exemples"
+   ],
+   "files": [
+    [
+     "=Estructura",
+     "Aguantar l'edifici",
+     "Fonaments, pilars i forjats"
+    ],
+    [
+     "=Tancaments",
+     "Protegir de l'exterior",
+     "Façana i coberta"
+    ],
+    [
+     "=Divisions internes",
+     "Organitzar l'espai",
+     "Envans i falsos sostres"
+    ]
+   ],
+   "trampes": [
+    "Escalfar l'edifici",
+    "Ascensor i escales"
+   ],
+   "ic": [
+    "🦴",
+    "🧥",
+    "🚪"
+   ],
+   "truc": "Ossos, abric i habitacions."
+  }
+ ]
+}
