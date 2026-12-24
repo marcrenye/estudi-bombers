@@ -1,0 +1,407 @@
+{
+ "tema": 31,
+ "titol": "Salvaments en el medi natural",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "31gru",
+   "bloc": "El medi i els grups",
+   "titol": "Els grups",
+   "p": "4-6",
+   "tipus": "taula",
+   "cols": [
+    "Grup",
+    "Què fa",
+    "Dades"
+   ],
+   "files": [
+    [
+     "=GRAE",
+     "Rescat de muntanya i aquàtic",
+     "Des de 1997"
+    ],
+    [
+     "=GRCR",
+     "Gossos de recerca",
+     "Neix el 2007; seus a Lleida i Vic"
+    ],
+    [
+     "=GEM",
+     "Assistència mèdica",
+     "Va amb el GRAE"
+    ]
+   ],
+   "trampes": [
+    "Investiga incendis",
+    "Des de 1960"
+   ],
+   "ks": [
+    1,
+    9,
+    8
+   ],
+   "truc": "GRM + GRS = GRAE: muntanya i subaquàtic es van ajuntar.",
+   "trampa": "GRAE de muntanya: Cerdanyola, Olot, la Seu d'Urgell i Valls. El subaquàtic, a Cerdanyola."
+  },
+  {
+   "id": "31tip",
+   "bloc": "El medi i els grups",
+   "titol": "Quin tipus de servei és",
+   "p": "10-13",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Servei"
+   ],
+   "files": [
+    [
+     "=Ferit dalt d'una paret",
+     "Rescat"
+    ],
+    [
+     "=Treure gent abans d'una allau",
+     "Evacuació"
+    ],
+    [
+     "=Perdut il·lès: l'indiquem per telèfon",
+     "Guiatge"
+    ],
+    [
+     "=Perdut il·lès: hi va una dotació",
+     "Acompanyament"
+    ],
+    [
+     "=Desaparegut, sense contacte",
+     "Recerca"
+    ]
+   ],
+   "trampes": [
+    "Assistència tècnica"
+   ],
+   "ic": [
+    "🤕",
+    "🚶",
+    "📱",
+    "🧑‍🚒",
+    "❓"
+   ],
+   "truc": "Guiatge, des de lluny. Acompanyament, al costat."
+  },
+  {
+   "id": "31res",
+   "bloc": "El medi i els grups",
+   "titol": "On és el rescat i què cal",
+   "p": "10-12",
+   "tipus": "taula",
+   "cols": [
+    "Escena",
+    "Lloc",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Escalador",
+     "Paret o cinglera",
+     "Cordes i politges"
+    ],
+    [
+     "=Riu entre roques",
+     "Barranc",
+     "Neoprè i compte amb la hipotèrmia"
+    ],
+    [
+     "=Ratpenat i forat",
+     "Cova",
+     "Fosca, freda i inundable"
+    ],
+    [
+     "=Muntanya nevada",
+     "Neu i allaus",
+     "DVA, sonda i pala"
+    ]
+   ],
+   "trampes": [
+    "Platja",
+    "Bicicleta"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🧗</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⛰️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏞️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💧</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🦇</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🕳️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏔️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">❄️</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Amb víctimes sota la neu: DVA, sonda, pala i gos."
+  },
+  {
+   "id": "31met",
+   "bloc": "El medi i els grups",
+   "titol": "Què fa el mal temps",
+   "p": "7-8",
+   "tipus": "taula",
+   "cols": [
+    "Fenomen",
+    "Problema"
+   ],
+   "files": [
+    [
+     "=Boira",
+     "No es veu; l'helicòpter no pot"
+    ],
+    [
+     "=Pluja",
+     "Esllavissades i relliscades"
+    ],
+    [
+     "=Neu i glaç",
+     "Caigudes i allaus"
+    ],
+    [
+     "=Vent fort",
+     "Limita l'helicòpter i la comunicació"
+    ],
+    [
+     "=Calor",
+     "Deshidratació"
+    ]
+   ],
+   "trampes": [
+    "Millora l'accés",
+    "Cap efecte"
+   ],
+   "ic": [
+    "🌫️",
+    "🌧️",
+    "❄️",
+    "💨",
+    "🥵"
+   ],
+   "trampa": "Sempre cal un pla B: una ruta alternativa per entrar i per sortir."
+  },
+  {
+   "id": "31cor",
+   "bloc": "Maniobres amb cordes",
+   "titol": "Les maniobres",
+   "p": "15-17",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Maniobra",
+    "Per a què"
+   ],
+   "files": [
+    [
+     "=Persona a la corda que va cap avall",
+     "Ràpel",
+     "Baixar amb fre"
+    ],
+    [
+     "=Persona a la corda que va cap amunt",
+     "Ascens per corda fixa",
+     "Pujar amb puny i pedal"
+    ],
+    [
+     "=Persona penjada d'una politja sobre un riu",
+     "Tirolina",
+     "Creuar un riu o un barranc"
+    ],
+    [
+     "=Persona dreta al costat d'una corda horitzontal",
+     "Passamans",
+     "Caminar assegurat per una zona exposada"
+    ]
+   ],
+   "trampes": [
+    "Polispast",
+    "Multiplicar la força"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 20H76V140H0z\" fill=\"#795548\"/><circle cx=\"70\" cy=\"16\" r=\"6\" fill=\"#111\"/><path d=\"M70 16L100 30V130\" stroke=\"#1e88e5\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"100\" cy=\"56\" r=\"8\" fill=\"#ffcc80\" stroke=\"#333\"/><path d=\"M100 64v22M100 69l-9 9M100 69l9 9M100 86l-7 14M100 86l7 14\" stroke=\"#c62828\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M146 46V102M138 93L146 102L154 93\" stroke=\"#1f7a3d\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 20H76V140H0z\" fill=\"#795548\"/><circle cx=\"70\" cy=\"16\" r=\"6\" fill=\"#111\"/><path d=\"M70 16L100 30V130\" stroke=\"#1e88e5\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"100\" cy=\"56\" r=\"8\" fill=\"#ffcc80\" stroke=\"#333\"/><path d=\"M100 64v22M100 69l-9 9M100 69l9 9M100 86l-7 14M100 86l7 14\" stroke=\"#c62828\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M146 102V46M138 55L146 46L154 55\" stroke=\"#1f7a3d\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 40H46V140H0zM154 40H200V140H154z\" fill=\"#795548\"/><path d=\"M30 34Q100 50 170 34\" stroke=\"#1e88e5\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"100\" cy=\"42\" r=\"8\" fill=\"#fdd835\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M100 50V62\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"66\" r=\"8\" fill=\"#ffcc80\" stroke=\"#333\"/><path d=\"M100 74v22M100 79l-9 9M100 79l9 9M100 96l-7 14M100 96l7 14\" stroke=\"#c62828\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M50 132q10-8 20 0t20 0t20 0t20 0t20 0\" stroke=\"#1e88e5\" stroke-width=\"4\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 104L200 84V140H0z\" fill=\"#795548\"/><path d=\"M14 66L186 44\" stroke=\"#1e88e5\" stroke-width=\"5\"/><circle cx=\"14\" cy=\"66\" r=\"7\" fill=\"#111\"/><circle cx=\"186\" cy=\"44\" r=\"7\" fill=\"#111\"/><circle cx=\"100\" cy=\"46\" r=\"8\" fill=\"#ffcc80\" stroke=\"#333\"/><path d=\"M100 54v22M100 59l-9 9M100 59l9 9M100 76l-7 14M100 76l7 14\" stroke=\"#c62828\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M100 62L112 54\" stroke=\"#111\" stroke-width=\"3\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "A la tirolina vas penjat; al passamans hi camines.",
+   "trampa": "Ancoratge natural: arbre o roca. Artificial: pitó, parabolt, espit, friend o tascó."
+  },
+  {
+   "id": "31rec",
+   "bloc": "Buscar persones",
+   "titol": "Tipus de recerca",
+   "p": "18-21",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix (vermell, bombers)",
+    "Recerca",
+    "Quan"
+   ],
+   "files": [
+    [
+     "=Bombers pel camí, separats",
+     "Extensiva",
+     "Primeres hores, si es pot moure"
+    ],
+    [
+     "=Bombers a banda i banda del camí",
+     "Per línies naturals",
+     "Persona quieta a prop del camí"
+    ],
+    [
+     "=Fila de bombers que avança junta",
+     "Per sectors",
+     "Escombrar-ho tot: lent i amb molta gent"
+    ],
+    [
+     "=Bombers que miren cases concretes",
+     "Punts probables",
+     "Masies i llocs habituals"
+    ],
+    [
+     "=Bombers en rotllana que es tanca",
+     "Per contenció",
+     "Nens petits, amb molta gent de cop"
+    ]
+   ],
+   "trampes": [
+    "Subaquàtica",
+    "Per telèfon"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><rect width=\"200\" height=\"140\" fill=\"#c8e6c9\"/><path d=\"M0 110C60 100 50 40 110 50S160 20 200 20\" stroke=\"#fff3e0\" stroke-width=\"14\" fill=\"none\"/><circle cx=\"26\" cy=\"104\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"108\" cy=\"50\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"182\" cy=\"21\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M40 100Q56 84 66 66\" stroke=\"#c62828\" stroke-width=\"4\" stroke-dasharray=\"7 5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><rect width=\"200\" height=\"140\" fill=\"#c8e6c9\"/><path d=\"M0 110C60 100 50 40 110 50S160 20 200 20\" stroke=\"#fff3e0\" stroke-width=\"14\" fill=\"none\"/><circle cx=\"30\" cy=\"84\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"44\" cy=\"120\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"40\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"88\" cy=\"74\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"30\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"136\" cy=\"64\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><rect width=\"200\" height=\"140\" fill=\"#c8e6c9\"/><rect x=\"24\" y=\"14\" width=\"152\" height=\"112\" fill=\"none\" stroke=\"#1f7a3d\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/><circle cx=\"44\" cy=\"108\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M44 98L44 72\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"66\" cy=\"108\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M66 98L66 72\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"88\" cy=\"108\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M88 98L88 72\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"110\" cy=\"108\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M110 98L110 72\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"132\" cy=\"108\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M132 98L132 72\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"154\" cy=\"108\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M154 98L154 72\" stroke=\"#c62828\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><rect width=\"200\" height=\"140\" fill=\"#c8e6c9\"/><text x=\"44\" y=\"56\" font-size=\"34\">🏚️</text><text x=\"122\" y=\"108\" font-size=\"34\">🏠</text><circle cx=\"38\" cy=\"64\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"110\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><rect width=\"200\" height=\"140\" fill=\"#c8e6c9\"/><path d=\"M182.0 70.0L158.0 70.0\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"182.0\" cy=\"70.0\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M157.9827560572969 109.59797974644665L141.01219330881975 96.8700576850888\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"157.9827560572969\" cy=\"109.59797974644665\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M100.0 126.0L100.0 108.0\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"100.0\" cy=\"126.0\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M42.01724394270311 109.59797974644667L58.987806691180246 96.87005768508881\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"42.01724394270311\" cy=\"109.59797974644667\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M18.0 70.0L42.0 70.0\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"18.0\" cy=\"70.0\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M42.01724394270309 30.402020253553346L58.98780669118023 43.1299423149112\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"42.01724394270309\" cy=\"30.402020253553346\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M99.99999999999999 14.0L99.99999999999999 32.0\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"99.99999999999999\" cy=\"14.0\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M157.98275605729688 30.40202025355333L141.01219330881975 43.12994231491119\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"157.98275605729688\" cy=\"30.40202025355333\" r=\"7\" fill=\"#c62828\" stroke=\"#fff\" stroke-width=\"2\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Pel camí, vora del camí, en fila, a les cases o en rotllana."
+  },
+  {
+   "id": "31com",
+   "bloc": "Buscar persones",
+   "titol": "Compara les recerques",
+   "p": "18-21",
+   "tipus": "taula",
+   "cols": [
+    "Recerca",
+    "Personal",
+    "Velocitat o detall"
+   ],
+   "files": [
+    [
+     "=Extensiva",
+     "Poc",
+     "Molta cobertura, molt ràpida"
+    ],
+    [
+     "=Per línies naturals",
+     "Més",
+     "Ràpida i bona de nit"
+    ],
+    [
+     "=Per sectors",
+     "Molt",
+     "Lenta i molt minuciosa"
+    ],
+    [
+     "=Punts probables",
+     "Poc, també",
+     "Mitjana i bona de nit"
+    ]
+   ],
+   "trampes": [
+    "Cap",
+    "Impossible de nit"
+   ],
+   "ks": [
+    0,
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "31can",
+   "bloc": "Buscar persones",
+   "titol": "El gos: rastreig o venteig",
+   "p": "22",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Rastreig",
+    "Venteig"
+   ],
+   "files": [
+    [
+     "=Què olora",
+     "El rastre d'una persona",
+     "L'aire de la zona"
+    ],
+    [
+     "=Què necessita",
+     "Una peça de roba",
+     "Zona buida de gent"
+    ],
+    [
+     "=Què s'ha de protegir",
+     "L'últim punt on va ser vista",
+     "=—"
+    ]
+   ],
+   "trampes": [
+    "Un mapa",
+    "Molta gent al voltant"
+   ],
+   "ic": [
+    "👃",
+    "👕",
+    "📍"
+   ],
+   "truc": "Rastreig, nas a terra. Venteig, nas al vent."
+  },
+  {
+   "id": "31org",
+   "bloc": "Buscar persones",
+   "titol": "Organitzar la recerca",
+   "p": "23-24",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Protegir l'últim punt d'albirament (UPA)"
+    ],
+    [
+     "=2",
+     "Muntar el centre de comandament, lluny de l'UPA"
+    ],
+    [
+     "=3",
+     "Definir l'àrea de recerca"
+    ],
+    [
+     "=4",
+     "Donar un sector a cada equip"
+    ],
+    [
+     "=5",
+     "Coordinar tots els cossos"
+    ],
+    [
+     "=6",
+     "Registrar-ho tot"
+    ]
+   ],
+   "trampes": [
+    "Entrar tots a l'UPA",
+    "Esperar 48 hores"
+   ],
+   "ordre": "En ordre",
+   "trampa": "El comandament va a prop de la zona, però lluny de l'UPA: si s'hi passa, s'espatlla el rastre."
+  }
+ ]
+}
