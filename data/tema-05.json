@@ -1,0 +1,276 @@
+{
+ "tema": 5,
+ "titol": "Política lingüística",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "5ll",
+   "bloc": "Principis",
+   "titol": "La llei en un cop d'ull",
+   "p": "1-2",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Quina llei és",
+     "1/1998, de 7 de gener"
+    ],
+    [
+     "=Desenvolupa",
+     "L'article 3 de l'Estatut"
+    ],
+    [
+     "=Llengua pròpia",
+     "Català"
+    ],
+    [
+     "=Llengües oficials",
+     "Català i castellà"
+    ],
+    [
+     "=Llengua de la Vall d'Aran",
+     "Aranès"
+    ],
+    [
+     "=Autoritat lingüística",
+     "Institut d'Estudis Catalans"
+    ]
+   ],
+   "trampes": [
+    "17/2015",
+    "Només el castellà",
+    "Reial Acadèmia"
+   ],
+   "ic": [
+    "📜",
+    "🔗",
+    "🟨",
+    "🗣️",
+    "⛰️",
+    "📚"
+   ],
+   "trampa": "Pròpia n'hi ha una; oficials, dues.",
+   "nota": "Desenvolupa l'Estatut de 1979, que era el vigent el 1998 (Ampliació)."
+  },
+  {
+   "id": "5art",
+   "bloc": "Principis",
+   "titol": "Articles clau",
+   "p": "1-6",
+   "tipus": "taula",
+   "cols": [
+    "Article",
+    "De què va"
+   ],
+   "files": [
+    [
+     "=1",
+     "Objecte"
+    ],
+    [
+     "=2",
+     "La llengua pròpia"
+    ],
+    [
+     "=3",
+     "Les llengües oficials"
+    ],
+    [
+     "=4",
+     "Els drets lingüístics"
+    ],
+    [
+     "=6",
+     "La unitat de la llengua"
+    ],
+    [
+     "=8",
+     "La publicació de les normes"
+    ],
+    [
+     "=9",
+     "Llengua de les administracions"
+    ],
+    [
+     "=11",
+     "Capacitació del personal"
+    ],
+    [
+     "=12",
+     "L'Administració de l'Estat"
+    ],
+    [
+     "=13",
+     "Les actuacions judicials"
+    ],
+    [
+     "=14",
+     "Els documents públics"
+    ],
+    [
+     "=16",
+     "Els convenis col·lectius"
+    ],
+    [
+     "=17",
+     "Els registres públics"
+    ]
+   ],
+   "trampes": [
+    "Les multes",
+    "El transport"
+   ],
+   "ordre": "Per article"
+  },
+  {
+   "id": "5dre",
+   "bloc": "Principis",
+   "titol": "Drets i obligacions",
+   "p": "2-4",
+   "tipus": "arbre",
+   "arrel": "Qui",
+   "nodes": [
+    {
+     "t": "Qualsevol persona té dret a",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Conèixer les dues llengües"
+      },
+      {
+       "t": "Ser atesa en la que triï"
+      },
+      {
+       "t": "No ser discriminada"
+      }
+     ]
+    },
+    {
+     "t": "L'Administració ha de",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Fer servir el català internament"
+      },
+      {
+       "t": "Traduir gratis si t'ho demanen"
+      },
+      {
+       "t": "Exigir català per entrar-hi"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Pagar la traducció",
+    "Parlar només una llengua"
+   ],
+   "trampa": "Demanar la traducció no costa diners, no pot fer-te cap perjudici i no atura els terminis."
+  },
+  {
+   "id": "5que",
+   "bloc": "Quina llengua toca",
+   "titol": "En quina llengua es fa",
+   "p": "3-6",
+   "tipus": "taula",
+   "cols": [
+    "Document",
+    "Llengua"
+   ],
+   "files": [
+    [
+     "=Lleis al DOGC",
+     "Català i castellà alhora"
+    ],
+    [
+     "=Entre administracions catalanes",
+     "Català"
+    ],
+    [
+     "=Notificació a un ciutadà",
+     "Català, o castellà si ho demana"
+    ],
+    [
+     "=Escrit que presenta un ciutadà",
+     "La que vulgui"
+    ],
+    [
+     "=Judici",
+     "Qualsevol de les dues, sense traduir"
+    ],
+    [
+     "=Xecs i talonaris",
+     "Català, com a mínim"
+    ],
+    [
+     "=Formularis dels registres",
+     "Almenys, en català"
+    ],
+    [
+     "=Contracte d'adhesió",
+     "La que triï el consumidor"
+    ]
+   ],
+   "trampes": [
+    "Anglès",
+    "Llatí"
+   ],
+   "ic": [
+    "📰",
+    "🏛️",
+    "✉️",
+    "🙋",
+    "⚖️",
+    "💳",
+    "🗂️",
+    "🖊️"
+   ]
+  },
+  {
+   "id": "5aco",
+   "bloc": "Quina llengua toca",
+   "titol": "I si no hi ha acord?",
+   "p": "5",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Llengua"
+   ],
+   "files": [
+    [
+     "=Document públic: hi ha acord",
+     "La que han triat"
+    ],
+    [
+     "=Document públic: ningú no tria",
+     "Català"
+    ],
+    [
+     "=Document públic: no hi ha acord",
+     "En totes dues"
+    ],
+    [
+     "=Conveni col·lectiu: no hi ha acord",
+     "En totes dues, per separat"
+    ]
+   ],
+   "trampes": [
+    "Castellà",
+    "La del notari"
+   ],
+   "ks": [
+    1,
+    0,
+    2,
+    8
+   ],
+   "truc": "Si callen, català. Si discuteixen, totes dues.",
+   "trampa": "No triar no és el mateix que no posar-se d'acord."
+  }
+ ]
+}
