@@ -1,5 +1,5 @@
 {
- "versio": "1.27",
+ "versio": "1.28",
  "temes": [
   {
    "tema": 1,
@@ -8,6 +8,10 @@
   {
    "tema": 2,
    "fitxer": "tema-02.json"
+  },
+  {
+   "tema": 3,
+   "fitxer": "tema-03.json"
   },
   {
    "tema": 6,

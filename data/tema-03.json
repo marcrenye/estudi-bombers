@@ -1,0 +1,1073 @@
+{
+ "tema": 3,
+ "titol": "Prevenció de riscos laborals i EPI",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "3def",
+   "bloc": "La llei 31/1995",
+   "titol": "Definicions",
+   "p": "4",
+   "tipus": "taula",
+   "cols": [
+    "Paraula",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=Prevenció",
+     "Activitats per evitar o reduir els riscos"
+    ],
+    [
+     "=Risc laboral",
+     "Possibilitat de patir un dany per la feina"
+    ],
+    [
+     "=Dany derivat del treball",
+     "Malaltia o lesió que ja s'ha patit"
+    ],
+    [
+     "=Risc greu i imminent",
+     "Probable en un futur immediat i amb dany greu"
+    ],
+    [
+     "=Equip de treball",
+     "Qualsevol màquina, aparell o instal·lació"
+    ],
+    [
+     "=EPI",
+     "El que porta el treballador per protegir-se"
+    ]
+   ],
+   "trampes": [
+    "Accident de cap de setmana",
+    "Multa de la inspecció"
+   ],
+   "ic": [
+    "🛡️",
+    "🎲",
+    "🤕",
+    "⏰",
+    "🛠️",
+    "⛑️"
+   ],
+   "truc": "Risc: pot passar. Dany: ja ha passat.",
+   "trampa": "La gravetat d'un risc surt de dues coses: probabilitat i severitat."
+  },
+  {
+   "id": "3amb",
+   "bloc": "La llei 31/1995",
+   "titol": "A qui s'aplica",
+   "p": "3",
+   "tipus": "arbre",
+   "arrel": "Llei 31/1995",
+   "nodes": [
+    {
+     "t": "S'aplica",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Empreses privades"
+      },
+      {
+       "t": "Funcionaris i laborals"
+      },
+      {
+       "t": "Cooperatives"
+      }
+     ]
+    },
+    {
+     "t": "No s'aplica, però inspira",
+     "fix": 1,
+     "k": 7,
+     "f": [
+      {
+       "t": "Policia i duanes"
+      },
+      {
+       "t": "Protecció civil en catàstrofes"
+      },
+      {
+       "t": "Forces armades"
+      }
+     ]
+    },
+    {
+     "t": "Amb particularitats",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Centres penitenciaris"
+      },
+      {
+       "t": "Establiments militars"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Turistes",
+    "Estudiants de primària"
+   ],
+   "trampa": "Als bombers sí que se'ls aplica en general: l'excepció és el greu risc, la catàstrofe o la calamitat pública.",
+   "nota": "Des del setembre de 2022, el treball a la llar també té dret a protecció."
+  },
+  {
+   "id": "3pri",
+   "bloc": "La llei 31/1995",
+   "titol": "Els 9 principis de l'acció preventiva",
+   "p": "5",
+   "tipus": "taula",
+   "cols": [
+    "Ordre",
+    "Principi"
+   ],
+   "files": [
+    [
+     "=1",
+     "Evitar els riscos"
+    ],
+    [
+     "=2",
+     "Avaluar els que no es poden evitar"
+    ],
+    [
+     "=3",
+     "Combatre'ls en l'origen"
+    ],
+    [
+     "=4",
+     "Adaptar la feina a la persona"
+    ],
+    [
+     "=5",
+     "Tenir en compte l'evolució de la tècnica"
+    ],
+    [
+     "=6",
+     "Substituir el perillós"
+    ],
+    [
+     "=7",
+     "Planificar la prevenció"
+    ],
+    [
+     "=8",
+     "Protecció col·lectiva abans que individual"
+    ],
+    [
+     "=9",
+     "Donar instruccions"
+    ]
+   ],
+   "trampes": [
+    "Donar EPI a tothom",
+    "Adaptar la persona a la feina"
+   ],
+   "ordre": "En l'ordre de la llei (article 15)",
+   "truc": "EV-AV-COM-AD-TEC-SU-PLA-COL-IN.",
+   "trampa": "El primer sempre és EVITAR. L'EPI és l'últim recurs: ho han preguntat 3 vegades."
+  },
+  {
+   "id": "3art",
+   "bloc": "La llei 31/1995",
+   "titol": "Articles clau",
+   "p": "3-15",
+   "tipus": "taula",
+   "cols": [
+    "Article",
+    "De què va"
+   ],
+   "files": [
+    [
+     "=14",
+     "Dret a una protecció eficaç"
+    ],
+    [
+     "=15",
+     "Principis de l'acció preventiva"
+    ],
+    [
+     "=16",
+     "Pla i avaluació de riscos"
+    ],
+    [
+     "=17",
+     "Equips de treball i EPI"
+    ],
+    [
+     "=18",
+     "Informació i consulta"
+    ],
+    [
+     "=19",
+     "Formació"
+    ],
+    [
+     "=20",
+     "Mesures d'emergència"
+    ],
+    [
+     "=21",
+     "Risc greu i imminent"
+    ],
+    [
+     "=22",
+     "Vigilància de la salut"
+    ],
+    [
+     "=29",
+     "Obligacions dels treballadors"
+    ],
+    [
+     "=35",
+     "Delegats de prevenció"
+    ],
+    [
+     "=38",
+     "Comitè de seguretat i salut"
+    ]
+   ],
+   "trampes": [
+    "Vacances",
+    "Dret de vaga"
+   ],
+   "ordre": "Per article"
+  },
+  {
+   "id": "3pla",
+   "bloc": "La llei 31/1995",
+   "titol": "El pla de prevenció",
+   "p": "6 · 8",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Els 2 instruments del pla",
+     "Avaluació i planificació"
+    ],
+    [
+     "=Quan es revisa l'avaluació",
+     "Si canvia la feina o hi ha un dany"
+    ],
+    [
+     "=Qui en respon",
+     "L'empresari"
+    ],
+    [
+     "=Accidents que s'han d'apuntar",
+     "Els que causen baixa de més d'1 dia"
+    ]
+   ],
+   "trampes": [
+    "El treballador",
+    "Cada 10 anys",
+    "Els de més d'1 mes"
+   ],
+   "ic": [
+    "📋",
+    "🔄",
+    "👔",
+    "📝"
+   ]
+  },
+  {
+   "id": "3for",
+   "bloc": "Drets i obligacions",
+   "titol": "La formació",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Quan es fa",
+     "Al contractar i quan hi ha canvis"
+    ],
+    [
+     "=Com és",
+     "Teòrica i pràctica"
+    ],
+    [
+     "=En quin horari",
+     "Dins la jornada, si es pot"
+    ],
+    [
+     "=Si es fa fora de la jornada",
+     "Les hores es descompten de la jornada"
+    ]
+   ],
+   "trampes": [
+    "Només als 5 anys",
+    "Sempre en dissabte",
+    "No compten"
+   ],
+   "ic": [
+    "📅",
+    "📚",
+    "⏰",
+    "➖"
+   ],
+   "trampa": "Preguntat dues vegades (81/19 i 81/21): contractació, canvi de funcions, noves tecnologies o equips nous."
+  },
+  {
+   "id": "3gre",
+   "bloc": "Drets i obligacions",
+   "titol": "Risc greu i imminent",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Qui",
+    "Què pot fer"
+   ],
+   "files": [
+    [
+     "=L'empresari",
+     "Informar i deixar aturar la feina"
+    ],
+    [
+     "=El treballador",
+     "Parar i marxar"
+    ],
+    [
+     "=Els representants, per majoria",
+     "Paralitzar l'activitat"
+    ],
+    [
+     "=L'autoritat laboral",
+     "Anul·lar o ratificar en 24 hores"
+    ]
+   ],
+   "trampes": [
+    "Obligar a continuar",
+    "Ratificar en 15 dies"
+   ],
+   "ic": [
+    "👔",
+    "🏃",
+    "🗳️",
+    "🏛️"
+   ]
+  },
+  {
+   "id": "3sal",
+   "bloc": "Drets i obligacions",
+   "titol": "Salut, maternitat i menors",
+   "p": "8-9",
+   "tipus": "taula",
+   "cols": [
+    "Tema",
+    "Regla"
+   ],
+   "files": [
+    [
+     "=Reconeixement mèdic",
+     "Amb consentiment, amb excepcions"
+    ],
+    [
+     "=Dades mèdiques",
+     "Confidencials"
+    ],
+    [
+     "=Embaràs amb risc",
+     "Primer, adaptar el lloc"
+    ],
+    [
+     "=Si no es pot adaptar",
+     "Canviar de lloc i, al final, suspensió"
+    ],
+    [
+     "=Lactància protegida",
+     "Fins als 9 mesos"
+    ],
+    [
+     "=Treballador d'ETT",
+     "La mateixa protecció"
+    ],
+    [
+     "=Qui forma el treballador d'ETT",
+     "L'ETT"
+    ]
+   ],
+   "trampes": [
+    "Sempre obligatori",
+    "Fins als 3 anys",
+    "Acomiadament"
+   ],
+   "ic": [
+    "🩺",
+    "🔒",
+    "🤰",
+    "🔁",
+    "🍼",
+    "⏳",
+    "🏢"
+   ],
+   "trampa": "ETT: forma i vigila la salut. Empresa usuària: respon de les condicions de treball.",
+   "nota": "El temari diu article 25 per a la maternitat; a la llei és l'article 26."
+  },
+  {
+   "id": "3obl",
+   "bloc": "Drets i obligacions",
+   "titol": "De qui és l'obligació",
+   "p": "5-10",
+   "tipus": "arbre",
+   "arrel": "Qui ho ha de fer",
+   "nodes": [
+    {
+     "t": "Empresari",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Donar EPI gratuïts"
+      },
+      {
+       "t": "Avaluar els riscos"
+      },
+      {
+       "t": "Formar i informar"
+      },
+      {
+       "t": "Preparar les emergències"
+      }
+     ]
+    },
+    {
+     "t": "Treballador",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Usar bé l'EPI"
+      },
+      {
+       "t": "Avisar d'una situació de risc"
+      },
+      {
+       "t": "Vetllar per la pròpia seguretat"
+      },
+      {
+       "t": "Cooperar amb l'empresari"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Comprar-se el casc",
+    "Fer de metge"
+   ],
+   "truc": "L'empresari dona; el treballador usa i avisa."
+  },
+  {
+   "id": "3mod",
+   "bloc": "Prevenció i participació",
+   "titol": "Com s'organitza la prevenció",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Opció",
+    "Condició"
+   ],
+   "files": [
+    [
+     "=L'empresari ho fa ell mateix",
+     "Fins a 10 treballadors"
+    ],
+    [
+     "=L'empresari, amb un sol centre",
+     "Fins a 25 treballadors"
+    ],
+    [
+     "=Treballadors designats",
+     "Capacitat, temps i mitjans"
+    ],
+    [
+     "=Servei de prevenció propi o aliè",
+     "Si els designats no basten"
+    ],
+    [
+     "=Si no es contracta una entitat aliena",
+     "Auditoria externa"
+    ]
+   ],
+   "trampes": [
+    "Fins a 100 treballadors",
+    "Mai no cal control"
+   ],
+   "ic": [
+    "👔",
+    "🏬",
+    "👷",
+    "🧑‍🔬",
+    "🔍"
+   ],
+   "truc": "10 en general, 25 si només hi ha un centre.",
+   "trampa": "Els treballadors designats no poden ser acomiadats per la seva funció fins a un any després d'acabar."
+  },
+  {
+   "id": "3del",
+   "bloc": "Prevenció i participació",
+   "titol": "Quants delegats de prevenció",
+   "p": "13",
+   "tipus": "taula",
+   "cols": [
+    "Treballadors",
+    "Delegats"
+   ],
+   "files": [
+    [
+     "=31 a 49",
+     "1"
+    ],
+    [
+     "=50 a 100",
+     "2"
+    ],
+    [
+     "=101 a 500",
+     "3"
+    ],
+    [
+     "=501 a 1.000",
+     "4"
+    ],
+    [
+     "=1.001 a 2.000",
+     "5"
+    ],
+    [
+     "=2.001 a 3.000",
+     "6"
+    ],
+    [
+     "=3.001 a 4.000",
+     "7"
+    ],
+    [
+     "=Més de 4.000",
+     "8"
+    ]
+   ],
+   "trampes": [
+    "9",
+    "10"
+   ],
+   "ks": [
+    1,
+    1,
+    10,
+    10,
+    2,
+    2,
+    8,
+    8
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"10\" y=\"152\" width=\"42\" height=\"18\" rx=\"5\" fill=\"#1f7a3d\"/><text x=\"31\" y=\"144\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"60\" y=\"134\" width=\"42\" height=\"36\" rx=\"5\" fill=\"#1f7a3d\"/><text x=\"81\" y=\"126\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"110\" y=\"116\" width=\"42\" height=\"54\" rx=\"5\" fill=\"#8f6b00\"/><text x=\"131\" y=\"108\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"160\" y=\"98\" width=\"42\" height=\"72\" rx=\"5\" fill=\"#8f6b00\"/><text x=\"181\" y=\"90\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"210\" y=\"80\" width=\"42\" height=\"90\" rx=\"5\" fill=\"#b35300\"/><text x=\"231\" y=\"72\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"260\" y=\"62\" width=\"42\" height=\"108\" rx=\"5\" fill=\"#b35300\"/><text x=\"281\" y=\"54\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"310\" y=\"44\" width=\"42\" height=\"126\" rx=\"5\" fill=\"#c62828\"/><text x=\"331\" y=\"36\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"360\" y=\"26\" width=\"42\" height=\"144\" rx=\"5\" fill=\"#c62828\"/><text x=\"381\" y=\"18\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--ink)\">?</text></svg>",
+   "ordre": "De menys a més",
+   "truc": "50-100, 2. 500, 3. 1.000, 4. I després, un més per cada 1.000.",
+   "trampa": "Fins a 30 treballadors, ho és el mateix delegat de personal.",
+   "nota": "El temari acaba a 5.000 treballadors; la llei diu 8 de 4.001 en endavant."
+  },
+  {
+   "id": "3cas",
+   "bloc": "Prevenció i participació",
+   "titol": "Quants delegats toquen?",
+   "p": "13",
+   "tipus": "taula",
+   "cols": [
+    "Empresa de…",
+    "Delegats"
+   ],
+   "files": [
+    [
+     "=40 treballadors",
+     "1"
+    ],
+    [
+     "=75 treballadors",
+     "2"
+    ],
+    [
+     "=100 treballadors",
+     "2"
+    ],
+    [
+     "=101 treballadors",
+     "3"
+    ],
+    [
+     "=480 treballadors",
+     "3"
+    ],
+    [
+     "=1.000 treballadors",
+     "4"
+    ],
+    [
+     "=1.500 treballadors",
+     "5"
+    ],
+    [
+     "=2.501 treballadors",
+     "6"
+    ],
+    [
+     "=3.200 treballadors",
+     "7"
+    ],
+    [
+     "=6.000 treballadors",
+     "8"
+    ]
+   ],
+   "trampes": [
+    "9",
+    "10"
+   ],
+   "ordre": "De menys a més",
+   "trampa": "1.500 → 5 (81/21) i 2.501 → 6 (81/19) són preguntes oficials.",
+   "nota": "Els altres casos són inventats per practicar (Ampliació)."
+  },
+  {
+   "id": "3hor",
+   "bloc": "Prevenció i participació",
+   "titol": "Crèdit d'hores al mes",
+   "p": "14",
+   "tipus": "taula",
+   "cols": [
+    "Treballadors",
+    "Hores"
+   ],
+   "files": [
+    [
+     "=Fins a 100",
+     "15"
+    ],
+    [
+     "=101 a 250",
+     "20"
+    ],
+    [
+     "=251 a 500",
+     "30"
+    ],
+    [
+     "=501 a 750",
+     "35"
+    ],
+    [
+     "=Més de 750",
+     "40"
+    ]
+   ],
+   "trampes": [
+    "10",
+    "25",
+    "45"
+   ],
+   "ks": [
+    1,
+    10,
+    2,
+    2,
+    8
+   ],
+   "ordre": "De menys a més",
+   "truc": "15, 20, 30, 35 i 40: falta el 25.",
+   "trampa": "Les reunions del comitè no gasten aquest crèdit."
+  },
+  {
+   "id": "3com",
+   "bloc": "Prevenció i participació",
+   "titol": "El comitè de seguretat i salut",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=A partir de quants treballadors",
+     "50"
+    ],
+    [
+     "=Cada quant es reuneix",
+     "Cada trimestre"
+    ],
+    [
+     "=Qui el forma",
+     "Delegats i empresa, meitat i meitat"
+    ],
+    [
+     "=Membres amb 3 delegats",
+     "6"
+    ],
+    [
+     "=Hi poden anar sense vot",
+     "Delegats sindicals i tècnics"
+    ],
+    [
+     "=Informes dels delegats, en",
+     "15 dies"
+    ]
+   ],
+   "trampes": [
+    "30",
+    "Cada mes",
+    "5",
+    "Només l'empresari"
+   ],
+   "ic": [
+    "👥",
+    "📆",
+    "⚖️",
+    "🧮",
+    "🗣️",
+    "📝"
+   ],
+   "truc": "Membres del comitè = delegats × 2."
+  },
+  {
+   "id": "3nep",
+   "bloc": "EPI",
+   "titol": "La normativa dels EPI",
+   "p": "16",
+   "tipus": "taula",
+   "cols": [
+    "Norma",
+    "Què regula"
+   ],
+   "files": [
+    [
+     "=RD 773/1997",
+     "Triar i fer servir els EPI"
+    ],
+    [
+     "=Reglament (UE) 2016/425",
+     "Disseny i fabricació"
+    ],
+    [
+     "=Directiva 89/686/CEE",
+     "Derogada pel reglament"
+    ],
+    [
+     "=Normes UNE o EN",
+     "Assajos i requisits"
+    ]
+   ],
+   "trampes": [
+    "Codi penal",
+    "Trànsit"
+   ],
+   "ic": [
+    "🧤",
+    "🏭",
+    "❌",
+    "🔬"
+   ],
+   "truc": "RD, ús. UE, fàbrica."
+  },
+  {
+   "id": "3epi",
+   "bloc": "EPI",
+   "titol": "És un EPI o no?",
+   "p": "17 · 24",
+   "tipus": "arbre",
+   "arrel": "Equips",
+   "nodes": [
+    {
+     "t": "Sí que ho és",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Casc de protecció"
+      },
+      {
+       "t": "Arnès anticaigudes"
+      },
+      {
+       "t": "Crema solar"
+      },
+      {
+       "t": "Filtre de màscara"
+      }
+     ]
+    },
+    {
+     "t": "No ho és",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Roba de feina corrent"
+      },
+      {
+       "t": "Material d'esport"
+      },
+      {
+       "t": "Detector de gasos portàtil"
+      },
+      {
+       "t": "Equip de protecció de militars"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Escala de mà",
+    "Extintor"
+   ],
+   "truc": "La crema solar sí, encara que sembli mentida: és a l'annex I.",
+   "trampa": "Un detector avisa del risc, però no et protegeix: no és un EPI."
+  },
+  {
+   "id": "3cat",
+   "bloc": "EPI",
+   "titol": "Les 3 categories",
+   "p": "18 · 21",
+   "tipus": "taula",
+   "cols": [
+    "Categoria",
+    "Risc",
+    "Control"
+   ],
+   "files": [
+    [
+     "=I",
+     "Mínim i superficial",
+     "El mateix fabricant"
+    ],
+    [
+     "=II",
+     "Els que no són ni I ni III",
+     "Examen UE de tipus"
+    ],
+    [
+     "=III",
+     "Mortal o irreversible",
+     "Examen i control de la producció"
+    ]
+   ],
+   "trampes": [
+    "Només estètic",
+    "Cap paper"
+   ],
+   "ks": [
+    1,
+    10,
+    8
+   ],
+   "ordre": "De menys a més risc",
+   "truc": "I, lleu. III, letal."
+  },
+  {
+   "id": "3ris",
+   "bloc": "EPI",
+   "titol": "De quina categoria és?",
+   "p": "18",
+   "tipus": "taula",
+   "cols": [
+    "Risc",
+    "Categoria",
+    "Límit o clau"
+   ],
+   "files": [
+    [
+     "=Llum del sol als ulls",
+     "I",
+     "Sense mirar el sol"
+    ],
+    [
+     "=Superfície una mica calenta",
+     "I",
+     "Menys de 50 °C"
+    ],
+    [
+     "=Ambient molt calent",
+     "III",
+     "100 °C o més"
+    ],
+    [
+     "=Fred extrem",
+     "III",
+     "−50 °C o menys"
+    ],
+    [
+     "=Caiguda des de dalt",
+     "III",
+     "Alçada"
+    ],
+    [
+     "=Serra de cadena",
+     "III",
+     "Talls per motoserra"
+    ]
+   ],
+   "trampes": [
+    "IV",
+    "0"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">☀️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🕶️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">♨️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🍳</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔥</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🧑‍🚒</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🥶</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">❄️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🧗</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⬇️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🪚</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌳</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Tot el que pot matar un bomber és categoria III.",
+   "trampa": "També són III: falta d'oxigen, electricitat, ofegament, soroll nociu i radiacions."
+  },
+  {
+   "id": "3mar",
+   "bloc": "EPI",
+   "titol": "El marcatge CE",
+   "p": "21-22",
+   "tipus": "taula",
+   "cols": [
+    "Marca",
+    "Categoria",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=Lletres CE soles",
+     "I i II",
+     "Compleix els requisits"
+    ],
+    [
+     "=Lletres CE amb quatre xifres",
+     "III, la més alta",
+     "El número és de l'organisme notificat"
+    ]
+   ],
+   "trampes": [
+    "Caducat",
+    "Fabricat a la Xina"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M78 26A32 32 0 1 0 78 84\" fill=\"none\" stroke=\"#111\" stroke-width=\"13\"/><path d=\"M146 26A32 32 0 1 0 146 84M108 55H140\" fill=\"none\" stroke=\"#111\" stroke-width=\"13\"/></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><g transform=\"translate(-26 0) scale(.86)\"><path d=\"M78 34A32 32 0 1 0 78 92\" fill=\"none\" stroke=\"#111\" stroke-width=\"13\"/><path d=\"M146 34A32 32 0 1 0 146 92M108 63H140\" fill=\"none\" stroke=\"#111\" stroke-width=\"13\"/></g><text x=\"112\" y=\"66\" font-size=\"30\" font-weight=\"800\" fill=\"#111\">0000</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Si porta número, el risc és seriós.",
+   "trampa": "Altura mínima de la marca: 5 mm. Ha de ser visible, llegible i indeleble.",
+   "nota": "El 0000 és inventat: cada organisme té el seu número."
+  },
+  {
+   "id": "3qui",
+   "bloc": "EPI",
+   "titol": "Vestits de protecció química",
+   "p": "20",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Protegeix de"
+   ],
+   "files": [
+    [
+     "=1",
+     "Gasos i vapors, hermètic"
+    ],
+    [
+     "=2",
+     "Ventilat, no hermètic a gasos"
+    ],
+    [
+     "=3",
+     "Líquids a raig"
+    ],
+    [
+     "=4",
+     "Líquids polvoritzats"
+    ],
+    [
+     "=5",
+     "Pols i partícules"
+    ],
+    [
+     "=6",
+     "Petites esquitxades"
+    ]
+   ],
+   "trampes": [
+    "Només pluja",
+    "Caigudes"
+   ],
+   "ks": [
+    8,
+    8,
+    2,
+    10,
+    1,
+    1
+   ],
+   "ordre": "De més a menys protecció",
+   "truc": "Gas, Gas, Raig, Esprai, Pols i Gotetes.",
+   "trampa": "1a: ERA per dins. 1b: ERA per fora. 1c: línia d'aire. Si és biològic, hi ha una B."
+  },
+  {
+   "id": "3niv",
+   "bloc": "EPI",
+   "titol": "Nivells que usen els bombers",
+   "p": "20",
+   "tipus": "taula",
+   "cols": [
+    "Nivell",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=0 lleuger",
+     "Equip forestal"
+    ],
+    [
+     "=0 pesat",
+     "Equip d'intervenció sense ERA"
+    ],
+    [
+     "=0+",
+     "Amb mascareta FFP2, guants i ulleres"
+    ],
+    [
+     "=1",
+     "Equip d'intervenció amb ERA"
+    ],
+    [
+     "=2",
+     "Vestit químic de tipus 3 o 5"
+    ],
+    [
+     "=3",
+     "Vestit químic de tipus 1"
+    ]
+   ],
+   "trampes": [
+    "Banyador i casc",
+    "Vestit de gala"
+   ],
+   "ks": [
+    1,
+    1,
+    10,
+    2,
+    2,
+    8
+   ],
+   "ordre": "De menys a més protecció",
+   "nota": "Surt de la INT.SEGU.001. El temari mateix diu que no entra a les bases (Ampliació)."
+  }
+ ]
+}
