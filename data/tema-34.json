@@ -1,0 +1,606 @@
+{
+ "tema": 34,
+ "titol": "Inundacions",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "34par",
+   "bloc": "El riu i les inundacions",
+   "titol": "Les parts d'un riu",
+   "p": "8",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Part",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=1",
+     "Llera",
+     "Per on passa l'aigua normalment"
+    ],
+    [
+     "=2",
+     "Marge",
+     "S'inunda fàcilment"
+    ],
+    [
+     "=3",
+     "Terrassa fluvial",
+     "Elevada: pot fer de refugi"
+    ],
+    [
+     "=4",
+     "Meandre",
+     "La corba; s'erosiona per fora"
+    ],
+    [
+     "=5",
+     "Aiguabarreig",
+     "S'hi ajunten dos rius"
+    ]
+   ],
+   "trampes": [
+    "Font",
+    "Presa"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 424 200\" font-family=\"Barlow,Arial,sans-serif\"><rect width=\"424\" height=\"200\" rx=\"10\" fill=\"#a5d6a7\"/><path d=\"M10 70C90 70 90 150 170 150S250 60 330 80S400 110 424 110\" stroke=\"#dcedc8\" stroke-width=\"50\" fill=\"none\"/><path d=\"M10 70C90 70 90 150 170 150S250 60 330 80S400 110 424 110\" stroke=\"#1e88e5\" stroke-width=\"22\" fill=\"none\"/><path d=\"M356 0C350 40 340 60 330 80\" stroke=\"#1e88e5\" stroke-width=\"16\" fill=\"none\"/><path d=\"M200 6L300 6L286 30L214 30Z\" fill=\"#8d6e63\"/><path d=\"M120 158Q170 190 218 156\" stroke=\"#c62828\" stroke-width=\"4\" stroke-dasharray=\"6 5\" fill=\"none\"/><circle cx=\"40\" cy=\"72\" r=\"14\" fill=\"#c62828\"/><text x=\"40\" y=\"78\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">1</text><circle cx=\"82\" cy=\"58\" r=\"14\" fill=\"#c62828\"/><text x=\"82\" y=\"64\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">2</text><circle cx=\"250\" cy=\"18\" r=\"14\" fill=\"#c62828\"/><text x=\"250\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">3</text><circle cx=\"170\" cy=\"184\" r=\"14\" fill=\"#c62828\"/><text x=\"170\" y=\"190\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">4</text><circle cx=\"338\" cy=\"78\" r=\"14\" fill=\"#c62828\"/><text x=\"338\" y=\"84\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">5</text></svg>",
+   "ks": [
+    0,
+    1,
+    9,
+    8,
+    0
+   ],
+   "trampa": "A l'aiguabarreig el cabal es pot multiplicar: és un punt crític."
+  },
+  {
+   "id": "34tra",
+   "bloc": "El riu i les inundacions",
+   "titol": "Els trams d'un riu",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Tram",
+    "Aigua",
+    "Perill"
+   ],
+   "files": [
+    [
+     "=Alt",
+     "Molt ràpida, fort pendent",
+     "Avinguda violenta en minuts"
+    ],
+    [
+     "=Mitjà",
+     "Més lenta, amb meandres",
+     "Desbordament si hi ha marges fluixos"
+    ],
+    [
+     "=Baix",
+     "Lenta i estesa",
+     "Inundació llarga, d'hores o dies"
+    ]
+   ],
+   "trampes": [
+    "Salada",
+    "No n'hi ha cap"
+   ],
+   "ks": [
+    8,
+    2,
+    0
+   ],
+   "ordre": "De la muntanya al mar",
+   "truc": "A dalt, cop. A baix, bassa."
+  },
+  {
+   "id": "34tip",
+   "bloc": "El riu i les inundacions",
+   "titol": "Tipus d'inundació",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Escena",
+    "Tipus",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=Un riu gran amb pluja",
+     "Fluvial",
+     "Puja a poc a poc i dura"
+    ],
+    [
+     "=Una onada que baixa de la muntanya",
+     "Sobtada (flash flood)",
+     "En minuts: la més perillosa"
+    ],
+    [
+     "=Onades a la platja",
+     "Costanera",
+     "Temporal o llevantada"
+    ],
+    [
+     "=Una aixeta a la ciutat",
+     "Urbana",
+     "Clavegueram ple o canonada trencada"
+    ]
+   ],
+   "trampes": [
+    "Subterrània",
+    "Només passa a l'hivern"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏞️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌧️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⛰️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏖️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏙️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚰</text></svg>"
+   ],
+   "disseny": "imatges",
+   "trampa": "Una riera canalitzada dins la ciutat dona falsa seguretat."
+  },
+  {
+   "id": "34reg",
+   "bloc": "El riu i les inundacions",
+   "titol": "Rius segons quan porten aigua",
+   "p": "8",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Quan porta aigua"
+   ],
+   "files": [
+    [
+     "=Permanent",
+     "Tot l'any"
+    ],
+    [
+     "=Intermitent",
+     "Algunes èpoques"
+    ],
+    [
+     "=Torrent o riera",
+     "Gairebé mai, i de cop molta"
+    ]
+   ],
+   "trampes": [
+    "Només a la nit"
+   ],
+   "ks": [
+    0,
+    4,
+    8
+   ],
+   "ordre": "De més a menys aigua habitual"
+  },
+  {
+   "id": "34ret",
+   "bloc": "Valorar el risc",
+   "titol": "El període de retorn",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Període",
+    "Probabilitat cada any",
+    "Zona d'inundació"
+   ],
+   "files": [
+    [
+     "=10 anys",
+     "10 %",
+     "Freqüent"
+    ],
+    [
+     "=50 anys",
+     "2 %",
+     "Ocasional"
+    ],
+    [
+     "=100 anys",
+     "1 %",
+     "Ocasional"
+    ],
+    [
+     "=500 anys",
+     "0,2 %",
+     "Excepcional"
+    ]
+   ],
+   "trampes": [
+    "5 %",
+    "20 %",
+    "Impossible"
+   ],
+   "ks": [
+    1,
+    10,
+    2,
+    8
+   ],
+   "ordre": "De més a menys freqüent",
+   "truc": "Divideix 100 entre els anys i tens el tant per cent.",
+   "trampa": "Entre 50 i 100 anys és zona OCASIONAL: ha sortit a l'examen. Freqüent és T10 o T25.",
+   "nota": "És una freqüència estadística, no una predicció: una de 100 anys pot passar dos anys seguits."
+  },
+  {
+   "id": "34cal",
+   "bloc": "Valorar el risc",
+   "titol": "Càlculs del període de retorn",
+   "p": "10",
+   "tipus": "calcul",
+   "formules": [
+    "Probabilitat anual (%) = 100 / anys"
+   ],
+   "problemes": [
+    {
+     "k": "a",
+     "t": "De període a probabilitat",
+     "v": {
+      "a": [
+       5,
+       10,
+       20,
+       25,
+       50,
+       100,
+       200,
+       500
+      ]
+     },
+     "q": "Període de retorn de {a} anys. Quina probabilitat hi ha cada any, en %?",
+     "f": "100/a",
+     "u": "%",
+     "s": "100 / {a} = {r} %"
+    },
+    {
+     "k": "b",
+     "t": "De probabilitat a període",
+     "v": {
+      "p": [
+       1,
+       2,
+       4,
+       5,
+       10,
+       20
+      ]
+     },
+     "q": "Cada any hi ha un {p} % de probabilitat. Quin és el període de retorn, en anys?",
+     "f": "100/p",
+     "u": "anys",
+     "s": "100 / {p} = {r} anys"
+    }
+   ]
+  },
+  {
+   "id": "34ein",
+   "bloc": "Valorar el risc",
+   "titol": "Avisos i eines",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Eina",
+    "Per a què"
+   ],
+   "files": [
+    [
+     "=Avisos de l'SMC",
+     "Escala de perill de 0 a 6"
+    ],
+    [
+     "=Els 2 indicadors de pluja",
+     "Intensitat i acumulació"
+    ],
+    [
+     "=Mapa de Protecció Civil",
+     "Zones inundables i passos perillosos"
+    ],
+    [
+     "=Aforadors de l'ACA",
+     "Cabal en temps real, conques internes"
+    ],
+    [
+     "=SAIH Ebro",
+     "Cabal de la conca de l'Ebre"
+    ]
+   ],
+   "trampes": [
+    "Escala de 0 a 10",
+    "Trànsit de les autopistes"
+   ],
+   "ic": [
+    "🌦️",
+    "☔",
+    "🗺️",
+    "📈",
+    "🏞️"
+   ]
+  },
+  {
+   "id": "34mes",
+   "bloc": "Valorar el risc",
+   "titol": "Mesures per reduir el risc",
+   "p": "5-6",
+   "tipus": "arbre",
+   "arrel": "Mesures",
+   "nodes": [
+    {
+     "t": "Estructurals: obres",
+     "fix": 1,
+     "k": 7,
+     "f": [
+      {
+       "t": "Dics i murs"
+      },
+      {
+       "t": "Basses de laminació"
+      },
+      {
+       "t": "Clavegueram pluvial"
+      },
+      {
+       "t": "Reforç de ponts"
+      }
+     ]
+    },
+    {
+     "t": "No estructurals",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Mapes i urbanisme"
+      },
+      {
+       "t": "Alerta primerenca"
+      },
+      {
+       "t": "Reforestació"
+      },
+      {
+       "t": "Plans i educació"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Asfaltar la llera",
+    "Tallar el bosc"
+   ],
+   "truc": "Si hi ha formigó, és estructural.",
+   "trampa": "La més important per reduir el risc és no construir on s'inunda (cartografia i urbanisme)."
+  },
+  {
+   "id": "34res",
+   "bloc": "Rescat i recerca",
+   "titol": "Tipus de rescat a l'aigua",
+   "p": "16-17",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Maniobra",
+    "Quan"
+   ],
+   "files": [
+    [
+     "=Bomber a terra que llança una corda",
+     "Indirecta",
+     "La primera opció, si la víctima col·labora"
+    ],
+    [
+     "=Un bomber a l'aigua lligat a un altre de terra",
+     "Combinada",
+     "Hi ha corrent i cal recuperar-lo"
+    ],
+    [
+     "=Un bomber a l'aigua sense corda",
+     "Directa",
+     "No hi ha cap alternativa"
+    ]
+   ],
+   "trampes": [
+    "Subaquàtica",
+    "Sempre, per rapidesa"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 78H52V150H0z\" fill=\"#8d6e63\"/><path d=\"M52 104Q25 92 50 104T100 104T150 104T200 104V150H52z\" fill=\"#64b5f6\"/><path d=\"M34 56Q90 20 146 96\" stroke=\"#fb8c00\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"30\" cy=\"52\" r=\"11\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M18 49a12 12 0 0 1 24 0z\" fill=\"#c62828\"/><path d=\"M30 64v14\" stroke=\"#c62828\" stroke-width=\"10\"/><circle cx=\"156\" cy=\"98\" r=\"11\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 78H52V150H0z\" fill=\"#8d6e63\"/><path d=\"M52 104Q25 92 50 104T100 104T150 104T200 104V150H52z\" fill=\"#64b5f6\"/><path d=\"M34 58Q70 80 116 100\" stroke=\"#fb8c00\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"30\" cy=\"52\" r=\"11\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M18 49a12 12 0 0 1 24 0z\" fill=\"#c62828\"/><path d=\"M30 64v14\" stroke=\"#c62828\" stroke-width=\"10\"/><circle cx=\"126\" cy=\"98\" r=\"11\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M114 95a12 12 0 0 1 24 0z\" fill=\"#c62828\"/><circle cx=\"156\" cy=\"98\" r=\"11\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 78H52V150H0z\" fill=\"#8d6e63\"/><path d=\"M52 104Q25 92 50 104T100 104T150 104T200 104V150H52z\" fill=\"#64b5f6\"/><circle cx=\"126\" cy=\"98\" r=\"11\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M114 95a12 12 0 0 1 24 0z\" fill=\"#c62828\"/><circle cx=\"156\" cy=\"98\" r=\"11\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Primer llança, després lliga't i només al final, neda.",
+   "trampa": "La directa demana formació, EPI aquàtic i suport a la vora."
+  },
+  {
+   "id": "34rec",
+   "bloc": "Rescat i recerca",
+   "titol": "Recerca de persones",
+   "p": "18-20",
+   "tipus": "taula",
+   "cols": [
+    "Recerca",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Extensiva",
+     "Ràpida, si la víctima pot respondre"
+    ],
+    [
+     "=Intensiva",
+     "Lenta, amb pals i sondes"
+    ],
+    [
+     "=Barca sense motor",
+     "Poc calat i vegetació"
+    ],
+    [
+     "=Barca amb motor",
+     "Mai a prop de víctimes submergides"
+    ],
+    [
+     "=Gossos",
+     "Superfície o mig submergides"
+    ],
+    [
+     "=Subaquàtica",
+     "GRAE, només amb indicis clars"
+    ]
+   ],
+   "trampes": [
+    "Amb xarxa de pesca",
+    "Sempre la primera"
+   ],
+   "ic": [
+    "🏃",
+    "🔎",
+    "🛶",
+    "🚤",
+    "🐕",
+    "🤿"
+   ]
+  },
+  {
+   "id": "34bui",
+   "bloc": "Rescat i recerca",
+   "titol": "Treure i aturar l'aigua",
+   "p": "14-15",
+   "tipus": "taula",
+   "cols": [
+    "Mitjà",
+    "Per a què"
+   ],
+   "files": [
+    [
+     "=Autobomba",
+     "Aigua clara"
+    ],
+    [
+     "=Motobomba",
+     "Llocs de mal accés"
+    ],
+    [
+     "=Electrobomba",
+     "Interiors amb corrent"
+    ],
+    [
+     "=Bomba de llots",
+     "Fang i greixos"
+    ],
+    [
+     "=Sacs terrers",
+     "Contenció puntual"
+    ],
+    [
+     "=Gabions",
+     "Contenció de llarga durada"
+    ],
+    [
+     "=Potabilitzar",
+     "Clarificar i desinfectar"
+    ]
+   ],
+   "trampes": [
+    "Apagar focs elèctrics",
+    "Pescar"
+   ],
+   "ic": [
+    "🚒",
+    "⚙️",
+    "🔌",
+    "🟤",
+    "🧱",
+    "🧺",
+    "🚰"
+   ]
+  },
+  {
+   "id": "34xif",
+   "bloc": "Seguretat",
+   "titol": "Límits i seguretat",
+   "p": "23-25",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Regla"
+   ],
+   "files": [
+    [
+     "=Onatge màxim per a no especialistes",
+     "2,5 m"
+    ],
+    [
+     "=Grau màxim en aigües braves",
+     "3"
+    ],
+    [
+     "=Si un entra a l'aigua",
+     "Un altre fora, a punt"
+    ],
+    [
+     "=On va el guaita",
+     "Aigües amunt"
+    ],
+    [
+     "=On va el recurs de recuperació",
+     "Aigües avall"
+    ],
+    [
+     "=Armilla de flotació",
+     "Amb sistema desembragable"
+    ],
+    [
+     "=Entrar a l'aigua",
+     "A poc a poc, sense saltar"
+    ]
+   ],
+   "trampes": [
+    "5 m",
+    "Al mig del riu",
+    "De cap"
+   ],
+   "ic": [
+    "🌊",
+    "🛶",
+    "👥",
+    "👁️",
+    "🪢",
+    "🦺",
+    "🐢"
+   ],
+   "truc": "Un dins, un fora. Mira amunt i recull avall."
+  },
+  {
+   "id": "34zon",
+   "bloc": "Seguretat",
+   "titol": "Les zones a l'aigua",
+   "p": "24-25",
+   "tipus": "taula",
+   "cols": [
+    "Zona",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Zona d'aigua o crítica",
+     "Contacte directe i voluntari"
+    ],
+    [
+     "=Zona humida",
+     "Marges i rampes: pots caure-hi"
+    ]
+   ],
+   "trampes": [
+    "Zona de públic"
+   ],
+   "ks": [
+    8,
+    2
+   ],
+   "trampa": "Totes dues són dins de la zona calenta.",
+   "nota": "Altres riscos: hipotèrmia i hidrocució, cables submergits, murs debilitats i aigua contaminada."
+  }
+ ]
+}
