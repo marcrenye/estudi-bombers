@@ -1,0 +1,1103 @@
+{
+ "tema": 12,
+ "titol": "Instal·lacions",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "12cam",
+   "bloc": "La xarxa elèctrica",
+   "titol": "De la central a l'edifici",
+   "p": "10-17",
+   "tipus": "taula",
+   "cols": [
+    "Tram",
+    "Tensió",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Generació",
+     "Desenes de kV",
+     "Alternadors que giren"
+    ],
+    [
+     "=Transport",
+     "220 i 400 kV",
+     "L'opera Red Elèctrica"
+    ],
+    [
+     "=Distribució en mitja tensió",
+     "1–36 kV",
+     "La porta e-distribución"
+    ],
+    [
+     "=Centre de transformació (CT)",
+     "Baixa a 400 V",
+     "Neutre connectat a terra"
+    ],
+    [
+     "=Distribució en baixa tensió",
+     "230 i 400 V",
+     "3 fases i neutre: 4 cables"
+    ]
+   ],
+   "trampes": [
+    "110 V",
+    "Corrent continu"
+   ],
+   "ic": [
+    "🏭",
+    "🗼",
+    "⚡",
+    "🏗️",
+    "🏘️"
+   ],
+   "ordre": "En ordre, des d'on es fabrica",
+   "truc": "Puja per viatjar i baixa per consumir.",
+   "trampa": "(81/16) Es transporta a molta tensió per perdre menys energia. A alta tensió i als CT, sempre amb la companyia."
+  },
+  {
+   "id": "12enl",
+   "bloc": "La xarxa elèctrica",
+   "titol": "De la caixa del carrer al quadre",
+   "p": "17-20",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Element",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=1",
+     {
+      "t": "CGP",
+      "alt": [
+       "Caixa general de protecció"
+      ]
+     },
+     "Frontera amb la companyia; porta fusibles"
+    ],
+    [
+     "=2",
+     {
+      "t": "LGA",
+      "alt": [
+       "Línia general d'alimentació"
+      ]
+     },
+     "Va de la caixa als comptadors"
+    ],
+    [
+     "=3",
+     {
+      "t": "IGM",
+      "alt": [
+       "Interruptor general de maniobra"
+      ]
+     },
+     "Deixa sense servei tots els comptadors"
+    ],
+    [
+     "=4",
+     "Embarrat general",
+     "Reparteix cap a cada usuari"
+    ],
+    [
+     "=5",
+     "Derivació individual",
+     "Fusible i comptador de cada usuari"
+    ],
+    [
+     "=6",
+     "Quadre de l'usuari",
+     "Protegeix i talla l'habitatge"
+    ]
+   ],
+   "trampes": [
+    "Escomesa",
+    "Transforma de mitja a baixa tensió"
+   ],
+   "ordre": "En ordre de recorregut",
+   "truc": "Caixa, Línia, Interruptor, Embarrat, Derivació, Quadre.",
+   "trampa": "(81/24) L'escomesa NO és instal·lació d'enllaç: és de la companyia. (81/21) La CGP porta fusibles a totes les fases.",
+   "nota": "L'IGM és obligatori amb més de 2 usuaris."
+  },
+  {
+   "id": "12reb",
+   "bloc": "La xarxa elèctrica",
+   "titol": "Nivells de tensió",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Nivell",
+    "Altern",
+    "Continu"
+   ],
+   "files": [
+    [
+     "=Baixa tensió (REBT), fins a",
+     "1.000 V",
+     "1.500 V"
+    ],
+    [
+     "=Mitja tensió",
+     "1–36 kV",
+     "=—"
+    ],
+    [
+     "=Transport a la Península",
+     "220 i 400 kV",
+     "=—"
+    ]
+   ],
+   "trampes": [
+    "750 V",
+    "3.000 V"
+   ],
+   "ic": [
+    "🏠",
+    "⚡",
+    "🗼"
+   ],
+   "ordre": "De menys a més"
+  },
+  {
+   "id": "12fer",
+   "bloc": "La xarxa elèctrica",
+   "titol": "Les tensions dels trens",
+   "p": "8-9",
+   "tipus": "taula",
+   "cols": [
+    "Tren",
+    "Tensió",
+    "Corrent"
+   ],
+   "files": [
+    [
+     "=Tramvia",
+     "750 V",
+     "DC"
+    ],
+    [
+     "=Metro i FGC",
+     "1.500 V",
+     "DC"
+    ],
+    [
+     "=ADIF convencional",
+     "3.000 V",
+     "DC"
+    ],
+    [
+     "=Alta velocitat (AVE)",
+     "25.000 V",
+     "AC"
+    ]
+   ],
+   "trampes": [
+    "400 V",
+    "15.000 V"
+   ],
+   "ic": [
+    "🚊",
+    "🚇",
+    "🚆",
+    "🚄"
+   ],
+   "ordre": "De menys a més tensió",
+   "truc": "750, el doble 1.500, el doble 3.000, i l'AVE salta a 25.000.",
+   "trampa": "Només l'AVE va en altern. El feeder es coneix perquè porta aïlladors."
+  },
+  {
+   "id": "12lin",
+   "bloc": "La xarxa elèctrica",
+   "titol": "Reconèixer una línia aèria",
+   "p": "13-16",
+   "tipus": "taula",
+   "cols": [
+    "Pista",
+    "Alta tensió",
+    "Mitja tensió"
+   ],
+   "files": [
+    [
+     "=Alçada de la torre",
+     "Més alta",
+     "Més baixa"
+    ],
+    [
+     "=Separació entre cables",
+     "Més gran",
+     "Més petita"
+    ],
+    [
+     "=Llargada dels aïlladors",
+     "Més llargs",
+     "Més curts"
+    ],
+    [
+     "=Cable de guarda a dalt",
+     "Un o dos",
+     "Normalment cap"
+    ],
+    [
+     "=Quan es creuen",
+     "Passa per sobre",
+     "Passa per sota"
+    ]
+   ],
+   "trampes": [
+    "Sempre tres",
+    "Va soterrada"
+   ],
+   "ic": [
+    "🗼",
+    "↔️",
+    "🔵",
+    "🟢",
+    "✖️"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 240\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M150 232L178 30H196L224 232M160 170H214M167 118H207\" fill=\"none\" stroke=\"#546e7a\" stroke-width=\"6\"/><path d=\"M187 30V12\" stroke=\"#546e7a\" stroke-width=\"5\"/><path d=\"M90 66H284M100 116H274\" stroke=\"#37474f\" stroke-width=\"7\"/><circle cx=\"96\" cy=\"76\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"85\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"94\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"103\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"112\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"76\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"85\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"94\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"103\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"112\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"126\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"135\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"144\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"153\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"162\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"126\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"135\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"144\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"153\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"162\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><path d=\"M187 12H20M187 12H354\" stroke=\"#2e7d32\" stroke-width=\"3\"/><g font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"238\" y=\"34\" fill=\"#2e7d32\">cable de guarda</text><text x=\"292\" y=\"98\">aïllador:</text><text x=\"292\" y=\"116\">11 kV per disc</text></g></svg>",
+   "truc": "Compta els discos i multiplica per 11: 20 discos, 220 kV.",
+   "trampa": "Alta i mitja tensió: 3 cables (o 6), sense neutre. Baixa: 4 cables, o 2 si és monofàsica."
+  },
+  {
+   "id": "12aut",
+   "bloc": "La xarxa elèctrica",
+   "titol": "Plaques, bateries i grups",
+   "p": "7-8",
+   "tipus": "taula",
+   "cols": [
+    "Instal·lació",
+    "El perill"
+   ],
+   "files": [
+    [
+     "=Plaques solars",
+     "El tram de DC té tensió mentre hi hagi llum"
+    ],
+    [
+     "=Autoconsum sense bateries",
+     "Si cau la xarxa, l'inversor s'atura"
+    ],
+    [
+     "=Bateria domèstica",
+     "48 V en continu"
+    ],
+    [
+     "=Bateria industrial",
+     "Fins a 800 V en continu"
+    ],
+    [
+     "=Grup electrogen portàtil",
+     "Sovint no té diferencial"
+    ],
+    [
+     "=Grup electrogen fix",
+     "Arrenca sol quan falla la xarxa"
+    ]
+   ],
+   "trampes": [
+    "No en té cap, de nit ni de dia",
+    "24 V en altern"
+   ],
+   "ic": [
+    "☀️",
+    "🏠",
+    "🔋",
+    "🏭",
+    "🧰",
+    "🏥"
+   ],
+   "trampa": "(81/24) Les plaques fan sempre corrent continu."
+  },
+  {
+   "id": "12qua",
+   "bloc": "Quadre i proteccions",
+   "titol": "Què hi ha al quadre",
+   "p": "20-25",
+   "tipus": "taula",
+   "cols": [
+    "Aparell",
+    "Nom",
+    "Què protegeix"
+   ],
+   "files": [
+    [
+     "=Un interruptor ample de dos pols, al principi del quadre",
+     "Magnetotèrmic general (IGA)",
+     "Tota la instal·lació"
+    ],
+    [
+     "=Un interruptor amb un botó marcat T",
+     "Diferencial (ID)",
+     "Les persones"
+    ],
+    [
+     "=Un interruptor estret, n'hi ha diversos de costat",
+     "Petit magnetotèrmic (PIA)",
+     "Un sol circuit"
+    ],
+    [
+     "=Un aparell amb un llamp i una finestreta verda",
+     "Contra sobretensions",
+     "De llamps i pujades de tensió"
+    ],
+    [
+     "=Un tub amb un fil prim a dins",
+     "Fusible",
+     "El cable, i s'ha de canviar"
+    ]
+   ],
+   "trampes": [
+    "Rellotge",
+    "De la pluja"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 150 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"33.0\" y=\"12\" width=\"84\" height=\"126\" rx=\"6\" fill=\"#eceff1\" stroke=\"#455a75\" stroke-width=\"5\"/><rect x=\"49\" y=\"56\" width=\"18\" height=\"38\" rx=\"3\" fill=\"#2e7d32\"/><rect x=\"83\" y=\"56\" width=\"18\" height=\"38\" rx=\"3\" fill=\"#2e7d32\"/><path d=\"M58 75H92\" stroke=\"#2e7d32\" stroke-width=\"8\"/><text x=\"75\" y=\"42\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#333\">C40</text></svg>",
+    "<svg viewBox=\"0 0 150 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"29.0\" y=\"12\" width=\"92\" height=\"126\" rx=\"6\" fill=\"#eceff1\" stroke=\"#455a75\" stroke-width=\"5\"/><rect x=\"42\" y=\"50\" width=\"26\" height=\"24\" fill=\"#1f5fbf\"/><text x=\"75\" y=\"38\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#333\">30 mA</text><circle cx=\"96\" cy=\"62\" r=\"13\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"96\" y=\"69\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#333\">T</text><path d=\"M44 104H106\" stroke=\"#90a4ae\" stroke-width=\"6\"/></svg>",
+    "<svg viewBox=\"0 0 150 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"52.0\" y=\"12\" width=\"46\" height=\"126\" rx=\"6\" fill=\"#eceff1\" stroke=\"#455a75\" stroke-width=\"5\"/><rect x=\"66\" y=\"56\" width=\"18\" height=\"38\" rx=\"3\" fill=\"#37474f\"/><text x=\"75\" y=\"42\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#333\">C16</text></svg>",
+    "<svg viewBox=\"0 0 150 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"36.0\" y=\"12\" width=\"78\" height=\"126\" rx=\"6\" fill=\"#eceff1\" stroke=\"#455a75\" stroke-width=\"5\"/><rect x=\"46\" y=\"46\" width=\"58\" height=\"40\" fill=\"#ef6c00\"/><path d=\"M80 48l-14 20h11l-6 16 18-22H78l6-14z\" fill=\"#fff\"/><rect x=\"60\" y=\"100\" width=\"30\" height=\"16\" fill=\"#43a047\"/></svg>",
+    "<svg viewBox=\"0 0 150 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M46 18H104V132H46Z\" fill=\"#fff\" stroke=\"#455a75\" stroke-width=\"5\"/><path d=\"M75 4V30M75 120V146\" stroke=\"#b0792c\" stroke-width=\"14\"/><path d=\"M75 30q22 22 0 44t0 46\" fill=\"none\" stroke=\"#b0792c\" stroke-width=\"4\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "El diferencial és el que té el botó T: salva persones. El magnetotèrmic salva cables.",
+   "trampa": "(81/18 i 81/16) Contra la descàrrega, el diferencial. El mínim legal és un IGA i un diferencial."
+  },
+  {
+   "id": "12ord",
+   "bloc": "Quadre i proteccions",
+   "titol": "L'ordre del quadre",
+   "p": "19-20",
+   "tipus": "taula",
+   "cols": [
+    "Lloc",
+    "Aparell"
+   ],
+   "files": [
+    [
+     "=1",
+     {
+      "t": "Interruptor general (IGA)",
+      "alt": [
+       "IGA"
+      ]
+     }
+    ],
+    [
+     "=2",
+     "Protecció contra sobretensions"
+    ],
+    [
+     "=3",
+     {
+      "t": "Interruptor diferencial (ID)",
+      "alt": [
+       "ID",
+       "Diferencial"
+      ]
+     }
+    ],
+    [
+     "=4",
+     {
+      "t": "Petits interruptors (PIA)",
+      "alt": [
+       "PIA",
+       "PIAs"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Comptador",
+    "Fusible de la CGP"
+   ],
+   "ordre": "Seguint el corrent",
+   "truc": "General, Sobretensions, Diferencial i Petits: del més gros al més petit.",
+   "nota": "Si hi ha interruptor de control de potència (ICP), va abans de tot. Avui ho fa el comptador digital."
+  },
+  {
+   "id": "12dis",
+   "bloc": "Quadre i proteccions",
+   "titol": "Què el fa saltar",
+   "p": "21-24",
+   "tipus": "taula",
+   "cols": [
+    "Causa",
+    "Qui actua"
+   ],
+   "files": [
+    [
+     "=Sobrecàrrega: massa aparells",
+     "Part tèrmica del magnetotèrmic"
+    ],
+    [
+     "=Curtcircuit",
+     "Part magnètica del magnetotèrmic"
+    ],
+    [
+     "=Fuita a terra",
+     "Diferencial"
+    ],
+    [
+     "=Llamp",
+     "Sobretensions transitòries"
+    ],
+    [
+     "=Pujada de tensió que dura",
+     "Sobretensions permanents"
+    ]
+   ],
+   "trampes": [
+    "Comptador",
+    "Presa de terra"
+   ],
+   "ic": [
+    "🔌",
+    "💥",
+    "💧",
+    "🌩️",
+    "📈"
+   ],
+   "truc": "Tèrmic, a poc a poc. Magnètic, a l'instant.",
+   "trampa": "(81/21) Un calefactor que sobrecarrega el circuit fa saltar el PIA. (81/25) Un cable tallat i mullat, el diferencial."
+  },
+  {
+   "id": "12sen",
+   "bloc": "Quadre i proteccions",
+   "titol": "Sensibilitat del diferencial",
+   "p": "23",
+   "tipus": "taula",
+   "cols": [
+    "Sensibilitat",
+    "On"
+   ],
+   "files": [
+    [
+     "=10 mA",
+     "Ambients molt humits"
+    ],
+    [
+     "=30 mA",
+     "Habitatges, obligatori"
+    ],
+    [
+     "=100 o 300 mA",
+     "Indústria i enllumenat públic"
+    ]
+   ],
+   "trampes": [
+    "Xarxa de distribució",
+    "Centres de transformació"
+   ],
+   "ks": [
+    1,
+    2,
+    8
+   ],
+   "ordre": "De més a menys sensible",
+   "truc": "Com més petit el número, abans salta.",
+   "trampa": "(81/24) 30 mA són 0,03 A. La xarxa de distribució no porta diferencials."
+  },
+  {
+   "id": "12col",
+   "bloc": "Quadre i proteccions",
+   "titol": "Els colors dels cables",
+   "p": "20",
+   "tipus": "taula",
+   "cols": [
+    "Conductor",
+    "Color"
+   ],
+   "files": [
+    [
+     "=Protecció (terra)",
+     "Groc i verd"
+    ],
+    [
+     "=Neutre",
+     "Blau"
+    ],
+    [
+     "=Fase",
+     "Marró, negre o gris"
+    ]
+   ],
+   "trampes": [
+    "Vermell",
+    "Blanc"
+   ],
+   "ks": [
+    1,
+    0,
+    9
+   ],
+   "truc": "Neutre, com el mar en calma: blau. Terra, herba i sol: verd i groc.",
+   "trampa": "(81/21) És fals que la protecció sigui vermella.",
+   "nota": "Ampliació: el manual només diu el groc i verd. La resta és del REBT, i ha sortit a examen."
+  },
+  {
+   "id": "12mes",
+   "bloc": "Quadre i proteccions",
+   "titol": "Els aparells de mesura",
+   "p": "26-28",
+   "tipus": "taula",
+   "cols": [
+    "Aparell",
+    "Què fa",
+    "Compte"
+   ],
+   "files": [
+    [
+     "=Detector sense contacte",
+     "Pita si hi ha tensió a prop",
+     "Si no pita, no és garantia"
+    ],
+    [
+     "=Tornavís buscapols",
+     "S'encén un llum al mànec",
+     "Només per a 230 V"
+    ],
+    [
+     "=Discriminador",
+     "Diu el nivell entre dos punts",
+     "Cal tocar el conductor"
+    ],
+    [
+     "=Voltímetre o tester",
+     "Dona el valor exacte",
+     "Tria un rang superior"
+    ],
+    [
+     "=Pinça amperimètrica",
+     "Mesura la intensitat sense tallar el cable",
+     "Moltes només van en altern"
+    ]
+   ],
+   "trampes": [
+    "Mesura la potència reactiva",
+    "Només per a 400 kV"
+   ],
+   "ic": [
+    "📢",
+    "🪛",
+    "🚦",
+    "📟",
+    "🦀"
+   ]
+  },
+  {
+   "id": "12reg",
+   "bloc": "Quadre i proteccions",
+   "titol": "Les 5 regles d'or",
+   "p": "28-29",
+   "tipus": "taula",
+   "cols": [
+    "Regla",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Desconnectar totes les fonts"
+    ],
+    [
+     "=2",
+     "Prevenir la realimentació"
+    ],
+    [
+     "=3",
+     "Verificar que no hi ha tensió"
+    ],
+    [
+     "=4",
+     "Posar a terra i en curtcircuit"
+    ],
+    [
+     "=5",
+     "Protegir i senyalitzar la zona"
+    ]
+   ],
+   "trampes": [
+    "Avisar els veïns",
+    "Mullar el terra"
+   ],
+   "ic": [
+    "✂️",
+    "🔒",
+    "📟",
+    "⏚",
+    "🚧"
+   ],
+   "ordre": "En l'ordre obligatori",
+   "truc": "Talla, Tanca, Comprova, Terra, Tanques.",
+   "trampa": "(81/21) Per tornar a donar tensió, es desfan en ordre invers. La 4 només la fa personal qualificat."
+  },
+  {
+   "id": "12epi",
+   "bloc": "Quadre i proteccions",
+   "titol": "Protecció contra l'electricitat",
+   "p": "30-32",
+   "tipus": "taula",
+   "cols": [
+    "Equip",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Casc d'intervenció pesant",
+     "Aïlla fins a 440 V"
+    ],
+    [
+     "=Guants de cuir",
+     "No aïllen"
+    ],
+    [
+     "=Guants dielèctrics",
+     "La classe ha de ser la de la tensió"
+    ],
+    [
+     "=Botes altes d'intervenció",
+     "Tenen sola dielèctrica"
+    ],
+    [
+     "=Perxa de salvament",
+     "S'agafa només pel mànec"
+    ],
+    [
+     "=Escales de fibra",
+     "Són dielèctriques i certificades"
+    ]
+   ],
+   "trampes": [
+    "Aïlla fins a 1.000 V",
+    "S'agafa pel ganxo"
+   ],
+   "ic": [
+    "⛑️",
+    "🧤",
+    "🟠",
+    "🥾",
+    "🪝",
+    "🪜"
+   ],
+   "trampa": "Si la tensió és superior a la de l'equip, no s'actua."
+  },
+  {
+   "id": "12aig",
+   "bloc": "Aigua",
+   "titol": "L'aigua, de la xarxa a l'aixeta",
+   "p": "33-36",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Element",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=1",
+     "Escomesa",
+     "Clau de tall des del carrer"
+    ],
+    [
+     "=2",
+     "Armari del comptador general",
+     "Clau, filtre i comptador"
+    ],
+    [
+     "=3",
+     "Tub d'alimentació",
+     "Va per zones comunes"
+    ],
+    [
+     "=4",
+     "Distribuïdor principal",
+     "En anell si cal servei garantit"
+    ],
+    [
+     "=5",
+     "Muntants",
+     "Pugen; purga a dalt i buidatge a baix"
+    ],
+    [
+     "=6",
+     "Comptadors divisionaris",
+     "Clau abans i retenció després"
+    ],
+    [
+     "=7",
+     "Instal·lació particular",
+     "Una clau per a cada aparell"
+    ]
+   ],
+   "trampes": [
+    "Fossa sèptica",
+    "Embornal"
+   ],
+   "ordre": "En ordre de recorregut"
+  },
+  {
+   "id": "12arm",
+   "bloc": "Aigua",
+   "titol": "L'armari del comptador",
+   "p": "34",
+   "tipus": "taula",
+   "cols": [
+    "Lloc",
+    "Element"
+   ],
+   "files": [
+    [
+     "=1",
+     "Clau de tall general"
+    ],
+    [
+     "=2",
+     "Filtre"
+    ],
+    [
+     "=3",
+     "Comptador"
+    ],
+    [
+     "=4",
+     "Aixeta de prova"
+    ],
+    [
+     "=5",
+     "Vàlvula de retenció"
+    ],
+    [
+     "=6",
+     "Clau de sortida"
+    ]
+   ],
+   "trampes": [
+    "Purgador",
+    "Sifó"
+   ],
+   "ic": [
+    "🔧",
+    "🕸️",
+    "⏲️",
+    "🚰",
+    "↩️",
+    "🔩"
+   ],
+   "ordre": "Seguint l'aigua",
+   "truc": "Tanco, filtro, compto, provo, retinc i surto.",
+   "nota": "El filtre és de tipus Y, de 25 a 50 micres."
+  },
+  {
+   "id": "12res",
+   "bloc": "Aigua",
+   "titol": "Aigües brutes i mides del sanejament",
+   "p": "36-39",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Dada"
+   ],
+   "files": [
+    [
+     "=Aigües negres",
+     "Dels vàters"
+    ],
+    [
+     "=Aigües grises",
+     "De piques, dutxes i rentadores"
+    ],
+    [
+     "=Aigües pluvials",
+     "De cobertes, terrasses i patis"
+    ],
+    [
+     "=Pendent mínim dels col·lectors",
+     "2 %"
+    ],
+    [
+     "=Registres",
+     "Cada 15 m"
+    ],
+    [
+     "=Sortides de ventilació",
+     "Cada 250 m"
+    ],
+    [
+     "=Alçada mínima de la ventilació",
+     "9 m"
+    ],
+    [
+     "=Angle a l'arqueta",
+     "Més de 90°"
+    ]
+   ],
+   "trampes": [
+    "5 %",
+    "Cada 50 m",
+    "De la indústria"
+   ],
+   "ic": [
+    "🚽",
+    "🚿",
+    "🌧️",
+    "📐",
+    "🔎",
+    "💨",
+    "⬆️",
+    "📏"
+   ],
+   "truc": "Negres, vàter. Grises, sabó. Pluvials, cel.",
+   "trampa": "Xarxa separativa: les pluvials van a part. Unitària: tot junt."
+  },
+  {
+   "id": "12gas",
+   "bloc": "Gas",
+   "titol": "Butà o gas natural",
+   "p": "40-41",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Butà (GLP)",
+    "Gas natural"
+   ],
+   "files": [
+    [
+     "=Com arriba",
+     "En bombona",
+     "Per canonada"
+    ],
+    [
+     "=Estat",
+     "Líquid a pressió",
+     "Gas"
+    ],
+    [
+     "=Respecte de l'aire",
+     "Més pesat: baixa",
+     "Més lleuger: puja"
+    ],
+    [
+     "=Dada",
+     "12,5 kg a la UD-125",
+     "90–95 % de metà"
+    ]
+   ],
+   "trampes": [
+    "Sòlid",
+    "50 % d'hidrogen"
+   ],
+   "ic": [
+    "🚚",
+    "🧊",
+    "⚖️",
+    "🔢"
+   ],
+   "truc": "Butà, Baix. Natural, Núvols.",
+   "trampa": "(81/18) En una bombona plena, el butà és gas liquat. El gas natural no és tòxic, però pot asfixiar; l'olor és afegida.",
+   "nota": "Que el butà és més pesat que l'aire ho diu el tema 10."
+  },
+  {
+   "id": "12pre",
+   "bloc": "Gas",
+   "titol": "Les pressions del gas",
+   "p": "42 i 46",
+   "tipus": "taula",
+   "cols": [
+    "Tram",
+    "Pressió"
+   ],
+   "files": [
+    [
+     "=Xarxa bàsica",
+     "Més de 60 bar"
+    ],
+    [
+     "=Transport secundari",
+     "16–60 bar"
+    ],
+    [
+     "=Distribució",
+     "Fins a 16 bar"
+    ],
+    [
+     "=Abans del regulador",
+     "Fins a 4 bar"
+    ],
+    [
+     "=Aparells de casa",
+     "20 mbar"
+    ]
+   ],
+   "trampes": [
+    "Més de 200 bar",
+    "2 bar"
+   ],
+   "ks": [
+    8,
+    2,
+    10,
+    1,
+    0
+   ],
+   "ordre": "De més a menys pressió",
+   "truc": "60, 16, 4 i gairebé res."
+  },
+  {
+   "id": "12tub",
+   "bloc": "Gas",
+   "titol": "Les canonades de gas",
+   "p": "43",
+   "tipus": "taula",
+   "cols": [
+    "Material",
+    "On",
+    "Unió"
+   ],
+   "files": [
+    [
+     "=Acer",
+     "Mitjana i alta pressió",
+     "Soldada"
+    ],
+    [
+     "=Polietilè",
+     "Soterrat, fora de l'edifici",
+     "Electrofusió"
+    ],
+    [
+     "=Coure",
+     "Interior dels habitatges",
+     "Soldadura o accessoris"
+    ],
+    [
+     "=Acer galvanitzat",
+     "Instal·lacions antigues",
+     "Roscada"
+    ]
+   ],
+   "trampes": [
+    "Enganxada amb cola",
+    "Dins dels falsos sostres, sense funda"
+   ],
+   "ic": [
+    "🔩",
+    "🟡",
+    "🟤",
+    "🕰️"
+   ],
+   "trampa": "(81/23) Es fan servir acer, polietilè i coure. Si travessen un cel ras, van dins d'un tub d'acer."
+  },
+  {
+   "id": "12cla",
+   "bloc": "Gas",
+   "titol": "Les claus de gas",
+   "p": "44-45",
+   "tipus": "taula",
+   "cols": [
+    "Clau",
+    "Què talla",
+    "Grau d'accés"
+   ],
+   "files": [
+    [
+     "=D'escomesa",
+     "Tot l'edifici, des del límit de propietat",
+     "1 o 2"
+    ],
+    [
+     "=D'edifici",
+     "La instal·lació comuna; no sempre hi és",
+     "2 o 3"
+    ],
+    [
+     "=De muntant col·lectiu",
+     "Diversos usuaris",
+     "2 o 3"
+    ],
+    [
+     "=D'usuari",
+     "Un sol abonat",
+     "2"
+    ],
+    [
+     "=D'aparell",
+     "Un sol aparell",
+     "1"
+    ]
+   ],
+   "trampes": [
+    "Tot el carrer",
+    "Només 3"
+   ],
+   "ic": [
+    "🏢",
+    "🏠",
+    "⬆️",
+    "👤",
+    "🍳"
+   ],
+   "ordre": "Del carrer a l'aparell",
+   "trampa": "(81/25) Per tallar el gas de tot un edifici, es busca la clau d'escomesa."
+  },
+  {
+   "id": "12gra",
+   "bloc": "Gas",
+   "titol": "Graus d'accessibilitat i límits",
+   "p": "43-46",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=Grau 1",
+     "Sense pany ni escala"
+    ],
+    [
+     "=Grau 2",
+     "Dins d'un armari amb pany normalitzat"
+    ],
+    [
+     "=Grau 3",
+     "Cal escala o passar per zona privada"
+    ],
+    [
+     "=Tub flexible, llargada màxima",
+     "1,5 m"
+    ],
+    [
+     "=Conducte de fums obligatori a partir de",
+     "4,7 kW"
+    ],
+    [
+     "=Aparell de circuit obert",
+     "Agafa l'aire de l'habitació"
+    ],
+    [
+     "=Aparell de circuit estanc",
+     "No barreja l'aire amb l'habitació"
+    ]
+   ],
+   "trampes": [
+    "3 m",
+    "10 kW"
+   ],
+   "ic": [
+    "1️⃣",
+    "2️⃣",
+    "3️⃣",
+    "📏",
+    "🔥",
+    "🪟",
+    "🔒"
+   ],
+   "truc": "Grau 1, mà. Grau 2, clau. Grau 3, escala.",
+   "trampa": "(81/21) Grau 1: ni pany ni escales. Les cuines i les estufes mòbils són de circuit obert."
+  }
+ ]
+}
