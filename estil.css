@@ -160,3 +160,5 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 /* làmines amb errors: cercle vermell amb el número i vora vermella */
 .lam.amberr{position:relative;border-color:#d3122e;box-shadow:inset 0 0 0 1.5px #d3122e}.lam.amberr h3{padding-right:44px}
 .cerr{position:absolute;top:12px;right:12px;min-width:36px;height:36px;padding:0 8px;border-radius:18px;display:grid;place-items:center;background:#d3122e;color:#fff;font:700 21px/1 "Barlow Condensed",Barlow,sans-serif}
+/* cada nivell: verd sense errors, vermell amb algun error, negre molt fi si no s'ha fet (clar en mode fosc) */
+.nivs .niv:is(.net,.ambko){border-width:2.5px;padding:6px 1px}.nivs .niv.net{border-color:light-dark(#1f9d46,#4cc27a)}.nivs .niv.ambko{border-color:light-dark(#d3122e,#ff5c6c)}.nivs .niv.nofet{border-width:1px;border-color:light-dark(#1b1617,#d8d0d1)}
