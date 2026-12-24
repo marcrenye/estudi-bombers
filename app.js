@@ -38,9 +38,16 @@ const norm=s=>s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().r
 function dist(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(q[j-1]+1,p[j]+1,p[j-1]+(a[i-1]!==b[j-1]));p=q}return p[b.length]}
 function igualEscrit(v,x){
   /* sigles i valors curts: exactes, però amb els separadors lliures */
-  const curt=s=>(/^[<>≈\s]*[-–−]\s*\d/.test(s)?"m":"")+s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/(\d)\.(\d{3})(?!\d)/g,"$1$2").replace(/(\d)[.,](\d)/g,(m,a,b)=>a+"d"+b).replace(/d0+(?!\d)/g,"").replace(/[^a-z0-9]+/g,"");
+  const curt=s=>(/^[<>≈\s]*[-–−]\s*\d/.test(s)?"m":"")+s.replace(/[µμ]/g,"u").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/(\d)\.(\d{3})(?!\d)/g,"$1$2").replace(/(\d)[.,](\d)/g,(m,a,b)=>a+"d"+b).replace(/d0+(?!\d)/g,"").replace(/[^a-z0-9]+/g,"");
+  /* fórmules: compten els signes, però no els espais, els parèntesis ni el punt de multiplicar */
+  const esF=t=>/[·\/×÷½πµ=+]/.test(t)&&!/[<>≤≥]|[a-zà-ú]{4}/i.test(t)&&!/^\d+\/\d+$/.test(t);
+  const form=s=>s.replace(/[µμ]/g,"u").replace(/π/g,"pi").replace(/^\s*[×x*]\s*(?=\d)/i,"per").replace(/½/g,"1/2").normalize("NFKD").toLowerCase().replace(/[÷⁄:]/g,"/").replace(/[−–]/g,"-").replace(/(\d)[.,](\d)/g,"$1d$2").replace(/[·×*.^()\s]/g,"");
   const a=norm(v);if(!a&&!curt(v))return false;
+  const estricte=LAM[x.id.split(":")[0]]?.majuscules;
   return [x.t,...(x.alt||[])].some(t=>{
+    if(estricte&&t.length<=2&&/[a-z]/i.test(t))return v.trim()===t;
+    if(esF(t))return form(t)===form(v);
+    if(/^\s*[÷\/]/.test(v))return false;
     if(t.length<=7||/^[A-F](, | i )/.test(t)){const sg=s=>/[<≤]/.test(s)?1:/[>≥]/.test(s)?2:0;return curt(t)===curt(v)&&(!sg(t)||!sg(v)||sg(t)===sg(v))}
     let b=norm(t);if(!TIPUS.test(a+" "))b=b.replace(TIPUS,"");
     const xf=t=>(t.match(/\d+/g)||[]).join();return a===b||xf(a)===xf(b)&&dist(a,b)<=Math.min(3,Math.floor(b.length*.12))});

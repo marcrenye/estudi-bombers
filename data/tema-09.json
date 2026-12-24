@@ -1,0 +1,1548 @@
+{
+ "tema": 9,
+ "titol": "Física",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "9fon",
+   "bloc": "Magnituds i unitats",
+   "titol": "Les 7 magnituds fonamentals",
+   "p": "5",
+   "tipus": "taula",
+   "cols": [
+    "Magnitud",
+    "Unitat",
+    "Símbol"
+   ],
+   "files": [
+    [
+     "=Longitud",
+     "Metre",
+     "m"
+    ],
+    [
+     "=Massa",
+     "Quilogram",
+     "kg"
+    ],
+    [
+     "=Temps",
+     "Segon",
+     "s"
+    ],
+    [
+     "=Temperatura",
+     "Kelvin",
+     "K"
+    ],
+    [
+     "=Intensitat de corrent",
+     "Ampere",
+     "A"
+    ],
+    [
+     "=Quantitat de substància",
+     "Mol",
+     "mol"
+    ],
+    [
+     "=Intensitat lluminosa",
+     "Candela",
+     "cd"
+    ]
+   ],
+   "trampes": [
+    "Newton",
+    "Grau Celsius",
+    "N"
+   ],
+   "ic": [
+    "📏",
+    "⚖️",
+    "⏱️",
+    "🌡️",
+    "⚡",
+    "🧪",
+    "💡"
+   ],
+   "truc": "Les 3 primeres són les de la mecànica: longitud, massa i temps.",
+   "trampa": "(81/24 i 81/23) La força i l'energia NO són fonamentals: són derivades."
+  },
+  {
+   "id": "9der",
+   "bloc": "Magnituds i unitats",
+   "titol": "Magnituds derivades",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Magnitud",
+    "Unitat",
+    "Símbol"
+   ],
+   "files": [
+    [
+     "=Força",
+     "Newton",
+     "N"
+    ],
+    [
+     "=Pressió",
+     "Pascal",
+     "Pa"
+    ],
+    [
+     "=Treball i energia",
+     "Joule",
+     "J"
+    ],
+    [
+     "=Potència",
+     "Watt",
+     "W"
+    ],
+    [
+     "=Velocitat",
+     "Metre per segon",
+     "m/s"
+    ],
+    [
+     "=Acceleració",
+     "Metre per segon quadrat",
+     "m/s²"
+    ],
+    [
+     "=Angle",
+     "Radiant",
+     "rad"
+    ]
+   ],
+   "trampes": [
+    "Bar",
+    "Cavall de vapor",
+    "kWh"
+   ],
+   "ic": [
+    "💪",
+    "🎈",
+    "🔨",
+    "⚡",
+    "🏃",
+    "🚀",
+    "📐"
+   ],
+   "truc": "Símbol en majúscula si la unitat ve d'una persona: Newton, Pascal, Joule, Watt.",
+   "trampa": "(81/19) El kWh mesura treball o energia, no potència, i no és del SI."
+  },
+  {
+   "id": "9pre",
+   "bloc": "Magnituds i unitats",
+   "titol": "Els prefixos",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Prefix",
+    "Símbol",
+    "10 elevat a"
+   ],
+   "files": [
+    [
+     "=Giga",
+     "G",
+     "9"
+    ],
+    [
+     "=Mega",
+     "M",
+     "6"
+    ],
+    [
+     "=Quilo",
+     "k",
+     "3"
+    ],
+    [
+     "=Hecto",
+     "h",
+     "2"
+    ],
+    [
+     "=Deca",
+     "da",
+     "1"
+    ],
+    [
+     "=Deci",
+     "d",
+     "−1"
+    ],
+    [
+     "=Centi",
+     "c",
+     "−2"
+    ],
+    [
+     "=Mil·li",
+     "m",
+     "−3"
+    ],
+    [
+     "=Micro",
+     {
+      "t": "µ",
+      "alt": [
+       "u",
+       "mu"
+      ]
+     },
+     "−6"
+    ],
+    [
+     "=Nano",
+     "n",
+     "−9"
+    ]
+   ],
+   "trampes": [
+    "T",
+    "−12",
+    "4"
+   ],
+   "majuscules": 1,
+   "ordre": "De més gran a més petit",
+   "truc": "A partir de quilo van de 3 en 3: 3, 6, 9. I cap avall igual: −3, −6, −9.",
+   "trampa": "(81/18) 0,3 mA són 300 µA: de mil·li a micro, per 1.000. Escrivint, aquí compten les majúscules (M no és m), i micro també val com a «u»."
+  },
+  {
+   "id": "9equ",
+   "bloc": "Magnituds i unitats",
+   "titol": "Equivalències",
+   "p": "6-7",
+   "tipus": "taula",
+   "cols": [
+    "Quantitat",
+    "És igual a"
+   ],
+   "files": [
+    [
+     "=1 bar, exacte",
+     "100.000 Pa"
+    ],
+    [
+     "=1 bar, a la pràctica, en columna d'aigua",
+     "10 mca"
+    ],
+    [
+     "=1 bar, a la pràctica, en kg/cm²",
+     "1 kg/cm²"
+    ],
+    [
+     "=1 kgf",
+     "9,8 N"
+    ],
+    [
+     "=1 CV",
+     "735,5 W"
+    ],
+    [
+     "=1 m/s",
+     "3,6 km/h"
+    ],
+    [
+     "=1 hectàrea",
+     "10.000 m²"
+    ],
+    [
+     "=1 litre",
+     "1.000 cm³"
+    ],
+    [
+     "=1 hora",
+     "3.600 s"
+    ],
+    [
+     "=1 radiant",
+     "57,3°"
+    ],
+    [
+     "=0 °C",
+     "273 K"
+    ]
+   ],
+   "trampes": [
+    "1.000 Pa",
+    "100 mca",
+    "360 s"
+   ],
+   "ic": [
+    "🎈",
+    "💧",
+    "⚖️",
+    "💪",
+    "🐎",
+    "🏃",
+    "🌾",
+    "🥛",
+    "⏰",
+    "📐",
+    "🌡️"
+   ],
+   "truc": "Exacte: 1 bar = 1,02 kg/cm² = 10,2 mca. A la pràctica, tot 1 i 10."
+  },
+  {
+   "id": "9esc",
+   "bloc": "Magnituds i unitats",
+   "titol": "Escalars i vectorials",
+   "p": "9 i 19",
+   "tipus": "arbre",
+   "arrel": "Magnituds",
+   "nodes": [
+    {
+     "t": "Escalars",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Massa"
+      },
+      {
+       "t": "Temperatura"
+      },
+      {
+       "t": "Temps"
+      },
+      {
+       "t": "Volum"
+      },
+      {
+       "t": "Energia"
+      }
+     ]
+    },
+    {
+     "t": "Vectorials",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Força"
+      },
+      {
+       "t": "Velocitat"
+      },
+      {
+       "t": "Acceleració"
+      },
+      {
+       "t": "Quantitat de moviment"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Textura",
+    "Color"
+   ],
+   "truc": "Si pots preguntar «cap a on?», és un vector.",
+   "trampa": "(81/23) La temperatura és escalar. (81/24) La textura no és cap magnitud escalar."
+  },
+  {
+   "id": "9vec",
+   "bloc": "Magnituds i unitats",
+   "titol": "Les parts d'un vector",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Part",
+    "A la fletxa"
+   ],
+   "files": [
+    [
+     "=Mòdul",
+     "La llargada"
+    ],
+    [
+     "=Direcció",
+     "La línia on està"
+    ],
+    [
+     "=Sentit",
+     "La punta"
+    ],
+    [
+     "=Punt d'aplicació",
+     "L'origen"
+    ]
+   ],
+   "trampes": [
+    "El color",
+    "El gruix"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M60 100L330 40\" stroke=\"#c62828\" stroke-width=\"7\"/><path d=\"M352 35l-32-8 9 28z\" fill=\"#c62828\"/><circle cx=\"60\" cy=\"100\" r=\"9\" fill=\"#1f5fbf\"/><path d=\"M8 111L412 22\" stroke=\"#8d99a3\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/></svg>",
+   "truc": "Una mateixa direcció (nord-sud) té dos sentits: cap al nord o cap al sud."
+  },
+  {
+   "id": "9are",
+   "bloc": "Geometria i trigonometria",
+   "titol": "Àrees i volums",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Figura",
+    "Nom",
+    "Fórmula"
+   ],
+   "files": [
+    [
+     "=Rectangle de base b i alçada h",
+     "Rectangle",
+     {
+      "t": "b · h",
+      "alt": [
+       "b h",
+       "bxh"
+      ]
+     }
+    ],
+    [
+     "=Triangle de base b i alçada h",
+     "Triangle",
+     {
+      "t": "b · h / 2",
+      "alt": [
+       "bh/2",
+       "(b·h)/2"
+      ]
+     }
+    ],
+    [
+     "=Cercle de radi r",
+     "Cercle",
+     {
+      "t": "π · r²",
+      "alt": [
+       "pi·r2",
+       "pi r2",
+       "pi·r^2"
+      ]
+     }
+    ],
+    [
+     "=Cilindre de radi r i alçada h",
+     "Cilindre",
+     {
+      "t": "π · r² · h",
+      "alt": [
+       "pi·r2·h",
+       "pi·r^2·h"
+      ]
+     }
+    ],
+    [
+     "=Con de radi r i alçada h",
+     "Con",
+     {
+      "t": "π · r² · h / 3",
+      "alt": [
+       "pi·r2·h/3",
+       "1/3·pi·r2·h",
+       "pi·r^2·h/3"
+      ]
+     }
+    ],
+    [
+     "=Esfera de radi r",
+     "Esfera",
+     {
+      "t": "4/3 · π · r³",
+      "alt": [
+       "4/3·pi·r3",
+       "4/3·pi·r^3"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "2 · π · r",
+    "Prisma",
+    "b · h · l"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"35\" y=\"25\" width=\"130\" height=\"72\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"4\"/><text x=\"94\" y=\"122\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">b</text><text x=\"172\" y=\"68\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">h</text></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M30 100H170L110 20Z\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"4\"/><path d=\"M110 22V98\" stroke=\"#1c4f91\" stroke-dasharray=\"6 5\" stroke-width=\"3\"/><text x=\"94\" y=\"124\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">b</text><text x=\"118\" y=\"75\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">h</text></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"100\" cy=\"65\" r=\"52\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"4\"/><path d=\"M100 65H152\" stroke=\"#1c4f91\" stroke-width=\"3\"/><text x=\"120\" y=\"58\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">r</text></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M55 28V102A45 14 0 0 0 145 102V28\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"28\" rx=\"45\" ry=\"14\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"4\"/><path d=\"M100 28H145\" stroke=\"#1c4f91\" stroke-width=\"3\"/><text x=\"116\" y=\"24\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">r</text><text x=\"154\" y=\"72\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">h</text></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 12L55 102A45 14 0 0 0 145 102Z\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"4\"/><path d=\"M100 14V102H144\" stroke=\"#1c4f91\" stroke-width=\"3\" fill=\"none\"/><text x=\"108\" y=\"68\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">h</text><text x=\"118\" y=\"98\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">r</text></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"100\" cy=\"65\" r=\"52\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"65\" rx=\"52\" ry=\"15\" fill=\"none\" stroke=\"#1c4f91\" stroke-width=\"3\"/><path d=\"M100 65H152\" stroke=\"#1c4f91\" stroke-width=\"3\"/><text x=\"118\" y=\"56\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">r</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "El con és un terç del cilindre.",
+   "nota": "Les 3 primeres són àrees i les 3 últimes, volums. Escrivint, el número pi es pot posar com a «pi». 2·π·r és el perímetre del cercle."
+  },
+  {
+   "id": "9sct",
+   "bloc": "Geometria i trigonometria",
+   "titol": "Sinus, cosinus i tangent",
+   "p": "13",
+   "tipus": "taula",
+   "cols": [
+    "Funció",
+    "Fórmula"
+   ],
+   "files": [
+    [
+     "=Sinus",
+     "Oposat / hipotenusa"
+    ],
+    [
+     "=Cosinus",
+     "Adjacent / hipotenusa"
+    ],
+    [
+     "=Tangent",
+     "Oposat / adjacent"
+    ]
+   ],
+   "trampes": [
+    "Hipotenusa / oposat",
+    "Adjacent / oposat"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M50 140H320V25Z\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"5\"/><path d=\"M296 140V116H320\" fill=\"none\" stroke=\"#1c4f91\" stroke-width=\"3\"/><path d=\"M100 140A50 50 0 0 0 96 121\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"4\"/><g font-weight=\"700\" font-size=\"17\" fill=\"var(--ink)\"><text x=\"108\" y=\"133\" fill=\"#c62828\">α</text><text x=\"150\" y=\"162\">adjacent</text><text x=\"330\" y=\"92\">oposat</text><text x=\"105\" y=\"70\">hipotenusa</text></g></svg>",
+   "truc": [
+    "Autoescala: l'alçada és amb el sinus i la distància a la façana, amb el cosinus.",
+    "Pitàgores: hipotenusa² = catet² + catet². I la regla 3-4-5 dona un angle recte."
+   ]
+  },
+  {
+   "id": "9tri",
+   "bloc": "Geometria i trigonometria",
+   "titol": "Valors de sinus, cosinus i tangent",
+   "p": "13",
+   "tipus": "taula",
+   "cols": [
+    "Angle",
+    "Sinus",
+    "Cosinus",
+    "Tangent"
+   ],
+   "files": [
+    [
+     "=0°",
+     "0",
+     "1",
+     "0"
+    ],
+    [
+     "=30°",
+     "0,5",
+     {
+      "t": "0,87",
+      "alt": [
+       "0,866"
+      ]
+     },
+     {
+      "t": "0,57",
+      "alt": [
+       "0,58",
+       "0,577"
+      ]
+     }
+    ],
+    [
+     "=45°",
+     "0,7",
+     "0,7",
+     "1"
+    ],
+    [
+     "=60°",
+     {
+      "t": "0,87",
+      "alt": [
+       "0,866"
+      ]
+     },
+     "0,5",
+     {
+      "t": "1,7",
+      "alt": [
+       "1,73"
+      ]
+     }
+    ],
+    [
+     "=90°",
+     "1",
+     "0",
+     "=∞"
+    ]
+   ],
+   "trampes": [
+    "0,3",
+    "2"
+   ],
+   "ordre": "De menys a més angle",
+   "truc": "El cosinus és el sinus llegit al revés."
+  },
+  {
+   "id": "9mov",
+   "bloc": "Moviment, forces i energia",
+   "titol": "Fórmules del moviment",
+   "p": "15-18",
+   "tipus": "taula",
+   "cols": [
+    "Què calcules",
+    "Fórmula"
+   ],
+   "files": [
+    [
+     "=Velocitat constant (MRU)",
+     "d / t"
+    ],
+    [
+     "=Acceleració",
+     "(vf − vi) / t"
+    ],
+    [
+     "=Velocitat final amb acceleració",
+     "vi + a · t"
+    ],
+    [
+     "=Distància amb acceleració",
+     {
+      "t": "vi · t + ½ · a · t²",
+      "alt": [
+       "vi·t+1/2·a·t2",
+       "vi·t+1/2·a·t^2"
+      ]
+     }
+    ],
+    [
+     "=Velocitat mitjana",
+     "(vi + vf) / 2"
+    ],
+    [
+     "=Acceleració centrípeta",
+     {
+      "t": "v² / r",
+      "alt": [
+       "v2/r",
+       "v^2/r"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "d · t",
+    "v / a"
+   ],
+   "truc": "MRU: acceleració zero. MUA: acceleració constant. La gravetat és un MUA amb a = 9,8 m/s².",
+   "trampa": "Mai barregis unitats: abans de calcular, passa els km/h a m/s dividint per 3,6."
+  },
+  {
+   "id": "9new",
+   "bloc": "Moviment, forces i energia",
+   "titol": "Les lleis de Newton",
+   "p": "18-19",
+   "tipus": "taula",
+   "cols": [
+    "Llei",
+    "Nom",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=1a",
+     "Inèrcia",
+     "Les eines mal lligades surten endavant en frenar"
+    ],
+    [
+     "=2a",
+     {
+      "t": "Fonamental: F = m · a",
+      "alt": [
+       "Fonamental",
+       "F=m·a",
+       "Fonamental de la dinàmica"
+      ]
+     },
+     "La mateixa força accelera més una moto que un cotxe"
+    ],
+    [
+     "=3a",
+     "Acció-reacció",
+     "La roda empeny el terra enrere i el vehicle avança"
+    ]
+   ],
+   "trampes": [
+    "Gravitació",
+    "Una bombeta que s'escalfa"
+   ],
+   "ic": [
+    "🧰",
+    "🏍️",
+    "🛞"
+   ],
+   "trampa": "(81/18) A velocitat constant, la resultant de les forces és zero."
+  },
+  {
+   "id": "9fen",
+   "bloc": "Moviment, forces i energia",
+   "titol": "Fórmules de força i energia",
+   "p": "18-28",
+   "tipus": "taula",
+   "cols": [
+    "Magnitud",
+    "Fórmula",
+    "Unitat"
+   ],
+   "files": [
+    [
+     "=Força",
+     "m · a",
+     "N"
+    ],
+    [
+     "=Pes",
+     "m · g",
+     "N"
+    ],
+    [
+     "=Quantitat de moviment",
+     "m · v",
+     {
+      "t": "kg · m/s",
+      "alt": [
+       "kgm/s"
+      ]
+     }
+    ],
+    [
+     "=Moment d'una força",
+     "F · d",
+     {
+      "t": "N · m",
+      "alt": [
+       "Nm"
+      ]
+     }
+    ],
+    [
+     "=Treball",
+     "F · d",
+     "J"
+    ],
+    [
+     "=Energia cinètica",
+     {
+      "t": "½ · m · v²",
+      "alt": [
+       "1/2·m·v2",
+       "1/2·m·v^2"
+      ]
+     },
+     "J"
+    ],
+    [
+     "=Energia potencial",
+     "m · g · h",
+     "J"
+    ],
+    [
+     "=Potència",
+     {
+      "t": "W / t",
+      "alt": [
+       "F·v"
+      ]
+     },
+     "W"
+    ],
+    [
+     "=Força de fregament",
+     {
+      "t": "µ · N",
+      "alt": [
+       "u·N",
+       "mu·N",
+       "µ·FN"
+      ]
+     },
+     "N"
+    ]
+   ],
+   "trampes": [
+    "m / v",
+    "Pa"
+   ],
+   "ic": [
+    "💪",
+    "⚖️",
+    "🎱",
+    "🔧",
+    "🔨",
+    "🏃",
+    "🧗",
+    "⚡",
+    "🧱"
+   ],
+   "truc": "Moment i treball tenen la mateixa fórmula, però el moment fa girar (N·m) i el treball desplaça (J).",
+   "trampa": "Al treball només compta la força en la direcció del moviment. Si va inclinada, es multiplica pel cosinus."
+  },
+  {
+   "id": "9pro",
+   "bloc": "Moviment, forces i energia",
+   "titol": "Què passa si…",
+   "p": "23-28",
+   "tipus": "taula",
+   "cols": [
+    "Si…",
+    "Resultat"
+   ],
+   "files": [
+    [
+     "=Dobles la velocitat, l'energia cinètica es fa",
+     {
+      "t": "× 4",
+      "alt": [
+       "4",
+       "per 4"
+      ]
+     }
+    ],
+    [
+     "=Dobles la massa, l'energia cinètica es fa",
+     {
+      "t": "× 2",
+      "alt": [
+       "2",
+       "per 2"
+      ]
+     }
+    ],
+    [
+     "=Vas a la meitat de velocitat, l'energia cinètica es fa",
+     {
+      "t": "÷ 4",
+      "alt": [
+       "/4",
+       "entre 4",
+       "1/4"
+      ]
+     }
+    ],
+    [
+     "=Dobles l'alçada, l'energia potencial es fa",
+     {
+      "t": "× 2",
+      "alt": [
+       "2",
+       "per 2"
+      ]
+     }
+    ],
+    [
+     "=Dobles la velocitat, la resistència de l'aire es fa",
+     {
+      "t": "× 4",
+      "alt": [
+       "4",
+       "per 4"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "× 8",
+    "÷ 2"
+   ],
+   "truc": "Tot el que porta velocitat al quadrat es quadruplica. La resta, es dobla."
+  },
+  {
+   "id": "9pal",
+   "bloc": "Màquines simples",
+   "titol": "Els 3 gèneres de palanca",
+   "p": "30",
+   "tipus": "taula",
+   "cols": [
+    "Palanca",
+    "Gènere",
+    "Què hi ha al mig",
+    "Avantatge mecànic"
+   ],
+   "files": [
+    [
+     "=Palanca amb el punt de suport entre la força i la resistència",
+     "Primer",
+     "El fulcre",
+     "Pot ser més gran, igual o més petit que 1"
+    ],
+    [
+     "=Palanca amb la resistència entre el punt de suport i la força",
+     "Segon",
+     "La resistència",
+     "Sempre més gran que 1"
+    ],
+    [
+     "=Palanca amb la força entre el punt de suport i la resistència",
+     "Tercer",
+     "La força",
+     "Sempre més petit que 1"
+    ]
+   ],
+   "trampes": [
+    "Quart",
+    "Sempre igual a 1"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 220 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 78H200\" stroke=\"#5d4037\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M140 84l-14 26h28z\" fill=\"#455a75\"/><path d=\"M32 28V68\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><path d=\"M23 59L32 71L41 59\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><text x=\"26\" y=\"22\" font-size=\"21\" font-weight=\"700\" fill=\"#1f5fbf\">F</text><path d=\"M188 28V68\" stroke=\"#c62828\" stroke-width=\"6\"/><path d=\"M179 59L188 71L197 59\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"6\"/><text x=\"182\" y=\"22\" font-size=\"21\" font-weight=\"700\" fill=\"#c62828\">R</text></svg>",
+    "<svg viewBox=\"0 0 220 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 78H200\" stroke=\"#5d4037\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M28 84l-14 26h28z\" fill=\"#455a75\"/><path d=\"M90 28V68\" stroke=\"#c62828\" stroke-width=\"6\"/><path d=\"M81 59L90 71L99 59\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"6\"/><text x=\"84\" y=\"22\" font-size=\"21\" font-weight=\"700\" fill=\"#c62828\">R</text><path d=\"M188 122V90\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><path d=\"M179 99L188 87L197 99\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><text x=\"182\" y=\"142\" font-size=\"21\" font-weight=\"700\" fill=\"#1f5fbf\"></text><text x=\"198\" y=\"122\" font-size=\"21\" font-weight=\"700\" fill=\"#1f5fbf\">F</text></svg>",
+    "<svg viewBox=\"0 0 220 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 78H200\" stroke=\"#5d4037\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M28 84l-14 26h28z\" fill=\"#455a75\"/><path d=\"M90 122V90\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><path d=\"M81 99L90 87L99 99\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><text x=\"84\" y=\"142\" font-size=\"21\" font-weight=\"700\" fill=\"#1f5fbf\"></text><text x=\"100\" y=\"122\" font-size=\"21\" font-weight=\"700\" fill=\"#1f5fbf\">F</text><path d=\"M188 28V68\" stroke=\"#c62828\" stroke-width=\"6\"/><path d=\"M179 59L188 71L197 59\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"6\"/><text x=\"182\" y=\"22\" font-size=\"21\" font-weight=\"700\" fill=\"#c62828\">R</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Al mig, per ordre: Fulcre, Resistència, Força. F-R-F.",
+   "nota": "El triangle és el fulcre. F és la força que fem i R, la resistència."
+  },
+  {
+   "id": "9exe",
+   "bloc": "Màquines simples",
+   "titol": "Exemples de palanques",
+   "p": "30",
+   "tipus": "arbre",
+   "arrel": "Palanques",
+   "nodes": [
+    {
+     "t": "Primer gènere",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Alicates"
+      },
+      {
+       "t": "Pota de cabra"
+      },
+      {
+       "t": "Balancí"
+      }
+     ]
+    },
+    {
+     "t": "Segon gènere",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Perpalina"
+      },
+      {
+       "t": "Obreampolles"
+      },
+      {
+       "t": "Carretó"
+      },
+      {
+       "t": "Trencanous"
+      }
+     ]
+    },
+    {
+     "t": "Tercer gènere",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Autoescala"
+      },
+      {
+       "t": "Retroexcavadora"
+      },
+      {
+       "t": "Canya de pescar"
+      },
+      {
+       "t": "Pala de caiac"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Cargol",
+    "Rampa"
+   ],
+   "truc": "Tercer gènere: el que arriba lluny (autoescala, canya, retroexcavadora). Guanya distància, no força.",
+   "nota": "El balancí ha sortit als exàmens 81/19 i 81/21."
+  },
+  {
+   "id": "9pol",
+   "bloc": "Màquines simples",
+   "titol": "Les politges",
+   "p": "34-35",
+   "tipus": "taula",
+   "cols": [
+    "Muntatge",
+    "Nom",
+    "Avantatge mecànic"
+   ],
+   "files": [
+    [
+     "=Una politja penjada del sostre",
+     "Politja fixa",
+     "1"
+    ],
+    [
+     "=Una politja que puja amb la càrrega",
+     "Politja mòbil",
+     "2"
+    ],
+    [
+     "=Una politja fixa i una de mòbil, amb la càrrega penjada de 3 trams de corda",
+     "Polispast de 3 trams",
+     "3"
+    ]
+   ],
+   "trampes": [
+    "Politja doble",
+    "4",
+    "0"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 8H180\" stroke=\"#333\" stroke-width=\"7\"/><path d=\"M100 8V32\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"50\" r=\"19\" fill=\"#d8dee4\" stroke=\"#455a75\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"50\" r=\"4\" fill=\"#455a75\"/><path d=\"M81 50V120M119 50V112\" stroke=\"#b35300\" stroke-width=\"4\" fill=\"none\"/><rect x=\"62\" y=\"120\" width=\"38\" height=\"26\" fill=\"#c62828\"/><path d=\"M110 104l9 12 9-12\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 8H180\" stroke=\"#333\" stroke-width=\"7\"/><circle cx=\"100\" cy=\"92\" r=\"19\" fill=\"#d8dee4\" stroke=\"#455a75\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"92\" r=\"4\" fill=\"#455a75\"/><path d=\"M81 8V92M119 92V30\" stroke=\"#b35300\" stroke-width=\"4\" fill=\"none\"/><path d=\"M100 92V128\" stroke=\"#333\" stroke-width=\"4\"/><rect x=\"81\" y=\"128\" width=\"38\" height=\"26\" fill=\"#c62828\"/><path d=\"M110 38l9-12 9 12\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 8H180\" stroke=\"#333\" stroke-width=\"7\"/><path d=\"M90 8V26\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"106\" r=\"19\" fill=\"#d8dee4\" stroke=\"#455a75\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"106\" r=\"4\" fill=\"#455a75\"/><circle cx=\"90.5\" cy=\"38\" r=\"9.5\" fill=\"#d8dee4\" stroke=\"#455a75\" stroke-width=\"4\"/><path d=\"M100 104V38M81 38V106M119 106V26\" stroke=\"#b35300\" stroke-width=\"4\" fill=\"none\"/><path d=\"M110 34l9-12 9 12\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/><path d=\"M100 106V138\" stroke=\"#333\" stroke-width=\"4\"/><rect x=\"81\" y=\"138\" width=\"38\" height=\"26\" fill=\"#c62828\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Compta de quants trams de corda penja la càrrega: aquest és l'avantatge.",
+   "trampa": "(81/23) Amb una politja fixa i una de mòbil, el màxim és 3. (81/21) El suport d'una politja fixa aguanta el doble del pes."
+  },
+  {
+   "id": "9avm",
+   "bloc": "Màquines simples",
+   "titol": "L'avantatge mecànic",
+   "p": "29-35",
+   "tipus": "taula",
+   "cols": [
+    "Màquina",
+    "Avantatge mecànic"
+   ],
+   "files": [
+    [
+     "=Palanca",
+     "Braç de la força / braç de la resistència"
+    ],
+    [
+     "=Pla inclinat",
+     "Longitud / alçada"
+    ],
+    [
+     "=Torn",
+     "Radi de la manovella / radi del tambor"
+    ],
+    [
+     "=Politja fixa",
+     "1"
+    ],
+    [
+     "=Politja mòbil",
+     "2"
+    ],
+    [
+     "=Polispast",
+     "Nombre de trams que aguanten la càrrega"
+    ]
+   ],
+   "trampes": [
+    "Alçada / longitud",
+    "Pes / 10"
+   ],
+   "ic": [
+    "⚖️",
+    "📐",
+    "🎡",
+    "1️⃣",
+    "🔄",
+    "🪢"
+   ],
+   "truc": "El que guanyes en força, ho pagues en recorregut.",
+   "trampa": "(81/19.2) El cabestrant estira més amb gairebé tot el cable desenrotllat: el radi del tambor és el més petit."
+  },
+  {
+   "id": "9c1",
+   "bloc": "Moviment, forces i energia",
+   "titol": "Càlculs: unitats",
+   "p": "6-8",
+   "tipus": "calcul",
+   "formules": [
+    "m/s = km/h ÷ 3,6",
+    "K = °C + 273",
+    "1 bar ≈ 10 mca",
+    "1 CV = 735,5 W · 1 ha = 10.000 m²"
+   ],
+   "problemes": [
+    {
+     "k": "kmh",
+     "t": "De km/h a m/s",
+     "v": {
+      "v": [
+       18,
+       36,
+       54,
+       72,
+       90,
+       108,
+       126
+      ]
+     },
+     "q": "Quants m/s són {v} km/h?",
+     "f": "v/3.6",
+     "u": "m/s",
+     "s": "{v} ÷ 3,6 = {r} m/s"
+    },
+    {
+     "k": "kel",
+     "t": "De °C a kelvin",
+     "v": {
+      "c": [
+       20,
+       25,
+       100,
+       300,
+       550
+      ]
+     },
+     "q": "Quants kelvin són {c} °C?",
+     "f": "c+273",
+     "u": "K",
+     "s": "{c} + 273 = {r} K"
+    },
+    {
+     "k": "mca",
+     "t": "De bar a metres d'aigua",
+     "v": {
+      "b": [
+       2,
+       3.5,
+       6,
+       8,
+       12
+      ]
+     },
+     "q": "A la pràctica, quants mca són {b} bar?",
+     "f": "b*10",
+     "u": "mca",
+     "s": "{b} × 10 = {r} mca"
+    },
+    {
+     "k": "cvw",
+     "t": "De CV a watts",
+     "v": {
+      "c": [
+       10,
+       20,
+       100,
+       200
+      ]
+     },
+     "q": "Quants watts són {c} CV?",
+     "f": "c*735.5",
+     "u": "W",
+     "s": "{c} × 735,5 = {r} W"
+    },
+    {
+     "k": "hec",
+     "t": "D'hectàrees a m²",
+     "v": {
+      "h": [
+       2,
+       5,
+       12,
+       500
+      ]
+     },
+     "q": "Quants m² són {h} ha?",
+     "f": "h*10000",
+     "u": "m²",
+     "s": "{h} × 10.000 = {r} m²"
+    },
+    {
+     "k": "dip",
+     "t": "Volum d'un dipòsit",
+     "v": {
+      "a": [
+       1,
+       2,
+       3
+      ],
+      "b": [
+       2,
+       4,
+       5
+      ],
+      "c": [
+       1.5,
+       2
+      ]
+     },
+     "q": "Quants litres hi caben en un dipòsit de {a} × {b} × {c} m?",
+     "f": "a*b*c*1000",
+     "u": "L",
+     "s": "{a} × {b} × {c} m³, per 1.000 = {r} L"
+    }
+   ]
+  },
+  {
+   "id": "9c2",
+   "bloc": "Moviment, forces i energia",
+   "titol": "Càlculs: moviment i energia",
+   "p": "15-28",
+   "tipus": "calcul",
+   "formules": [
+    "v = d ÷ t",
+    "d de frenada = v² ÷ (2·a)",
+    "v de caiguda = √(2·g·h)",
+    "a = F ÷ m · Ec = ½·m·v² · Ep = m·g·h",
+    "W = F·d·cos α · P = W ÷ t"
+   ],
+   "problemes": [
+    {
+     "k": "mru",
+     "t": "Temps d'arribada",
+     "v": {
+      "d": [
+       20,
+       30,
+       60,
+       90
+      ],
+      "v": [
+       60,
+       90,
+       120
+      ]
+     },
+     "q": "Has de recórrer {d} km a {v} km/h. Quants minuts trigaràs?",
+     "f": "d/v*60",
+     "u": "min",
+     "s": "{d} ÷ {v} × 60 = {r} min"
+    },
+    {
+     "k": "fre",
+     "t": "Distància de frenada",
+     "v": {
+      "v": [
+       10,
+       20,
+       30
+      ],
+      "a": [
+       4,
+       5
+      ]
+     },
+     "q": "Vas a {v} m/s i frenes a {a} m/s². Quants metres recorres fins a parar?",
+     "f": "v*v/(2*a)",
+     "u": "m",
+     "s": "{v}² ÷ (2 × {a}) = {r} m"
+    },
+    {
+     "k": "cau",
+     "t": "Velocitat de caiguda",
+     "v": {
+      "h": [
+       5,
+       20,
+       45,
+       80
+      ]
+     },
+     "q": "Et cau el martell des de {h} m. A quants m/s arriba a terra?",
+     "f": "Math.sqrt(20*h)",
+     "u": "m/s",
+     "s": "√(2 × 10 × {h}) = {r} m/s"
+    },
+    {
+     "k": "acc",
+     "t": "Acceleració",
+     "v": {
+      "f": [
+       100,
+       200,
+       300,
+       600
+      ],
+      "m": [
+       10,
+       20,
+       50
+      ]
+     },
+     "q": "Una força neta de {f} N actua sobre {m} kg. Quina acceleració, en m/s²?",
+     "f": "f/m",
+     "u": "m/s²",
+     "s": "{f} ÷ {m} = {r} m/s²"
+    },
+    {
+     "k": "cin",
+     "t": "Energia cinètica",
+     "v": {
+      "m": [
+       10,
+       80,
+       1000,
+       2000
+      ],
+      "v": [
+       5,
+       10,
+       20
+      ]
+     },
+     "q": "Quina energia cinètica té un cos de {m} kg a {v} m/s?",
+     "f": "0.5*m*v*v",
+     "u": "J",
+     "s": "½ × {m} × {v}² = {r} J"
+    },
+    {
+     "k": "pot",
+     "t": "Energia potencial",
+     "v": {
+      "m": [
+       2,
+       5,
+       80
+      ],
+      "h": [
+       3,
+       10,
+       20
+      ]
+     },
+     "q": "Quina energia potencial té un cos de {m} kg a {h} m d'alçada?",
+     "f": "m*10*h",
+     "u": "J",
+     "s": "{m} × 10 × {h} = {r} J"
+    },
+    {
+     "k": "tre",
+     "t": "Treball amb una força inclinada",
+     "v": {
+      "f": [
+       100,
+       400,
+       1000
+      ],
+      "d": [
+       4,
+       10,
+       20
+      ]
+     },
+     "q": "Estires amb {f} N en un angle de 60° durant {d} m. Quin treball fas? (cos 60° = 0,5)",
+     "f": "f*0.5*d",
+     "u": "J",
+     "s": "{f} × 0,5 × {d} = {r} J"
+    },
+    {
+     "k": "ptc",
+     "t": "Potència d'una bomba",
+     "v": {
+      "m": [
+       300,
+       500,
+       600
+      ],
+      "h": [
+       10,
+       20,
+       25
+      ],
+      "t": [
+       30,
+       50,
+       60
+      ]
+     },
+     "q": "Una bomba puja {m} kg d'aigua a {h} m en {t} s. Quina potència fa?",
+     "f": "m*10*h/t",
+     "u": "W",
+     "s": "{m} × 10 × {h} ÷ {t} = {r} W"
+    }
+   ],
+   "nota": "Es fa servir g = 10 m/s². Són com els que han sortit de la 81/16 a la 81/25.",
+   "trampa": "Si l'enunciat diu g = 9,8, fes-lo servir: el resultat canvia una mica."
+  },
+  {
+   "id": "9c3",
+   "bloc": "Màquines simples",
+   "titol": "Càlculs: màquines simples",
+   "p": "29-35",
+   "tipus": "calcul",
+   "formules": [
+    "Palanca: F · braç de F = R · braç de R",
+    "Pla inclinat: F = P · h ÷ L",
+    "Torn: F · R = P · r",
+    "Polispast: F = P ÷ trams · corda = alçada × trams"
+   ],
+   "problemes": [
+    {
+     "k": "pal",
+     "t": "Palanca",
+     "v": {
+      "q": [
+       40,
+       120,
+       200,
+       300
+      ],
+      "a": [
+       0.5,
+       1
+      ],
+      "b": [
+       2,
+       3,
+       4
+      ]
+     },
+     "q": "Una resistència de {q} N és a {a} m del fulcre. Quina força cal a {b} m?",
+     "f": "q*a/b",
+     "u": "N",
+     "s": "{q} × {a} ÷ {b} = {r} N"
+    },
+    {
+     "k": "bal",
+     "t": "Balancí",
+     "v": {
+      "a": [
+       30,
+       40,
+       50
+      ],
+      "d": [
+       2,
+       2.5,
+       3
+      ],
+      "b": [
+       60,
+       80,
+       100
+      ]
+     },
+     "q": "En un balancí hi ha {a} kg a {d} m del centre. A quina distància s'han de posar {b} kg?",
+     "f": "a*d/b",
+     "u": "m",
+     "s": "{a} × {d} ÷ {b} = {r} m"
+    },
+    {
+     "k": "pla",
+     "t": "Pla inclinat",
+     "v": {
+      "p": [
+       1000,
+       2000,
+       4000
+      ],
+      "h": [
+       2,
+       3,
+       4
+      ],
+      "l": [
+       8,
+       10,
+       16
+      ]
+     },
+     "q": "Puges un pes de {p} N a {h} m d'alçada amb una rampa de {l} m. Quina força cal, sense fregament?",
+     "f": "p*h/l",
+     "u": "N",
+     "s": "{p} × {h} ÷ {l} = {r} N"
+    },
+    {
+     "k": "tor",
+     "t": "Torn",
+     "v": {
+      "p": [
+       100,
+       200,
+       400
+      ],
+      "a": [
+       10,
+       12,
+       15
+      ],
+      "b": [
+       50,
+       60
+      ]
+     },
+     "q": "Un torn té un tambor de {a} cm de radi i una manovella de {b} cm. Quina força cal per pujar {p} N?",
+     "f": "p*a/b",
+     "u": "N",
+     "s": "{p} × {a} ÷ {b} = {r} N"
+    },
+    {
+     "k": "mob",
+     "t": "Politja mòbil",
+     "v": {
+      "m": [
+       50,
+       80,
+       120,
+       300
+      ]
+     },
+     "q": "Amb una politja mòbil, quina força (en kp) cal per pujar {m} kg?",
+     "f": "m/2",
+     "u": "kp",
+     "s": "{m} ÷ 2 = {r} kp"
+    },
+    {
+     "k": "pls",
+     "t": "Polispast",
+     "v": {
+      "p": [
+       600,
+       900,
+       1200
+      ],
+      "n": [
+       2,
+       3,
+       4,
+       6
+      ]
+     },
+     "q": "Una càrrega de {p} N penja de {n} trams de corda. Quina força cal?",
+     "f": "p/n",
+     "u": "N",
+     "s": "{p} ÷ {n} = {r} N"
+    },
+    {
+     "k": "cor",
+     "t": "Corda que s'ha d'estirar",
+     "v": {
+      "h": [
+       2,
+       3,
+       5
+      ],
+      "n": [
+       2,
+       3,
+       4,
+       8
+      ]
+     },
+     "q": "Amb un avantatge mecànic de {n}, quants metres de corda estires per pujar la càrrega {h} m?",
+     "f": "h*n",
+     "u": "m",
+     "s": "{h} × {n} = {r} m"
+    }
+   ],
+   "nota": "Els de palanca, balancí, torn i polispast són com els de la 81/19 i la 81/21."
+  }
+ ]
+}
