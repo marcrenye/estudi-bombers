@@ -1,0 +1,448 @@
+{
+ "tema": 4,
+ "titol": "Igualtat i no-discriminació",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "4ll",
+   "bloc": "Les dues lleis",
+   "titol": "Quina llei és quina",
+   "p": "4 · 3 (17/2015)",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Llei 17/2015",
+    "Llei 19/2020"
+   ],
+   "files": [
+    [
+     "=De què va",
+     "Igualtat de dones i homes",
+     "Igualtat de tracte per a tothom"
+    ],
+    [
+     "=Data",
+     "21 de juliol",
+     "30 de desembre"
+    ],
+    [
+     "=Vol eliminar",
+     "La discriminació per sexe",
+     "Qualsevol discriminació"
+    ]
+   ],
+   "trampes": [
+    "Residus",
+    "1 de gener"
+   ],
+   "ic": [
+    "📖",
+    "📅",
+    "🎯"
+   ],
+   "truc": "2015: dones i homes. 2020: totes les persones.",
+   "trampa": "Totes dues han sortit als exàmens. Principi de la 17/2015: transversalitat de la perspectiva de gènere."
+  },
+  {
+   "id": "4xif",
+   "bloc": "Les dues lleis",
+   "titol": "Xifres de les lleis",
+   "p": "8 · 5-18 (17/2015)",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Xifra"
+   ],
+   "files": [
+    [
+     "=Representació paritària: cap sexe per sobre de",
+     "60 %"
+    ],
+    [
+     "=Representació paritària: cap sexe per sota de",
+     "40 %"
+    ],
+    [
+     "=Objectiu de la paritat",
+     "50 %"
+    ],
+    [
+     "=Dones als grups de recerca amb ajuts",
+     "40 % o més"
+    ],
+    [
+     "=Durada del pla d'igualtat de tracte",
+     "4 anys"
+    ],
+    [
+     "=Avaluació dels plans d'igualtat públics",
+     "4 anys"
+    ],
+    [
+     "=Plans d'ocupació de dones",
+     "2 anys"
+    ]
+   ],
+   "trampes": [
+    "70 %",
+    "30 %",
+    "10 anys"
+   ],
+   "ic": [
+    "⬆️",
+    "⬇️",
+    "⚖️",
+    "🔬",
+    "📋",
+    "🔄",
+    "💼"
+   ],
+   "truc": "Paritat: entre 40 i 60. Plans: 4 anys, menys els d'ocupació, 2."
+  },
+  {
+   "id": "4amb",
+   "bloc": "Les dues lleis",
+   "titol": "Àmbits de la llei 19/2020",
+   "p": "5-6",
+   "tipus": "arbre",
+   "arrel": "On s'aplica",
+   "nodes": [
+    {
+     "t": "Feina",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Ocupació i funció pública"
+      },
+      {
+       "t": "Negociació col·lectiva"
+      }
+     ]
+    },
+    {
+     "t": "Serveis",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Educació"
+      },
+      {
+       "t": "Salut"
+      },
+      {
+       "t": "Habitatge"
+      }
+     ]
+    },
+    {
+     "t": "Vida social",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Cultura"
+      },
+      {
+       "t": "Esport"
+      },
+      {
+       "t": "Mitjans de comunicació"
+      }
+     ]
+    },
+    {
+     "t": "Seguretat i justícia",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Policies"
+      },
+      {
+       "t": "Administració de justícia"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Vida privada a casa",
+    "Fora de Catalunya"
+   ],
+   "nota": "La llei els dedica els articles 6 a 21."
+  },
+  {
+   "id": "4dis",
+   "bloc": "Paraules clau",
+   "titol": "Tipus de discriminació",
+   "p": "19-20",
+   "tipus": "taula",
+   "cols": [
+    "Exemple",
+    "Tipus"
+   ],
+   "files": [
+    [
+     "=No el contracten per ser gitano",
+     "Directa"
+    ],
+    [
+     "=Una norma igual per a tots, però que en perjudica uns",
+     "Indirecta"
+    ],
+    [
+     "=El tracten malament pel seu fill amb discapacitat",
+     "Per associació"
+    ],
+    [
+     "=El tracten malament perquè es pensen que és estranger",
+     "Per error"
+    ],
+    [
+     "=Dona, negra i pobra alhora",
+     "Múltiple"
+    ],
+    [
+     "=L'ataquen per defensar un grup discriminat",
+     "De segon ordre"
+    ],
+    [
+     "=El castiguen per haver denunciat",
+     "Represàlia"
+    ],
+    [
+     "=El sistema que l'atén el torna a fer patir",
+     "Victimització secundària"
+    ]
+   ],
+   "trampes": [
+    "Positiva",
+    "Lleial"
+   ],
+   "ic": [
+    "🎯",
+    "🫥",
+    "👨‍👦",
+    "❓",
+    "➕",
+    "🛡️",
+    "⚔️",
+    "🔁"
+   ],
+   "truc": "Directa, es veu. Indirecta, sembla neutra.",
+   "trampa": "Segon ordre: defenses algú altre. Represàlia: has denunciat.",
+   "nota": "Exemples inventats a partir de les definicions de la llei (Ampliació)."
+  },
+  {
+   "id": "4fob",
+   "bloc": "Paraules clau",
+   "titol": "Contra qui va cada rebuig",
+   "p": "19-21",
+   "tipus": "taula",
+   "cols": [
+    "Paraula",
+    "Contra…"
+   ],
+   "files": [
+    [
+     "=Aporofòbia",
+     "Persones pobres"
+    ],
+    [
+     "=Xenofòbia",
+     "Persones estrangeres"
+    ],
+    [
+     "=Racisme",
+     "Persones d'un altre color o origen ètnic"
+    ],
+    [
+     "=Romafòbia o antigitanisme",
+     "Poble gitano"
+    ],
+    [
+     "=Antisemitisme",
+     "Persones jueves"
+    ],
+    [
+     "=Capacitisme",
+     "Persones amb diversitat funcional"
+    ],
+    [
+     "=Edatisme",
+     "Persones per la seva edat"
+    ],
+    [
+     "=Homofòbia",
+     "Persones homosexuals"
+    ],
+    [
+     "=Bifòbia",
+     "Persones bisexuals"
+    ],
+    [
+     "=Transfòbia",
+     "Persones transsexuals"
+    ]
+   ],
+   "trampes": [
+    "Persones altes",
+    "Esportistes"
+   ],
+   "truc": "Aporos, en grec, és «pobre». Xenos, «estranger»."
+  },
+  {
+   "id": "4def",
+   "bloc": "Paraules clau",
+   "titol": "Altres definicions",
+   "p": "19 · 17 (17/2015)",
+   "tipus": "taula",
+   "cols": [
+    "Paraula",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=Acció positiva",
+     "Tractar diferent per compensar una discriminació"
+    ],
+    [
+     "=Ajustos raonables",
+     "Adaptacions per a persones amb discapacitat"
+    ],
+    [
+     "=Coeducació",
+     "Educar en igualtat real, sense estereotips"
+    ],
+    [
+     "=Equitat de gènere",
+     "Repartiment just de drets, obligacions i recursos"
+    ],
+    [
+     "=Igualtat de gènere",
+     "Les mateixes possibilitats per a tots dos sexes"
+    ],
+    [
+     "=Perspectiva de gènere",
+     "Tenir en compte com afecta les dones"
+    ],
+    [
+     "=Treball de mercat",
+     "El que es cobra"
+    ],
+    [
+     "=Treball domèstic i de cura",
+     "El que no es cobra"
+    ]
+   ],
+   "trampes": [
+    "Tractar tothom exactament igual",
+    "Escola separada per sexes"
+   ],
+   "ic": [
+    "⚖️",
+    "♿",
+    "🏫",
+    "🤝",
+    "🟰",
+    "🔎",
+    "💶",
+    "🏠"
+   ],
+   "trampa": "Oficials: l'acció positiva dura mentre hi hagi la discriminació, i l'equitat de gènere és la distribució justa."
+  },
+  {
+   "id": "4ass",
+   "bloc": "Protocol d'assetjament",
+   "titol": "Direcció de l'assetjament",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Tipus",
+    "Qui a qui"
+   ],
+   "files": [
+    [
+     "=Fletxa del cap cap a baix",
+     "Vertical descendent",
+     "Un superior a un subordinat"
+    ],
+    [
+     "=Fletxa de baix cap al cap",
+     "Vertical ascendent",
+     "Un o més subordinats a un superior"
+    ],
+    [
+     "=Fletxa entre dos del mateix nivell",
+     "Horitzontal",
+     "Entre companys de la mateixa categoria"
+    ]
+   ],
+   "trampes": [
+    "Diagonal",
+    "Un client a l'empresa"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"100\" cy=\"24\" r=\"12\" fill=\"#c62828\"/><path d=\"M84 60a16 20 0 0 1 32 0z\" fill=\"#c62828\"/><circle cx=\"100\" cy=\"116\" r=\"12\" fill=\"#78909c\"/><path d=\"M84 152a16 20 0 0 1 32 0z\" fill=\"#78909c\"/><path d=\"M100 66V96M90 86L100 97L110 86\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\"/><text x=\"146\" y=\"36\" font-size=\"24\">🎖️</text></svg>",
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"100\" cy=\"24\" r=\"12\" fill=\"#78909c\"/><path d=\"M84 60a16 20 0 0 1 32 0z\" fill=\"#78909c\"/><circle cx=\"100\" cy=\"116\" r=\"12\" fill=\"#c62828\"/><path d=\"M84 152a16 20 0 0 1 32 0z\" fill=\"#c62828\"/><path d=\"M100 98V68M90 78L100 67L110 78\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\"/><text x=\"146\" y=\"36\" font-size=\"24\">🎖️</text></svg>",
+    "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"44\" cy=\"66\" r=\"12\" fill=\"#c62828\"/><path d=\"M28 102a16 20 0 0 1 32 0z\" fill=\"#c62828\"/><circle cx=\"156\" cy=\"66\" r=\"12\" fill=\"#78909c\"/><path d=\"M140 102a16 20 0 0 1 32 0z\" fill=\"#78909c\"/><path d=\"M70 84H128M118 74L129 84L118 94\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Mira d'on surt la fletxa vermella.",
+   "trampa": "Un sol fet, si és prou greu, ja pot ser assetjament. També pot passar fora de la feina si hi té relació."
+  },
+  {
+   "id": "4pro",
+   "bloc": "Protocol d'assetjament",
+   "titol": "El procediment",
+   "p": "16-18",
+   "tipus": "taula",
+   "cols": [
+    "Pas o dada",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Com es demana",
+     "Per escrit i registrat"
+    ],
+    [
+     "=Qui investiga",
+     "Direcció General de Funció Pública"
+    ],
+    [
+     "=Termini de l'informe",
+     "15 dies hàbils, com a màxim"
+    ],
+    [
+     "=Qui resol",
+     "Secretaria general del departament"
+    ],
+    [
+     "=Si hi ha danys a la salut",
+     "Es considera accident laboral"
+    ],
+    [
+     "=Reunions de la comissió de seguiment",
+     "2 a l'any, com a mínim"
+    ]
+   ],
+   "trampes": [
+    "30 dies naturals",
+    "El company de taula",
+    "Només de paraula"
+   ],
+   "ic": [
+    "✍️",
+    "🔎",
+    "📅",
+    "🏛️",
+    "🩹",
+    "👥"
+   ],
+   "trampa": "Tot el procés és confidencial i ràpid, i cal el consentiment de la persona afectada."
+  }
+ ]
+}
