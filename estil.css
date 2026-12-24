@@ -148,5 +148,5 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .temac .tp{text-align:center;min-width:52px}.temac .tp small{display:block;font:500 13px/1.3 Barlow,system-ui,sans-serif;color:var(--mute)}
 .temac.buit{cursor:default;background:none;border-style:dashed}.temac.buit:hover{border-color:var(--line)}.temac.buit .tn{color:var(--mute)}
 @media(max-width:680px){.ordf>span{flex-basis:100%}.tria button{padding:9px 11px}}
-.brand svg{flex:none}.hdr-r{gap:8px!important}button.instala{color:#1b1617;background:var(--yel,#ffd100);font:600 14px/1.55 Barlow,system-ui,sans-serif;border:1.5px solid transparent;border-radius:999px;padding:4px 12px;white-space:nowrap;cursor:pointer}button.instala[hidden]{display:none}
+.brand svg{flex:none}.hdr-r{gap:8px!important}
 @media(display-mode:standalone){html,body{overscroll-behavior-y:contain}}

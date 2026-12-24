@@ -19,4 +19,4 @@ En cada versió nova, canvia el número a `data/index.json` i també als `?v=` d
 Els pictogrames CLP i les etiquetes ADR (`data/img/t27`) són del paquet `@ghs-hazard-pictograms/assets`, de Karl Norling, amb llicència MIT. La resta de dibuixos són propis.
 
 ## Instal·lació (PWA)
-Es pot instal·lar al mòbil i funciona sense connexió. `manifest.webmanifest` té el nom i les icones; `sw.js` desa una còpia de tots els fitxers i `pwa.js` mostra el botó «Instal·la». La còpia es renova sola quan canvia `versio` a `data/index.json`: s'ha de canviar sempre que es publica.
+Es pot instal·lar al mòbil i funciona sense connexió. `manifest.webmanifest` té el nom i les icones; `sw.js` desa una còpia de tots els fitxers i `pwa.js` l'activa. S'instal·la des del menú del navegador. La còpia es renova sola quan canvia `versio` a `data/index.json`: s'ha de canviar sempre que es publica.
