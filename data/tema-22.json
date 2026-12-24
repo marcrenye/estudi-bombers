@@ -1,0 +1,277 @@
+{
+ "tema": 22,
+ "titol": "Sistema de comandament (SISCOM)",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "22xif",
+   "bloc": "Principis",
+   "titol": "D'on surt el sistema",
+   "p": "4-5",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=ICS",
+     "Neix als Estats Units, anys 70"
+    ],
+    [
+     "=Per què neix",
+     "Mala coordinació en grans incendis"
+    ],
+    [
+     "=SISCOM",
+     "L'ICS adaptat a Bombers, des de 2010"
+    ],
+    [
+     "=Bombers de Barcelona",
+     "Hi són des de 2015"
+    ],
+    [
+     "=Decret del comandament únic",
+     "276/2016"
+    ]
+   ],
+   "trampes": [
+    "Falta de camions",
+    "Japó, 1995",
+    "12/1983"
+   ],
+   "ic": [
+    "🇺🇸",
+    "🤷",
+    "🚒",
+    "🏙️",
+    "📜"
+   ],
+   "truc": "1970, 2010 i 2015."
+  },
+  {
+   "id": "22com",
+   "bloc": "Principis",
+   "titol": "Únic, integrat o unificat",
+   "p": "5-6",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Comandament",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Una persona vermella mana tres vermelles",
+     "Únic",
+     "Un sol cap i un sol pla"
+    ],
+    [
+     "=Una persona vermella coordina tres colors",
+     "Integrat",
+     "Diverses agències, una dirigeix"
+    ],
+    [
+     "=Tres colors de costat, a la mateixa altura",
+     "Unificat",
+     "Comparteixen l'autoritat"
+    ]
+   ],
+   "trampes": [
+    "Militar",
+    "Cadascú pel seu compte"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 62V80M40 96V80H160V96M100 80V96\" stroke=\"#555\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"100\" cy=\"24\" r=\"15\" fill=\"#c62828\"/><path d=\"M81.25 67.5a18.75 22.5 0 0 1 37.5 0z\" fill=\"#c62828\"/><circle cx=\"40\" cy=\"108\" r=\"11\" fill=\"#ef9a9a\"/><path d=\"M26.25 139.9a13.75 16.5 0 0 1 27.5 0z\" fill=\"#ef9a9a\"/><circle cx=\"100\" cy=\"108\" r=\"11\" fill=\"#ef9a9a\"/><path d=\"M86.25 139.9a13.75 16.5 0 0 1 27.5 0z\" fill=\"#ef9a9a\"/><circle cx=\"160\" cy=\"108\" r=\"11\" fill=\"#ef9a9a\"/><path d=\"M146.25 139.9a13.75 16.5 0 0 1 27.5 0z\" fill=\"#ef9a9a\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 62V80M40 96V80H160V96M100 80V96\" stroke=\"#555\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"100\" cy=\"24\" r=\"15\" fill=\"#c62828\"/><path d=\"M81.25 67.5a18.75 22.5 0 0 1 37.5 0z\" fill=\"#c62828\"/><circle cx=\"40\" cy=\"108\" r=\"11\" fill=\"#1f5fbf\"/><path d=\"M26.25 139.9a13.75 16.5 0 0 1 27.5 0z\" fill=\"#1f5fbf\"/><circle cx=\"100\" cy=\"108\" r=\"11\" fill=\"#c62828\"/><path d=\"M86.25 139.9a13.75 16.5 0 0 1 27.5 0z\" fill=\"#c62828\"/><circle cx=\"160\" cy=\"108\" r=\"11\" fill=\"#1f7a3d\"/><path d=\"M146.25 139.9a13.75 16.5 0 0 1 27.5 0z\" fill=\"#1f7a3d\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"16\" y=\"40\" width=\"168\" height=\"74\" rx=\"14\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"64\" r=\"14\" fill=\"#1f5fbf\"/><path d=\"M30.5 104.6a17.5 21.0 0 0 1 35.0 0z\" fill=\"#1f5fbf\"/><circle cx=\"100\" cy=\"64\" r=\"14\" fill=\"#c62828\"/><path d=\"M82.5 104.6a17.5 21.0 0 0 1 35.0 0z\" fill=\"#c62828\"/><circle cx=\"152\" cy=\"64\" r=\"14\" fill=\"#1f7a3d\"/><path d=\"M134.5 104.6a17.5 21.0 0 0 1 35.0 0z\" fill=\"#1f7a3d\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Integrat: treballen junts, però n'hi ha un que porta la direcció. Unificat: manen tots alhora.",
+   "trampa": "L'unificat és per a grans emergències que afecten territoris veïns."
+  },
+  {
+   "id": "22pri",
+   "bloc": "Principis",
+   "titol": "Els altres principis",
+   "p": "7-9",
+   "tipus": "taula",
+   "cols": [
+    "Principi",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=Cadena de comandament",
+     "Cada cap mana només els seus"
+    ],
+    [
+     "=Línia de comandament",
+     "Cada unitat respon davant d'un sol cap"
+    ],
+    [
+     "=PAI",
+     "El pla que fa el cap d'intervenció"
+    ],
+    [
+     "=Planificació per objectius",
+     "Delegar dient què s'ha d'aconseguir"
+    ],
+    [
+     "=Estructura modular",
+     "Només es desplega el que cal"
+    ],
+    [
+     "=Tram de control",
+     "De 3 a 5 línies directes"
+    ]
+   ],
+   "trampes": [
+    "Tothom mana tothom",
+    "De 10 a 15 línies directes"
+   ],
+   "ic": [
+    "⬇️",
+    "⬆️",
+    "📋",
+    "🎯",
+    "🧩",
+    "🖐️"
+   ],
+   "truc": "+1/−1: un cap per sobre, i els teus per sota.",
+   "trampa": "Les funcions que no es despleguen les assumeix el cap d'intervenció. I la cadena no impedeix parlar directament per demanar informació."
+  },
+  {
+   "id": "22tra",
+   "bloc": "Principis",
+   "titol": "Quan s'escurça el tram",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Tram de control"
+   ],
+   "files": [
+    [
+     "=Ràpida o complexa",
+     "Al mínim"
+    ],
+    [
+     "=Majoria de casos",
+     "Entre 3 i 5"
+    ],
+    [
+     "=Estable",
+     "Es pot ampliar"
+    ]
+   ],
+   "trampes": [
+    "Sempre 10"
+   ],
+   "ks": [
+    8,
+    2,
+    1
+   ],
+   "ordre": "De més curt a més llarg"
+  },
+  {
+   "id": "22fun",
+   "bloc": "Organització",
+   "titol": "Les funcions",
+   "p": "9-11",
+   "tipus": "taula",
+   "cols": [
+    "Funció",
+    "Què fa"
+   ],
+   "files": [
+    [
+     "=Comandament",
+     "Estratègia, objectius i prioritats"
+    ],
+    [
+     "=Operacions",
+     "Executa el pla sobre el terreny"
+    ],
+    [
+     "=Planificació",
+     "Recull informació i prepara el pla"
+    ],
+    [
+     "=Logística",
+     "Menjar, transport i combustible"
+    ],
+    [
+     "=Suport",
+     "Engloba les dues d'informació i material"
+    ]
+   ],
+   "trampes": [
+    "Finances i pressupost",
+    "Premsa del cor"
+   ],
+   "ic": [
+    "🎖️",
+    "🚒",
+    "🗺️",
+    "📦",
+    "🤝"
+   ],
+   "truc": "Decideix, fa, pensa i porta.",
+   "trampa": "L'ICS té una àrea de finances. Bombers no la fa servir."
+  },
+  {
+   "id": "22org",
+   "bloc": "Organització",
+   "titol": "De l'equip al comandament",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Nivell",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Equip",
+     "Un sol recurs: un binomi, un vehicle"
+    ],
+    [
+     "=Grup",
+     "Diversos equips per a una maniobra"
+    ],
+    [
+     "=Sector",
+     "Una part de l'incident, amb un cap"
+    ],
+    [
+     "=Zona",
+     "Diversos sectors"
+    ],
+    [
+     "=Àrea funcional",
+     "Operacions, planificació o logística"
+    ],
+    [
+     "=Comandament",
+     "Decisions estratègiques"
+    ]
+   ],
+   "trampes": [
+    "Tot un parc",
+    "Una ciutat"
+   ],
+   "disseny": "escala",
+   "ks": [
+    1,
+    4,
+    10,
+    2,
+    3,
+    8
+   ],
+   "ordre": "De més petit a més gran, de baix a dalt",
+   "truc": "E-G-S-Z-À-C."
+  }
+ ]
+}
