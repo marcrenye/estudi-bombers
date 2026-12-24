@@ -1,0 +1,1244 @@
+{
+ "tema": 10,
+ "titol": "Química",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "10par",
+   "bloc": "Àtoms i enllaços",
+   "titol": "Les partícules de l'àtom",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Partícula",
+    "Càrrega",
+    "On és",
+    "Si varia, parlem de"
+   ],
+   "files": [
+    [
+     "=Protó",
+     "Positiva",
+     "Al nucli",
+     "Un altre element"
+    ],
+    [
+     "=Neutró",
+     "Sense càrrega",
+     "Al nucli",
+     "Isòtops"
+    ],
+    [
+     "=Electró",
+     "Negativa",
+     "Al voltant del nucli",
+     "Ions"
+    ]
+   ],
+   "trampes": [
+    "Molècules",
+    "Fora de l'àtom"
+   ],
+   "ic": [
+    "🔴",
+    "⚪",
+    "🔵"
+   ],
+   "truc": "Protó, positiu. Neutró, neutre. El protó és el DNI de l'element."
+  },
+  {
+   "id": "10zna",
+   "bloc": "Àtoms i enllaços",
+   "titol": "Z, N i A",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Lletra",
+    "Nom",
+    "Què compta"
+   ],
+   "files": [
+    [
+     "=Z",
+     "Nombre atòmic",
+     "Protons"
+    ],
+    [
+     "=N",
+     "Nombre neutrònic",
+     "Neutrons"
+    ],
+    [
+     "=A",
+     "Nombre màssic",
+     "Protons i neutrons"
+    ]
+   ],
+   "trampes": [
+    "Electrons i neutrons",
+    "Massa molar"
+   ],
+   "truc": "A = Z + N. La A és de «All»: tot el nucli.",
+   "trampa": "(81/25) El nombre atòmic és el nombre de protons. S'escriu a baix a l'esquerra; el màssic, a dalt."
+  },
+  {
+   "id": "10iso",
+   "bloc": "Àtoms i enllaços",
+   "titol": "Els isòtops de l'hidrogen",
+   "p": "8",
+   "tipus": "taula",
+   "cols": [
+    "Isòtop",
+    "Nom",
+    "Neutrons"
+   ],
+   "files": [
+    [
+     "=H-1",
+     "Proti",
+     "0"
+    ],
+    [
+     "=H-2",
+     "Deuteri",
+     "1"
+    ],
+    [
+     "=H-3",
+     {
+      "t": "Triti",
+      "alt": [
+       "Trici"
+      ]
+     },
+     "2"
+    ]
+   ],
+   "trampes": [
+    "Hidrur",
+    "3"
+   ],
+   "ic": [
+    "1️⃣",
+    "2️⃣",
+    "3️⃣"
+   ],
+   "ordre": "De menys a més massa",
+   "truc": "Proti, primer. Deuteri, dos. Triti, tres. El proti és el més abundant.",
+   "nota": "El manual diu «trici», però la correcció oficial diu «triti»."
+  },
+  {
+   "id": "10enl",
+   "bloc": "Àtoms i enllaços",
+   "titol": "Els enllaços entre àtoms",
+   "p": "8-9",
+   "tipus": "taula",
+   "cols": [
+    "Enllaç",
+    "Nom",
+    "Entre",
+    "Què fan els electrons"
+   ],
+   "files": [
+    [
+     "=Un electró passa d'un àtom a l'altre",
+     "Iònic",
+     "Metall i no metall",
+     "Es transfereixen electrons"
+    ],
+    [
+     "=Dos electrons al mig de dos àtoms encavalcats",
+     "Covalent",
+     "Dos no metalls",
+     "Es comparteixen electrons"
+    ],
+    [
+     "=Àtoms ordenats dins un núvol d'electrons lliures",
+     "Metàl·lic",
+     "Metalls",
+     "Núvol d'electrons lliures"
+    ]
+   ],
+   "trampes": [
+    "Pont d'hidrogen",
+    "Es destrueixen"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 210 120\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"55\" cy=\"64\" r=\"36\" fill=\"#c62828\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"55\" y=\"73\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"155\" cy=\"64\" r=\"36\" fill=\"#1f5fbf\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"155\" y=\"73\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">−</text><path d=\"M62 20q44-22 84 2M136 12l11 11-15 3\" fill=\"none\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"9\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 210 120\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"78\" cy=\"60\" r=\"46\" fill=\"#90caf9\" fill-opacity=\".8\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"60\" r=\"46\" fill=\"#90caf9\" fill-opacity=\".8\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"105\" cy=\"48\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"72\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 210 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"6\" y=\"6\" width=\"198\" height=\"108\" rx=\"14\" fill=\"#cfd8dc\"/><circle cx=\"40\" cy=\"34\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"40\" y=\"43\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"40\" cy=\"86\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"40\" y=\"95\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"90\" cy=\"34\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"90\" y=\"43\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"90\" cy=\"86\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"90\" y=\"95\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"140\" cy=\"34\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"140\" y=\"43\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"140\" cy=\"86\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"140\" y=\"95\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"186\" cy=\"34\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"186\" y=\"43\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"186\" cy=\"86\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"186\" y=\"95\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"64\" cy=\"16\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"60\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"58\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"114\" cy=\"104\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"164\" cy=\"60\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"60\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"162\" cy=\"20\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Iònic, se'l dona. Covalent, el comparteixen. Metàl·lic, és de tots: per això els metalls condueixen."
+  },
+  {
+   "id": "10int",
+   "bloc": "Àtoms i enllaços",
+   "titol": "Forces entre molècules",
+   "p": "10",
+   "tipus": "taula",
+   "cols": [
+    "Força",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Interaccions iòniques",
+     "Càrregues oposades; sòlids que fonen a molta temperatura"
+    ],
+    [
+     "=Pont d'hidrogen",
+     "H amb O, N o F; fa que el gel suri"
+    ],
+    [
+     "=Van der Waals",
+     "Les més dèbils, en molècules no polars"
+    ]
+   ],
+   "trampes": [
+    "Comparteixen electrons lliures",
+    "Només als metalls"
+   ],
+   "ic": [
+    "🧲",
+    "💧",
+    "🪶"
+   ],
+   "truc": "Sempre són més febles que els enllaços entre àtoms.",
+   "nota": "Polar es dissol en polar: aigua, sal i alcohol. Els hidrocarburs són no polars."
+  },
+  {
+   "id": "10tip",
+   "bloc": "Reaccions i mols",
+   "titol": "Tipus de reacció",
+   "p": "11-13",
+   "tipus": "taula",
+   "cols": [
+    "Reacció",
+    "Esquema",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=Síntesi",
+     "A + B → AB",
+     "Calç viva amb aigua"
+    ],
+    [
+     "=Descomposició",
+     "AB → A + B",
+     "Piròlisi de la cel·lulosa"
+    ],
+    [
+     "=Substitució simple",
+     "A + BC → AC + B",
+     "Zinc amb sulfat de coure"
+    ],
+    [
+     "=Substitució doble",
+     "AB + CD → AD + CB",
+     "Aigua dura amb escumogen"
+    ],
+    [
+     "=Neutralització",
+     "Àcid + base → sal + aigua",
+     "Clorhídric amb sosa càustica"
+    ],
+    [
+     "=Combustió",
+     "CxHy + O₂ → CO₂ + H₂O",
+     "Un hidrocarbur que crema"
+    ],
+    [
+     "=Redox",
+     "Un perd electrons i l'altre en guanya",
+     "Ferro que s'oxida"
+    ]
+   ],
+   "trampes": [
+    "AB + C → ABC",
+    "Gel que es fon"
+   ],
+   "ic": [
+    "🤝",
+    "✂️",
+    "🔁",
+    "🔀",
+    "⚖️",
+    "🔥",
+    "⚡"
+   ],
+   "truc": "S'oxida qui perd electrons. Es redueix qui en guanya.",
+   "trampa": "(81/25) L'agent oxidant és el que guanya electrons: a Zn + Cu²⁺, és el Cu²⁺."
+  },
+  {
+   "id": "10com",
+   "bloc": "Reaccions i mols",
+   "titol": "Combustions ajustades",
+   "p": "13-15",
+   "tipus": "taula",
+   "cols": [
+    "Gas",
+    "Fórmula",
+    "O₂",
+    "CO₂",
+    "H₂O"
+   ],
+   "files": [
+    [
+     "=1 de metà",
+     "CH₄",
+     "2",
+     "1",
+     "2"
+    ],
+    [
+     "=1 de propà",
+     "C₃H₈",
+     "5",
+     "3",
+     "4"
+    ],
+    [
+     "=2 d'acetilè",
+     "C₂H₂",
+     "5",
+     "4",
+     "2"
+    ],
+    [
+     "=2 de butà",
+     "C₄H₁₀",
+     "13",
+     "8",
+     "10"
+    ]
+   ],
+   "trampes": [
+    "7",
+    "6",
+    "C₂H₆"
+   ],
+   "ic": [
+    "🔥",
+    "🛢️",
+    "👩‍🏭",
+    "🏕️"
+   ],
+   "ordre": "De menys a més carbonis en total",
+   "truc": "Primer els C, després els H i al final els O.",
+   "trampa": "Han sortit el propà (81/18), l'acetilè (81/23) i el butà (81/24)."
+  },
+  {
+   "id": "10mol",
+   "bloc": "Reaccions i mols",
+   "titol": "Fórmules i xifres dels mols",
+   "p": "13-14",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=1 mol, en partícules",
+     {
+      "t": "6,022 · 10²³",
+      "alt": [
+       "6,022·10^23",
+       "6,022x10^23"
+      ]
+     }
+    ],
+    [
+     "=1 mol de gas a 0 °C i 1 atm",
+     "22,4 L"
+    ],
+    [
+     "=1 mol d'aigua",
+     "18 g"
+    ],
+    [
+     "=Nombre de mols",
+     "m / M"
+    ],
+    [
+     "=Llei dels gasos ideals",
+     "P · V = n · R · T"
+    ],
+    [
+     "=Constant R",
+     "0,0821"
+    ]
+   ],
+   "trampes": [
+    "12 g",
+    "24,2 L",
+    "M / m"
+   ],
+   "ic": [
+    "🔢",
+    "🎈",
+    "💧",
+    "🧮",
+    "📜",
+    "🔒"
+   ],
+   "trampa": "(81/24) Un mol d'aigua pesa 18 g, no 12.",
+   "nota": "(81/23) La IUPAC dona les condicions normals com a 273,15 K i 10⁵ Pa."
+  },
+  {
+   "id": "10est",
+   "bloc": "Estats i gasos",
+   "titol": "Els tres estats",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Estat",
+    "Forma",
+    "Volum"
+   ],
+   "files": [
+    [
+     "=Partícules juntes i ordenades",
+     "Sòlid",
+     "Pròpia",
+     "Propi"
+    ],
+    [
+     "=Partícules juntes que omplen el fons del recipient",
+     "Líquid",
+     "La del recipient",
+     "Propi"
+    ],
+    [
+     "=Partícules molt separades per tot el recipient",
+     "Gas",
+     "No en té",
+     "Ocupa tot l'espai"
+    ]
+   ],
+   "trampes": [
+    "Plasma",
+    "Esfèrica"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 120\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M30 8V112H170V8\" fill=\"none\" stroke=\"#455a75\" stroke-width=\"6\"/><circle cx=\"72\" cy=\"103\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"85\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"67\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"49\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"103\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"85\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"67\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"49\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"108\" cy=\"103\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"108\" cy=\"85\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"108\" cy=\"67\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"108\" cy=\"49\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"126\" cy=\"103\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"126\" cy=\"85\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"126\" cy=\"67\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"126\" cy=\"49\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 120\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M30 8V112H170V8\" fill=\"none\" stroke=\"#455a75\" stroke-width=\"6\"/><rect x=\"33\" y=\"58\" width=\"134\" height=\"51\" fill=\"#bbdefb\"/><circle cx=\"45\" cy=\"99\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"54\" cy=\"82\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"65\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"99\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"82\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"65\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"87\" cy=\"99\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"82\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"87\" cy=\"65\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"108\" cy=\"99\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"117\" cy=\"82\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"108\" cy=\"65\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"129\" cy=\"99\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"138\" cy=\"82\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"129\" cy=\"65\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"99\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"159\" cy=\"82\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"65\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 120\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M30 8V112H170V8\" fill=\"none\" stroke=\"#455a75\" stroke-width=\"6\"/><circle cx=\"48\" cy=\"28\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"18\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"142\" cy=\"34\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"62\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"58\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"152\" cy=\"78\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"96\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"98\" cy=\"92\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"136\" cy=\"102\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "trampa": "(81/16) De menys a més atracció entre molècules: gas, líquid i sòlid."
+  },
+  {
+   "id": "10can",
+   "bloc": "Estats i gasos",
+   "titol": "Els canvis d'estat",
+   "p": "16 i 24",
+   "tipus": "taula",
+   "cols": [
+    "Canvi",
+    "Nom",
+    "Calor"
+   ],
+   "files": [
+    [
+     "=Sòlid a líquid",
+     "Fusió",
+     "Absorbeix"
+    ],
+    [
+     "=Líquid a gas",
+     "Vaporització",
+     "Absorbeix"
+    ],
+    [
+     "=Sòlid a gas",
+     "Sublimació",
+     "Absorbeix"
+    ],
+    [
+     "=Líquid a sòlid",
+     "Solidificació",
+     "Allibera"
+    ],
+    [
+     "=Gas a líquid",
+     "Condensació",
+     "Allibera"
+    ],
+    [
+     "=Gas a sòlid",
+     {
+      "t": "Sublimació inversa",
+      "alt": [
+       "Sublimació regressiva",
+       "Condensació a sòlid"
+      ]
+     },
+     "Allibera"
+    ]
+   ],
+   "trampes": [
+    "Liqüefacció del sòlid",
+    "Es manté"
+   ],
+   "ks": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    0
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 235\" font-family=\"Barlow,Arial,sans-serif\"><defs><marker id=\"mr\" markerWidth=\"5\" markerHeight=\"5\" refX=\"3\" refY=\"2.5\" orient=\"auto\"><path d=\"M0 0L5 2.5 0 5z\" fill=\"#c62828\"/></marker><marker id=\"mb\" markerWidth=\"5\" markerHeight=\"5\" refX=\"3\" refY=\"2.5\" orient=\"auto\"><path d=\"M0 0L5 2.5 0 5z\" fill=\"#1f5fbf\"/></marker></defs><path d=\"M118 186H296\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mr)\"/><path d=\"M300 206H124\" stroke=\"#1f5fbf\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mb)\"/><path d=\"M62 166L164 60\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mr)\"/><path d=\"M184 66L86 168\" stroke=\"#1f5fbf\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mb)\"/><path d=\"M336 166L236 66\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mr)\"/><path d=\"M256 60L358 164\" stroke=\"#1f5fbf\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mb)\"/><rect x=\"158\" y=\"10\" width=\"104\" height=\"44\" rx=\"10\" fill=\"#607d8b\"/><text x=\"210\" y=\"40\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#fff\">GAS</text><rect x=\"10\" y=\"174\" width=\"104\" height=\"44\" rx=\"10\" fill=\"#6d4c41\"/><text x=\"62\" y=\"204\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#fff\">SÒLID</text><rect x=\"306\" y=\"174\" width=\"104\" height=\"44\" rx=\"10\" fill=\"#0277bd\"/><text x=\"358\" y=\"204\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#fff\">LÍQUID</text></svg>",
+   "truc": "Cap al gas, absorbeix (vermell). Cap al sòlid, allibera (blau).",
+   "trampa": "(81/19.2) La sublimació inversa és exotèrmica: allibera calor."
+  },
+  {
+   "id": "10eva",
+   "bloc": "Estats i gasos",
+   "titol": "Evaporació o ebullició",
+   "p": "17",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Evaporació",
+    "Ebullició"
+   ],
+   "files": [
+    [
+     "=On passa",
+     "Només a la superfície",
+     "A tota la massa"
+    ],
+    [
+     "=Temperatura",
+     "Qualsevol",
+     "Una de fixa"
+    ],
+    [
+     "=Quan",
+     "Sempre que hi ha líquid",
+     "Quan la pressió de vapor iguala l'exterior"
+    ]
+   ],
+   "trampes": [
+    "Només sota zero",
+    "Quan s'acaba l'oxigen"
+   ],
+   "ic": [
+    "📍",
+    "🌡️",
+    "⏰"
+   ],
+   "truc": "A menys pressió, bull abans. A més pressió, bull més tard.",
+   "trampa": "(81/25) Cada substància té la seva pressió de vapor, i puja amb la temperatura."
+  },
+  {
+   "id": "10llg",
+   "bloc": "Estats i gasos",
+   "titol": "Les lleis dels gasos",
+   "p": "19-20",
+   "tipus": "taula",
+   "cols": [
+    "Llei",
+    "No canvia",
+    "Es manté constant",
+    "Passa que"
+   ],
+   "files": [
+    [
+     "=Boyle-Mariotte",
+     "La temperatura",
+     "P · V",
+     "Si el comprimeixes, puja la pressió"
+    ],
+    [
+     "=Gay-Lussac",
+     "El volum",
+     "P / T",
+     "Si escalfes l'ampolla, puja la pressió"
+    ],
+    [
+     "=Charles",
+     "La pressió",
+     "V / T",
+     "Si l'escalfes, s'expandeix"
+    ]
+   ],
+   "trampes": [
+    "T / P",
+    "Els mols, si es crema"
+   ],
+   "ic": [
+    "🗜️",
+    "🔥",
+    "🎈"
+   ],
+   "truc": "Boyle, bomba de bici. Gay-Lussac, gas tancat. Charles, creix.",
+   "trampa": "La temperatura sempre en kelvin. (81/19.2) L'única que compta els mols és la del gas ideal."
+  },
+  {
+   "id": "10cri",
+   "bloc": "Estats i gasos",
+   "titol": "Temperatura crítica",
+   "p": "18-19",
+   "tipus": "taula",
+   "cols": [
+    "Substància",
+    "Temperatura crítica",
+    "Tipus de gas"
+   ],
+   "files": [
+    [
+     "=Heli",
+     "−267,9 °C",
+     "Comprimit"
+    ],
+    [
+     "=Hidrogen",
+     "−239,9 °C",
+     "Comprimit"
+    ],
+    [
+     "=Nitrogen",
+     "−146,8 °C",
+     "Comprimit"
+    ],
+    [
+     "=Oxigen",
+     "−118,4 °C",
+     "Comprimit"
+    ],
+    [
+     "=Metà",
+     "−82,1 °C",
+     "Comprimit"
+    ],
+    [
+     "=Diòxid de carboni",
+     "30,1 °C",
+     "Liquat"
+    ],
+    [
+     "=Acetilè",
+     "35,2 °C",
+     "=—"
+    ],
+    [
+     "=Butà",
+     "152 °C",
+     "=—"
+    ],
+    [
+     "=Aigua",
+     "374,4 °C",
+     "=—"
+    ]
+   ],
+   "trampes": [
+    "0 °C",
+    "−10 °C"
+   ],
+   "ordre": "De més baixa a més alta",
+   "truc": "Comprimit, menys de −10 °C. Liquat, entre −10 i 70 °C. Per sobre de la crítica, no es pot liquar.",
+   "nota": "Aquesta classificació és la del manual i no és la de l'ADR. L'acetilè, el butà i l'aigua no els classifica."
+  },
+  {
+   "id": "10caf",
+   "bloc": "Calor i propietats",
+   "titol": "Calor i temperatura",
+   "p": "22-24",
+   "tipus": "taula",
+   "cols": [
+    "Dada",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=1 caloria",
+     "4,18 J"
+    ],
+    [
+     "=Zero absolut",
+     "−273 °C"
+    ],
+    [
+     "=Calor específica de l'aigua",
+     "1 cal/g·°C"
+    ],
+    [
+     "=Calor específica del gel i del vapor",
+     "0,5 cal/g·°C"
+    ],
+    [
+     "=Calor latent de fusió",
+     "79,7 cal/g"
+    ],
+    [
+     "=Calor latent de vaporització",
+     "539 cal/g"
+    ]
+   ],
+   "trampes": [
+    "2 cal/g·°C",
+    "80 J",
+    "100 cal/g"
+   ],
+   "ic": [
+    "🔥",
+    "🥶",
+    "💧",
+    "🧊",
+    "💦",
+    "♨️"
+   ],
+   "truc": "Per fondre gel, 80. Per fer vapor, 540: gairebé 7 vegades més. Per això l'aigua apaga.",
+   "trampa": "(81/19.2) La diferència entre les dues calors latents és d'unes 460 cal/g."
+  },
+  {
+   "id": "10esp",
+   "bloc": "Calor i propietats",
+   "titol": "Calor específica",
+   "p": "23",
+   "tipus": "taula",
+   "cols": [
+    "Material",
+    "J/kg·°C"
+   ],
+   "files": [
+    [
+     "=Aigua",
+     "4.180"
+    ],
+    [
+     "=Gel",
+     "2.100"
+    ],
+    [
+     "=Sorra",
+     "840"
+    ],
+    [
+     "=Ferro",
+     "460"
+    ],
+    [
+     "=Coure",
+     "400"
+    ]
+   ],
+   "trampes": [
+    "1.000",
+    "8.360"
+   ],
+   "ic": [
+    "💧",
+    "🧊",
+    "🏖️",
+    "⚙️",
+    "🟤"
+   ],
+   "ordre": "De més a menys",
+   "truc": "El gel és la meitat de l'aigua."
+  },
+  {
+   "id": "10ter",
+   "bloc": "Calor i propietats",
+   "titol": "Exotèrmica o endotèrmica",
+   "p": "21-24",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Exotèrmica",
+    "Endotèrmica"
+   ],
+   "files": [
+    [
+     "=Què fa amb la calor",
+     "L'allibera",
+     "L'absorbeix"
+    ],
+    [
+     "=Signe de q",
+     "Negatiu",
+     "Positiu"
+    ],
+    [
+     "=Exemple",
+     "Una combustió",
+     "L'aigua que s'evapora"
+    ]
+   ],
+   "trampes": [
+    "Zero",
+    "No hi ha canvi"
+   ],
+   "ic": [
+    "🔥",
+    "➕",
+    "👀"
+   ],
+   "truc": "Exo, cap enfora. Endo, cap endins.",
+   "trampa": "(81/25) La que absorbeix energia és l'endotèrmica."
+  },
+  {
+   "id": "10hid",
+   "bloc": "Calor i propietats",
+   "titol": "Alcans i alquens",
+   "p": "25",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Alcans",
+    "Alquens"
+   ],
+   "files": [
+    [
+     "=Fórmula general",
+     {
+      "t": "CₙH₂ₙ₊₂",
+      "alt": [
+       "CnH2n+2"
+      ]
+     },
+     {
+      "t": "CₙH₂ₙ",
+      "alt": [
+       "CnH2n"
+      ]
+     }
+    ],
+    [
+     "=Acaben en",
+     "-à",
+     "-è"
+    ],
+    [
+     "=Enllaços",
+     "Senzills",
+     "Un de doble"
+    ],
+    [
+     "=Reactivitat",
+     "Poca",
+     "Molta"
+    ],
+    [
+     "=Exemple",
+     "Propà",
+     "Etilè"
+    ]
+   ],
+   "trampes": [
+    "CₙHₙ",
+    "Tres de triples"
+   ],
+   "ic": [
+    "🧮",
+    "🔤",
+    "🔗",
+    "💥",
+    "🛢️"
+   ],
+   "truc": "Alcà, saturat i tranquil. Alquè, doble enllaç i nerviós.",
+   "nota": "La fórmula dels alquens és la de la correcció oficial. El guionet és opcional quan escrius."
+  },
+  {
+   "id": "10alc",
+   "bloc": "Calor i propietats",
+   "titol": "L'estat dels alcans",
+   "p": "25",
+   "tipus": "taula",
+   "cols": [
+    "Carbonis",
+    "Estat a temperatura ambient",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=D'1 a 4",
+     "Gas",
+     "Metà, propà i butà"
+    ],
+    [
+     "=De 5 a 17",
+     "Líquid",
+     "Benzina i gasoil"
+    ],
+    [
+     "=18 o més",
+     "Sòlid",
+     "Parafina"
+    ]
+   ],
+   "trampes": [
+    "Plasma",
+    "Etilè"
+   ],
+   "ic": [
+    "💨",
+    "⛽",
+    "🕯️"
+   ],
+   "truc": "Com més carbonis, més pesat i més sòlid.",
+   "nota": "La parafina és un exemple afegit (Ampliació)."
+  },
+  {
+   "id": "10des",
+   "bloc": "Calor i propietats",
+   "titol": "Densitat relativa: qui sura",
+   "p": "26-27",
+   "tipus": "taula",
+   "cols": [
+    "Líquid",
+    "Densitat"
+   ],
+   "files": [
+    [
+     "=Gasolina",
+     "0,72"
+    ],
+    [
+     "=Alcohol",
+     "0,79"
+    ],
+    [
+     "=Oli",
+     "0,92"
+    ],
+    [
+     "=Aigua",
+     "1"
+    ]
+   ],
+   "trampes": [
+    "1,29",
+    "0,5"
+   ],
+   "ic": [
+    "⛽",
+    "🍶",
+    "🫒",
+    "💧"
+   ],
+   "ordre": "De menys a més densa",
+   "truc": "Els gasos es comparen amb l'aire. Pugen l'hidrogen i el gas natural. Baixen el butà i el diòxid de carboni.",
+   "trampa": "(81/21) El metà és menys dens que l'aire. L'alcohol, com que és soluble, s'acaba dissolent."
+  },
+  {
+   "id": "10ppr",
+   "bloc": "Calor i propietats",
+   "titol": "Conductivitat, viscositat i tensió",
+   "p": "27-29",
+   "tipus": "taula",
+   "cols": [
+    "Propietat",
+    "Dada clau"
+   ],
+   "files": [
+    [
+     "=Aigua contra aire, conduint calor",
+     "20 vegades més"
+    ],
+    [
+     "=Aigua destil·lada",
+     "Aïllant elèctric"
+    ],
+    [
+     "=Aigua amb sals",
+     "Conductora"
+    ],
+    [
+     "=Viscositat de l'aigua a 20 °C",
+     "1 cp"
+    ],
+    [
+     "=Viscositat de l'oli d'oliva",
+     "84 cp"
+    ],
+    [
+     "=Tensioactius",
+     "Baixen la tensió superficial"
+    ]
+   ],
+   "trampes": [
+    "2 vegades més",
+    "Pugen la densitat"
+   ],
+   "ic": [
+    "🔥",
+    "🧴",
+    "🌊",
+    "💧",
+    "🫒",
+    "🧼"
+   ],
+   "truc": "Aire sec entre capes de roba, bon aïllant. Aire humit, cremada.",
+   "trampa": "La viscositat dels líquids baixa quan puja la temperatura."
+  },
+  {
+   "id": "10c1",
+   "bloc": "Estats i gasos",
+   "titol": "Càlculs: gasos i mols",
+   "p": "14-20",
+   "tipus": "calcul",
+   "formules": [
+    "P1 · V1 = P2 · V2",
+    "P1 ÷ T1 = P2 ÷ T2 (en kelvin)",
+    "mols = grams ÷ massa molar",
+    "1 mol = 22,4 L a 0 °C i 1 atm"
+   ],
+   "problemes": [
+    {
+     "k": "boy",
+     "t": "Boyle: gas que s'allibera",
+     "v": {
+      "v": [
+       6,
+       10,
+       50,
+       70
+      ],
+      "p": [
+       150,
+       200,
+       300
+      ]
+     },
+     "q": "Una ampolla de {v} L és a {p} bar. Quants litres ocupa el gas a 1 bar?",
+     "f": "v*p",
+     "u": "L",
+     "s": "{v} × {p} ÷ 1 = {r} L"
+    },
+    {
+     "k": "bo2",
+     "t": "Boyle: canvi de pressió",
+     "v": {
+      "v": [
+       25,
+       40,
+       60
+      ],
+      "p": [
+       8,
+       10,
+       20
+      ],
+      "q": [
+       2,
+       4,
+       5
+      ]
+     },
+     "q": "Tens {v} L de gas a {p} bar. Quants litres ocupa si baixa a {q} bar?",
+     "f": "v*p/q",
+     "u": "L",
+     "s": "{v} × {p} ÷ {q} = {r} L"
+    },
+    {
+     "k": "gay",
+     "t": "Gay-Lussac: ampolla al foc",
+     "v": {
+      "p": [
+       100,
+       200,
+       300
+      ],
+      "t": [
+       127,
+       227,
+       327,
+       627
+      ]
+     },
+     "q": "Una ampolla és a {p} bar i 27 °C. Quina pressió tindrà a {t} °C?",
+     "f": "p*(t+273)/300",
+     "u": "bar",
+     "s": "{p} × ({t} + 273) ÷ (27 + 273) = {r} bar"
+    },
+    {
+     "k": "cha",
+     "t": "Charles: gas que s'expandeix",
+     "v": {
+      "v": [
+       10,
+       30,
+       50
+      ],
+      "t": [
+       327,
+       627,
+       927
+      ]
+     },
+     "q": "A pressió constant, {v} L de fum a 27 °C passen a {t} °C. Quants litres ocupen?",
+     "f": "v*(t+273)/300",
+     "u": "L",
+     "s": "{v} × ({t} + 273) ÷ 300 = {r} L"
+    },
+    {
+     "k": "mol",
+     "t": "Grams a mols",
+     "v": {
+      "g": [
+       36,
+       90,
+       180,
+       900
+      ]
+     },
+     "q": "Quants mols hi ha en {g} g d'aigua? (18 g/mol)",
+     "f": "g/18",
+     "u": "mol",
+     "s": "{g} ÷ 18 = {r} mol"
+    },
+    {
+     "k": "vol",
+     "t": "Volum d'un gas",
+     "v": {
+      "n": [
+       2,
+       3,
+       5,
+       10
+      ]
+     },
+     "q": "Quants litres ocupen {n} mols de gas a 0 °C i 1 atm?",
+     "f": "n*22.4",
+     "u": "L",
+     "s": "{n} × 22,4 = {r} L"
+    },
+    {
+     "k": "oxi",
+     "t": "Oxigen per cremar propà",
+     "v": {
+      "n": [
+       2,
+       3,
+       4,
+       10
+      ]
+     },
+     "q": "Quants mols d'oxigen calen per cremar del tot {n} mols de propà?",
+     "f": "n*5",
+     "u": "mol",
+     "s": "C₃H₈ + 5 O₂: {n} × 5 = {r} mol"
+    }
+   ]
+  },
+  {
+   "id": "10c2",
+   "bloc": "Calor i propietats",
+   "titol": "Càlculs: calor",
+   "p": "22-24",
+   "tipus": "calcul",
+   "formules": [
+    "Escalfar: Q = m · Ce · (Tf − Ti)",
+    "Canviar d'estat: Q = m · L",
+    "L fusió = 80 cal/g · L vaporització = 540 cal/g"
+   ],
+   "problemes": [
+    {
+     "k": "esc",
+     "t": "Escalfar aigua",
+     "v": {
+      "m": [
+       100,
+       200,
+       500,
+       1000
+      ],
+      "t": [
+       20,
+       30,
+       40
+      ],
+      "f": [
+       70,
+       90,
+       100
+      ]
+     },
+     "q": "Quantes calories calen per passar {m} g d'aigua de {t} a {f} °C?",
+     "f": "m*(f-t)",
+     "u": "cal",
+     "s": "{m} × 1 × ({f} − {t}) = {r} cal"
+    },
+    {
+     "k": "fus",
+     "t": "Fondre gel",
+     "v": {
+      "m": [
+       10,
+       50,
+       100,
+       200
+      ]
+     },
+     "q": "Quantes calories calen per fondre {m} g de gel a 0 °C?",
+     "f": "m*80",
+     "u": "cal",
+     "s": "{m} × 80 = {r} cal"
+    },
+    {
+     "k": "vap",
+     "t": "Vaporitzar",
+     "v": {
+      "m": [
+       10,
+       20,
+       100
+      ]
+     },
+     "q": "Quantes calories calen per vaporitzar {m} g d'aigua que ja és a 100 °C?",
+     "f": "m*540",
+     "u": "cal",
+     "s": "{m} × 540 = {r} cal"
+    },
+    {
+     "k": "tot",
+     "t": "Escalfar i vaporitzar",
+     "v": {
+      "m": [
+       10,
+       20,
+       50,
+       1000
+      ],
+      "t": [
+       10,
+       20,
+       30,
+       40
+      ]
+     },
+     "q": "Quantes calories calen perquè {m} g d'aigua a {t} °C es facin vapor?",
+     "f": "m*(100-t)+m*540",
+     "u": "cal",
+     "s": "{m} × (100 − {t}) + {m} × 540 = {r} cal"
+    },
+    {
+     "k": "jou",
+     "t": "Calories a joules",
+     "v": {
+      "c": [
+       10,
+       50,
+       100,
+       1000
+      ]
+     },
+     "q": "Quants joules són {c} calories?",
+     "f": "c*4.18",
+     "u": "J",
+     "s": "{c} × 4,18 = {r} J"
+    }
+   ],
+   "trampa": "(81/16) 20 ml d'aigua a 30 °C fins a vapor: 1.400 + 10.800 = 12.200 cal.",
+   "nota": "Es fan servir 80 i 540, arrodonits. Amb 79,7 i 539 també es dona per bo."
+  }
+ ]
+}

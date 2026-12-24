@@ -41,7 +41,7 @@ function igualEscrit(v,x){
   const curt=s=>(/^[<>≈\s]*[-–−]\s*\d/.test(s)?"m":"")+s.replace(/[µμ]/g,"u").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/(\d)\.(\d{3})(?!\d)/g,"$1$2").replace(/(\d)[.,](\d)/g,(m,a,b)=>a+"d"+b).replace(/d0+(?!\d)/g,"").replace(/[^a-z0-9]+/g,"");
   /* fórmules: compten els signes, però no els espais, els parèntesis ni el punt de multiplicar */
   const esF=t=>/[·\/×÷½πµ=+√ρ]/.test(t)&&!/[<>≤≥]|[a-zà-ú]{3}/i.test(t)&&!/^\d+\/\d+$/.test(t);
-  const form=s=>s.replace(/[µμ]/g,"u").replace(/π/g,"pi").replace(/ρ|rho/gi,"ro").replace(/√|sqrt|arrel( de)?/gi,"sq").replace(/^\s*[×x*]\s*(?=\d)/i,"per").replace(/½/g,"1/2").normalize("NFKD").toLowerCase().replace(/[÷⁄:]/g,"/").replace(/[−–]/g,"-").replace(/(\d)[.,](\d)/g,"$1d$2").replace(/[·×*.^()\s]/g,"");
+  const form=s=>s.replace(/[µμ]/g,"u").replace(/π/g,"pi").replace(/ρ|rho/gi,"ro").replace(/√|sqrt|arrel( de)?/gi,"sq").replace(/^\s*[×x*]\s*(?=\d)/i,"per").replace(/½/g,"1/2").normalize("NFKD").toLowerCase().replace(/[÷⁄:]/g,"/").replace(/[−–]/g,"-").replace(/→|[-=]>/g,"=").replace(/(\d)[.,](\d)/g,"$1d$2").replace(/[·×*.^()\s]/g,"");
   const a=norm(v);if(!a&&!curt(v))return false;
   const estricte=LAM[x.id.split(":")[0]]?.majuscules;
   return [x.t,...(x.alt||[])].some(t=>{
