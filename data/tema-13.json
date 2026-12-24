@@ -1,0 +1,1303 @@
+{
+ "tema": 13,
+ "titol": "Hidràulica, bombes i instal·lacions",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "13pro",
+   "bloc": "Pressió i líquids en repòs",
+   "titol": "Propietats dels líquids",
+   "p": "5-7",
+   "tipus": "taula",
+   "cols": [
+    "Propietat",
+    "Què és",
+    "Dada de l'aigua"
+   ],
+   "files": [
+    [
+     "=Densitat",
+     "Massa per volum",
+     "1.000 kg/m³"
+    ],
+    [
+     "=Viscositat",
+     "Resistència a fluir",
+     {
+      "t": "0,001 Pa·s",
+      "alt": [
+       "0,001 pa s"
+      ]
+     }
+    ],
+    [
+     "=Pressió de vapor",
+     "La que fan les molècules que s'escapen",
+     "0,0316 bar a temperatura ambient"
+    ],
+    [
+     "=Tensió superficial",
+     "Força que uneix les molècules de la superfície",
+     "Permet que faci gotes"
+    ],
+    [
+     "=Capil·laritat",
+     "Pujar per un tub molt estret",
+     "S'enfila per materials porosos"
+    ]
+   ],
+   "trampes": [
+    "1.025 kg/m³",
+    "Es pot comprimir molt"
+   ],
+   "ic": [
+    "⚖️",
+    "🍯",
+    "💨",
+    "💧",
+    "🧻"
+   ],
+   "trampa": "(81/21) La viscositat dinàmica es mesura en Pa·s. Densitat i viscositat no van juntes: l'oli és més viscós que l'aigua, però menys dens."
+  },
+  {
+   "id": "13den",
+   "bloc": "Pressió i líquids en repòs",
+   "titol": "Sura o s'enfonsa?",
+   "p": "5-6",
+   "tipus": "taula",
+   "cols": [
+    "Líquid",
+    "Densitat relativa",
+    "A l'aigua"
+   ],
+   "files": [
+    [
+     "=Gasoil",
+     "0,85",
+     "Sura"
+    ],
+    [
+     "=Aigua dolça",
+     "1",
+     "=—"
+    ],
+    [
+     "=Aigua de mar",
+     "1,025",
+     "=—"
+    ],
+    [
+     "=Mel",
+     "1,4",
+     "S'enfonsa"
+    ]
+   ],
+   "trampes": [
+    "2,5",
+    "Es dissol sempre"
+   ],
+   "ic": [
+    "⛽",
+    "💧",
+    "🌊",
+    "🍯"
+   ],
+   "ordre": "De menys a més densa",
+   "truc": "Menys d'1, sura. Més d'1, s'enfonsa."
+  },
+  {
+   "id": "13uni",
+   "bloc": "Pressió i líquids en repòs",
+   "titol": "Unitats de pressió",
+   "p": "8",
+   "tipus": "taula",
+   "cols": [
+    "Unitat",
+    "És igual a"
+   ],
+   "files": [
+    [
+     "=1 psi",
+     "6.895 Pa"
+    ],
+    [
+     "=1 mca",
+     "9,8 kPa"
+    ],
+    [
+     "=1 kg/cm²",
+     "0,98 bar"
+    ],
+    [
+     "=1 bar",
+     "100.000 Pa"
+    ],
+    [
+     "=1 atm, en bar",
+     "1,013 bar"
+    ],
+    [
+     "=1 atm, en mercuri",
+     "760 mmHg"
+    ],
+    [
+     "=8 bar, en alçada d'aigua",
+     "80 m"
+    ]
+   ],
+   "trampes": [
+    "10.000 Pa",
+    "1,33 bar",
+    "8 m"
+   ],
+   "ic": [
+    "🇺🇸",
+    "💧",
+    "⚖️",
+    "🎈",
+    "🌍",
+    "🌡️",
+    "⬆️"
+   ],
+   "truc": "A la pràctica: 1 bar = 1 kg/cm² = 1 atm = 10 mca.",
+   "trampa": "(81/25) Per comparar pressions, passa-ho tot a bar: 90 mca són uns 9 bar."
+  },
+  {
+   "id": "13abs",
+   "bloc": "Pressió i líquids en repòs",
+   "titol": "Quina pressió mesura cada cosa",
+   "p": "9-10",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Pressió absoluta",
+     "Relativa + atmosfèrica"
+    ],
+    [
+     "=Pressió relativa",
+     "La que marca el manòmetre"
+    ],
+    [
+     "=Manòmetre Bourdon",
+     "Pressió per sobre de l'atmosfèrica"
+    ],
+    [
+     "=Vacuòmetre",
+     "Depressió o buit"
+    ],
+    [
+     "=Manovacuòmetre",
+     "Pressió i depressió"
+    ]
+   ],
+   "trampes": [
+    "Atmosfèrica dividida per relativa",
+    "El cabal"
+   ],
+   "ic": [
+    "➕",
+    "⏲️",
+    "🌀",
+    "🕳️",
+    "↕️"
+   ],
+   "truc": "La relativa pot ser negativa; l'absoluta, mai.",
+   "trampa": "(81/19) El manòmetre mesura la pressió relativa."
+  },
+  {
+   "id": "13pri",
+   "bloc": "Pressió i líquids en repòs",
+   "titol": "Els tres principis",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Principi",
+    "Diu que",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=Stevin",
+     "La pressió depèn de la fondària i la densitat",
+     "1 bar cada 10 m d'aigua"
+    ],
+    [
+     "=Pascal",
+     "La pressió es transmet igual en totes direccions",
+     "Gat i cisalla hidràulics"
+    ],
+    [
+     "=Arquímedes",
+     "L'empenta és el pes del líquid desplaçat",
+     "Un vaixell d'acer que sura"
+    ]
+   ],
+   "trampes": [
+    "La pressió depèn de la forma del dipòsit",
+    "Un carburador"
+   ],
+   "ic": [
+    "📏",
+    "🗜️",
+    "🚢"
+   ],
+   "truc": "Stevin, profunditat. Pascal, premsa. Arquímedes, aigua amunt.",
+   "trampa": "(81/25) La cisalla hidràulica funciona pel principi de Pascal. La forma del dipòsit no compta mai."
+  },
+  {
+   "id": "13for",
+   "bloc": "Pressió i líquids en repòs",
+   "titol": "Fórmules d'hidràulica",
+   "p": "7-26",
+   "tipus": "taula",
+   "cols": [
+    "Magnitud",
+    "Fórmula"
+   ],
+   "files": [
+    [
+     "=Pressió",
+     "F / S"
+    ],
+    [
+     "=Pressió hidrostàtica",
+     "ρ · g · h"
+    ],
+    [
+     "=Empenta d'Arquímedes",
+     "ρ · g · V"
+    ],
+    [
+     "=Cabal amb secció i velocitat",
+     "S · v"
+    ],
+    [
+     "=Cabal amb volum i temps",
+     "V / t"
+    ],
+    [
+     "=Continuïtat",
+     {
+      "t": "S1 · v1 = S2 · v2",
+      "alt": [
+       "S1v1=S2v2"
+      ]
+     }
+    ],
+    [
+     "=Pressió dinàmica",
+     {
+      "t": "½ · ρ · v²",
+      "alt": [
+       "1/2·ro·v2"
+      ]
+     }
+    ],
+    [
+     "=Velocitat de sortida (Torricelli)",
+     {
+      "t": "√(2 · g · h)",
+      "alt": [
+       "sqrt(2gh)"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "F · S",
+    "ρ · g / h",
+    "V · t"
+   ],
+   "ic": [
+    "🎈",
+    "📏",
+    "🚢",
+    "🚿",
+    "⏱️",
+    "🔁",
+    "🏃",
+    "🕳️"
+   ],
+   "truc": "Escrivint, ρ es pot posar com a «ro» i l'arrel com a «arrel».",
+   "trampa": "(81/23 i 81/19.2) Torricelli depèn de la gravetat i de l'alçada, no de la mida del forat."
+  },
+  {
+   "id": "13reg",
+   "bloc": "L'aigua en moviment",
+   "titol": "Règim laminar i turbulent",
+   "p": "12",
+   "tipus": "taula",
+   "cols": [
+    "Flux",
+    "Nom",
+    "Velocitat",
+    "Pèrdues"
+   ],
+   "files": [
+    [
+     "=Capes paral·leles que no es barregen",
+     "Laminar",
+     "Baixa",
+     "Poques"
+    ],
+    [
+     "=Remolins i moviment desordenat",
+     "Turbulent",
+     "Elevada",
+     "Moltes"
+    ]
+   ],
+   "trampes": [
+    "Estàtic",
+    "Zero"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 210 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"6\" y=\"20\" width=\"198\" height=\"80\" fill=\"#cfe8fb\" stroke=\"#1c4f91\" stroke-width=\"4\"/><path d=\"M20 36H180M170 30l12 6-12 6\" stroke=\"#1f5fbf\" stroke-width=\"4\" fill=\"none\"/><path d=\"M20 52H180M170 46l12 6-12 6\" stroke=\"#1f5fbf\" stroke-width=\"4\" fill=\"none\"/><path d=\"M20 68H180M170 62l12 6-12 6\" stroke=\"#1f5fbf\" stroke-width=\"4\" fill=\"none\"/><path d=\"M20 84H180M170 78l12 6-12 6\" stroke=\"#1f5fbf\" stroke-width=\"4\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 210 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"6\" y=\"20\" width=\"198\" height=\"80\" fill=\"#cfe8fb\" stroke=\"#1c4f91\" stroke-width=\"4\"/><path d=\"M16 46c14-22 34-6 22 8s-26-4-10-10M38 54q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M76 38c14-22 34-6 22 8s-26-4-10-10M98 46q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M132 52c14-22 34-6 22 8s-26-4-10-10M154 60q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M28 82c14-22 34-6 22 8s-26-4-10-10M50 90q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M88 82c14-22 34-6 22 8s-26-4-10-10M110 90q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M140 86c14-22 34-6 22 8s-26-4-10-10M162 94q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Laminar, en làmines. Turbulent, amb turbulències.",
+   "trampa": "El que tenim a les mànegues és el turbulent."
+  },
+  {
+   "id": "13ber",
+   "bloc": "L'aigua en moviment",
+   "titol": "Bernoulli i Venturi: què puja i què baixa",
+   "p": "14-25",
+   "tipus": "taula",
+   "cols": [
+    "Si…",
+    "Velocitat",
+    "Pressió estàtica"
+   ],
+   "files": [
+    [
+     "=La canonada s'estreny",
+     "Puja",
+     "Baixa"
+    ],
+    [
+     "=La canonada s'eixampla",
+     "Baixa",
+     "Puja"
+    ],
+    [
+     "=La canonada puja d'alçada, igual d'ampla",
+     "No canvia",
+     "Baixa"
+    ],
+    [
+     "=La canonada baixa, igual d'ampla",
+     "No canvia",
+     "Puja"
+    ]
+   ],
+   "trampes": [
+    "És zero",
+    "Es fa negativa sempre"
+   ],
+   "ic": [
+    "🔻",
+    "🔺",
+    "⬆️",
+    "⬇️"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 40H140L190 60H260L310 40H410V110H310L260 90H190L140 110H10Z\" fill=\"#cfe8fb\" stroke=\"#1c4f91\" stroke-width=\"5\"/><path d=\"M36 75h44M70 67l12 8-12 8M340 75h44M374 67l12 8-12 8\" stroke=\"#1f5fbf\" stroke-width=\"6\" fill=\"none\"/><path d=\"M180 75h88M256 66l14 9-14 9\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\"/><g font-size=\"16\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"16\" y=\"135\">lent, més pressió</text><text x=\"172\" y=\"135\">ràpid, menys</text></g></svg>",
+   "truc": "Estret: corre més i pressiona menys. La suma sempre és constant.",
+   "trampa": "(81/25) Venturi: en reduir la secció puja la velocitat i baixa la pressió. El cabal no canvia mai."
+  },
+  {
+   "id": "13ven",
+   "bloc": "L'aigua en moviment",
+   "titol": "Qui fa servir cada principi",
+   "p": "10-27",
+   "tipus": "taula",
+   "cols": [
+    "Aparell",
+    "Principi"
+   ],
+   "files": [
+    [
+     "=Carburador",
+     "Venturi"
+    ],
+    [
+     "=Premesclador d'escuma",
+     "Venturi"
+    ],
+    [
+     "=Gat hidràulic",
+     "Pascal"
+    ],
+    [
+     "=Vaixell",
+     "Arquímedes"
+    ],
+    [
+     "=Dipòsit amb un forat a baix",
+     "Torricelli"
+    ],
+    [
+     "=Pressió en un pou",
+     "Stevin"
+    ]
+   ],
+   "trampes": [
+    "Bourdon",
+    "Darcy"
+   ],
+   "ic": [
+    "🏎️",
+    "🫧",
+    "🗜️",
+    "🚢",
+    "🕳️",
+    "🪣"
+   ],
+   "trampa": "(81/19) El carburador aprofita l'efecte Venturi."
+  },
+  {
+   "id": "13per",
+   "bloc": "L'aigua en moviment",
+   "titol": "Pèrdues de càrrega: què hi influeix",
+   "p": "20-24",
+   "tipus": "taula",
+   "cols": [
+    "Factor",
+    "Si es dobla, les pèrdues lineals"
+   ],
+   "files": [
+    [
+     "=Longitud",
+     "Es doblen"
+    ],
+    [
+     "=Cabal o velocitat",
+     "Es fan 4 vegades més grans"
+    ],
+    [
+     "=Diàmetre",
+     "Es fan 32 vegades més petites"
+    ],
+    [
+     "=Pressió",
+     "No canvien"
+    ]
+   ],
+   "trampes": [
+    "Es fan 8 vegades més grans",
+    "Desapareixen"
+   ],
+   "ic": [
+    "📏",
+    "🚿",
+    "⭕",
+    "🎈"
+   ],
+   "truc": "Longitud, normal. Cabal, al quadrat. Diàmetre, a la cinquena i al revés.",
+   "trampa": "(81/19 i 81/24) La pressió NO influeix en les pèrdues de càrrega.",
+   "nota": "La fila del diàmetre val per a un mateix cabal: 2 elevat a 5 són 32."
+  },
+  {
+   "id": "13lin",
+   "bloc": "L'aigua en moviment",
+   "titol": "Lineals i singulars",
+   "p": "20-24",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Lineals",
+    "Singulars"
+   ],
+   "files": [
+    [
+     "=També es diuen",
+     "Primàries",
+     "Secundàries"
+    ],
+    [
+     "=Per què",
+     "Fricció amb les parets",
+     "Canvis de forma i accessoris"
+    ],
+    [
+     "=On",
+     "Al llarg de tot el tub",
+     "Colzes, bifurcacions i vàlvules"
+    ],
+    [
+     "=Depenen de la longitud",
+     "Sí",
+     "No"
+    ]
+   ],
+   "trampes": [
+    "Terciàries",
+    "Només a la bomba"
+   ],
+   "ic": [
+    "🏷️",
+    "❓",
+    "📍",
+    "📏"
+   ],
+   "truc": "En sèrie, les pèrdues se sumen. En paral·lel, baixen molt i el cabal gairebé es dobla."
+  },
+  {
+   "id": "13cop",
+   "bloc": "L'aigua en moviment",
+   "titol": "Cop d'ariet i cavitació",
+   "p": "27-28",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Cop d'ariet",
+    "Cavitació"
+   ],
+   "files": [
+    [
+     "=Causa",
+     "Tancar de cop el pas",
+     "La pressió baixa massa"
+    ],
+    [
+     "=Què passa",
+     "Ona de sobrepressió",
+     "Bombolles de vapor que col·lapsen"
+    ],
+    [
+     "=On",
+     "A tota la canonada",
+     "A l'entrada i al rodet de la bomba"
+    ],
+    [
+     "=Com s'evita",
+     "Tancar a poc a poc",
+     "Aspirar des de poca alçada"
+    ]
+   ],
+   "trampes": [
+    "Obrir més sortides",
+    "L'aigua es glaça"
+   ],
+   "ic": [
+    "❓",
+    "💥",
+    "📍",
+    "✅"
+   ],
+   "truc": "Ariet, puja la pressió. Cavitació, baixa. En una mànega de 70, tanca en uns 8 segons."
+  },
+  {
+   "id": "13asp",
+   "bloc": "L'aigua en moviment",
+   "titol": "L'aspiració",
+   "p": "8 i 26-27",
+   "tipus": "taula",
+   "cols": [
+    "Dada",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Alçada màxima teòrica",
+     "10,3 m"
+    ],
+    [
+     "=Alçada màxima a la pràctica",
+     "7–8 m"
+    ],
+    [
+     "=Pressió que es perd cada 100 m d'altitud",
+     "0,129 mca"
+    ],
+    [
+     "=Alçada que es perd a 1.000 m d'altitud",
+     "1,29 m"
+    ]
+   ],
+   "trampes": [
+    "12 m",
+    "4–5 m"
+   ],
+   "ic": [
+    "📐",
+    "🚒",
+    "⛰️",
+    "🏔️"
+   ],
+   "truc": "No és el buit que estira: és l'atmosfera que empeny.",
+   "trampa": "(81/19) L'alçada efectiva sempre és menor que la teòrica.",
+   "nota": "El 10,3 surt d'1 atm (1,033 kg/cm²) i és el valor que dona el teu formulari."
+  },
+  {
+   "id": "13bom",
+   "bloc": "Bombes",
+   "titol": "Com és cada bomba",
+   "p": "29-33",
+   "tipus": "taula",
+   "cols": [
+    "Bomba",
+    "Nom",
+    "Família"
+   ],
+   "files": [
+    [
+     "=Un rodet amb pales dins una voluta",
+     "Centrífuga",
+     "Centrífugues"
+    ],
+    [
+     "=Dues rodes dentades que engranen",
+     "D'engranatges",
+     "Volumètriques rotatives"
+    ],
+    [
+     "=Rodets que premen un tub flexible",
+     "Peristàltica",
+     "Volumètriques rotatives"
+    ],
+    [
+     "=Un èmbol que va i ve dins un cilindre",
+     "De pistó",
+     "Volumètriques alternatives"
+    ],
+    [
+     "=Una làmina flexible que va i ve",
+     "De membrana",
+     "Volumètriques alternatives"
+    ]
+   ],
+   "trampes": [
+    "De turbina",
+    "Hidrodinàmiques"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 210 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 14a68 68 0 1 0 68 70V14Z\" fill=\"#d8dee4\" stroke=\"#455a75\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"84\" r=\"42\" fill=\"#fff\" stroke=\"#455a75\" stroke-width=\"4\"/><path d=\"M100 84q18-10 14-38\" transform=\"rotate(0 100 84)\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><path d=\"M100 84q18-10 14-38\" transform=\"rotate(60 100 84)\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><path d=\"M100 84q18-10 14-38\" transform=\"rotate(120 100 84)\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><path d=\"M100 84q18-10 14-38\" transform=\"rotate(180 100 84)\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><path d=\"M100 84q18-10 14-38\" transform=\"rotate(240 100 84)\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><path d=\"M100 84q18-10 14-38\" transform=\"rotate(300 100 84)\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><circle cx=\"100\" cy=\"84\" r=\"9\" fill=\"#c62828\"/><path d=\"M146 40V8M138 18l8-12 8 12\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 210 170\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"22\" y=\"36\" width=\"166\" height=\"98\" rx=\"48\" fill=\"#cfe8fb\" stroke=\"#455a75\" stroke-width=\"5\"/><rect x=\"63\" y=\"45\" width=\"14\" height=\"80\" fill=\"#78909c\" transform=\"rotate(0 70 85)\"/><rect x=\"63\" y=\"45\" width=\"14\" height=\"80\" fill=\"#78909c\" transform=\"rotate(45 70 85)\"/><rect x=\"63\" y=\"45\" width=\"14\" height=\"80\" fill=\"#78909c\" transform=\"rotate(90 70 85)\"/><rect x=\"63\" y=\"45\" width=\"14\" height=\"80\" fill=\"#78909c\" transform=\"rotate(135 70 85)\"/><circle cx=\"70\" cy=\"85\" r=\"29\" fill=\"#78909c\"/><circle cx=\"70\" cy=\"85\" r=\"7\" fill=\"#fff\"/><rect x=\"133\" y=\"45\" width=\"14\" height=\"80\" fill=\"#78909c\" transform=\"rotate(22.5 140 85)\"/><rect x=\"133\" y=\"45\" width=\"14\" height=\"80\" fill=\"#78909c\" transform=\"rotate(67.5 140 85)\"/><rect x=\"133\" y=\"45\" width=\"14\" height=\"80\" fill=\"#78909c\" transform=\"rotate(112.5 140 85)\"/><rect x=\"133\" y=\"45\" width=\"14\" height=\"80\" fill=\"#78909c\" transform=\"rotate(157.5 140 85)\"/><circle cx=\"140\" cy=\"85\" r=\"29\" fill=\"#78909c\"/><circle cx=\"140\" cy=\"85\" r=\"7\" fill=\"#fff\"/><path d=\"M105 166v-28M97 146l8-10 8 10M105 32V4M97 14l8-10 8 10\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 210 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 150V84a85 72 0 0 1 170 0v66\" fill=\"none\" stroke=\"#e57373\" stroke-width=\"18\"/><circle cx=\"105\" cy=\"88\" r=\"26\" fill=\"#d8dee4\" stroke=\"#455a75\" stroke-width=\"4\"/><g transform=\"rotate(-70 105 88)\"><path d=\"M105 88V34\" stroke=\"#455a75\" stroke-width=\"8\"/><circle cx=\"105\" cy=\"32\" r=\"13\" fill=\"#1f5fbf\"/></g><g transform=\"rotate(0 105 88)\"><path d=\"M105 88V34\" stroke=\"#455a75\" stroke-width=\"8\"/><circle cx=\"105\" cy=\"32\" r=\"13\" fill=\"#1f5fbf\"/></g><g transform=\"rotate(70 105 88)\"><path d=\"M105 88V34\" stroke=\"#455a75\" stroke-width=\"8\"/><circle cx=\"105\" cy=\"32\" r=\"13\" fill=\"#1f5fbf\"/></g></svg>",
+    "<svg viewBox=\"0 0 210 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M30 50H150V120H30Z\" fill=\"#cfe8fb\" stroke=\"#455a75\" stroke-width=\"5\"/><rect x=\"92\" y=\"54\" width=\"22\" height=\"62\" fill=\"#455a75\"/><path d=\"M114 85H200\" stroke=\"#455a75\" stroke-width=\"11\"/><path d=\"M160 60h36M168 53l-9 7 9 7M188 53l9 7-9 7\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M50 164v-42M42 134l8-10 8 10M50 48V8M42 18l8-10 8 10\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 210 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M24 56H130V118H24Z\" fill=\"#cfe8fb\" stroke=\"#455a75\" stroke-width=\"5\"/><path d=\"M130 54q-44 32 0 66\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"8\"/><path d=\"M110 87H200\" stroke=\"#455a75\" stroke-width=\"10\"/><path d=\"M152 62h36M160 55l-9 7 9 7M180 55l9 7-9 7\" stroke=\"#333\" stroke-width=\"4\" fill=\"none\"/><path d=\"M50 164v-44M42 134l8-10 8 10M50 54V10M42 20l8-10 8 10\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Si gira, rotativa. Si va i ve, alternativa.",
+   "trampa": "La peristàltica i les de membrana són les del furgó de risc químic: el líquid no toca la mecànica."
+  },
+  {
+   "id": "13cev",
+   "bloc": "Bombes",
+   "titol": "Centrífuga o volumètrica",
+   "p": "29-37",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Centrífuga",
+    "Volumètrica"
+   ],
+   "files": [
+    [
+     "=Dona",
+     "Molt cabal a pressió moderada",
+     "Poc cabal a pressió molt alta"
+    ],
+    [
+     "=Es ceba sola",
+     "No",
+     "Sí"
+    ],
+    [
+     "=Si tanques la sortida",
+     "Segueix girant i s'escalfa",
+     "S'atura o cal alliberar la pressió"
+    ],
+    [
+     "=Més pressió vol dir",
+     "Menys cabal",
+     "Gairebé el mateix cabal"
+    ]
+   ],
+   "trampes": [
+    "Es buida sola",
+    "Més cabal"
+   ],
+   "ic": [
+    "🚿",
+    "💧",
+    "🚫",
+    "📈"
+   ],
+   "truc": "Els bombers fem servir sobretot centrífugues.",
+   "trampa": "(81/18) A l'hidrant i a la bomba centrífuga, la pressió és màxima quan el cabal és zero."
+  },
+  {
+   "id": "13par",
+   "bloc": "Bombes",
+   "titol": "Les parts de la centrífuga",
+   "p": "29-30",
+   "tipus": "taula",
+   "cols": [
+    "Part",
+    "Funció"
+   ],
+   "files": [
+    [
+     "=Entrada axial",
+     "Per on arriba l'aigua, al centre"
+    ],
+    [
+     "=Rodet",
+     "Llança l'aigua cap a fora"
+    ],
+    [
+     "=Voluta",
+     "Recull l'aigua i en fa pressió"
+    ],
+    [
+     "=Sortida",
+     "Tangencial, perpendicular a l'eix"
+    ],
+    [
+     "=Segona etapa",
+     "Torna a impulsar per pujar la pressió"
+    ]
+   ],
+   "trampes": [
+    "Filtra les pedres",
+    "Refreda el motor"
+   ],
+   "ic": [
+    "🎯",
+    "🌀",
+    "🐌",
+    "➡️",
+    "⏫"
+   ],
+   "trampa": "(81/24) A la sortida del rodet, el flux és perpendicular a l'eix.",
+   "nota": "Rodet obert: va bé amb sediments. Rodet tancat: rendeix més. La turbobomba és una centrífuga submergible, moguda per aigua."
+  },
+  {
+   "id": "13man",
+   "bloc": "Mànegues i llances",
+   "titol": "Les tres mànegues",
+   "p": "39-41",
+   "tipus": "taula",
+   "cols": [
+    "Mànega",
+    "Litres per metre",
+    "En 20 metres",
+    "Pressió",
+    "Per a què"
+   ],
+   "files": [
+    [
+     "=25 mm",
+     "0,5 L",
+     "10 L",
+     "40 bar de treball",
+     "Foc forestal i urbà petit"
+    ],
+    [
+     "=45 mm",
+     "1,5 L",
+     "30 L",
+     "20 bar de prova",
+     "Indústria"
+    ],
+    [
+     "=70 mm",
+     "4 L",
+     "77 L",
+     "18 bar de prova",
+     "Alimentar cisternes i monitors"
+    ]
+   ],
+   "trampes": [
+    "2,5 L",
+    "50 L",
+    "60 bar de treball"
+   ],
+   "ordre": "De més estreta a més ampla",
+   "truc": "Com més ampla, més aigua i menys pressió: 40, 20, 18.",
+   "trampa": "A la de 25 la dada és de treball; a les altres dues, de prova."
+  },
+  {
+   "id": "13cap",
+   "bloc": "Mànegues i llances",
+   "titol": "Les 4 capes de la mànega",
+   "p": "39-40",
+   "tipus": "taula",
+   "cols": [
+    "Capa",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=1a, la de dins",
+     "Impermeable i llisa"
+    ],
+    [
+     "=2a",
+     "Fibres que aguanten la pressió"
+    ],
+    [
+     "=3a",
+     "Impermeable i flexible"
+    ],
+    [
+     "=4a, la de fora",
+     "Groga, contra talls i calor"
+    ]
+   ],
+   "trampes": [
+    "Espires de fil d'acer",
+    "Cotó mullat"
+   ],
+   "ks": [
+    8,
+    7,
+    8,
+    10
+   ],
+   "ordre": "De dins a fora",
+   "trampa": "Les espires d'acer són dels manegots, no de les mànegues."
+  },
+  {
+   "id": "13mvm",
+   "bloc": "Mànegues i llances",
+   "titol": "Mànega o manegot",
+   "p": "39-42",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Mànega",
+    "Manegot"
+   ],
+   "files": [
+    [
+     "=Treballa amb",
+     "Pressió",
+     "Aspiració"
+    ],
+    [
+     "=Com és",
+     "Flexible i plana",
+     "Semirígid, amb espires d'acer"
+    ],
+    [
+     "=Ràcord",
+     "Barcelona",
+     "Storz, amb 2 claus"
+    ],
+    [
+     "=Diàmetres",
+     "25, 45 i 70 mm",
+     "110 mm i 80 mm"
+    ]
+   ],
+   "trampes": [
+    "Guillemin",
+    "150 mm i 200 mm"
+   ],
+   "ic": [
+    "🎈",
+    "🧵",
+    "🔗",
+    "⭕"
+   ],
+   "truc": "Manegot de 110 a l'autobomba i de 80 a la motobomba. A la punta hi va la pinya: filtra i fa d'antiretorn.",
+   "trampa": "El ràcord Barcelona no és estanc amb depressió."
+  },
+  {
+   "id": "13raj",
+   "bloc": "Mànegues i llances",
+   "titol": "Els tres rajos",
+   "p": "43-44",
+   "tipus": "taula",
+   "cols": [
+    "Raig",
+    "Nom",
+    "Obertura",
+    "Per a què"
+   ],
+   "files": [
+    [
+     "=Raig recte i compacte",
+     "Raig tens",
+     "Cap",
+     "Arribar lluny i remoure"
+    ],
+    [
+     "=Raig en con mig obert",
+     "Con d'atac",
+     "Fins a 50°",
+     "Absorbir més calor de prop"
+    ],
+    [
+     "=Raig en con molt obert",
+     "Cortina de protecció",
+     "De 50° a 130°",
+     "Protegir de la radiació"
+    ]
+   ],
+   "trampes": [
+    "Fins a 180°",
+    "Fer escuma"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M58 65L198 65\" stroke=\"#1f7fd0\" stroke-width=\"12\"/><path d=\"M4 56h34l20-6v30l-20-6H4z\" fill=\"#b71c1c\"/><path d=\"M20 74v26\" stroke=\"#333\" stroke-width=\"9\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M58 65L186 8A140 140 0 0 1 186 122Z\" fill=\"#b9dcf7\"/><path d=\"M58 65L186 8\" stroke=\"#1f7fd0\" stroke-width=\"5\"/><path d=\"M58 65L198 65\" stroke=\"#1f7fd0\" stroke-width=\"5\"/><path d=\"M58 65L186 122\" stroke=\"#1f7fd0\" stroke-width=\"5\"/><path d=\"M4 56h34l20-6v30l-20-6H4z\" fill=\"#b71c1c\"/><path d=\"M20 74v26\" stroke=\"#333\" stroke-width=\"9\"/></svg>",
+    "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M58 65L124 -59A140 140 0 0 1 124 189Z\" fill=\"#b9dcf7\"/><path d=\"M58 65L124 -59\" stroke=\"#1f7fd0\" stroke-width=\"5\"/><path d=\"M58 65L198 65\" stroke=\"#1f7fd0\" stroke-width=\"5\"/><path d=\"M58 65L124 189\" stroke=\"#1f7fd0\" stroke-width=\"5\"/><path d=\"M4 56h34l20-6v30l-20-6H4z\" fill=\"#b71c1c\"/><path d=\"M20 74v26\" stroke=\"#333\" stroke-width=\"9\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Com més obert, menys abast i menys reacció.",
+   "trampa": "La reacció del raig és màxima amb raig tens, i puja amb la pressió i el cabal."
+  },
+  {
+   "id": "13lla",
+   "bloc": "Mànegues i llances",
+   "titol": "Tipus de llança",
+   "p": "45-47",
+   "tipus": "taula",
+   "cols": [
+    "Llança",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=De cabal variable",
+     "Un sol comandament: cabal i raig alhora"
+    ],
+    [
+     "=Selectora de cabal",
+     "Cabal i raig per separat"
+    ],
+    [
+     "=Automàtica",
+     "Manté constant la pressió a la punta"
+    ],
+    [
+     "=Monitor",
+     "Grans cabals, va ancorat"
+    ],
+    [
+     "=D'escuma",
+     "Hi entra aire a la mateixa llança"
+    ]
+   ],
+   "trampes": [
+    "No es pot tancar mai",
+    "Barreja l'escumogen a la bomba"
+   ],
+   "ic": [
+    "🎛️",
+    "🎚️",
+    "🤖",
+    "🛰️",
+    "🫧"
+   ],
+   "truc": "El cabal nominal es dona a 6 bar. FLUSH no és per treballar: és per netejar.",
+   "trampa": "Un monitor portàtil no baixa de 30° a 35°, perquè no llisqui enrere."
+  },
+  {
+   "id": "13c1",
+   "bloc": "Pressió i líquids en repòs",
+   "titol": "Càlculs: pressió i principis",
+   "p": "7-11",
+   "tipus": "calcul",
+   "formules": [
+    "P = F ÷ S",
+    "1 bar cada 10 m d'aigua",
+    "Pascal: F gran = F petita × S gran ÷ S petita",
+    "Empenta = 1 kgf per litre d'aigua desplaçat",
+    "P absoluta = P relativa + 1 bar"
+   ],
+   "problemes": [
+    {
+     "k": "pre",
+     "t": "Força i superfície",
+     "v": {
+      "p": [
+       100,
+       500,
+       2000
+      ],
+      "s": [
+       2,
+       5,
+       20
+      ]
+     },
+     "q": "Quina força cal per fer {p} Pa sobre {s} m²?",
+     "f": "p*s",
+     "u": "N",
+     "s": "{p} × {s} = {r} N"
+    },
+    {
+     "k": "est",
+     "t": "Pressió al fons",
+     "v": {
+      "h": [
+       5,
+       15,
+       25,
+       40,
+       60
+      ]
+     },
+     "q": "Quants bar hi ha al fons d'un dipòsit d'aigua de {h} m d'alçada?",
+     "f": "h/10",
+     "u": "bar",
+     "s": "{h} ÷ 10 = {r} bar"
+    },
+    {
+     "k": "den",
+     "t": "Fons amb un altre líquid",
+     "v": {
+      "h": [
+       5,
+       10,
+       20
+      ],
+      "d": [
+       0.6,
+       0.8,
+       1.2
+      ]
+     },
+     "q": "Quants bar hi ha al fons de {h} m d'un líquid de densitat relativa {d}?",
+     "f": "h*d/10",
+     "u": "bar",
+     "s": "{h} × {d} ÷ 10 = {r} bar"
+    },
+    {
+     "k": "gat",
+     "t": "Gat hidràulic",
+     "v": {
+      "f": [
+       100,
+       200,
+       500
+      ],
+      "a": [
+       1,
+       2,
+       5
+      ],
+      "b": [
+       50,
+       100,
+       200
+      ]
+     },
+     "q": "Apliques {f} N a un èmbol de {a} cm². Quina força fa l'altre, de {b} cm²?",
+     "f": "f*b/a",
+     "u": "N",
+     "s": "{f} × {b} ÷ {a} = {r} N"
+    },
+    {
+     "k": "emp",
+     "t": "Pes sota l'aigua",
+     "v": {
+      "m": [
+       1500,
+       1800,
+       2000
+      ],
+      "v": [
+       600,
+       800,
+       1000
+      ]
+     },
+     "q": "Un cotxe de {m} kg desplaça {v} litres d'aigua. Quants kg sembla que pesa submergit?",
+     "f": "m-v",
+     "u": "kg",
+     "s": "{m} − {v} = {r} kg"
+    },
+    {
+     "k": "abs",
+     "t": "Pressió absoluta",
+     "v": {
+      "p": [
+       2,
+       5,
+       7.5,
+       12
+      ]
+     },
+     "q": "El manòmetre marca {p} bar. Quina és la pressió absoluta, en bar?",
+     "f": "p+1",
+     "u": "bar",
+     "s": "{p} + 1 = {r} bar"
+    }
+   ],
+   "nota": "Es fa servir 1 atm = 1 bar i g = 10 m/s²."
+  },
+  {
+   "id": "13c2",
+   "bloc": "L'aigua en moviment",
+   "titol": "Càlculs: cabal, velocitat i pèrdues",
+   "p": "13-26",
+   "tipus": "calcul",
+   "formules": [
+    "Q = S · v",
+    "S1 · v1 = S2 · v2",
+    "v = √(2 · g · h)",
+    "P dinàmica = ½ · ρ · v²",
+    "P a la bomba = P a la llança + pèrdues + desnivell ÷ 10"
+   ],
+   "problemes": [
+    {
+     "k": "cab",
+     "t": "Cabal",
+     "v": {
+      "s": [
+       0.01,
+       0.02,
+       0.05
+      ],
+      "v": [
+       2,
+       4,
+       5
+      ]
+     },
+     "q": "L'aigua va a {v} m/s per una secció de {s} m². Quin cabal hi passa, en l/s?",
+     "f": "s*v*1000",
+     "u": "l/s",
+     "s": "{s} × {v} × 1.000 = {r} l/s"
+    },
+    {
+     "k": "con",
+     "t": "Continuïtat",
+     "v": {
+      "a": [
+       200,
+       100,
+       60
+      ],
+      "b": [
+       50,
+       25,
+       20
+      ],
+      "v": [
+       1,
+       2,
+       3
+      ]
+     },
+     "q": "Una canonada passa de {a} a {b} cm². A l'entrada, l'aigua va a {v} m/s. I a la sortida?",
+     "f": "a*v/b",
+     "u": "m/s",
+     "s": "{a} × {v} ÷ {b} = {r} m/s"
+    },
+    {
+     "k": "tor",
+     "t": "Torricelli",
+     "v": {
+      "h": [
+       1.25,
+       5,
+       20,
+       45
+      ]
+     },
+     "q": "Un dipòsit té {h} m d'aigua per sobre d'un forat. A quants m/s surt?",
+     "f": "Math.sqrt(20*h)",
+     "u": "m/s",
+     "s": "√(2 × 10 × {h}) = {r} m/s"
+    },
+    {
+     "k": "din",
+     "t": "Pressió dinàmica",
+     "v": {
+      "v": [
+       4,
+       6,
+       10,
+       15
+      ]
+     },
+     "q": "Quina pressió dinàmica, en bar, té l'aigua a {v} m/s?",
+     "f": "500*v*v/100000",
+     "u": "bar",
+     "s": "500 × {v}² ÷ 100.000 = {r} bar"
+    },
+    {
+     "k": "bom",
+     "t": "Pressió a la bomba",
+     "v": {
+      "l": [
+       6,
+       7
+      ],
+      "n": [
+       3,
+       4,
+       5
+      ],
+      "p": [
+       0.2,
+       0.5,
+       1.8
+      ],
+      "h": [
+       10,
+       20,
+       30
+      ]
+     },
+     "q": "Vols {l} bar a la llança, amb {n} mànegues que perden {p} bar cadascuna i {h} m de pujada. Quants bar cal posar a la bomba?",
+     "f": "l+n*p+h/10",
+     "u": "bar",
+     "s": "{l} + {n} × {p} + {h} ÷ 10 = {r} bar"
+    },
+    {
+     "k": "cis",
+     "t": "Temps per buidar",
+     "v": {
+      "v": [
+       1500,
+       3000,
+       8000
+      ],
+      "q": [
+       100,
+       250,
+       500
+      ]
+     },
+     "q": "Quants minuts dura una cisterna de {v} litres amb un cabal de {q} l/min?",
+     "f": "v/q",
+     "u": "min",
+     "s": "{v} ÷ {q} = {r} min"
+    },
+    {
+     "k": "lit",
+     "t": "Aigua dins la instal·lació",
+     "v": {
+      "n": [
+       4,
+       6,
+       10
+      ],
+      "w": [
+       10,
+       30,
+       77
+      ]
+     },
+     "q": "Tens {n} mànegues de 20 m, amb {w} litres cadascuna. Quants litres hi ha a dins?",
+     "f": "n*w",
+     "u": "L",
+     "s": "{n} × {w} = {r} L"
+    }
+   ]
+  }
+ ]
+}
