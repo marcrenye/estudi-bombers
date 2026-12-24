@@ -1,0 +1,842 @@
+{
+ "tema": 19,
+ "titol": "Conducció i mecànica",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "19cam",
+   "bloc": "Conduir",
+   "titol": "Per què un camió és diferent",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Què té",
+    "Què provoca"
+   ],
+   "files": [
+    [
+     "=Molt de pes",
+     "Triga més a frenar"
+    ],
+    [
+     "=Centre de gravetat alt",
+     "Pot bolcar a les corbes"
+    ],
+    [
+     "=Aigua al dipòsit",
+     "Inèrcies que empenyen"
+    ],
+    [
+     "=Molt de volum",
+     "Costa de maniobrar"
+    ]
+   ],
+   "trampes": [
+    "Gasta menys",
+    "Accelera més"
+   ],
+   "ic": [
+    "⚖️",
+    "🟡",
+    "💧",
+    "📏"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 424 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M150 40h150v62h-150z\" fill=\"#c62828\"/><path d=\"M300 52h38l24 28v22h-62z\" fill=\"#8e1b1b\"/><path d=\"M310 60h24l14 18h-38z\" fill=\"#bbdefb\"/><rect x=\"306\" y=\"40\" width=\"26\" height=\"10\" rx=\"4\" fill=\"#1e88e5\"/><circle cx=\"185\" cy=\"104\" r=\"15\" fill=\"#222\"/><circle cx=\"185\" cy=\"104\" r=\"6.75\" fill=\"#bbb\"/><circle cx=\"330\" cy=\"104\" r=\"15\" fill=\"#222\"/><circle cx=\"330\" cy=\"104\" r=\"6.75\" fill=\"#bbb\"/><path d=\"M40 121h360\" stroke=\"var(--ink)\" stroke-width=\"3\"/><circle cx=\"235\" cy=\"58\" r=\"9\" fill=\"#fdd835\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M235 68v46\" stroke=\"#fdd835\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/></svg>",
+   "truc": "El punt groc és el centre de gravetat: com més amunt, més fàcil bolcar."
+  },
+  {
+   "id": "19sen",
+   "bloc": "Conduir",
+   "titol": "Llums i sirena",
+   "p": "7-8",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=Color dels llums prioritaris",
+     "Blau"
+    ],
+    [
+     "=Per tenir prioritat de pas",
+     "Llums i sirena alhora"
+    ],
+    [
+     "=Quan es poden fer servir",
+     "Només en servei d'urgència"
+    ],
+    [
+     "=Zona escolar o de nit",
+     "Reduir-ne l'ús"
+    ],
+    [
+     "=Possible autòlisi, a l'arribada",
+     "Apagar-ho tot, si és segur"
+    ]
+   ],
+   "trampes": [
+    "Taronja",
+    "Només la sirena",
+    "Pujar el volum"
+   ],
+   "ic": [
+    "🔵",
+    "🚨",
+    "⏱️",
+    "🏫",
+    "🤫"
+   ],
+   "trampa": "Només amb els llums, no tens prioritat."
+  },
+  {
+   "id": "19com",
+   "bloc": "Conduir",
+   "titol": "Circular en comboi",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Com"
+   ],
+   "files": [
+    [
+     "=Velocitat",
+     "La del vehicle més lent"
+    ],
+    [
+     "=Avançaments",
+     "Només els necessaris"
+    ],
+    [
+     "=Entre vehicles",
+     "Mantenir la línia de visió"
+    ],
+    [
+     "=Cruïlles",
+     "No bloquejar-les"
+    ]
+   ],
+   "trampes": [
+    "La del primer vehicle",
+    "Ben enganxats"
+   ],
+   "ic": [
+    "🐢",
+    "↔️",
+    "👀",
+    "🚦"
+   ]
+  },
+  {
+   "id": "19met",
+   "bloc": "Conduir",
+   "titol": "Mal temps",
+   "p": "10-12",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Situació",
+    "El més important"
+   ],
+   "files": [
+    [
+     "=Un camió sota l'aigua que cau",
+     "Pluja",
+     "Llums curts i fre motor"
+    ],
+    [
+     "=Un camió que gairebé no es veu",
+     "Boira",
+     "Mai llums llargs"
+    ],
+    [
+     "=Un camió sobre terra blanca",
+     "Neu i gel",
+     "Marxes llargues i roderes"
+    ],
+    [
+     "=Un camió amb aire de costat",
+     "Vent",
+     "Volant ferm i menys velocitat"
+    ]
+   ],
+   "trampes": [
+    "Calor",
+    "Frenar fort"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌧️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚒</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌫️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚒</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">❄️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚒</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💨</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚒</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "A tots: menys velocitat, més distància i res de brusc.",
+   "trampa": "Si plou molt, els llums llargs es reflecteixen i encara hi veus menys."
+  },
+  {
+   "id": "19xif",
+   "bloc": "Conduir",
+   "titol": "Xifres per conduir",
+   "p": "11-24",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Els pneumàtics normals perden adherència per sota de",
+     "7 °C"
+    ],
+    [
+     "=Velocitat màxima amb cadenes",
+     "40–50 km/h"
+    ],
+    [
+     "=On van les cadenes en un vehicle pesant",
+     "Al darrere"
+    ],
+    [
+     "=Article del Codi sobre la boira",
+     "106"
+    ],
+    [
+     "=Mans al volant",
+     "A les 9 i les 3"
+    ]
+   ],
+   "trampes": [
+    "0 °C",
+    "80 km/h",
+    "Al davant",
+    "A les 10 i les 2"
+   ],
+   "ic": [
+    "🌡️",
+    "⛓️",
+    "🛞",
+    "🌫️",
+    "🕘"
+   ],
+   "trampa": "Les cadenes es posen abans d'entrar a la neu i es treuen en tornar a l'asfalt."
+  },
+  {
+   "id": "19for",
+   "bloc": "Conduir",
+   "titol": "Camins forestals",
+   "p": "8-10",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=Abans d'un tram amb poca adherència",
+     "Posar el 4x4"
+    ],
+    [
+     "=Per connectar la reductora",
+     "Aturar del tot el vehicle"
+    ],
+    [
+     "=Bloquejar els diferencials",
+     "Abans de l'obstacle, mai encallat"
+    ],
+    [
+     "=Pujada",
+     "No aturar-se a mig camí"
+    ],
+    [
+     "=Baixada llarga",
+     "Fre motor"
+    ],
+    [
+     "=Passar un gual",
+     "Mirar fondària i corrent"
+    ],
+    [
+     "=Marxa",
+     "Llarga i amb poques revolucions"
+    ]
+   ],
+   "trampes": [
+    "Trepitjar el fre tota l'estona",
+    "Bloquejar a l'asfalt"
+   ],
+   "ic": [
+    "🚙",
+    "✋",
+    "🔒",
+    "⛰️",
+    "⬇️",
+    "🌊",
+    "⚙️"
+   ],
+   "trampa": "Un talús de terra abocada pot cedir amb el pes del camió."
+  },
+  {
+   "id": "19cad",
+   "bloc": "Mecànica",
+   "titol": "La cadena cinemàtica",
+   "p": "12-13",
+   "tipus": "taula",
+   "cols": [
+    "Peça",
+    "Nom",
+    "Què fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Motor",
+     "Genera la força"
+    ],
+    [
+     "=2",
+     "Embragatge",
+     "Connecta o desconnecta el motor"
+    ],
+    [
+     "=3",
+     "Caixa de canvis",
+     "Tria entre força i velocitat"
+    ],
+    [
+     "=4",
+     "Arbre de transmissió",
+     "Porta el gir fins a l'eix"
+    ],
+    [
+     "=5",
+     "Diferencial",
+     "Reparteix la força entre les rodes"
+    ],
+    [
+     "=6",
+     "Semieixos",
+     "Van del 5 a cada roda"
+    ],
+    [
+     "=7",
+     "Rodes",
+     "Mouen el vehicle"
+    ]
+   ],
+   "trampes": [
+    "Radiador",
+    "Reductora",
+    "Refreda el motor"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 424 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M60 85H330\" stroke=\"#777\" stroke-width=\"10\"/><path d=\"M345 28V142\" stroke=\"#777\" stroke-width=\"10\"/><rect x=\"12\" y=\"52\" width=\"66\" height=\"66\" rx=\"8\" fill=\"#c62828\"/><rect x=\"86\" y=\"58\" width=\"18\" height=\"54\" rx=\"4\" fill=\"#ef6c00\"/><rect x=\"112\" y=\"60\" width=\"62\" height=\"50\" rx=\"8\" fill=\"#f9a825\"/><circle cx=\"345\" cy=\"85\" r=\"25\" fill=\"#1f5fbf\"/><rect x=\"324\" y=\"4\" width=\"42\" height=\"26\" rx=\"6\" fill=\"#222\"/><rect x=\"324\" y=\"140\" width=\"42\" height=\"26\" rx=\"6\" fill=\"#222\"/><circle cx=\"45\" cy=\"85\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"45\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#111\">1</text><circle cx=\"95\" cy=\"40\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"95\" y=\"46\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#111\">2</text><circle cx=\"143\" cy=\"85\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"143\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#111\">3</text><circle cx=\"250\" cy=\"85\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"250\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#111\">4</text><circle cx=\"345\" cy=\"85\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"345\" y=\"91\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#111\">5</text><circle cx=\"372\" cy=\"52\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"372\" y=\"58\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#111\">6</text><circle cx=\"390\" cy=\"17\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"390\" y=\"23\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#111\">7</text></svg>",
+   "ks": [
+    8,
+    2,
+    10,
+    7,
+    0,
+    7,
+    7
+   ],
+   "ordre": "Del motor a terra",
+   "truc": "MECADSR: Motor, Embragatge, Caixa, Arbre, Diferencial, Semieixos i Rodes.",
+   "trampa": "Aquest ordre ja ha sortit en un examen oficial (72/08)."
+  },
+  {
+   "id": "19tra",
+   "bloc": "Mecànica",
+   "titol": "Tipus de tracció",
+   "p": "13-14",
+   "tipus": "taula",
+   "cols": [
+    "Rodes motrius (en verd)",
+    "Tracció",
+    "On va bé"
+   ],
+   "files": [
+    [
+     "=Vehicle vist de dalt amb dues rodes pintades de verd, a baix",
+     "Posterior",
+     "Vehicles pesants amb càrrega"
+    ],
+    [
+     "=Vehicle vist de dalt amb dues rodes pintades de verd, a dalt",
+     "Davantera",
+     "Vehicles lleugers"
+    ],
+    [
+     "=Vehicle vist de dalt amb totes les rodes pintades de verd",
+     "Total o 4x4",
+     "Fang, neu i pistes"
+    ]
+   ],
+   "trampes": [
+    "Lateral",
+    "Només en autopista"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"56\" y=\"14\" width=\"88\" height=\"132\" rx=\"16\" fill=\"#cfd8dc\" stroke=\"#455a64\" stroke-width=\"3\"/><rect x=\"44\" y=\"28\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#333\"/><rect x=\"140\" y=\"28\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#333\"/><rect x=\"44\" y=\"102\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#2e7d32\"/><rect x=\"140\" y=\"102\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#2e7d32\"/><path d=\"M84 34h32l8 18h-48z\" fill=\"#90caf9\"/></svg>",
+    "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"56\" y=\"14\" width=\"88\" height=\"132\" rx=\"16\" fill=\"#cfd8dc\" stroke=\"#455a64\" stroke-width=\"3\"/><rect x=\"44\" y=\"28\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#2e7d32\"/><rect x=\"140\" y=\"28\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#2e7d32\"/><rect x=\"44\" y=\"102\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#333\"/><rect x=\"140\" y=\"102\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#333\"/><path d=\"M84 34h32l8 18h-48z\" fill=\"#90caf9\"/></svg>",
+    "<svg viewBox=\"0 0 200 160\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"56\" y=\"14\" width=\"88\" height=\"132\" rx=\"16\" fill=\"#cfd8dc\" stroke=\"#455a64\" stroke-width=\"3\"/><rect x=\"44\" y=\"28\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#2e7d32\"/><rect x=\"140\" y=\"28\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#2e7d32\"/><rect x=\"44\" y=\"102\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#2e7d32\"/><rect x=\"140\" y=\"102\" width=\"18\" height=\"34\" rx=\"4\" fill=\"#2e7d32\"/><path d=\"M84 34h32l8 18h-48z\" fill=\"#90caf9\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "El morro és a dalt.",
+   "trampa": "El 4x4 opcional no compensa la diferència de gir entre l'eix del davant i el del darrere: no el posis sobre terreny adherent."
+  },
+  {
+   "id": "19red",
+   "bloc": "Mecànica",
+   "titol": "Canviar de tracció",
+   "p": "16",
+   "tipus": "taula",
+   "cols": [
+    "Canvi",
+    "Com es fa"
+   ],
+   "files": [
+    [
+     "=2H → 4H",
+     "En marxa, a menys de 40 km/h i recte"
+    ],
+    [
+     "=4H → 4L",
+     "Aturat i en punt mort"
+    ],
+    [
+     "=4H → 2H",
+     "No cal aturar-se"
+    ],
+    [
+     "=4x4 permanent: llargues ↔ curtes",
+     "Sempre aturat i en punt mort"
+    ]
+   ],
+   "trampes": [
+    "En marxa, a 80 km/h",
+    "Marxa enrere"
+   ],
+   "ks": [
+    1,
+    8,
+    1,
+    8
+   ],
+   "truc": "H de «high» (ràpid) i L de «low» (lent). Si hi ha una L, t'atures.",
+   "trampa": "La reductora dona força i treu velocitat, com el plat petit de la bici."
+  },
+  {
+   "id": "19blo",
+   "bloc": "Mecànica",
+   "titol": "Bloquejar els diferencials",
+   "p": "17-18",
+   "tipus": "taula",
+   "cols": [
+    "Ordre",
+    "Diferencial",
+    "Velocitat màxima"
+   ],
+   "files": [
+    [
+     "=1r",
+     "Central",
+     "40 km/h"
+    ],
+    [
+     "=2n",
+     "Posterior",
+     "5 km/h"
+    ],
+    [
+     "=3r",
+     "Anterior",
+     "5 km/h, i no pots girar"
+    ]
+   ],
+   "trampes": [
+    "Lateral",
+    "20 km/h",
+    "60 km/h"
+   ],
+   "ks": [
+    1,
+    2,
+    8
+   ],
+   "ordre": "En l'ordre de bloqueig",
+   "truc": "C-P-A: Central, Posterior, Anterior. I sempre en línia recta.",
+   "trampa": "Mai a l'asfalt: es poden trencar els paliers."
+  },
+  {
+   "id": "19dif",
+   "bloc": "Mecànica",
+   "titol": "El diferencial",
+   "p": "17",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Què permet",
+     "Que les rodes motrius girin a velocitats diferents"
+    ],
+    [
+     "=Roda exterior en un revolt",
+     "Gira més de pressa"
+    ],
+    [
+     "=Roda interior en un revolt",
+     "Gira més a poc a poc"
+    ],
+    [
+     "=Sense bloqueig, si una roda patina",
+     "Tota la força se'n va a aquella roda"
+    ],
+    [
+     "=Autoblocant",
+     "Es bloqueja sol quan patina"
+    ],
+    [
+     "=Màxim de bloquejos en vehicles pesants",
+     "3"
+    ]
+   ],
+   "trampes": [
+    "Que el motor no s'escalfi",
+    "Totes giren igual sempre",
+    "5"
+   ],
+   "ic": [
+    "⚙️",
+    "🟢",
+    "🔴",
+    "🌀",
+    "🔒",
+    "🔢"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M30 180A200 200 0 0 1 230 10\" fill=\"none\" stroke=\"#1f7a3d\" stroke-width=\"5\" stroke-dasharray=\"10 7\"/><path d=\"M130 180A105 105 0 0 1 235 95\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"5\" stroke-dasharray=\"10 7\"/><g transform=\"translate(118 92) rotate(40)\"><rect x=\"-30\" y=\"-46\" width=\"60\" height=\"92\" rx=\"12\" fill=\"#90a4ae\"/><rect x=\"-42\" y=\"-38\" width=\"14\" height=\"28\" fill=\"#222\"/><rect x=\"28\" y=\"-38\" width=\"14\" height=\"28\" fill=\"#222\"/><rect x=\"-42\" y=\"14\" width=\"14\" height=\"28\" fill=\"#222\"/><rect x=\"28\" y=\"14\" width=\"14\" height=\"28\" fill=\"#222\"/></g><g font-size=\"17\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"246\" y=\"24\">camí llarg</text><text x=\"246\" y=\"102\">camí curt</text></g></svg>"
+  },
+  {
+   "id": "19ang",
+   "bloc": "Mecànica",
+   "titol": "Els angles del vehicle",
+   "p": "18-19",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix (davant, a la dreta)",
+    "Angle",
+    "Serveix per"
+   ],
+   "files": [
+    [
+     "=Falca taronja a la dreta de tot",
+     "D'atac",
+     "Pujar un obstacle de cara"
+    ],
+    [
+     "=Falca taronja a l'esquerra de tot",
+     "De sortida",
+     "Baixar-ne sense tocar al darrere"
+    ],
+    [
+     "=Falca taronja entre les rodes",
+     "Ventral",
+     "Passar per sobre d'una cresta"
+    ]
+   ],
+   "trampes": [
+    "De gir",
+    "Aparcar"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 122h192\" stroke=\"#6d4c41\" stroke-width=\"4\"/><path d=\"M44 58h112l-14 38H58z\" fill=\"#e57373\"/><circle cx=\"66\" cy=\"104\" r=\"17\" fill=\"#222\"/><circle cx=\"66\" cy=\"104\" r=\"7.65\" fill=\"#bbb\"/><circle cx=\"134\" cy=\"104\" r=\"17\" fill=\"#222\"/><circle cx=\"134\" cy=\"104\" r=\"7.65\" fill=\"#bbb\"/><path d=\"M150 118L196 118L196 70Z\" fill=\"#fb8c00\" fill-opacity=\".75\" stroke=\"#e65100\" stroke-width=\"3\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 122h192\" stroke=\"#6d4c41\" stroke-width=\"4\"/><path d=\"M44 58h112l-14 38H58z\" fill=\"#e57373\"/><circle cx=\"66\" cy=\"104\" r=\"17\" fill=\"#222\"/><circle cx=\"66\" cy=\"104\" r=\"7.65\" fill=\"#bbb\"/><circle cx=\"134\" cy=\"104\" r=\"17\" fill=\"#222\"/><circle cx=\"134\" cy=\"104\" r=\"7.65\" fill=\"#bbb\"/><path d=\"M50 118L4 118L4 70Z\" fill=\"#fb8c00\" fill-opacity=\".75\" stroke=\"#e65100\" stroke-width=\"3\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 122h192\" stroke=\"#6d4c41\" stroke-width=\"4\"/><path d=\"M44 58h112l-14 38H58z\" fill=\"#e57373\"/><circle cx=\"66\" cy=\"104\" r=\"17\" fill=\"#222\"/><circle cx=\"66\" cy=\"104\" r=\"7.65\" fill=\"#bbb\"/><circle cx=\"134\" cy=\"104\" r=\"17\" fill=\"#222\"/><circle cx=\"134\" cy=\"104\" r=\"7.65\" fill=\"#bbb\"/><path d=\"M82 118L100 97L118 118Z\" fill=\"#fb8c00\" fill-opacity=\".75\" stroke=\"#e65100\" stroke-width=\"3\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Atac davant, sortida darrere i ventral a la panxa."
+  },
+  {
+   "id": "19mol",
+   "bloc": "Mecànica",
+   "titol": "Tipus de molls",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Moll",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=Làmines corbes apilades",
+     "De fulla o ballestes",
+     "Resistents, però incòmodes"
+    ],
+    [
+     "=Una espiral",
+     "Helicoïdals",
+     "Suaus, per a vehicles mitjans"
+    ],
+    [
+     "=Una bossa negra amb un tub",
+     "Pneumàtics",
+     "Regulen altura i duresa"
+    ]
+   ],
+   "trampes": [
+    "Hidràulics",
+    "Els més barats"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 180 120\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 42Q90 74 160 42\" fill=\"none\" stroke=\"#455a64\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M34 54Q90 86 146 54\" fill=\"none\" stroke=\"#455a64\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M48 66Q90 98 132 66\" fill=\"none\" stroke=\"#455a64\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M62 78Q90 110 118 78\" fill=\"none\" stroke=\"#455a64\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 180 120\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M60 12h60M60 24q70 6 60 14T60 48q70 6 60 14T60 72q70 6 60 14T60 98h60\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 180 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"50\" y=\"10\" width=\"80\" height=\"12\" fill=\"#555\"/><rect x=\"42\" y=\"22\" width=\"96\" height=\"34\" rx=\"16\" fill=\"#263238\"/><rect x=\"42\" y=\"56\" width=\"96\" height=\"34\" rx=\"16\" fill=\"#263238\"/><rect x=\"50\" y=\"90\" width=\"80\" height=\"12\" fill=\"#555\"/><path d=\"M130 14h34\" stroke=\"#1e88e5\" stroke-width=\"6\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "trampa": "Els amortidors controlen el rebot dels molls. Les barres estabilitzadores redueixen la inclinació a les corbes."
+  },
+  {
+   "id": "19ava",
+   "bloc": "Mecànica",
+   "titol": "Senyals d'avaria i altres peces",
+   "p": "14-20",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Vol dir"
+   ],
+   "files": [
+    [
+     "=Testimoni taronja",
+     "Continuar amb precaució i revisar"
+    ],
+    [
+     "=Testimoni vermell",
+     "Aturar-se de seguida"
+    ],
+    [
+     "=Pedal del fre tou o dur",
+     "Problema de frenada"
+    ],
+    [
+     "=Fum blau, blanc o negre",
+     "Possible avaria del motor"
+    ],
+    [
+     "=Presa de força",
+     "Mou la bomba d'aigua"
+    ],
+    [
+     "=Retardador o intarder",
+     "Ajuda a frenar els pesants"
+    ]
+   ],
+   "trampes": [
+    "Tot va bé",
+    "Cal posar aigua"
+   ],
+   "ks": [
+    2,
+    8,
+    3,
+    7,
+    0,
+    1
+   ],
+   "truc": "Com un semàfor: taronja, alerta; vermell, para."
+  },
+  {
+   "id": "19act",
+   "bloc": "Seguretat",
+   "titol": "Seguretat activa o passiva",
+   "p": "20-22",
+   "tipus": "arbre",
+   "arrel": "Seguretat del vehicle",
+   "nodes": [
+    {
+     "t": "Activa: evita l'accident",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "ABS"
+      },
+      {
+       "t": "ESP"
+      },
+      {
+       "t": "Control de tracció"
+      },
+      {
+       "t": "Pneumàtics"
+      },
+      {
+       "t": "Frens i suspensió"
+      }
+     ]
+    },
+    {
+     "t": "Passiva: redueix les lesions",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Cinturó"
+      },
+      {
+       "t": "Airbag"
+      },
+      {
+       "t": "Reposacaps"
+      },
+      {
+       "t": "Carrosseria deformable"
+      },
+      {
+       "t": "Vidre laminat"
+      },
+      {
+       "t": "eCall"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Ràdio",
+    "Aire condicionat"
+   ],
+   "truc": "Activa abans del cop. Passiva després del cop.",
+   "trampa": "Pregunta típica: l'airbag és passiva (81/25) i l'ABS és activa (81/24)."
+  },
+  {
+   "id": "19sig",
+   "bloc": "Seguretat",
+   "titol": "Els sistemes i les sigles",
+   "p": "21-22",
+   "tipus": "taula",
+   "cols": [
+    "Sistema",
+    "Què evita o fa"
+   ],
+   "files": [
+    [
+     "=ABS",
+     "Que les rodes es bloquegin en frenar"
+    ],
+    [
+     "=ESP",
+     "Que el vehicle derrapi"
+    ],
+    [
+     "=ASR o TCS",
+     "Que les rodes patinin en accelerar"
+    ],
+    [
+     "=eCall",
+     "Truca sol al 112 amb la posició"
+    ]
+   ],
+   "trampes": [
+    "Que el motor es cali",
+    "Que els pneumàtics es punxin"
+   ],
+   "ic": [
+    "🛑",
+    "↩️",
+    "🧊",
+    "📞"
+   ],
+   "truc": "ABS, frenar. ESP, girar. ASR, accelerar."
+  },
+  {
+   "id": "19anys",
+   "bloc": "Seguretat",
+   "titol": "Des de quan són obligatoris",
+   "p": "21-22",
+   "tipus": "taula",
+   "cols": [
+    "Any",
+    "Sistema"
+   ],
+   "files": [
+    [
+     "=2004",
+     "ABS"
+    ],
+    [
+     "=2006",
+     "Airbag"
+    ],
+    [
+     "=2014",
+     "ESP"
+    ],
+    [
+     "=2018",
+     "eCall"
+    ]
+   ],
+   "trampes": [
+    "Cinturó",
+    "Control de tracció"
+   ],
+   "ordre": "Per any",
+   "truc": "A-A-E-E: ABS, Airbag, ESP, eCall."
+  },
+  {
+   "id": "19nor",
+   "bloc": "Seguretat",
+   "titol": "Normes dins del camió",
+   "p": "22-24",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Norma"
+   ],
+   "files": [
+    [
+     "=Cinturó",
+     "Tothom i tot el trajecte"
+    ],
+    [
+     "=Qui decideix si cal l'EPI complet",
+     "El cap de sortida"
+    ],
+    [
+     "=Taps a les orelles",
+     "El conductor no en pot dur"
+    ],
+    [
+     "=Centre del reposacaps",
+     "A l'altura de les orelles"
+    ],
+    [
+     "=Molts accidents passen",
+     "En trajectes no urgents"
+    ],
+    [
+     "=Vehicles nous, al parc",
+     "Endollats"
+    ]
+   ],
+   "trampes": [
+    "Només en urgència",
+    "A l'altura del coll",
+    "El conductor"
+   ],
+   "ic": [
+    "🔗",
+    "🧥",
+    "👂",
+    "💺",
+    "😴",
+    "🔌"
+   ]
+  }
+ ]
+}
