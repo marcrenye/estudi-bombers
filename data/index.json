@@ -1,6 +1,10 @@
 {
- "versio": "1.16",
+ "versio": "1.17",
  "temes": [
+  {
+   "tema": 2,
+   "fitxer": "tema-02.json"
+  },
   {
    "tema": 6,
    "fitxer": "tema-06.json"

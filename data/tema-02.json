@@ -1,0 +1,1077 @@
+{
+ "tema": 2,
+ "titol": "Funció pública",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "2nor",
+   "bloc": "Normes i personal",
+   "titol": "Quina norma regula què",
+   "p": "4",
+   "tipus": "taula",
+   "cols": [
+    "Norma",
+    "Regula"
+   ],
+   "files": [
+    [
+     "=RDL 5/2015 (TREBEP)",
+     "Bases de tots els empleats públics"
+    ],
+    [
+     "=Decret legislatiu 1/1997",
+     "Funció pública de la Generalitat"
+    ],
+    [
+     "=Llei 21/1987",
+     "Incompatibilitats"
+    ],
+    [
+     "=Decret 243/1995",
+     "Règim disciplinari"
+    ],
+    [
+     "=Decret 123/1997",
+     "Provisió de llocs i promoció"
+    ],
+    [
+     "=Llei 8/2006",
+     "Conciliació de la vida familiar"
+    ]
+   ],
+   "trampes": [
+    "Prevenció de riscos",
+    "Protecció civil"
+   ],
+   "ic": [
+    "🇪🇸",
+    "🏛️",
+    "🚫",
+    "⚖️",
+    "🪑",
+    "👨‍👩‍👧"
+   ],
+   "truc": "21/87, dos llocs a la vegada, no. 243, el del càstig. 123, u-dos-tres i canvi de cadira.",
+   "trampa": "(81/16) La Llei 21/1987 regula les incompatibilitats."
+  },
+  {
+   "id": "2cla",
+   "bloc": "Normes i personal",
+   "titol": "Classes d'empleats públics",
+   "p": "6-8",
+   "tipus": "taula",
+   "cols": [
+    "Classe",
+    "Com hi entra",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Funcionari de carrera",
+     "Nomenament",
+     "Relació estatutària i permanent"
+    ],
+    [
+     "=Funcionari interí",
+     "Nomenament, però temporal",
+     "Cobreix una necessitat urgent"
+    ],
+    [
+     "=Personal laboral",
+     "Contracte",
+     "Fix, indefinit o temporal"
+    ],
+    [
+     "=Personal eventual",
+     "Nomenament lliure",
+     "Confiança o assessorament"
+    ]
+   ],
+   "trampes": [
+    "Sorteig",
+    "Voluntari sense sou"
+   ],
+   "ic": [
+    "🎖️",
+    "⏳",
+    "📝",
+    "🤝"
+   ],
+   "truc": "El directiu professional treballa a l'administració, però NO és empleat públic.",
+   "trampa": "(81/18) Són 4 classes. (81/19.2) Vinculat per nomenament i amb caràcter permanent: funcionari de carrera."
+  },
+  {
+   "id": "2xif",
+   "bloc": "Normes i personal",
+   "titol": "Interins i eventuals: les xifres",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Quant"
+   ],
+   "files": [
+    [
+     "=Programa temporal d'un interí, màxim",
+     "3 anys, ampliables 12 mesos"
+    ],
+    [
+     "=Excés de feina d'un interí, màxim",
+     "9 mesos en un període de 18"
+    ],
+    [
+     "=Quan cessa l'eventual",
+     "Quan cessa qui el va nomenar"
+    ],
+    [
+     "=Ser eventual, com a mèrit",
+     "No compta"
+    ]
+   ],
+   "trampes": [
+    "6 mesos en un període de 12",
+    "5 anys"
+   ],
+   "ic": [
+    "📅",
+    "📈",
+    "🚪",
+    "🏅"
+   ],
+   "trampa": "Abans eren 6 mesos en 12: la Llei 20/2021 ho va canviar a 9 en 18."
+  },
+  {
+   "id": "2adq",
+   "bloc": "Normes i personal",
+   "titol": "Com s'adquireix la condició de funcionari",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Requisit"
+   ],
+   "files": [
+    [
+     "=1",
+     "Superar el procés selectiu"
+    ],
+    [
+     "=2",
+     "Nomenament publicat al diari oficial"
+    ],
+    [
+     "=3",
+     "Acatar la Constitució i l'Estatut"
+    ],
+    [
+     "=4",
+     "Prendre possessió dins del termini"
+    ]
+   ],
+   "trampes": [
+    "Fer 2 anys de servei",
+    "Signar un contracte laboral"
+   ],
+   "ic": [
+    "📝",
+    "📰",
+    "✋",
+    "🪑"
+   ],
+   "ordre": "En ordre, com ha sortit a l'examen",
+   "truc": "Aprovo, em nomenen, prometo i m'assec.",
+   "trampa": "(81/19) Els requisits són successius."
+  },
+  {
+   "id": "2per",
+   "bloc": "Normes i personal",
+   "titol": "Què fa perdre la condició",
+   "p": "6",
+   "tipus": "arbre",
+   "arrel": "Funcionari",
+   "nodes": [
+    {
+     "t": "La perd",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Renúncia escrita"
+      },
+      {
+       "t": "Jubilació"
+      },
+      {
+       "t": "Separació del servei ferma"
+      },
+      {
+       "t": "Inhabilitació ferma"
+      },
+      {
+       "t": "Pèrdua de la nacionalitat"
+      }
+     ]
+    },
+    {
+     "t": "No la perd",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Incapacitat permanent parcial"
+      },
+      {
+       "t": "Excedència voluntària"
+      },
+      {
+       "t": "Suspensió de funcions"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Canvi de destinació",
+    "Baixa mèdica"
+   ],
+   "truc": "Renunciar deixa tornar a presentar-s'hi. La separació del servei és definitiva.",
+   "trampa": "(81/19.2) La incapacitat permanent PARCIAL no fa perdre la condició."
+  },
+  {
+   "id": "2req",
+   "bloc": "Normes i personal",
+   "titol": "Requisits per presentar-s'hi",
+   "p": "18",
+   "tipus": "taula",
+   "cols": [
+    "Requisit",
+    "TREBEP",
+    "DL 1/1997"
+   ],
+   "files": [
+    [
+     "=Edat mínima",
+     "16 anys",
+     "18 anys"
+    ],
+    [
+     "=Edat màxima",
+     "No passar la de jubilació",
+     "=Igual"
+    ],
+    [
+     "=Expedient",
+     "No haver estat separat del servei",
+     "=Igual"
+    ],
+    [
+     "=Estudis",
+     "Tenir la titulació exigida",
+     "=Igual"
+    ]
+   ],
+   "trampes": [
+    "21 anys",
+    "Carnet de conduir"
+   ],
+   "ic": [
+    "🎂",
+    "👴",
+    "📂",
+    "🎓"
+   ],
+   "trampa": "(81/19.2) Tenir 18 anys no és el que exigeix el TREBEP: en demana 16."
+  },
+  {
+   "id": "2dre",
+   "bloc": "Drets, permisos i sou",
+   "titol": "Drets: individuals o col·lectius",
+   "p": "8",
+   "tipus": "arbre",
+   "arrel": "Drets del TREBEP",
+   "nodes": [
+    {
+     "t": "Individuals",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Inamovibilitat"
+      },
+      {
+       "t": "Retribucions"
+      },
+      {
+       "t": "Defensa jurídica"
+      },
+      {
+       "t": "Formació contínua"
+      },
+      {
+       "t": "Vacances i permisos"
+      },
+      {
+       "t": "Jubilació"
+      }
+     ]
+    },
+    {
+     "t": "S'exerceixen col·lectivament",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Llibertat sindical"
+      },
+      {
+       "t": "Negociació col·lectiva"
+      },
+      {
+       "t": "Vaga"
+      },
+      {
+       "t": "Reunió"
+      },
+      {
+       "t": "Conflictes col·lectius"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Exemplaritat",
+    "Austeritat"
+   ],
+   "truc": "Si per fer-ho cal ser més d'un, és col·lectiu.",
+   "trampa": "Exemplaritat i austeritat no són drets: són principis dels deures."
+  },
+  {
+   "id": "2car",
+   "bloc": "Drets, permisos i sou",
+   "titol": "Carrera i promoció",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Carrera horitzontal",
+     "Pujar de grau sense canviar de lloc"
+    ],
+    [
+     "=Carrera vertical",
+     "Pujar a llocs de comandament"
+    ],
+    [
+     "=Promoció interna vertical",
+     "Passar a un grup superior"
+    ],
+    [
+     "=Promoció interna horitzontal",
+     "Passar a un altre cos del mateix grup"
+    ]
+   ],
+   "trampes": [
+    "Canviar d'administració",
+    "Rebaixar el grau"
+   ],
+   "ic": [
+    "➡️",
+    "⬆️",
+    "🪜",
+    "🔀"
+   ],
+   "trampa": "Per a la promoció interna calen almenys 2 anys de servei actiu al grup inferior."
+  },
+  {
+   "id": "2sou",
+   "bloc": "Drets, permisos i sou",
+   "titol": "De què està fet el sou",
+   "p": "10",
+   "tipus": "taula",
+   "cols": [
+    "Concepte",
+    "Tipus",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Sou",
+     "Bàsica",
+     "Segons el grup"
+    ],
+    [
+     "=Triennis",
+     "Bàsica, per antiguitat",
+     "Una quantitat cada 3 anys"
+    ],
+    [
+     "=Dificultat o dedicació del lloc",
+     "Complementària",
+     "Depèn del lloc de treball"
+    ],
+    [
+     "=Serveis extraordinaris",
+     "Complementària, fora de jornada",
+     "Hores de més"
+    ],
+    [
+     "=Pagues extraordinàries",
+     "Bàsica només segons el DL 1/1997",
+     "2 l'any"
+    ]
+   ],
+   "trampes": [
+    "Dieta obligatòria",
+    "1 l'any"
+   ],
+   "ic": [
+    "💶",
+    "📆",
+    "🧗",
+    "⏰",
+    "🎄"
+   ]
+  },
+  {
+   "id": "2prm",
+   "bloc": "Drets, permisos i sou",
+   "titol": "Permisos i vacances",
+   "p": "11-13",
+   "tipus": "taula",
+   "cols": [
+    "Motiu",
+    "Quant",
+    "Detall"
+   ],
+   "files": [
+    [
+     "=Mudança",
+     "1 dia",
+     "Sense canvi de residència"
+    ],
+    [
+     "=Dies per a coses pròpies",
+     "6 dies",
+     "L'any, per assumptes particulars"
+    ],
+    [
+     "=Casament",
+     "15 dies",
+     "Per matrimoni"
+    ],
+    [
+     "=Naixement d'un fill",
+     "16 setmanes",
+     "Per a cada progenitor"
+    ],
+    [
+     "=Lactància",
+     "1 hora diària",
+     "Fill de menys de 12 mesos"
+    ],
+    [
+     "=Descans d'estiu",
+     "22 dies hàbils",
+     "L'any, segons el TREBEP"
+    ]
+   ],
+   "trampes": [
+    "3 dies",
+    "20 setmanes",
+    "Fill de menys de 6 anys"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚚</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">📦</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏝️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">📅</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💍</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">👰</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🤰</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">👶</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🍼</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⏰</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏖️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">☀️</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Mudança, 1. Propis, 6. Boda, 15. Bebè, 16 setmanes. Vacances, 22.",
+   "trampa": "Segons el DL 1/1997, les vacances són un mes. (81/16) El moment de fer-les depèn de les necessitats del servei."
+  },
+  {
+   "id": "2mor",
+   "bloc": "Drets, permisos i sou",
+   "titol": "Permís per mort o malaltia greu",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Familiar",
+    "Mateixa localitat",
+    "Localitat diferent"
+   ],
+   "files": [
+    [
+     "=1r grau (pares i fills)",
+     "3 dies",
+     "5 dies"
+    ],
+    [
+     "=2n grau (germans, avis i nets)",
+     "2 dies",
+     "4 dies"
+    ]
+   ],
+   "trampes": [
+    "1 dia",
+    "7 dies"
+   ],
+   "ic": [
+    "👪",
+    "👵"
+   ],
+   "truc": "Fora de la localitat, sempre 2 més.",
+   "nota": "Són dies hàbils. Les xifres són les del temari; si la norma canvia, mana la vigent."
+  },
+  {
+   "id": "2sit",
+   "bloc": "Situacions i mobilitat",
+   "titol": "Les situacions administratives",
+   "p": "14-16",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Quan"
+   ],
+   "files": [
+    [
+     "=Servei actiu",
+     "Treballa al seu lloc"
+    ],
+    [
+     "=Serveis especials",
+     "Càrrec polític o organisme internacional"
+    ],
+    [
+     "=Serveis en altres administracions",
+     "Se'n va a una altra administració"
+    ],
+    [
+     "=Suspensió de funcions",
+     "Sanció disciplinària o judicial"
+    ],
+    [
+     "=Excedència voluntària",
+     "Ho demana ell, sense sou"
+    ],
+    [
+     "=Excedència forçosa",
+     "No hi ha lloc per a ell"
+    ],
+    [
+     "=Expectativa de destinació",
+     "Li han suprimit el lloc i espera"
+    ]
+   ],
+   "trampes": [
+    "Assumptes propis",
+    "Està de vacances o de baixa"
+   ],
+   "ic": [
+    "👷",
+    "🎖️",
+    "🔁",
+    "⛔",
+    "🙋",
+    "🚪",
+    "⏳"
+   ],
+   "trampa": "(81/19) Els assumptes propis no retribuïts NO són una situació administrativa. De baixa o de vacances, segueixes en servei actiu."
+  },
+  {
+   "id": "2exv",
+   "bloc": "Situacions i mobilitat",
+   "titol": "Les excedències voluntàries",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Per…",
+    "Durada o requisit",
+    "Reserva de plaça"
+   ],
+   "files": [
+    [
+     "=Interès particular",
+     "Cal haver fet 5 anys de servei",
+     "No en té"
+    ],
+    [
+     "=Cura d'un fill o familiar",
+     "Fins a 3 anys",
+     "Sí, tota l'estona"
+    ],
+    [
+     "=Violència de gènere",
+     "2 primers mesos cobrant",
+     "6 mesos, ampliables a 18"
+    ],
+    [
+     "=Incompatibilitat",
+     "De forma automàtica",
+     "No, ni compta per a triennis"
+    ],
+    [
+     "=Incentivada",
+     "5 anys",
+     "No, i no pot treballar al sector públic"
+    ]
+   ],
+   "trampes": [
+    "1 any",
+    "Només el primer dia"
+   ],
+   "ic": [
+    "🙋",
+    "👶",
+    "💜",
+    "🚫",
+    "💰"
+   ],
+   "truc": "Particular: 5 anys abans. Incentivada: 5 anys fora. Fill: 3 anys.",
+   "trampa": "(81/21) Cessament temporal, a petició seva i sense cobrar: excedència voluntària."
+  },
+  {
+   "id": "2exf",
+   "bloc": "Situacions i mobilitat",
+   "titol": "Expectativa i excedència forçosa",
+   "p": "16",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Expectativa de destinació",
+    "Excedència forçosa"
+   ],
+   "files": [
+    [
+     "=Per què",
+     "Li han suprimit el lloc",
+     "Fa 1 any que espera, o no hi ha vacant"
+    ],
+    [
+     "=Durada",
+     "Màxim 1 any",
+     "Fins que hi hagi lloc"
+    ],
+    [
+     "=Cobra",
+     "Bàsiques, destinació i 50 % de l'específic",
+     "Bàsiques i ajut familiar"
+    ],
+    [
+     "=Obligació",
+     "Acceptar llocs semblants",
+     "Anar a tots els concursos"
+    ]
+   ],
+   "trampes": [
+    "No cobra res",
+    "Màxim 2 anys"
+   ],
+   "ic": [
+    "❓",
+    "⏳",
+    "💶",
+    "📌"
+   ],
+   "trampa": "(81/25) Reducció de llocs i no és possible mantenir-los en actiu: excedència forçosa."
+  },
+  {
+   "id": "2pro",
+   "bloc": "Situacions i mobilitat",
+   "titol": "Sistemes de provisió de llocs",
+   "p": "18-21",
+   "tipus": "arbre",
+   "arrel": "Provisió",
+   "nodes": [
+    {
+     "t": "Ordinaris",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Concurs general"
+      },
+      {
+       "t": "Concurs específic"
+      },
+      {
+       "t": "Lliure designació"
+      }
+     ]
+    },
+    {
+     "t": "Extraordinaris",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Comissió de serveis"
+      },
+      {
+       "t": "Encàrrec de funcions"
+      },
+      {
+       "t": "Acumulació de tasques"
+      },
+      {
+       "t": "Redistribució d'efectius"
+      },
+      {
+       "t": "Reassignació d'efectius"
+      },
+      {
+       "t": "Adscripció provisional"
+      },
+      {
+       "t": "Permuta"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Oposició lliure",
+    "Sorteig"
+   ],
+   "truc": "Ordinaris, només dos: concurs i lliure designació. Tota la resta, extraordinaris.",
+   "trampa": "(81/16) Encàrrec de funcions i acumulació de tasques són extraordinaris."
+  },
+  {
+   "id": "2ext",
+   "bloc": "Situacions i mobilitat",
+   "titol": "Xifres dels sistemes extraordinaris",
+   "p": "19-21",
+   "tipus": "taula",
+   "cols": [
+    "Sistema",
+    "Durada o requisit",
+    "Qui l'atorga"
+   ],
+   "files": [
+    [
+     "=Comissió de serveis",
+     "Màxim 2 anys",
+     "Secretari/ària general"
+    ],
+    [
+     "=Encàrrec de funcions",
+     "6 mesos, i 6 més",
+     "Titular del departament"
+    ],
+    [
+     "=Adscripció provisional",
+     "Convocar-lo en 1 any",
+     "=—"
+    ],
+    [
+     "=Permuta",
+     "2 anys al lloc i més de 3 per jubilar-se",
+     "Secretari/ària general o Funció Pública"
+    ]
+   ],
+   "trampes": [
+    "Màxim 5 anys",
+    "El president"
+   ],
+   "ic": [
+    "🧳",
+    "🪑",
+    "📎",
+    "🔄"
+   ],
+   "truc": "L'acumulació de tasques suma el 50 % del sou base."
+  },
+  {
+   "id": "2cmp",
+   "bloc": "Incompatibilitats i disciplina",
+   "titol": "Què és compatible",
+   "p": "22 i 31",
+   "tipus": "taula",
+   "cols": [
+    "Activitat",
+    "Què passa"
+   ],
+   "files": [
+    [
+     "=Administrar el patrimoni familiar",
+     "Compatible"
+    ],
+    [
+     "=Escriure un llibre",
+     "Compatible, si no és per encàrrec laboral"
+    ],
+    [
+     "=Donar cursos a funcionaris",
+     "Compatible fins a 75 hores l'any"
+    ],
+    [
+     "=Ser en un tribunal de selecció",
+     "Compatible, sense permís"
+    ],
+    [
+     "=Una segona feina",
+     "Cal autorització prèvia i expressa"
+    ],
+    [
+     "=Empresa que contracta amb l'administració",
+     "Incompatible amb més del 10 % del capital"
+    ]
+   ],
+   "trampes": [
+    "Compatible fins a 200 hores l'any",
+    "Només cal avisar el cap"
+   ],
+   "ic": [
+    "🏠",
+    "📖",
+    "🧑‍🏫",
+    "🗳️",
+    "💼",
+    "🏢"
+   ],
+   "trampa": "(81/25) Un segon lloc, públic o privat, requereix sempre autorització expressa prèvia."
+  },
+  {
+   "id": "2rem",
+   "bloc": "Incompatibilitats i disciplina",
+   "titol": "Límit de sou amb dos llocs",
+   "p": "23",
+   "tipus": "taula",
+   "cols": [
+    "Grup",
+    "Màxim de més"
+   ],
+   "files": [
+    [
+     "=A",
+     "30 %"
+    ],
+    [
+     "=B",
+     "35 %"
+    ],
+    [
+     "=C",
+     "40 %"
+    ],
+    [
+     "=D",
+     "45 %"
+    ],
+    [
+     "=E",
+     "50 %"
+    ]
+   ],
+   "trampes": [
+    "25 %",
+    "60 %"
+   ],
+   "disseny": "escala",
+   "ordre": "Del grup més alt al més baix, de baix a dalt",
+   "truc": "Comença a 30 i puja de 5 en 5. Com menys cobres, més et deixen sumar."
+  },
+  {
+   "id": "2fal",
+   "bloc": "Incompatibilitats i disciplina",
+   "titol": "Quina falta és",
+   "p": "24-25",
+   "tipus": "taula",
+   "cols": [
+    "Conducta",
+    "Falta"
+   ],
+   "files": [
+    [
+     "=Abandonar el servei",
+     "Molt greu"
+    ],
+    [
+     "=Incomplir la Constitució o l'Estatut",
+     "Molt greu"
+    ],
+    [
+     "=Discriminar per raça, sexe o religió",
+     "Molt greu"
+    ],
+    [
+     "=No fer els serveis mínims en una vaga",
+     "Molt greu"
+    ],
+    [
+     "=Tres faltes greus en un any",
+     "Molt greu"
+    ],
+    [
+     "=Abús d'autoritat",
+     "Greu"
+    ],
+    [
+     "=Provocar baralles a la feina",
+     "Greu"
+    ],
+    [
+     "=Faltar 10 hores en un mes",
+     "Greu"
+    ],
+    [
+     "=Tolerar les faltes dels subordinats",
+     "Greu"
+    ],
+    [
+     "=Faltar un dia sense justificar",
+     "Lleu"
+    ],
+    [
+     "=Arribar tard diverses vegades en un mes",
+     "Lleu"
+    ],
+    [
+     "=Lleugera incorrecció amb el públic",
+     "Lleu"
+    ]
+   ],
+   "trampes": [
+    "Delicte"
+   ],
+   "ks": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "ordre": "De més a menys greu",
+   "truc": "Drets fonamentals, molt greu. Mal ambient, greu. Badada, lleu.",
+   "trampa": "(81/24) Tolerar les faltes greus dels subordinats és falta greu. Abandonar el servei no és el mateix que faltar un dia."
+  },
+  {
+   "id": "2san",
+   "bloc": "Incompatibilitats i disciplina",
+   "titol": "Les sancions",
+   "p": "26",
+   "tipus": "taula",
+   "cols": [
+    "Sanció",
+    "Molt greu",
+    "Greu",
+    "Lleu"
+   ],
+   "files": [
+    [
+     "=Suspensió de funcions",
+     "D'1 a 6 anys",
+     "De 15 dies a 1 any",
+     "Fins a 15 dies"
+    ],
+    [
+     "=Separació del servei",
+     "Sí",
+     "=—",
+     "=—"
+    ],
+    [
+     "=Trasllat amb canvi de residència",
+     "Sí, i 2 anys sense concursar",
+     "=—",
+     "=—"
+    ],
+    [
+     "=Trasllat a la mateixa localitat",
+     "=—",
+     "Sí, també",
+     "=—"
+    ],
+    [
+     "=Perdre el comandament",
+     "3 anys",
+     "2 anys",
+     "=—"
+    ],
+    [
+     "=Pèrdua de graus",
+     "De 2 a 3",
+     "D'1 a 2",
+     "=—"
+    ],
+    [
+     "=Amonestació",
+     "=—",
+     "=—",
+     "Sí, només aquí"
+    ]
+   ],
+   "trampes": [
+    "De 6 a 10 anys",
+    "De 3 a 5"
+   ],
+   "ic": [
+    "⛔",
+    "🚪",
+    "🚚",
+    "🏘️",
+    "🎖️",
+    "📉",
+    "🗣️"
+   ],
+   "trampa": "No es pot castigar mai traient vacances ni amb multes al sou."
+  },
+  {
+   "id": "2qui",
+   "bloc": "Incompatibilitats i disciplina",
+   "titol": "Qui sanciona i quan prescriu",
+   "p": "23 i 27",
+   "tipus": "taula",
+   "cols": [
+    "Falta",
+    "Qui sanciona",
+    "Prescriu la falta",
+    "Prescriu la sanció"
+   ],
+   "files": [
+    [
+     "=Molt greu",
+     "Titular del departament",
+     "3 anys",
+     "3 anys"
+    ],
+    [
+     "=Greu",
+     "Secretari/ària general",
+     "2 anys",
+     "2 anys"
+    ],
+    [
+     "=Lleu",
+     "Secretaris o directors generals",
+     "6 mesos",
+     "1 any"
+    ]
+   ],
+   "trampes": [
+    "El Parlament",
+    "5 anys",
+    "1 mes"
+   ],
+   "ks": [
+    8,
+    2,
+    1
+   ],
+   "ordre": "De més a menys greu",
+   "truc": "3, 2 i mig. La sanció lleu és l'única diferent: 1 any.",
+   "trampa": "L'expedient dura com a màxim 6 mesos. Per separar del servei cal l'informe de la Comissió Tècnica de la Funció Pública."
+  }
+ ]
+}
