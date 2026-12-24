@@ -47,7 +47,11 @@
     "🧭",
     "▦"
    ],
-   "truc": "Graus per volar, metres per caminar."
+   "truc": [
+    "**Graus per volar, metres per caminar.** Geogràfiques per a avions i vaixells. UTM per a tu.",
+    "**UTM és una quadrícula, com els vaixells de joc.** Pots restar i ja tens la distància.",
+    "**Tots dos surten de l'equador.** Canvia l'altra línia: Greenwich o el meridià central del fus."
+   ]
   },
   {
    "id": "14par",
@@ -84,7 +88,12 @@
     0
    ],
    "dibuix": "<svg viewBox=\"0 0 420 170\" font-family=\"Barlow,Arial,sans-serif\"><g fill=\"none\"><circle cx=\"110\" cy=\"85\" r=\"74\" fill=\"#e3f2fd\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M36 85H184M46 49H174M46 121H174\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"310\" cy=\"85\" r=\"74\" fill=\"#e3f2fd\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M310 11V159\" stroke=\"#1f5fbf\" stroke-width=\"4\"/><ellipse cx=\"310\" cy=\"85\" rx=\"28\" ry=\"74\" stroke=\"#1f5fbf\" stroke-width=\"4\"/><ellipse cx=\"310\" cy=\"85\" rx=\"55\" ry=\"74\" stroke=\"#1f5fbf\" stroke-width=\"4\"/></g></svg>",
-   "truc": "Paral·lels, plans com l'equador: laTitud (Tombats). Meridians, drets: lONgitud, de pol a pol."
+   "truc": [
+    "**LATitud, els graons d'una escala: paral·lels.** Són horitzontals i et diuen com d'amunt ets.",
+    "**LONGitud, línies LLARGUES de pol a pol.** Meridians.",
+    "**Meridià, migdia.** Al migdia el sol creua el teu meridià, que va de nord a sud.",
+    "**Equador, zero de dalt a baix; Greenwich, zero de costat.**"
+   ]
   },
   {
    "id": "14utm",
@@ -156,7 +165,14 @@
     "0️⃣",
     "⬇️"
    ],
-   "truc": "De la lletra N cap amunt, hemisferi Nord. Falten la I i la O, per no confondre-les amb números.",
+   "truc": [
+    "**60 fusos de 6°.** 60 × 6 = 360: tota la volta.",
+    "**20 bandes de 8°.** Un dau de 20 cares i un de 8.",
+    "**Catalunya, 31T.** T de Tarragona i 31 com els dies de gener.",
+    "**X, sis; Y, set.** Ordre alfabètic i xifres pujant.",
+    "**500.000 al mig.** Així mai surt negatiu. Menys de 500.000 vol dir a l'oest del centre.",
+    "**N cap amunt, Nord.** A l'equador, la Y és 0 al nord i 10 milions al sud."
+   ],
    "trampa": "(81/19) Fusos: franges verticals de 6°. Bandes: lletres, de 8° de latitud.",
    "nota": "Els 8° surten a l'examen oficial; el manual només diu que hi ha 20 trossos."
   },
@@ -198,7 +214,12 @@
     "🔢",
     "🔄"
    ],
-   "truc": "X, sis. Y, set."
+   "truc": [
+    "**Compta xifres abans de res.** X en té 6 i Y, 7.",
+    "**Si en falten 3, són quilòmetres.** 425 en lloc de 425888.",
+    "**Si la primera és la llarga, estan girades.** La Y ha d'anar segona.",
+    "**A Catalunya, la Y comença per 4.** Uns 4.500.000 m des de l'equador."
+   ]
   },
   {
    "id": "14dat",
@@ -233,7 +254,13 @@
     "🛰️",
     "🇪🇺"
    ],
-   "trampa": "(81/19.2) L'oficial és l'ETRS89. Barrejar ED50 i WGS84 pot donar fins a 200 m d'error."
+   "trampa": "(81/19.2) L'oficial és l'ETRS89. Barrejar ED50 i WGS84 pot donar fins a 200 m d'error.",
+   "truc": [
+    "**50 vell, 84 americà, 89 europeu.** L'any és al nom.",
+    "**ED50, l'àvia.** El dels mapes antics. Si barreges datums, l'error és d'uns 200 m.",
+    "**WGS, World: el del GPS.** Mundial.",
+    "**ETRS, Europa: l'oficial.** És gairebé igual que el WGS84."
+   ]
   },
   {
    "id": "14cor",
@@ -291,7 +318,12 @@
     "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M6 20H204\" fill=\"none\" stroke=\"#a0622d\" stroke-width=\"4\"/><path d=\"M6 44H204\" fill=\"none\" stroke=\"#a0622d\" stroke-width=\"4\"/><path d=\"M6 68H204\" fill=\"none\" stroke=\"#a0622d\" stroke-width=\"4\"/><path d=\"M6 92H204\" fill=\"none\" stroke=\"#a0622d\" stroke-width=\"4\"/><path d=\"M6 116H204\" fill=\"none\" stroke=\"#a0622d\" stroke-width=\"4\"/><path d=\"M6 57H204\" stroke=\"#333\" stroke-width=\"6\" stroke-dasharray=\"14 7\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Juntes, dret. Separades, pla.",
+   "truc": [
+    "**Juntes, costa; separades, passeig.** Cada ratlla és un graó: si estan juntes, fa pujada.",
+    "**Rodones tancades, turó. Dues rodones, coll al mig.** El coll és com una sella de cavall.",
+    "**V amb aigua, vall.** La punta de la V mira cap amunt del riu.",
+    "**Camí al costat de la corba, pla.** Si la creua, puja o baixa."
+   ],
    "trampa": "(81/16) Un camí paral·lel a una corba no té desnivell. Els rius creuen les corbes en perpendicular."
   },
   {
@@ -341,6 +373,13 @@
     "➖",
     "〰️",
     "🌗"
+   ],
+   "truc": [
+    "**Cota, quant faig d'alt.** Altitud d'un punt.",
+    "**Equidistància, l'alçada de cada graó.** Sempre igual en tot el mapa.",
+    "**Mestra, la grossa: una de cada 5.** Com el dit gros.",
+    "**Isohipsa: iso, igual; hipsa, alçada.** El nom fi de la corba de nivell.",
+    "**Ombrejat, llum des del nord-oest.** De dalt a l'esquerra."
    ]
   },
   {
@@ -385,7 +424,11 @@
     "5 m"
    ],
    "ordre": "De més a menys detall",
-   "truc": "Treu dos zeros a l'escala i tens els metres.",
+   "truc": [
+    "**Treu dos zeros.** 1:25.000 → 250 m. Són els metres de cada centímetre.",
+    "**25.000, quatre centímetres un quilòmetre.** 4 × 250 = 1.000.",
+    "**Número gran, poc detall.** A 1:1.000.000 hi cap tot Catalunya; a 1:5.000, un barri."
+   ],
    "trampa": "Escala gran vol dir número petit: 1:10.000 és més gran que 1:50.000.",
    "nota": "L'escala gràfica continua valent encara que facis una fotocòpia ampliada."
   },
@@ -431,6 +474,11 @@
     "🛩️",
     "📶",
     "💾"
+   ],
+   "truc": [
+    "**Ràster, foto; vectorial, dibuix.** Si amplies la foto, es veuen quadrets. El dibuix no perd qualitat.",
+    "**Orto = recte.** Foto aèria corregida i amb coordenades.",
+    "**En línia o fora: descarrega-ho abans.** Al bosc no hi ha cobertura."
    ]
   },
   {
@@ -476,7 +524,12 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 420 180\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"150\" y=\"8\" width=\"120\" height=\"164\" rx=\"10\" fill=\"#e3f2fd\" stroke=\"#37474f\" stroke-width=\"4\"/><path d=\"M210 40V14M202 24l8-11 8 11\" stroke=\"#37474f\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"210\" cy=\"102\" r=\"48\" fill=\"#fff\" stroke=\"#37474f\" stroke-width=\"5\"/><path d=\"M210 62l9 40h-18z\" fill=\"#c62828\"/><path d=\"M210 142l9-40h-18z\" fill=\"#78909c\"/><g font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"278\" y=\"30\">fletxa de direcció</text><text x=\"278\" y=\"106\">limbe</text><text x=\"46\" y=\"86\" fill=\"#c62828\">agulla: nord</text></g></svg>",
    "trampa": "(81/18) Declinació: angle entre el nord magnètic i el geogràfic. A Catalunya no arriba a 2°.",
-   "nota": "Triangular: cal un mínim de dos observadors, i com més, millor."
+   "nota": "Triangular: cal un mínim de dos observadors, i com més, millor.",
+   "truc": [
+    "**Tres casos: mapa, fum i rumb.** Orientar, mirar i caminar.",
+    "**Orientar: gires el mapa. Mirar: gires el limbe. Caminar: gires tu.** És la clau per no barrejar-los.",
+    "**L'agulla vermella sempre mira al nord.** El que fas és posar la resta d'acord amb ella."
+   ]
   },
   {
    "id": "14sol",
@@ -523,7 +576,12 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 420 200\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 160H400\" stroke=\"#5d4037\" stroke-width=\"5\"/><path d=\"M50 160A160 140 0 0 1 370 160\" fill=\"none\" stroke=\"#ffb300\" stroke-width=\"4\" stroke-dasharray=\"9 7\"/><circle cx=\"50\" cy=\"160\" r=\"15\" fill=\"#ffb300\" stroke=\"#e65100\" stroke-width=\"3\"/><text x=\"50\" y=\"194\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\" text-anchor=\"middle\">6 h</text><circle cx=\"97\" cy=\"61\" r=\"15\" fill=\"#ffb300\" stroke=\"#e65100\" stroke-width=\"3\"/><text x=\"63\" y=\"57\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\" text-anchor=\"middle\">9 h</text><circle cx=\"210\" cy=\"20\" r=\"15\" fill=\"#ffb300\" stroke=\"#e65100\" stroke-width=\"3\"/><text x=\"210\" y=\"58\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\" text-anchor=\"middle\">12 h</text><circle cx=\"323\" cy=\"61\" r=\"15\" fill=\"#ffb300\" stroke=\"#e65100\" stroke-width=\"3\"/><text x=\"359\" y=\"57\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\" text-anchor=\"middle\">15 h</text><circle cx=\"370\" cy=\"160\" r=\"15\" fill=\"#ffb300\" stroke=\"#e65100\" stroke-width=\"3\"/><text x=\"370\" y=\"194\" font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\" text-anchor=\"middle\">18 h</text></svg>",
    "ordre": "Al llarg del dia",
-   "truc": "Hora solar: a l'estiu, resta 2; a l'hivern, resta 1.",
+   "truc": [
+    "**6 est, 12 sud i 18 oest.** Tres punts i la resta és al mig.",
+    "**Cada 3 hores, un vuitè de volta: 45°.** 9 h, sud-est. 15 h, sud-oest.",
+    "**Estiu resta 2; hivern, resta 1.** El rellotge va avançat respecte del sol.",
+    "**Al nord, mai.** A Catalunya el sol no hi passa."
+   ],
    "trampa": "Només a les 12 és exacte. A les 12 solars, l'ombra d'una estaca apunta al nord."
   },
   {
@@ -570,7 +628,12 @@
     "❄️"
    ],
    "ordre": "Al llarg de l'any",
-   "truc": "Estiu, dia llarg: s'enfila cap al nord. Hivern, dia curt: es queda al sud."
+   "truc": [
+    "**Equinocci, igual: est i oest exactes.** Març i setembre.",
+    "**Estiu, cap al nord.** Juny: dia llarg, el sol fa molta volta. Surt al nord-est i es pon al nord-oest.",
+    "**Hivern, cap al sud.** Desembre: volta curta, de sud-est a sud-oest.",
+    "**Surt sempre per algun est i es pon per algun oest.** Només canvia el nord o el sud."
+   ]
   },
   {
    "id": "14nat",
@@ -626,7 +689,14 @@
     "⌚"
    ],
    "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><rect width=\"420\" height=\"190\" rx=\"12\" fill=\"#0d1b3e\"/><path d=\"M40 60L92 52L132 72L176 84L196 126L262 122L258 78Z\" fill=\"none\" stroke=\"#90caf9\" stroke-width=\"3\"/><path d=\"M176 84L258 78\" stroke=\"#90caf9\" stroke-width=\"3\"/><path d=\"M262 122L252 14\" stroke=\"#ffca28\" stroke-width=\"3\" stroke-dasharray=\"7 6\"/><circle cx=\"40\" cy=\"60\" r=\"6\" fill=\"#fff\"/><circle cx=\"92\" cy=\"52\" r=\"6\" fill=\"#fff\"/><circle cx=\"132\" cy=\"72\" r=\"6\" fill=\"#fff\"/><circle cx=\"176\" cy=\"84\" r=\"6\" fill=\"#fff\"/><circle cx=\"196\" cy=\"126\" r=\"6\" fill=\"#fff\"/><circle cx=\"262\" cy=\"122\" r=\"6\" fill=\"#fff\"/><circle cx=\"258\" cy=\"78\" r=\"6\" fill=\"#fff\"/><circle cx=\"252\" cy=\"16\" r=\"9\" fill=\"#ffca28\"/><g fill=\"#fff\" font-size=\"16\" font-weight=\"700\"><text x=\"270\" y=\"24\">Polar: nord</text><text x=\"40\" y=\"150\">Ossa Major</text></g></svg>",
-   "truc": "La Polar és 4 vegades més lluny que la distància entre les dues estrelles del final del carro. Si no es veu, busca la W de Cassiopea.",
+   "truc": [
+    "**Polar, nord segur.** Allarga 4 vegades més la línia de les dues estrelles del final del carro. Si no es veu, busca la W de Cassiopea.",
+    "**Molsa, ombra: nord.** «Normalment», no sempre.",
+    "**Plaques, sol: sud.**",
+    "**Altar, est.** Mira cap on surt el sol.",
+    "**Lluna creixent, oest; minvant, est.** El cantó il·luminat sempre mira al sol, que en creixent ja s'ha post.",
+    "**Rellotge: la meitat entre l'hora i les 12.** Sud. Amb hora solar."
+   ],
    "trampa": "Amb el rellotge, primer posa'l a l'hora solar i apunta l'agulla petita al sol."
   },
   {
@@ -677,7 +747,14 @@
     "🇯🇵",
     "🇮🇳"
    ],
-   "trampa": "(81/18) SIG (GIS) no és cap sistema de satèl·lits: és un sistema d'informació geogràfica."
+   "trampa": "(81/18) SIG (GIS) no és cap sistema de satèl·lits: és un sistema d'informació geogràfica.",
+   "truc": [
+    "**Galileo, italià: Europa.** Galileu era de Pisa.",
+    "**GLONASS, rus.** La paraula més rara de totes.",
+    "**BeiDou, Beijing: Xina.**",
+    "**QZSS, el dels japonesos; NavIC, IC d'Índia.**",
+    "**GPS, l'original: Estats Units.**"
+   ]
   },
   {
    "id": "14gpf",
@@ -728,7 +805,14 @@
     "🪞",
     "🧩"
    ],
-   "trampa": "Sense cobertura de mòbil el GPS funciona igual; el que pot faltar és el mapa."
+   "trampa": "Sense cobertura de mòbil el GPS funciona igual; el que pot faltar és el mapa.",
+   "truc": [
+    "**4 satèl·lits.** Tres per saber on ets i un per corregir l'hora i tenir l'altura.",
+    "**TriLATERació, costats: distàncies. No angles.** Triangulació seria amb angles.",
+    "**Waypoint, un punt; track, un rastre.** Com una xinxeta i un fil.",
+    "**Multicamí, eco.** El senyal rebota i arriba tard.",
+    "**Espai, terra i mà.** Els tres segments: satèl·lits, control i usuari."
+   ]
   },
   {
    "id": "14cam",
@@ -786,7 +870,12 @@
     "<svg viewBox=\"0 0 200 70\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M6 35H194\" stroke=\"#111\" stroke-width=\"7\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Com més verd, pitjor. Vermell, no hi entris amb camió.",
+   "truc": [
+    "**Groc, bo; verd, compte; vermell, no.** Com més verd, més estret.",
+    "**6, 3 a 5 i 3.** Metres d'amplada: primari, secundari i terciari.",
+    "**Primari, sempre et creues; secundari, de tant en tant; terciari, mai.**",
+    "**Negre, no se sap.** Cal anar-hi a mirar abans."
+   ],
    "nota": "Vores verdes: sense pavimentar. Vores negres: pavimentat, i llavors el primari té el centre marró."
   },
   {
@@ -843,7 +932,12 @@
     "🏛️",
     "📄"
    ],
-   "truc": "COE: 25, 10, 89.",
+   "truc": [
+    "**COE: 25, 10 i 89.** 1:25.000, corbes cada 10 m i ETRS89.",
+    "**Mestra cada 50.** 5 corbes de 10 m.",
+    "**Quadrícula d'1 km: 4 cm al mapa.**",
+    "**4 fulls fan un de 50.000.** El doble d'escala per cada costat: 2 × 2."
+   ],
    "nota": "Els 50 m de la mestra surten de 5 corbes de 10 m."
   },
   {
@@ -901,7 +995,12 @@
     "🟨"
    ],
    "dibuix": "<svg viewBox=\"0 0 420 235\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"100\" y=\"8\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"122\" y=\"36\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">1</text><rect x=\"144\" y=\"8\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"166\" y=\"36\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">2</text><rect x=\"188\" y=\"8\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"210\" y=\"36\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">3</text><rect x=\"232\" y=\"8\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"254\" y=\"36\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">4</text><rect x=\"276\" y=\"8\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"298\" y=\"36\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">5</text><rect x=\"100\" y=\"52\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"122\" y=\"80\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">6</text><rect x=\"144\" y=\"52\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"166\" y=\"80\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">7</text><rect x=\"188\" y=\"52\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"210\" y=\"80\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">8</text><rect x=\"232\" y=\"52\" width=\"44\" height=\"44\" fill=\"#ffe082\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"254\" y=\"80\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">9</text><rect x=\"276\" y=\"52\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"298\" y=\"80\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">10</text><rect x=\"100\" y=\"96\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"122\" y=\"124\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">11</text><rect x=\"144\" y=\"96\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"166\" y=\"124\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">12</text><rect x=\"188\" y=\"96\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"210\" y=\"124\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">13</text><rect x=\"232\" y=\"96\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"254\" y=\"124\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">14</text><rect x=\"276\" y=\"96\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"298\" y=\"124\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">15</text><rect x=\"100\" y=\"140\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"122\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">16</text><rect x=\"144\" y=\"140\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"166\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">17</text><rect x=\"188\" y=\"140\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"210\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">18</text><rect x=\"232\" y=\"140\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"254\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">19</text><rect x=\"276\" y=\"140\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"298\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">20</text><rect x=\"100\" y=\"184\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"122\" y=\"212\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">21</text><rect x=\"144\" y=\"184\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"166\" y=\"212\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">22</text><rect x=\"188\" y=\"184\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"210\" y=\"212\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">23</text><rect x=\"232\" y=\"184\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"254\" y=\"212\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">24</text><rect x=\"276\" y=\"184\" width=\"44\" height=\"44\" fill=\"#fff\" stroke=\"#90a4ae\" stroke-width=\"2\"/><text x=\"298\" y=\"212\" text-anchor=\"middle\" font-size=\"16\" fill=\"#546e7a\">25</text><rect x=\"100\" y=\"8\" width=\"220\" height=\"220\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"5\"/><text x=\"210\" y=\"134\" text-anchor=\"middle\" font-size=\"58\" font-weight=\"700\" fill=\"#c62828\" fill-opacity=\".45\">28BJ</text></svg>",
-   "truc": "Es llegeix com un llibre: d'esquerra a dreta i de dalt a baix."
+   "truc": [
+    "**Es llegeix com un llibre.** Números d'esquerra a dreta i lletres de dalt a baix.",
+    "**5 × 5 = 25.** El quadrant fa 5 km de costat i té 25 seccions d'1 km.",
+    "**2 números + 2 lletres + 2 números.** 28BJ09: quadrant 28BJ, secció 09.",
+    "**De gran a petit.** Primer el quadrant, després la secció."
+   ]
   },
   {
    "id": "14aig",
@@ -946,7 +1045,13 @@
     "💧",
     "🕰️"
    ],
-   "trampa": "Un PAIF ha de ser accessible per aire i per terra, i tenir manteniment."
+   "trampa": "Un PAIF ha de ser accessible per aire i per terra, i tenir manteniment.",
+   "truc": [
+    "**T, les pales de l'helicòpter.** Vista de costat: el rotor a dalt i l'eix a sota.",
+    "**Groc, de tothom.** Ús públic.",
+    "**Aspa, no te'n refiïs.** Fa temps que ningú no l'ha revisat.",
+    "**200 ara, 120 abans.** El criteri del PAIF ha pujat. Són metres cúbics."
+   ]
   },
   {
    "id": "14c1",
@@ -1120,7 +1225,13 @@
      "s": "{h} − 1 = {r} h"
     }
    ],
-   "trampa": "(81/21) 750 m en un plànol 1:5.000 són 15 cm. (81/16) Un quadrat de 5 cm a 1:500.000 fa 100 km de perímetre."
+   "trampa": "(81/21) 750 m en un plànol 1:5.000 són 15 cm. (81/16) Un quadrat de 5 cm a 1:500.000 fa 100 km de perímetre.",
+   "truc": [
+    "**Escala: treu dos zeros i multiplica pels centímetres.** 1:25.000 i 6 cm: 250 × 6 = 1.500 m.",
+    "**Desnivell: compta espais, no ratlles.** Cada salt entre corbes val l'equidistància.",
+    "**Distància UTM: Pitàgores.** Resta les X, resta les Y, eleva, suma i fes l'arrel.",
+    "**3-4-5 et salva.** Si les diferències són 300 i 400, la distància és 500."
+   ]
   }
  ]
 }

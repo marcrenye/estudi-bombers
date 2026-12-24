@@ -72,7 +72,13 @@
     "💡",
     "🧾"
    ],
-   "trampa": "(81/23 i 81/18) La càrrega es mesura en coulombs, no en amperes. No confonguis Wh (energia) amb Ah (capacitat)."
+   "trampa": "(81/23 i 81/18) La càrrega es mesura en coulombs, no en amperes. No confonguis Wh (energia) amb Ah (capacitat).",
+   "truc": [
+    "**La unitat és el cognom d'un científic.** Coulomb, Ampere, Volt, Ohm i Watt: per això van en majúscula.",
+    "**Pensa en aigua.** Càrrega són litres, intensitat és cabal, tensió és pressió i resistència és un tap.",
+    "**W és ara; kWh és a final de mes.** Potència és el que gastes en un moment. Energia és el que pagues.",
+    "**C, A, V i Ω: quants, com de ràpid, amb quina empenta i què ho frena.**"
+   ]
   },
   {
    "id": "11exe",
@@ -119,7 +125,12 @@
     "☢️"
    ],
    "ordre": "De menys a més potència",
-   "nota": "Rentadora: 8-12 A. Bateria d'un cotxe elèctric: 40-90 kWh; híbrid endollable: 10-20 kWh."
+   "nota": "Rentadora: 8-12 A. Bateria d'un cotxe elèctric: 40-90 kWh; híbrid endollable: 10-20 kWh.",
+   "truc": [
+    "**De la butxaca a la central, pujant.** Mòbil 10 W, bombeta 20 W, forn 2.000 W, cotxe 300.000 W i central 1.000 milions.",
+    "**Forn, 2 kW: dos forns petits i salta la llum.** Una casa sol tenir-ne contractats uns 4 o 5.",
+    "**1 GW, un reactor.** Giga: mil milions."
+   ]
   },
   {
    "id": "11ohm",
@@ -198,7 +209,13 @@
     "🔀"
    ],
    "dibuix": "<svg viewBox=\"0 0 420 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M105 12L25 138H185Z\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M65 76H145M105 76V138\" stroke=\"#c62828\" stroke-width=\"4\"/><g font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b71c1c\"><text x=\"105\" y=\"64\">V</text><text x=\"73\" y=\"122\">I</text><text x=\"137\" y=\"122\">R</text></g><path d=\"M315 12L235 138H395Z\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M275 76H355M315 76V138\" stroke=\"#c62828\" stroke-width=\"4\"/><g font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b71c1c\"><text x=\"315\" y=\"64\">P</text><text x=\"283\" y=\"122\">V</text><text x=\"347\" y=\"122\">I</text></g></svg>",
-   "truc": "Tapa la lletra que busques: el que queda és la fórmula.",
+   "truc": [
+    "**El triangle V / I · R.** V a dalt, I i R a baix. Tapa la que busques: el que queda és la fórmula.",
+    "**«Víctor Imita en Ramon»: V = I · R.**",
+    "**«PaVI»: P = V · I.** Potència, tensió i intensitat.",
+    "**I² · R escalfa.** La intensitat al quadrat: és la que crema cables. Si hi afegeixes el temps, tens la calor de Joule.",
+    "**Sèrie suma; paral·lel, al revés.** En paral·lel se sumen els inversos i el resultat sempre és més petit que la més petita."
+   ],
    "trampa": "(81/18) La intensitat és proporcional a la tensió i inversa a la resistència."
   },
   {
@@ -244,7 +261,11 @@
     "⏱️",
     "🔌"
    ],
-   "truc": "Per això les línies de transport van a molta tensió: menys intensitat i menys pèrdues.",
+   "truc": [
+    "**I al quadrat: dobles i són 4.** L'única que es multiplica per 4 és la calor amb la intensitat.",
+    "**Més empenta, més corrent; més fre, menys.** Dobles V i I es dobla. Dobles R i I es fa la meitat.",
+    "**Per això hi ha alta tensió.** Amb més volts cal menys intensitat i es perd molt menys pel camí."
+   ],
    "trampa": "(81/16 i 81/19.2) La calor que fa el corrent en passar és l'efecte Joule."
   },
   {
@@ -314,7 +335,12 @@
     "Fusta mullada",
     "Terra humida"
    ],
-   "truc": "Curt i gruixut, condueix més. Llarg i prim, menys.",
+   "truc": [
+    "**Metalls i aigua bruta condueixen.** Coure, alumini i aigua amb sals.",
+    "**Silici, Silicon Valley.** Els semiconductors són els dels xips: silici i germani.",
+    "**Fusta seca, sí; molla, no.** Un aïllant mullat deixa de ser-ho.",
+    "**Curt i gruixut, com una autopista.** Hi passa més corrent que per un de llarg i prim."
+   ],
    "trampa": "Un aïllant deixa de ser-ho si s'arriba a la seva tensió de ruptura: un llamp travessa l'aire."
   },
   {
@@ -355,7 +381,12 @@
     "<svg viewBox=\"0 0 220 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M21 54V20H190V130H21V96M110 20V130\" fill=\"none\" stroke=\"#333\" stroke-width=\"5\"/><rect x=\"4\" y=\"54\" width=\"34\" height=\"42\" fill=\"#fff\" stroke=\"#c62828\" stroke-width=\"4\"/><text x=\"21\" y=\"83\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#c62828\">V</text><circle cx=\"110\" cy=\"75\" r=\"17\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M98 63L122 87M122 63L98 87\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"75\" r=\"17\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M178 63L202 87M202 63L178 87\" stroke=\"#333\" stroke-width=\"3\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Sèrie, un sol camí: tots tenen la mateixa intensitat. Paral·lel, molts camins: la mateixa tensió.",
+   "truc": [
+    "**Sèrie, un sol camí.** La mateixa intensitat per a tots, i la tensió es reparteix.",
+    "**Paral·lel, molts camins.** La mateixa tensió per a tots, i la intensitat es reparteix.",
+    "**Llums de Nadal antics: si en falla un, tots a les fosques.** Això és sèrie. A casa, paral·lel.",
+    "**Són creuades.** El que en sèrie és igual, en paral·lel es reparteix."
+   ],
    "trampa": "Els guants i les botes dielèctriques van en sèrie amb el cos: hi sumen resistència."
   },
   {
@@ -396,7 +427,11 @@
     "🏠",
     "🧤"
    ],
-   "truc": "Amperímetre: tot el corrent li ha de passar per dins. Voltímetre: mira de fora.",
+   "truc": [
+    "**Amperímetre, com un comptador de cotxes.** S'ha de posar al mig del carrer: en sèrie.",
+    "**Voltímetre, com un que mira des de la vorera.** Toca dos punts i compara: en paral·lel.",
+    "**Els guants, en sèrie amb tu.** El corrent hauria de passar-los abans d'arribar-te."
+   ],
    "trampa": "Ha sortit a la 81/16 i a la 81/21.",
    "nota": "Els aparells de mesura són preguntes oficials; el manual no en parla."
   },
@@ -438,7 +473,11 @@
     "💡",
     "🎚️"
    ],
-   "truc": "Perquè passi corrent calen dues coses: tensió i circuit tancat."
+   "truc": [
+    "**Font, camí, feina i clau.** Pila, cable, bombeta i interruptor.",
+    "**Receptor, el que rep i transforma.** Ho converteix en llum, calor o moviment.",
+    "**Sense volta tancada, no passa res.** Cal tensió i un circuit tancat, totes dues coses."
+   ]
   },
   {
    "id": "11hid",
@@ -508,7 +547,12 @@
     "⭕",
     "🔗"
    ],
-   "truc": "El volt empeny, l'ampere corre i l'ohm frena.",
+   "truc": [
+    "**Volt, pressió; ampere, cabal; ohm, escanyament.** Les tres que has de saber segur.",
+    "**El generador és la bomba i el motor, la turbina.** Un posa energia i l'altre la treu.",
+    "**Compte amb l'interruptor: tancat vol dir que passa.** És al revés de la vàlvula. Circuit tancat = vàlvula oberta.",
+    "**Caiguda de tensió = pèrdua de càrrega.** Com més llarg el cable o la mànega, més perds."
+   ],
    "trampa": "Va al revés: circuit OBERT vol dir vàlvula TANCADA."
   },
   {
@@ -553,7 +597,12 @@
     "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 65H200\" stroke=\"#90a4ae\" stroke-width=\"3\"/><path d=\"M10 65.0L14 53.5L18 42.7L22 33.6L26 26.6L30 22.3L34 21.0L38 22.8L42 27.5L46 34.9L50 44.3L54 55.3L58 66.8L62 78.3L66 88.8L70 97.7L74 104.3L78 108.1L82 108.9L86 106.7L90 101.5L94 93.8L98 84.0L102 72.9L106 61.3L110 50.0L114 39.6L118 31.1L122 24.9L126 21.6L130 21.2L134 24.0L138 29.6L142 37.7L146 47.7L150 58.9L154 70.5L158 81.8L162 91.8L166 100.0L170 105.8L174 108.7L178 108.5L182 105.3L186 99.3L190 90.9L194 80.6L198 69.3\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"5\"/><path d=\"M10 26.9L14 34.0L18 43.3L22 54.1L26 65.6L30 77.1L34 87.8L38 96.9L42 103.7L46 107.8L50 109.0L54 107.0L58 102.2L62 94.7L66 85.1L70 74.1L74 62.5L78 51.1L82 40.7L86 31.9L90 25.5L94 21.8L98 21.1L102 23.5L106 28.9L110 36.7L114 46.5L118 57.7L122 69.3L126 80.6L130 90.9L134 99.3L138 105.3L142 108.5L146 108.7L150 105.8L154 100.0L158 91.8L162 81.8L166 70.5L170 58.9L174 47.7L178 37.7L182 29.6L186 24.0L190 21.2L194 21.6L198 24.9\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"5\"/><path d=\"M10 103.1L14 107.5L18 109.0L22 107.4L26 102.8L30 95.6L34 86.2L38 75.3L42 63.8L46 52.3L50 41.7L54 32.7L58 26.0L62 22.0L66 21.1L70 23.2L74 28.2L78 35.8L82 45.4L86 56.5L90 68.1L94 79.5L98 89.9L102 98.5L106 104.8L110 108.3L114 108.8L118 106.2L122 100.8L126 92.8L130 82.9L134 71.7L138 60.1L142 48.8L146 38.6L150 30.3L154 24.4L158 21.4L162 21.4L166 24.4L170 30.3L174 38.6L178 48.8L182 60.1L186 71.7L190 82.9L194 92.8L198 100.8\" fill=\"none\" stroke=\"#1f7a3a\" stroke-width=\"5\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "DC, directe. AC, altern: va i ve."
+   "truc": [
+    "**DC, Directe i Continu.** Una línia recta: piles, bateries i plaques.",
+    "**AC, Altern i Canviant.** Va i ve, com una onada.",
+    "**Mono, casa; tri, fàbrica.** Una ona o tres.",
+    "**Tres ones en un cercle: 360 ÷ 3 = 120°.**"
+   ]
   },
   {
    "id": "11xar",
@@ -614,7 +663,12 @@
     "🏔️",
     "📐"
    ],
-   "truc": "El pic és el valor eficaç multiplicat per 1,41.",
+   "truc": [
+    "**50 Hz: 20 ms i 100 canvis.** 1.000 ms ÷ 50 = 20. I a cada cicle canvia dues vegades: 100.",
+    "**230 a casa, 400 entre fases.** 230 × 1,73 = 400.",
+    "**El pic, × 1,41.** 230 fa 325 i 400 fa 566.",
+    "**Fase i neutre, el petit; fase i fase, el gran.**"
+   ],
    "trampa": "230 V i 400 V són valors eficaços, no de pic."
   },
   {
@@ -654,7 +708,12 @@
     "🌀",
     "🔋"
    ],
-   "truc": "El cotxe i el remolc: barra rígida, van junts; molla, el remolc va tard."
+   "truc": [
+    "**Inductiva, Indecisa: arriba tard.** Els motors i els transformadors tenen bobines que frenen el corrent.",
+    "**Capacitiva, Corre davant.** Els condensadors l'avancen.",
+    "**Resistiva, Recta: van juntes.** Estufa i torradora.",
+    "**El cotxe i el remolc.** Amb una barra rígida van junts; amb una molla, el remolc va tard."
+   ]
   },
   {
    "id": "11pqs",
@@ -693,7 +752,13 @@
     "La que es perd en calor"
    ],
    "dibuix": "<svg viewBox=\"0 0 420 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M150 14H270L256 156H164Z\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M155 62H265L254 153H166Z\" fill=\"#ffb300\"/><g font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#333\"><text x=\"210\" y=\"46\">Q escuma</text><text x=\"210\" y=\"114\">P cervesa</text></g><path d=\"M290 14h12v142h-12\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"4\"/><text x=\"308\" y=\"92\" font-size=\"16\" font-weight=\"700\" fill=\"#c62828\">S got sencer</text></svg>",
-   "truc": "El got de cervesa. El factor de potència és P / S: quina part del got pots beure.",
+   "truc": [
+    "**El got de cervesa.** La cervesa és l'activa (P), l'escuma és la reactiva (Q) i el got sencer és l'aparent (S).",
+    "**P de Profitosa.** És la que fa feina, en watts.",
+    "**Q, la que no Queda.** Va i ve pels camps, en var.",
+    "**S, la Suma aparent.** El total que demanes a la xarxa, en VA. No és una suma normal: és com Pitàgores.",
+    "**Factor de potència = P / S.** Quina part del got pots beure."
+   ],
    "trampa": "Un generador de 10 kVA potser només dona 8 o 9 kW útils si alimenta motors."
   },
   {
@@ -745,7 +810,12 @@
     "🌀",
     "🌬️"
    ],
-   "truc": "Rectificar és fer recte: l'ona es torna línia.",
+   "truc": [
+    "**Rectificar, posar recte.** L'ona (AC) es torna línia (DC): carregador.",
+    "**Inversor, a la inversa.** De DC a AC: plaques solars.",
+    "**Transformador, només canvia volts.** Entra AC i surt AC.",
+    "**Motor i generador, el mateix aparell girat.** Un gasta electricitat per moure's; l'altre es mou per fer-ne."
+   ],
    "trampa": "El transformador només funciona amb corrent altern."
   },
   {
@@ -786,7 +856,12 @@
     "💧",
     "💔"
    ],
-   "truc": "Mullat, la meitat: de 50 a 25 i de 120 a 60.",
+   "truc": [
+    "**50 i 120 en sec.** Altern 50 V i continu 120 V.",
+    "**Mullat, la meitat justa.** 25 i 60.",
+    "**L'altern és més perillós.** Té el límit més baix, menys de la meitat que el continu.",
+    "**30 mA fa fibril·lar, i 30 mA salta el diferencial de casa.** No és casualitat."
+   ],
    "trampa": "(81/21) 25 mA amb 2.000 Ω són 50 V: la llei d'Ohm aplicada al cos."
   },
   {
@@ -827,7 +902,12 @@
     "✊",
     "🫁"
    ],
-   "truc": "Xoc elèctric és el pas del corrent. Electrocució, quan causa la mort.",
+   "truc": [
+    "**Tot són músculs que es contreuen.** La mà no es pot obrir, el tòrax no respira i el cor tremola.",
+    "**Altern, arítmia.** Desorganitza el cor: fibril·lació.",
+    "**La cremada va per dins.** El que veus a la pell és només l'entrada i la sortida.",
+    "**Xoc no és electrocució.** Electrocució és quan mata."
+   ],
    "trampa": "El recorregut més perillós és el que passa pel cor: de mà a mà o de mà a peu. (81/25) La potència aparent de la xarxa no hi influeix."
   },
   {
@@ -863,7 +943,11 @@
     "⚡",
     "🧤"
    ],
-   "truc": "Menys resistència, més corrent, més perill."
+   "truc": [
+    "**Suat, mal.** La pell humida deixa passar molt més corrent.",
+    "**Més volts, menys pell.** Amb més tensió, la resistència del cos també baixa.",
+    "**Guants i botes sumen.** Van en sèrie amb tu i afegeixen resistència."
+   ]
   },
   {
    "id": "11cos",
@@ -902,7 +986,11 @@
     "⚡",
     "🏗️"
    ],
-   "truc": "El terra està connectat al neutre: si toques una fase, el terra tanca el circuit."
+   "truc": [
+    "**L'ocell no mor perquè no tanca res.** Té les dues potes al mateix cable, a la mateixa tensió.",
+    "**Tu tens els peus a terra.** Si toques la fase, tanques el circuit: ets el cable. Risc màxim.",
+    "**El camió grua, dos camins.** El corrent baixa pel camió i per tu: depèn de la teva resistència."
+   ]
   },
   {
    "id": "11pas2",
@@ -943,7 +1031,12 @@
     "🚫"
    ],
    "dibuix": "<svg viewBox=\"0 0 420 175\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"210\" cy=\"142\" rx=\"40\" ry=\"7\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/><ellipse cx=\"210\" cy=\"142\" rx=\"95\" ry=\"16\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/><ellipse cx=\"210\" cy=\"142\" rx=\"150\" ry=\"25\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/><ellipse cx=\"210\" cy=\"142\" rx=\"200\" ry=\"33\" fill=\"none\" stroke=\"#ef6c00\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/><path d=\"M210 6V96\" stroke=\"#333\" stroke-width=\"6\"/><path d=\"M216 90l-20 30h14l-8 26 26-36h-15l11-20z\" fill=\"#ffb300\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"62\" r=\"11\" fill=\"#c62828\"/><path d=\"M100 73V104M100 104L75 138M100 104L125 138M87 84H113\" stroke=\"#c62828\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"320\" cy=\"62\" r=\"11\" fill=\"#1f7a3a\"/><path d=\"M320 73V104M320 104L316 138M320 104L324 138M307 84H333\" stroke=\"#1f7a3a\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>",
-   "truc": "Camina com un pingüí.",
+   "truc": [
+    "**Camina com un pingüí.** Passes curtes, amb els peus junts i arrossegant-los.",
+    "**Com una pedra a l'aigua.** Les ones surten del cable i es van fent petites. Si tens cada peu en una ona diferent, passa corrent per tu.",
+    "**Una vaca ho té pitjor.** Les potes són més separades: més tensió de pas.",
+    "**Mai estirat.** Seria fer la passa més llarga possible."
+   ],
    "nota": "Als centres de transformació, el terra està mallat i connectat per reduir-la."
   },
   {
@@ -989,7 +1082,12 @@
     "📈",
     "📉"
    ],
-   "trampa": "Una tensió massa baixa també és perillosa."
+   "trampa": "Una tensió massa baixa també és perillosa.",
+   "truc": [
+    "**Arc salta, contacte escalfa, espurna explota.** Tres perills: arc, incendi i explosió.",
+    "**Sobre trenca; sub escalfa.** Massa tensió fa malbé l'aïllament. Massa poca fa que l'aparell demani més corrent.",
+    "**Un endoll que balla és un incendi que comença.** El mal contacte fa calor."
+   ]
   },
   {
    "id": "11c1",
@@ -1167,7 +1265,13 @@
      "s": "{i}² × {z} × {s} = {r} J"
     }
    ],
-   "trampa": "(81/25) 120 V amb 600 Ω són 200 mA: risc alt de fibril·lació."
+   "trampa": "(81/25) 120 V amb 600 Ω són 200 mA: risc alt de fibril·lació.",
+   "truc": [
+    "**Apunta les dues que saps i tapa la tercera.** El triangle V / I · R sempre et dona la fórmula.",
+    "**230 V a casa.** 2.300 W ÷ 230 V són 10 A: exemple fàcil per comprovar.",
+    "**Hores, no minuts.** Per tenir kWh, passa els minuts a hores: 30 minuts són 0,5.",
+    "**Per a kWh, divideix entre 1.000.**"
+   ]
   },
   {
    "id": "11c2",
@@ -1286,7 +1390,13 @@
      "s": "3 × {p} = {r} W"
     }
    ],
-   "trampa": "En paral·lel, el resultat sempre és més petit que la resistència més petita."
+   "trampa": "En paral·lel, el resultat sempre és més petit que la resistència més petita.",
+   "truc": [
+    "**Sèrie, suma i prou.**",
+    "**Paral·lel de dues: producte entre suma.** R1 · R2 ÷ (R1 + R2).",
+    "**Dues iguals en paral·lel, la meitat.** Dues de 10 Ω fan 5 Ω.",
+    "**Comprova-ho.** En paral·lel ha de sortir menys que la més petita. Si surt més, t'has equivocat."
+   ]
   }
  ]
 }

@@ -44,7 +44,12 @@
     "⚪",
     "🔵"
    ],
-   "truc": "Protó, positiu. Neutró, neutre. El protó és el DNI de l'element."
+   "truc": [
+    "**PRotó, Positiu; NEUtró, NEUtre; Electró, el que queda: negatiu.** El nom ja porta la pista.",
+    "**El protó és el DNI.** Si canvia el nombre de protons, és un altre element.",
+    "**IsòTOPS, neutrons; ions, electrons.** Isòtop: mateix element amb un altre pes. Ió: mateix element amb càrrega.",
+    "**Al nucli, els dos pesats.** L'electró, que gairebé no pesa, va pels voltants."
+   ]
   },
   {
    "id": "10zna",
@@ -78,7 +83,12 @@
     "Electrons i neutrons",
     "Massa molar"
    ],
-   "truc": "A = Z + N. La A és de «All»: tot el nucli.",
+   "truc": [
+    "**A de «All», tot.** Compta tot el nucli: A = Z + N.",
+    "**N de Neutrons.** És l'única lletra que coincideix amb el que compta.",
+    "**Z, el que queda: protons.** És el número de la taula periòdica.",
+    "**Exemple: el carboni 14.** A = 14 i Z = 6, per tant té 8 neutrons."
+   ],
    "trampa": "(81/25) El nombre atòmic és el nombre de protons. S'escriu a baix a l'esquerra; el màssic, a dalt."
   },
   {
@@ -124,7 +134,11 @@
     "3️⃣"
    ],
    "ordre": "De menys a més massa",
-   "truc": "Proti, primer. Deuteri, dos. Triti, tres. El proti és el més abundant.",
+   "truc": [
+    "**Proti, deuteri i triti: 1, 2 i 3.** Com primer, dos i tres. És el número A, el que porta el nom: H-1, H-2 i H-3.",
+    "**Neutrons: un menys que el nom.** Tots tenen 1 protó, així que resta 1: 0, 1 i 2.",
+    "**El proti és el de sempre.** L'hidrogen més abundant no té cap neutró."
+   ],
    "nota": "El manual diu «trici», però la correcció oficial diu «triti»."
   },
   {
@@ -169,7 +183,12 @@
     "<svg viewBox=\"0 0 210 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"6\" y=\"6\" width=\"198\" height=\"108\" rx=\"14\" fill=\"#cfd8dc\"/><circle cx=\"40\" cy=\"34\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"40\" y=\"43\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"40\" cy=\"86\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"40\" y=\"95\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"90\" cy=\"34\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"90\" y=\"43\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"90\" cy=\"86\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"90\" y=\"95\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"140\" cy=\"34\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"140\" y=\"43\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"140\" cy=\"86\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"140\" y=\"95\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"186\" cy=\"34\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"186\" y=\"43\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"186\" cy=\"86\" r=\"17\" fill=\"#78909c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"186\" y=\"95\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"64\" cy=\"16\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"60\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"58\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"114\" cy=\"104\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"164\" cy=\"60\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"60\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"162\" cy=\"20\" r=\"7\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Iònic, se'l dona. Covalent, el comparteixen. Metàl·lic, és de tots: per això els metalls condueixen."
+   "truc": [
+    "**Iònic, regala.** El metall dona un electró al no metall.",
+    "**CO-valent, CO-mparteix.** Dos no metalls posen electrons al mig.",
+    "**Metàl·lic, de tots.** Un núvol d'electrons lliures: per això els metalls condueixen.",
+    "**Qui hi ha? M + no M, iònic. No M + no M, covalent. M + M, metàl·lic.** Mira els dos àtoms i ja ho tens."
+   ]
   },
   {
    "id": "10int",
@@ -204,7 +223,12 @@
     "💧",
     "🪶"
    ],
-   "truc": "Sempre són més febles que els enllaços entre àtoms.",
+   "truc": [
+    "**Iònica forta, pont mitjà, Van der Waals fluix.** Van de més a menys.",
+    "**Pont d'hidrogen: H amb «ONF».** Oxigen, Nitrogen i Fluor, les tres úniques lletres.",
+    "**El gel sura per culpa del pont.** Deixa espais buits entre molècules: pesa menys que l'aigua.",
+    "**Entre molècules, no entre àtoms.** Sempre són més febles que un enllaç."
+   ],
    "nota": "Polar es dissol en polar: aigua, sal i alcohol. Els hidrocarburs són no polars."
   },
   {
@@ -268,7 +292,13 @@
     "🔥",
     "⚡"
    ],
-   "truc": "S'oxida qui perd electrons. Es redueix qui en guanya.",
+   "truc": [
+    "**Síntesi suma, descomposició separa.** A + B → AB i a l'inrevés.",
+    "**Substitució simple: un roba la parella. Doble: dues parelles es canvien.** Com en un ball.",
+    "**Àcid + base = sal + aigua.** Es neutralitzen: ni una cosa ni l'altra.",
+    "**Combustió: sempre acaba en CO₂ i aigua.**",
+    "**Oxidar-se és perdre electrons.** Reduir-se és guanyar-ne. El ferro els perd i es rovella."
+   ],
    "trampa": "(81/25) L'agent oxidant és el que guanya electrons: a Zn + Cu²⁺, és el Cu²⁺."
   },
   {
@@ -326,7 +356,13 @@
     "🏕️"
    ],
    "ordre": "De menys a més carbonis en total",
-   "truc": "Primer els C, després els H i al final els O.",
+   "truc": [
+    "**Els carbonis són els CO₂.** 1 de metà té 1 C: surt 1 CO₂. 1 de propà en té 3: en surten 3.",
+    "**Els hidrògens, la meitat.** 8 H de propà fan 4 H₂O.",
+    "**Metà 2, propà 5.** Són els O₂ que necessiten. A més carbonis, més oxigen.",
+    "**Ordre per ajustar: C, H i O.** L'oxigen sempre al final.",
+    "**Butà i acetilè, de 2 en 2.** Perquè l'oxigen surti sencer, se'n posen dues molècules."
+   ],
    "trampa": "Han sortit el propà (81/18), l'acetilè (81/23) i el butà (81/24)."
   },
   {
@@ -385,7 +421,14 @@
     "🔒"
    ],
    "trampa": "(81/24) Un mol d'aigua pesa 18 g, no 12.",
-   "nota": "(81/23) La IUPAC dona les condicions normals com a 273,15 K i 10⁵ Pa."
+   "nota": "(81/23) La IUPAC dona les condicions normals com a 273,15 K i 10⁵ Pa.",
+   "truc": [
+    "**Un mol és com una dotzena, però molt grossa.** 6,022 · 10²³ peces.",
+    "**22,4 litres, tots els gasos igual.** A 0 °C i 1 atm, és com un cub de 28 cm de costat.",
+    "**Aigua, 18.** 1 + 1 + 16.",
+    "**n = m / M.** El que tens (m petita) entre el que pesa un mol (M gran).",
+    "**«PaVo = nRaTo»: P · V = n · R · T.** Un paó i una rata: PV i nRT."
+   ]
   },
   {
    "id": "10est",
@@ -429,7 +472,12 @@
     "<svg viewBox=\"0 0 200 120\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M30 8V112H170V8\" fill=\"none\" stroke=\"#455a75\" stroke-width=\"6\"/><circle cx=\"48\" cy=\"28\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"18\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"142\" cy=\"34\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"62\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"58\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"152\" cy=\"78\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"96\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"98\" cy=\"92\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/><circle cx=\"136\" cy=\"102\" r=\"9\" fill=\"#1f5fbf\" stroke=\"#0d3b78\" stroke-width=\"2\"/></svg>"
    ],
    "disseny": "imatges",
-   "trampa": "(81/16) De menys a més atracció entre molècules: gas, líquid i sòlid."
+   "trampa": "(81/16) De menys a més atracció entre molècules: gas, líquid i sòlid.",
+   "truc": [
+    "**Sòlid, 2 de pròpies. Líquid, 1. Gas, 0.** Forma i volum: el líquid només conserva el volum.",
+    "**Glaçó, got i globus.** El glaçó no canvia, l'aigua agafa la forma del got i el gas omple tot el globus.",
+    "**Les partícules se separen.** Juntes i en ordre, juntes i soltes, i molt separades."
+   ]
   },
   {
    "id": "10can",
@@ -493,7 +541,12 @@
     0
    ],
    "dibuix": "<svg viewBox=\"0 0 420 235\" font-family=\"Barlow,Arial,sans-serif\"><defs><marker id=\"mr\" markerWidth=\"5\" markerHeight=\"5\" refX=\"3\" refY=\"2.5\" orient=\"auto\"><path d=\"M0 0L5 2.5 0 5z\" fill=\"#c62828\"/></marker><marker id=\"mb\" markerWidth=\"5\" markerHeight=\"5\" refX=\"3\" refY=\"2.5\" orient=\"auto\"><path d=\"M0 0L5 2.5 0 5z\" fill=\"#1f5fbf\"/></marker></defs><path d=\"M118 186H296\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mr)\"/><path d=\"M300 206H124\" stroke=\"#1f5fbf\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mb)\"/><path d=\"M62 166L164 60\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mr)\"/><path d=\"M184 66L86 168\" stroke=\"#1f5fbf\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mb)\"/><path d=\"M336 166L236 66\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mr)\"/><path d=\"M256 60L358 164\" stroke=\"#1f5fbf\" stroke-width=\"6\" fill=\"none\" marker-end=\"url(#mb)\"/><rect x=\"158\" y=\"10\" width=\"104\" height=\"44\" rx=\"10\" fill=\"#607d8b\"/><text x=\"210\" y=\"40\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#fff\">GAS</text><rect x=\"10\" y=\"174\" width=\"104\" height=\"44\" rx=\"10\" fill=\"#6d4c41\"/><text x=\"62\" y=\"204\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#fff\">SÒLID</text><rect x=\"306\" y=\"174\" width=\"104\" height=\"44\" rx=\"10\" fill=\"#0277bd\"/><text x=\"358\" y=\"204\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#fff\">LÍQUID</text></svg>",
-   "truc": "Cap al gas, absorbeix (vermell). Cap al sòlid, allibera (blau).",
+   "truc": [
+    "**Cap al gas, puges i pagues calor.** Fusió, vaporització i sublimació: absorbeixen.",
+    "**Cap al sòlid, baixes i en tornes.** Solidificació, condensació i sublimació inversa: alliberen.",
+    "**Sublimar és saltar-se el líquid.** Com el gel sec o la naftalina de l'armari.",
+    "**Cada anada té tornada.** Fusió i solidificació, vaporització i condensació."
+   ],
    "trampa": "(81/19.2) La sublimació inversa és exotèrmica: allibera calor."
   },
   {
@@ -533,7 +586,11 @@
     "🌡️",
     "⏰"
    ],
-   "truc": "A menys pressió, bull abans. A més pressió, bull més tard.",
+   "truc": [
+    "**Evaporar és la roba estesa.** Passa a la superfície i a qualsevol temperatura.",
+    "**EBullir és fer BOMBOLLES.** Passa a tota l'olla i a una temperatura fixa.",
+    "**A la muntanya bull abans.** Menys pressió, menys temperatura. A l'olla de pressió, al revés."
+   ],
    "trampa": "(81/25) Cada substància té la seva pressió de vapor, i puja amb la temperatura."
   },
   {
@@ -577,7 +634,13 @@
     "🔥",
     "🎈"
    ],
-   "truc": "Boyle, bomba de bici. Gay-Lussac, gas tancat. Charles, creix.",
+   "truc": [
+    "**Cada llei té una cosa quieta.** Boyle, la Temperatura. Gay-Lussac, el Volum. Charles, la Pressió.",
+    "**Boyle, bomba de bici.** Prems, el volum baixa i la pressió puja: P · V, multiplicant.",
+    "**Gay-Lussac, gas tancat.** L'ampolla al foc no pot créixer, així que puja la pressió: P / T.",
+    "**Charles, creix.** El globus que s'escalfa s'infla: V / T.",
+    "**Només Boyle multiplica.** Les altres dues divideixen entre la temperatura, sempre en kelvin."
+   ],
    "trampa": "La temperatura sempre en kelvin. (81/19.2) L'única que compta els mols és la del gas ideal."
   },
   {
@@ -643,7 +706,13 @@
     "−10 °C"
    ],
    "ordre": "De més baixa a més alta",
-   "truc": "Comprimit, menys de −10 °C. Liquat, entre −10 i 70 °C. Per sobre de la crítica, no es pot liquar.",
+   "truc": [
+    "**−10 i 70: els dos talls.** Per sota de −10 °C, comprimit. Entre −10 i 70, liquat.",
+    "**Crítica baixa = no es deixa liquar.** A temperatura ambient ja n'ets per sobre: només el pots comprimir.",
+    "**Heli, hidrogen, nitrogen, oxigen i metà: ampolla a pressió.** Els cinc són negatius.",
+    "**CO₂, 30: per això l'extintor de CO₂ porta líquid.** A l'estiu, amb més de 30 °C, tot es fa gas i puja la pressió.",
+    "**Oxigen −118, nitrogen −146, hidrogen −239.** Com més lleuger, més avall."
+   ],
    "nota": "Aquesta classificació és la del manual i no és la de l'ADR. L'acetilè, el butà i l'aigua no els classifica."
   },
   {
@@ -695,7 +764,12 @@
     "💦",
     "♨️"
    ],
-   "truc": "Per fondre gel, 80. Per fer vapor, 540: gairebé 7 vegades més. Per això l'aigua apaga.",
+   "truc": [
+    "**80 i 540.** Fondre val 80; vaporitzar, 540. Gairebé 7 vegades més: per això el vapor apaga tant.",
+    "**Aigua 1; gel i vapor, la meitat.** 0,5 tots dos.",
+    "**1 caloria, 4,18 joules.**",
+    "**−273, el fred més gran.** Zero absolut: 0 K."
+   ],
    "trampa": "(81/19.2) La diferència entre les dues calors latents és d'unes 460 cal/g."
   },
   {
@@ -742,7 +816,12 @@
     "🟤"
    ],
    "ordre": "De més a menys",
-   "truc": "El gel és la meitat de l'aigua."
+   "truc": [
+    "**Aigua, 4.180: la campiona.** És el 4,18 de la caloria multiplicat per 1.000. Costa molt d'escalfar-la, i per això refreda tan bé.",
+    "**Gel, la meitat: 2.100.**",
+    "**Els metalls, cap als 400.** S'escalfen de seguida: ferro 460 i coure 400.",
+    "**La sorra, gairebé el doble que el ferro.** 840 contra 460. Per això de dia crema i de nit és freda."
+   ]
   },
   {
    "id": "10ter",
@@ -781,7 +860,11 @@
     "➕",
     "👀"
    ],
-   "truc": "Exo, cap enfora. Endo, cap endins.",
+   "truc": [
+    "**EXo, EXterior; ENdo, ENdins.** Exo treu calor. Endo se la menja.",
+    "**El signe és el de la butxaca del sistema.** Exo en perd: negatiu. Endo en guanya: positiu.",
+    "**La suor és endotèrmica.** S'evapora i et refreda."
+   ],
    "trampa": "(81/25) La que absorbeix energia és l'endotèrmica."
   },
   {
@@ -843,7 +926,12 @@
     "💥",
     "🛢️"
    ],
-   "truc": "Alcà, saturat i tranquil. Alquè, doble enllaç i nerviós.",
+   "truc": [
+    "**Alcà, calmat; alquè, inquiet.** L'enllaç doble de l'alquè sempre vol reaccionar.",
+    "**Alcà = 2n + 2; alquè = 2n.** L'alquè perd 2 hidrògens, els que faltaven per fer el doble enllaç.",
+    "**Comprova-ho amb 3.** Propà, C₃H₈: 2 × 3 + 2 = 8. Propè, C₃H₆: 2 × 3 = 6.",
+    "**-À senzill, -È doble.** Mira la terminació."
+   ],
    "nota": "La fórmula dels alquens és la de la correcció oficial. El guionet és opcional quan escrius."
   },
   {
@@ -883,7 +971,11 @@
     "⛽",
     "🕯️"
    ],
-   "truc": "Com més carbonis, més pesat i més sòlid.",
+   "truc": [
+    "**4, 17 i 18.** Fins a 4, gas. Fins a 17, líquid. De 18 en amunt, sòlid.",
+    "**Bombona, dipòsit i espelma.** Butà (4), benzina i parafina.",
+    "**Me-et-pro-but: 1, 2, 3 i 4.** Metà, età, propà i butà, tots gas."
+   ],
    "nota": "La parafina és un exemple afegit (Ampliació)."
   },
   {
@@ -925,7 +1017,11 @@
     "💧"
    ],
    "ordre": "De menys a més densa",
-   "truc": "Els gasos es comparen amb l'aire. Pugen l'hidrogen i el gas natural. Baixen el butà i el diòxid de carboni.",
+   "truc": [
+    "**Menys d'1, sura sobre l'aigua.** Gasolina, alcohol i oli suren: no els apaguis amb aigua a raig.",
+    "**Gasolina, 0,72: tres quarts d'aigua.** Un litre pesa uns 720 grams.",
+    "**L'alcohol sura, però es barreja.** L'oli i la gasolina, no."
+   ],
    "trampa": "(81/21) El metà és menys dens que l'aire. L'alcohol, com que és soluble, s'acaba dissolent."
   },
   {
@@ -976,7 +1072,12 @@
     "🫒",
     "🧼"
    ],
-   "truc": "Aire sec entre capes de roba, bon aïllant. Aire humit, cremada.",
+   "truc": [
+    "**20 vegades.** L'aigua treu calor 20 vegades més de pressa que l'aire. Per això mullat et refredes tan aviat.",
+    "**Destil·lada aïlla, amb sals condueix.** Qui porta el corrent són les sals. L'aigua de la mànega en té.",
+    "**Oli, 84; aigua, 1.** L'oli costa 84 vegades més de fer córrer.",
+    "**Tensioactiu = sabó.** Baixa la tensió superficial i l'aigua mulla més."
+   ],
    "trampa": "La viscositat dels líquids baixa quan puja la temperatura."
   },
   {
@@ -1127,6 +1228,12 @@
      "u": "mol",
      "s": "C₃H₈ + 5 O₂: {n} × 5 = {r} mol"
     }
+   ],
+   "truc": [
+    "**Primer, a kelvin.** Suma 273 abans de dividir. Si et deixes els graus, el resultat surt malament segur.",
+    "**Boyle: si una puja, l'altra baixa.** Un volum 10 vegades més petit fa una pressió 10 vegades més gran.",
+    "**Ampolla al sol: puja una mica, no el doble.** De 20 a 40 °C són de 293 a 313 K: un 7 % més.",
+    "**Mols: grams entre massa molar, i per 22,4 si vols litres.**"
    ]
   },
   {
@@ -1238,7 +1345,12 @@
     }
    ],
    "trampa": "(81/16) 20 ml d'aigua a 30 °C fins a vapor: 1.400 + 10.800 = 12.200 cal.",
-   "nota": "Es fan servir 80 i 540, arrodonits. Amb 79,7 i 539 també es dona per bo."
+   "nota": "Es fan servir 80 i 540, arrodonits. Amb 79,7 i 539 també es dona per bo.",
+   "truc": [
+    "**Escalfar o canviar d'estat? Mira si hi ha dues temperatures.** Si n'hi ha dues, Q = m · Ce · ΔT. Si es fon o bull, Q = m · L.",
+    "**Fes-ho per trams.** De gel a vapor: escalfar gel, fondre, escalfar aigua i vaporitzar. Després, ho sumes tot.",
+    "**1 litre de 20 a 100 °C, 80 kcal; fer-lo vapor, 540 més.** El vapor és el que s'endú la calor."
+   ]
   }
  ]
 }

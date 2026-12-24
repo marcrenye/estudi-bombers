@@ -36,7 +36,11 @@
     "👥",
     "💥"
    ],
-   "truc": "Sempre hi és, va i ve, o arriba de cop.",
+   "truc": [
+    "**Sempre hi és, va i ve, o arriba de cop.** Permanent, variable i accidental.",
+    "**Casa, gent i bomba.** El pes propi, les persones i mobles, i l'explosió o el sisme.",
+    "**El vent i la neu són variables.** No són accidents: es compten sempre."
+   ],
    "trampa": "(81/18) Es classifiquen per la seva variació en el temps. (81/19.2) El pes propi és permanent."
   },
   {
@@ -88,7 +92,12 @@
     9
    ],
    "ordre": "En ordre",
-   "truc": "Les reaccions es veuen als extrems de bigues i als peus dels pilars: són els punts clau per apuntalar.",
+   "truc": [
+    "**A-R-E-D-L-C.** Acció, Reacció, Esforç, Deformació, Lesió i Col·lapse.",
+    "**Com quan et carreguen una motxilla.** Pesa (acció), els peus empenyen (reacció), els músculs treballen (esforç), et doblegues (deformació), et fas mal (lesió) i caus (col·lapse).",
+    "**Acció i reacció, per fora; esforç, per dins.**",
+    "**La deformació avisa; el col·lapse ja no.** Entre l'una i l'altre tens temps d'apuntalar."
+   ],
    "trampa": "(81/16) Les accions generen esforços, i els esforços, tensions."
   },
   {
@@ -154,7 +163,13 @@
     "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 26Q142 65 100 106\" fill=\"none\" stroke=\"#37474f\" stroke-width=\"13\"/><path d=\"M100 26V106\" stroke=\"#90a4ae\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><path d=\"M100 2V20M90 12l10 10 10-10M100 129V113M90 121l10-10 10 10\" stroke=\"#c62828\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Vinclament, com quan prems un espagueti pels extrems.",
+   "truc": [
+    "**Goma, llauna, regle, drap, tisores i espagueti.** Tracció, compressió, flexió, torsió, tallant i vinclament.",
+    "**Tracció, tractor: estira.** Compressió, prem.",
+    "**Flexió = dos en un.** A sota s'estira i a sobre s'aixafa.",
+    "**Vinclament, l'espagueti.** Prems pels extrems i, com que és prim, se'n va de costat. Pilars prims i parets altes.",
+    "**Tallant, tisores.** Una part llisca sobre l'altra."
+   ],
    "trampa": "(81/24) Una biga carregada treballa a flexió. (81/21 i 81/19) Peça llarga i comprimida que es corba de costat: vinclament."
   },
   {
@@ -195,7 +210,11 @@
     "🌉",
     "🌀"
    ],
-   "truc": "L'acer va bé per a tot. La pedra, només per aguantar pes.",
+   "truc": [
+    "**L'acer ho fa tot; la pedra només aguanta.** Si dubtes, acer.",
+    "**Pedra, ceràmica i formigó: compressió.** Es trenquen si els estires.",
+    "**Formigó armat = formigó + acer.** El formigó aguanta la compressió i l'acer, la tracció: per això serveix per a flexió."
+   ],
    "trampa": "(81/19) El formigó en massa va bé a compressió i malament a tracció: per això s'arma. (81/18) A compressió, l'acer és el més resistent."
   },
   {
@@ -232,7 +251,11 @@
     "🪨"
    ],
    "ordre": "De menys a més ingredients",
-   "truc": "Conglomerant: guix, calç o ciment.",
+   "truc": [
+    "**Afegeix una cosa cada vegada.** Pasta: conglomerant i aigua. Morter: + sorra. Formigó: + grava.",
+    "**Pasta, morter, formigó: P-M-F.** De més fi a més gruixut.",
+    "**Conglomerant = la cola.** Guix, calç o ciment."
+   ],
    "trampa": "(81/19) Formigó: ciment pòrtland, àrids i aigua. L'acer només és al formigó armat.",
    "nota": "El detall de grava i sorra surt de l'examen oficial."
   },
@@ -274,7 +297,12 @@
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"24\" y=\"16\" width=\"152\" height=\"78\" fill=\"#d1693f\" stroke=\"#7a3216\" stroke-width=\"4\"/><rect x=\"34\" y=\"25\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"34\" y=\"59\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"81\" y=\"25\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"81\" y=\"59\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"128\" y=\"25\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/><rect x=\"128\" y=\"59\" width=\"38\" height=\"26\" fill=\"#4e1f0d\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Gero, molts forats i aguanta. Totxana, forats grossos i no aguanta.",
+   "truc": [
+    "**Gero, garantia; totxana, tabic.** El gero aguanta pes i la totxana només tanca.",
+    "**Molts forats petits, fort. Pocs forats grossos, fluix.**",
+    "**Mira on té els forats.** Calat, a la cara gran. Foradat, al costat.",
+    "**Massís, vell.** Sense forats: parets de càrrega antigues."
+   ],
    "trampa": "(81/21) Una paret de peu i mig fa uns 45 cm.",
    "nota": "L'ús de cada maó és una orientació (Ampliació): el manual en dona els noms i diu que llegir el gruix ajuda a saber si la paret és portant."
   },
@@ -334,7 +362,11 @@
     "<svg viewBox=\"0 0 150 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M26 18H124V36H84V114H66V36H26Z\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "HEB, tan ample com alt: per a pilars. IPE, alt i prim: per a bigues.",
+   "truc": [
+    "**La lletra és el dibuix.** I, H, U, L i T: mira el perfil de costat.",
+    "**IPE, bIga; HEB, pilar.** L'IPE és alt i prim. L'HEB és tan ample com alt i no vincla.",
+    "**UPN porta la U.** Obert per un costat."
+   ],
    "trampa": "(81/25) HEB i (81/21) UPN són perfils d'acer.",
    "nota": "El manual només dona les lletres (I, H, L, U, T). Els noms comercials surten a l'examen (Ampliació)."
   },
@@ -438,7 +470,13 @@
     "Guix",
     "Formigó armat"
    ],
-   "trampa": "(81/23) El revoltó ceràmic es fa servir en forjats unidireccionals."
+   "trampa": "(81/23) El revoltó ceràmic es fa servir en forjats unidireccionals.",
+   "truc": [
+    "**Pensa en una casa, de fora a dins.** Paret de pedra, teulada de ceràmica, porta de fusta, bigues d'acer, llana a dins i tela a sobre.",
+    "**Revoltó, ceràmica.** És el que va entre biguetes. No el confonguis amb una biga.",
+    "**DM i aglomerat, el moble de muntar.** Fusta en pols o en encenalls.",
+    "**XPS i EPS, el suro blanc.** Aïllen, però cremen."
+   ]
   },
   {
    "id": "15foc",
@@ -488,7 +526,12 @@
     "🏟️",
     "🪢"
    ],
-   "truc": "L'acer avisa poc. La fusta gruixuda avisa més.",
+   "truc": [
+    "**L'acer no avisa; la fusta gruixuda, sí.** El metall perd força de cop. La fusta es carbonitza a poc a poc.",
+    "**El formigó, el millor.** Si té prou recobriment, protegeix l'acer de dins.",
+    "**Metàl·lic amb revoltons: creix i deixa caure peces.** La biga es dilata i els revoltons cauen.",
+    "**Tirant = corda de guitarra.** Amb la calor s'afluixa."
+   ],
    "trampa": "Una jàssera metàl·lica sense protegir pot provocar un col·lapse progressiu."
   },
   {
@@ -547,7 +590,12 @@
     "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M100 24H206V128H4V98H100Z\" fill=\"#d7ccc8\"/><path d=\"M100 24H206M4 98H84\" stroke=\"#6d4c41\" stroke-width=\"5\"/><rect x=\"80\" y=\"12\" width=\"22\" height=\"114\" fill=\"#90a4ae\" stroke=\"#37474f\" stroke-width=\"4\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Pilar, sabata sola. Mur, sabata llarga. Terreny fluix, llosa. Molt fluix, pilots.",
+   "truc": [
+    "**Pilar, peu; mur, esquí; terreny fluix, raqueta.** Sabata aïllada, sabata correguda i llosa, que reparteix el pes com una raqueta de neu.",
+    "**Pilots, pals fins a la roca.** Quan a dalt és tot fluix.",
+    "**Encepat, el barret dels pilots.** Els uneix per dalt.",
+    "**Pantalla, la paret del pàrquing.** Reté terres."
+   ],
    "trampa": "(81/25) Els pilots NO són fonament superficial: són profunds, com les pantalles."
   },
   {
@@ -599,7 +647,11 @@
     "🌍"
    ],
    "ordre": "De dalt a baix",
-   "truc": "Com més avall, més pes acumula i més greu és si falla.",
+   "truc": [
+    "**Com un riu.** Els rierols (biguetes) van al riu (biga), al riu gran (jàssera), baixen pel pilar i arriben al mar (terreny).",
+    "**F-B-J-P-F-T.** Forjat, Biga, Jàssera, Pilar, Fonament i Terreny.",
+    "**Més avall, més greu.** Si falla un pilar de baix, cau tot el que té a sobre."
+   ],
    "trampa": "(81/19.2) Els fonaments reparteixen les càrregues al terreny."
   },
   {
@@ -666,7 +718,11 @@
     "Moble",
     "Extintor"
    ],
-   "truc": "Si el treus i res no baixa, no era estructural.",
+   "truc": [
+    "**La prova: si el treus, cau alguna cosa?** Sí, estructural. No, envà, fals sostre o revestiment.",
+    "**Vertical: mur, pilar i pantalla. Horitzontal: forjat, biga, jàssera i llosa.**",
+    "**Compte amb els envans vells.** Amb els anys, un sostre que s'ha corbat s'hi pot recolzar."
+   ],
    "trampa": "(81/19.2 i 81/16) L'envà no és estructural."
   },
   {
@@ -711,6 +767,12 @@
     "🏛️",
     "🛡️",
     "📌"
+   ],
+   "truc": [
+    "**Mur, línia; pilar, punt.** El mur reparteix. El pilar ho concentra tot: per això és el més crític.",
+    "**Pantalla, contra vent i sisme.** Prima i rígida.",
+    "**Pilastra, un pilar enganxat al mur.** Sembla que ho aguanti tot i no és així.",
+    "**20 a 60 cm, mur de càrrega.** Si la paret és gruixuda, sospita."
    ]
   },
   {
@@ -751,7 +813,11 @@
     "🟰",
     "▭"
    ],
-   "truc": "Jàssera, la cap de les bigues."
+   "truc": [
+    "**El forjat trepitges, la biga aguanta, la jàssera mana.** De petit a gran.",
+    "**Llosa, un forjat sense biguetes.** Una placa sencera.",
+    "**Jàssera, la cap de les bigues.** Les altres li porten la càrrega."
+   ]
   },
   {
    "id": "15sis",
@@ -795,7 +861,12 @@
     "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M4 124H206\" stroke=\"#37474f\" stroke-width=\"5\"/><path d=\"M28 122V54L105 16L182 54V122\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"13\" stroke-linejoin=\"round\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "La llum és la distància entre suports.",
+   "truc": [
+    "**Casa vella, pis i nau.** Murs de càrrega, pilars i forjats, i pòrtics.",
+    "**4 a 8, i més de 8.** Els dos primers fan la mateixa llum; el pòrtic, més.",
+    "**Llum = distància entre suports.** Com més llum, més espai buit i més risc si falla.",
+    "**Anys 70, el canvi.** Abans, murs. Després, pilars."
+   ],
    "trampa": "(81/21) L'estructura porticada substitueix els murs per pilars i jàsseres."
   },
   {
@@ -836,7 +907,12 @@
     "🏭",
     "🏗️"
    ],
-   "trampa": "En un pòrtic, si falla un sol element pot caure tota la coberta."
+   "trampa": "En un pòrtic, si falla un sol element pot caure tota la coberta.",
+   "truc": [
+    "**Cada un falla on s'uneix o on l'han tocat.** Murs, a les obertures. Pilars, a la unió amb el forjat. Prefabricat, als suports.",
+    "**Metàl·lic, de cop.** El seu punt feble no és un lloc, és la calor.",
+    "**Prefabricat, un joc de peces.** Si una es mou del suport, cau."
+   ]
   },
   {
    "id": "15prt",
@@ -875,7 +951,11 @@
     "🧥",
     "🚪"
    ],
-   "truc": "Ossos, abric i habitacions."
+   "truc": [
+    "**Ossos, abric i habitacions.** Estructura, tancaments i divisions internes.",
+    "**Aguanta, tapa i reparteix.** Un verb per a cada part.",
+    "**La coberta és abric.** Protegeix, no és divisió."
+   ]
   }
  ]
 }

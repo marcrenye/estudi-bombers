@@ -53,7 +53,13 @@
     "🏘️"
    ],
    "ordre": "En ordre, des d'on es fabrica",
-   "truc": "Puja per viatjar i baixa per consumir.",
+   "truc": [
+    "**Puja per viatjar i baixa per consumir.** Com un avió: s'enlaira, vola alt i aterra.",
+    "**Transport, 220 i 400 kV.** Les xifres són les mateixes que a casa (230 i 400), però en quilovolts.",
+    "**Red Elèctrica transporta; e-distribución reparteix.** L'autopista i els carrers.",
+    "**CT, la caseta del barri.** Passa de mitja a baixa i hi neix el neutre, connectat a terra.",
+    "**4 cables: 3 fases i neutre.**"
+   ],
    "trampa": "(81/16) Es transporta a molta tensió per perdre menys energia. A alta tensió i als CT, sempre amb la companyia."
   },
   {
@@ -119,7 +125,12 @@
     "Transforma de mitja a baixa tensió"
    ],
    "ordre": "En ordre de recorregut",
-   "truc": "Caixa, Línia, Interruptor, Embarrat, Derivació, Quadre.",
+   "truc": [
+    "**C-L-I-E-D-Q.** Caixa, Línia, Interruptor, Embarrat, Derivació i Quadre.",
+    "**Segueix el corrent del carrer a casa.** CGP a la façana, LGA fins als comptadors, IGM que ho talla tot, embarrat que reparteix, derivació de cada pis i el teu quadre.",
+    "**G de General, per a tothom.** CGP, LGA i IGM porten la G. A partir de la derivació, ja és individual.",
+    "**Vols deixar tota l'escala sense llum? IGM.** És el que has de buscar."
+   ],
    "trampa": "(81/24) L'escomesa NO és instal·lació d'enllaç: és de la companyia. (81/21) La CGP porta fusibles a totes les fases.",
    "nota": "L'IGM és obligatori amb més de 2 usuaris."
   },
@@ -160,7 +171,12 @@
     "⚡",
     "🗼"
    ],
-   "ordre": "De menys a més"
+   "ordre": "De menys a més",
+   "truc": [
+    "**1.000 en altern, 1.500 en continu.** El continu té el límit més alt: és menys perillós.",
+    "**Mitja, d'1 a 36 kV.** Comença on acaba la baixa.",
+    "**220 i 400, la península.** Les dues xifres del transport."
+   ]
   },
   {
    "id": "12fer",
@@ -206,7 +222,11 @@
     "🚄"
    ],
    "ordre": "De menys a més tensió",
-   "truc": "750, el doble 1.500, el doble 3.000, i l'AVE salta a 25.000.",
+   "truc": [
+    "**Cada tren dobla l'anterior.** 750, 1.500 i 3.000: tramvia, metro i ADIF.",
+    "**L'AVE trenca la regla: 25.000.** I també és l'únic en altern.",
+    "**Com més gran el tren, més volts.** Tramvia, metro, rodalies i alta velocitat."
+   ],
    "trampa": "Només l'AVE va en altern. El feeder es coneix perquè porta aïlladors."
   },
   {
@@ -259,7 +279,12 @@
     "✖️"
    ],
    "dibuix": "<svg viewBox=\"0 0 420 240\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M150 232L178 30H196L224 232M160 170H214M167 118H207\" fill=\"none\" stroke=\"#546e7a\" stroke-width=\"6\"/><path d=\"M187 30V12\" stroke=\"#546e7a\" stroke-width=\"5\"/><path d=\"M90 66H284M100 116H274\" stroke=\"#37474f\" stroke-width=\"7\"/><circle cx=\"96\" cy=\"76\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"85\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"94\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"103\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"112\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"76\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"85\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"94\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"103\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"112\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"126\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"135\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"144\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"153\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"162\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"126\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"135\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"144\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"153\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"162\" r=\"6\" fill=\"#64b5f6\" stroke=\"#0d47a1\" stroke-width=\"2\"/><path d=\"M187 12H20M187 12H354\" stroke=\"#2e7d32\" stroke-width=\"3\"/><g font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"238\" y=\"34\" fill=\"#2e7d32\">cable de guarda</text><text x=\"292\" y=\"98\">aïllador:</text><text x=\"292\" y=\"116\">11 kV per disc</text></g></svg>",
-   "truc": "Compta els discos i multiplica per 11: 20 discos, 220 kV.",
+   "truc": [
+    "**Alta = tot més gran.** Més alçada, més separació i aïlladors més llargs.",
+    "**Discos × 11.** Compta els plats de l'aïllador: 20 discos són uns 220 kV.",
+    "**Cable de guarda, el parallamps.** Si a dalt de tot hi ha un cable sol, és alta tensió.",
+    "**Quan es creuen, l'alta va a sobre.** El nom ja ho diu."
+   ],
    "trampa": "Alta i mitja tensió: 3 cables (o 6), sense neutre. Baixa: 4 cables, o 2 si és monofàsica."
   },
   {
@@ -310,7 +335,13 @@
     "🧰",
     "🏥"
    ],
-   "trampa": "(81/24) Les plaques fan sempre corrent continu."
+   "trampa": "(81/24) Les plaques fan sempre corrent continu.",
+   "truc": [
+    "**Sol = tensió.** Mentre hi hagi llum, la placa fa corrent encara que tallis. El tram de DC no s'apaga.",
+    "**Sense xarxa, l'inversor s'atura.** Així no electrocuta els que reparen la línia.",
+    "**48 a casa, 800 a la indústria.** Bateries: la primera és com quatre de cotxe de 12 V.",
+    "**Portàtil sense diferencial; fix que arrenca sol.** El primer no et protegeix i el segon et pot sorprendre."
+   ]
   },
   {
    "id": "12qua",
@@ -362,7 +393,12 @@
     "<svg viewBox=\"0 0 150 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M46 18H104V132H46Z\" fill=\"#fff\" stroke=\"#455a75\" stroke-width=\"5\"/><path d=\"M75 4V30M75 120V146\" stroke=\"#b0792c\" stroke-width=\"14\"/><path d=\"M75 30q22 22 0 44t0 46\" fill=\"none\" stroke=\"#b0792c\" stroke-width=\"4\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "El diferencial és el que té el botó T: salva persones. El magnetotèrmic salva cables.",
+   "truc": [
+    "**T de Test: el que salva persones.** El diferencial és l'únic que té un botó per provar-lo.",
+    "**Magnetotèrmic salva cables.** Si és gros, tot el pis (IGA). Si és petit, un circuit (PIA).",
+    "**Llamp i finestreta verda: sobretensions.** Verd vol dir que encara funciona.",
+    "**Fusible, d'un sol ús.** El fil es fon i s'ha de canviar."
+   ],
    "trampa": "(81/18 i 81/16) Contra la descàrrega, el diferencial. El mínim legal és un IGA i un diferencial."
   },
   {
@@ -415,7 +451,11 @@
     "Fusible de la CGP"
    ],
    "ordre": "Seguint el corrent",
-   "truc": "General, Sobretensions, Diferencial i Petits: del més gros al més petit.",
+   "truc": [
+    "**«Gerard Sempre Dorm Prou».** General, Sobretensions, Diferencial i Petits.",
+    "**Del més gros al més petit.** Primer tot el pis, al final cada circuit.",
+    "**El diferencial va just abans dels petits.** Vigila tot el que hi penja."
+   ],
    "nota": "Si hi ha interruptor de control de potència (ICP), va abans de tot. Avui ho fa el comptador digital."
   },
   {
@@ -461,7 +501,12 @@
     "🌩️",
     "📈"
    ],
-   "truc": "Tèrmic, a poc a poc. Magnètic, a l'instant.",
+   "truc": [
+    "**Tèrmic, tard; magnètic, molt ràpid.** La sobrecàrrega escalfa a poc a poc. El curtcircuit salta a l'instant.",
+    "**Massa aparells, sobrecàrrega.** Cables que es toquen, curtcircuit. Corrent que s'escapa per tu, fuita.",
+    "**Diferencial, compta el que entra i el que surt.** Si hi ha diferència, algú se l'està enduent.",
+    "**Llamp, transitòria; dura, permanent.**"
+   ],
    "trampa": "(81/21) Un calefactor que sobrecarrega el circuit fa saltar el PIA. (81/25) Un cable tallat i mullat, el diferencial."
   },
   {
@@ -498,7 +543,11 @@
     8
    ],
    "ordre": "De més a menys sensible",
-   "truc": "Com més petit el número, abans salta.",
+   "truc": [
+    "**Com més petit, abans salta.** 10 és el més sensible.",
+    "**30, casa.** El mateix número que fa fibril·lar el cor: 30 mA.",
+    "**10, on hi ha aigua. 100 o 300, on no hi ha gent descalça.** Zones molt humides, i indústria o fanals."
+   ],
    "trampa": "(81/24) 30 mA són 0,03 A. La xarxa de distribució no porta diferencials."
   },
   {
@@ -534,7 +583,11 @@
     0,
     9
    ],
-   "truc": "Neutre, com el mar en calma: blau. Terra, herba i sol: verd i groc.",
+   "truc": [
+    "**Terra: herba i sol.** Verd i groc.",
+    "**Neutre, com el mar en calma.** Blau.",
+    "**Fase, colors de foscor.** Marró, negre o gris: compte, porta corrent."
+   ],
    "trampa": "(81/21) És fals que la protecció sigui vermella.",
    "nota": "Ampliació: el manual només diu el groc i verd. La resta és del REBT, i ha sortit a examen."
   },
@@ -586,6 +639,13 @@
     "🚦",
     "📟",
     "🦀"
+   ],
+   "truc": [
+    "**Si no pita, no te'n refiïs.** El detector sense contacte avisa, però no garanteix.",
+    "**Buscapols, a casa.** Només 230 V.",
+    "**Discriminador, et diu el graó; tester, et diu el número.**",
+    "**Pinça, abraça el cable.** És l'única que mesura intensitat i no cal tallar res.",
+    "**Rang, sempre per sobre.** Si no saps quants volts hi ha, comença pel més alt."
    ]
   },
   {
@@ -632,7 +692,12 @@
     "🚧"
    ],
    "ordre": "En l'ordre obligatori",
-   "truc": "Talla, Tanca, Comprova, Terra, Tanques.",
+   "truc": [
+    "**«Talla, Tanca, Comprova, Terra i Tanques».** Desconnectar, evitar que torni, verificar, posar a terra i senyalitzar.",
+    "**És com apagar un llum abans de canviar-lo.** L'apagues, poses cinta a l'interruptor, comproves, i llavors hi toques.",
+    "**La 3 és al mig: verificar.** Mai no poses a terra sense haver comprovat.",
+    "**De la 1 a la 5 s'allunya de la màquina.** Comença a l'interruptor i acaba a la tanca."
+   ],
    "trampa": "(81/21) Per tornar a donar tensió, es desfan en ordre invers. La 4 només la fa personal qualificat."
   },
   {
@@ -683,7 +748,14 @@
     "🪝",
     "🪜"
    ],
-   "trampa": "Si la tensió és superior a la de l'equip, no s'actua."
+   "trampa": "Si la tensió és superior a la de l'equip, no s'actua.",
+   "truc": [
+    "**Cuir no aïlla; goma, sí.** Els guants d'intervenció no serveixen per a l'electricitat: calen els dielèctrics.",
+    "**Casc, 440 V.** Baixa tensió i prou.",
+    "**La classe del guant ha de ser la de la tensió.** Mira-la abans de posar-te'l.",
+    "**Fibra, sí; alumini, no.** Les escales metàl·liques condueixen.",
+    "**Perxa, només pel mànec.**"
+   ]
   },
   {
    "id": "12aig",
@@ -737,7 +809,13 @@
     "Fossa sèptica",
     "Embornal"
    ],
-   "ordre": "En ordre de recorregut"
+   "ordre": "En ordre de recorregut",
+   "truc": [
+    "**Segueix la gota.** Carrer, comptador gran, tub, distribuïdor, puja pels muntants, comptador petit i aixeta.",
+    "**Escomesa = entrada.** És la clau que es talla des del carrer.",
+    "**Muntant = munta.** Puja. L'aire surt per dalt (purga) i l'aigua es buida per baix.",
+    "**Divisionari = dividit.** Un comptador per a cada pis: clau abans i retenció després."
+   ]
   },
   {
    "id": "12arm",
@@ -788,7 +866,11 @@
     "🔩"
    ],
    "ordre": "Seguint l'aigua",
-   "truc": "Tanco, filtro, compto, provo, retinc i surto.",
+   "truc": [
+    "**«Tanco, filtro, compto, provo, retinc i surto».** Un verb per a cada peça, en ordre.",
+    "**Una clau a cada punta.** Comença i acaba amb una clau de tall.",
+    "**El filtre va abans del comptador.** Perquè la brutícia no l'espatlli."
+   ],
    "nota": "El filtre és de tipus Y, de 25 a 50 micres."
   },
   {
@@ -850,7 +932,13 @@
     "⬆️",
     "📏"
    ],
-   "truc": "Negres, vàter. Grises, sabó. Pluvials, cel.",
+   "truc": [
+    "**Negres, vàter; grises, sabó; pluvials, cel.**",
+    "**2 % de baixada.** 2 cm per cada metre: prou perquè corri.",
+    "**15 i 250.** Registre cada 15 m i ventilació cada 250 m.",
+    "**9 m de ventilació.** Alta, perquè no faci pudor.",
+    "**Més de 90°.** L'aigua ha de girar suau, sense topar de cara."
+   ],
    "trampa": "Xarxa separativa: les pluvials van a part. Unitària: tot junt."
   },
   {
@@ -896,7 +984,12 @@
     "⚖️",
     "🔢"
    ],
-   "truc": "Butà, Baix. Natural, Núvols.",
+   "truc": [
+    "**Butà, Baix; Natural, Núvols.** Un s'acumula a terra i l'altre al sostre.",
+    "**Bombona, butà.** Líquid a pressió, 12,5 kg.",
+    "**Canonada, natural.** Gas, gairebé tot metà (90–95 %).",
+    "**On busques la fuita?** Butà, als peus. Natural, sobre el cap."
+   ],
    "trampa": "(81/18) En una bombona plena, el butà és gas liquat. El gas natural no és tòxic, però pot asfixiar; l'olor és afegida.",
    "nota": "Que el butà és més pesat que l'aire ho diu el tema 10."
   },
@@ -944,7 +1037,11 @@
     0
    ],
    "ordre": "De més a menys pressió",
-   "truc": "60, 16, 4 i gairebé res."
+   "truc": [
+    "**60, 16, 4 i 0,02.** Bàsica, secundari, distribució i casa.",
+    "**16 és dues vegades.** El secundari va de 60 a 16 i la distribució comença als 16 i baixa.",
+    "**20 mbar, un sospir.** A casa la pressió és mínima: 20 cm d'aigua."
+   ]
   },
   {
    "id": "12tub",
@@ -989,7 +1086,13 @@
     "🟤",
     "🕰️"
    ],
-   "trampa": "(81/23) Es fan servir acer, polietilè i coure. Si travessen un cel ras, van dins d'un tub d'acer."
+   "trampa": "(81/23) Es fan servir acer, polietilè i coure. Si travessen un cel ras, van dins d'un tub d'acer.",
+   "truc": [
+    "**Acer, autopista. Polietilè, enterrat. Coure, a casa. Galvanitzat, l'avi.**",
+    "**Plàstic es fon: electrofusió.** Només el polietilè.",
+    "**Polietilè mai dins de casa.** Amb un foc es fondria.",
+    "**Rosca = antic.**"
+   ]
   },
   {
    "id": "12cla",
@@ -1041,7 +1144,13 @@
     "🍳"
    ],
    "ordre": "Del carrer a l'aparell",
-   "trampa": "(81/25) Per tallar el gas de tot un edifici, es busca la clau d'escomesa."
+   "trampa": "(81/25) Per tallar el gas de tot un edifici, es busca la clau d'escomesa.",
+   "truc": [
+    "**Del carrer al fogó.** Escomesa, edifici, muntant, usuari i aparell: cada una talla menys gent.",
+    "**Escomesa ho talla tot.** És la que busques primer, i és fàcil: grau 1 o 2.",
+    "**La d'aparell, a mà.** Grau 1, com la del fogó.",
+    "**Les del mig, 2 o 3.** Edifici i muntant."
+   ]
   },
   {
    "id": "12gra",
@@ -1096,7 +1205,12 @@
     "🪟",
     "🔒"
    ],
-   "truc": "Grau 1, mà. Grau 2, clau. Grau 3, escala.",
+   "truc": [
+    "**1 mà, 2 clau, 3 escala.** Cada grau et demana una cosa més.",
+    "**1,5 m de tub.** El flexible, com a màxim, fa dues passes.",
+    "**4,7 kW, conducte.** A partir d'aquí el fum ha de sortir per un tub.",
+    "**Obert respira el teu aire; estanc, el del carrer.** Per això l'obert pot fer CO dins de casa."
+   ],
    "trampa": "(81/21) Grau 1: ni pany ni escales. Les cuines i les estufes mòbils són de circuit obert."
   }
  ]
