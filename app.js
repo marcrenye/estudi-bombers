@@ -5,7 +5,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const NIV=[["Mirar","La làmina completa, per llegir-la"],["Arrossegar","Només les fitxes bones"],["Amb trampes","Hi sobren fitxes que es confonen"],["Escriure","De memòria, sense fitxes"]];
 /* Un color per branca, sempre el mateix */
-const COL=["#1f5fbf","#1f7a3d","#b35300","#7a3db8","#0b7285","#a8246a","#6b5a00","#455a75","#c62828","#5d4037"];const ICO={};
+const COL=["#1f5fbf","#1f7a3d","#b35300","#7a3db8","#0b7285","#a8246a","#6b5a00","#455a75","#c62828","#5d4037","#8f6b00"];const ICO={};
 const ic=t=>ICO[t]?`<i class="ic" aria-hidden="true">${ICO[t]}</i>`:"";
 const ajuda=()=>run.niv<2||run.fet;
 let TEMES=[],LAM={},run=null,vista="estudi",temaSel=null,confirma=false;
@@ -23,8 +23,8 @@ function prepara(l){
   if(l.tipus==="calcul")l.items=l.problemes.map((p,i)=>({id:l.id+":"+p.k,t:p.t,cami:"Càlcul",p,c:i%8}));
   else if(l.tipus==="arbre")visita(l.nodes,l.arrel);
   else l.cel=l.files.map((f,r)=>f.map((c,k)=>{
-    if(typeof c==="string"&&c[0]==="=")return{t:c.slice(1),fix:1,c:r%8};
-    const x=typeof c==="string"?{t:c}:Object.assign({},c);x.c=r%8;x.id=l.id+":"+(l.idf?.[r]??r)+"-"+k;x.cami=f[0].slice(1)+(l.cols.length>2?" · "+l.cols[k]:"");l.items.push(x);return x}));
+    if(typeof c==="string"&&c[0]==="=")return{t:c.slice(1),fix:1,c:l.ks?.[r]??r%8};
+    const x=typeof c==="string"?{t:c}:Object.assign({},c);x.c=l.ks?.[r]??r%8;x.id=l.id+":"+(l.idf?.[r]??r)+"-"+k;x.cami=f[0].slice(1)+(l.cols.length>2?" · "+l.cols[k]:"");l.items.push(x);return x}));
   LAM[l.id]=l;
 }
 /* Càlculs: cada intent tria dades noves de les llistes de l'enunciat */
@@ -138,13 +138,17 @@ function calculs(l){const m=run.niv===0;
 /* Barres: el dibuix del rang només surt mirant o un cop corregit, perquè no doni les xifres */
 function barres(l){const v=run.niv===0||run.fet,n=t=>parseFloat(t.replace(",","."));
   return `<div class="barres">${l.cel.map((f,i)=>`<section style="--c:${COL[i%8]}"><h3>${esc(f[0].t)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div><small>${esc(l.cols[k+1])}</small>${casella(x)}</div>`).join("")}</div>${v?`<div class="rang"><i style="left:${n(f[1].t)/.8}%;width:${(n(f[2].t)-n(f[1].t))/.8}%"></i></div>`:""}</section>`).join("")}</div>${v?`<div class="eix"><span>0 %</span><span>20</span><span>40</span><span>60</span><span>80 %</span></div>`:""}`}
+/* Galeria: es veu la imatge i s'ha de dir què és. Una imatge és un fitxer o un SVG escrit a les dades */
+const imatge=(v,alt)=>v.startsWith("<")?`<div class="im" role="img" aria-label="${esc(alt)}">${v}</div>`:`<div class="im"><img src="${v}" alt="${esc(alt)}" draggable="false"></div>`;
+const galeria=l=>`<div class="galeria g${l.cols.length}">${l.cel.map((f,i)=>`<section>${imatge(l.img[i],f[0].t)}${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</section>`).join("")}</div>`;
 function tauler(l){
   if(l.tipus==="calcul")return calculs(l);
   if(l.disseny==="barres")return barres(l);
+  if(l.disseny==="imatges")return galeria(l);
   if(l.tipus==="arbre")return `<div class="arrel">${ic(l.arrel)}<span>${esc(l.arrel)}</span></div>${arbre(l.nodes,0)}`;
   const cap=(f,i)=>`<span class="cp">${ajuda()&&l.ic?`<i class="ic" aria-hidden="true">${l.ic[i]}</i>`:""}<span>${esc(f[0].t)}</span></span>`;
   if(l.disseny)return `<div class="${l.disseny} ${l.id}">${l.cel.map((f,i)=>{const p=l.pos?.[i];return `<section style="--c:${COL[l.disseny==="escala"?0:i%8]};--i:${i};${p?`grid-area:${p[0]}/${p[1]}/auto/span ${p[2]||1}`:""}"><h3>${cap(l.id==="sis"?[{t:"Nivell "+f[0].t}]:f,i)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</div></section>`}).join("")}</div>`;
-  return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${l.cel.map((f,i)=>`<tr style="--c:${COL[l.k??i%8]}">${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${cap(f,i)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${l.cel.map((f,i)=>`<tr style="--c:${COL[l.ks?.[i]??l.k??i%8]}">${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${cap(f,i)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;

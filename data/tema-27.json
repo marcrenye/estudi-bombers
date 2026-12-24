@@ -1,0 +1,1268 @@
+{
+ "tema": 27,
+ "titol": "Intervenció en riscos NRBQ",
+ "icones": {
+  "Detecció al lloc de l'incident": "🔎",
+  "Química": "🧪",
+  "Radiològica": "☢️",
+  "Biològica": "🦠",
+  "Maniobres d'intervenció NRBQ": "👨‍🚒",
+  "Protecció": "🛡️",
+  "Contenció": "🧱",
+  "Mitigació": "🚿"
+ },
+ "lamines": [
+  {
+   "id": "27ris",
+   "bloc": "Els riscos",
+   "titol": "Els 4 riscos NRBQ",
+   "p": "4-6",
+   "tipus": "taula",
+   "cols": [
+    "Risc",
+    "D'on ve",
+    "Dada clau"
+   ],
+   "files": [
+    [
+     "=Nuclear",
+     "Reactors nuclears",
+     "3 reactors a Tarragona"
+    ],
+    [
+     "=Radiològic",
+     "Fonts mèdiques, industrials i de recerca",
+     "234 instal·lacions, pla RADCAT"
+    ],
+    [
+     "=Biològic",
+     "Microorganismes o toxines",
+     "Molt difícil de detectar"
+    ],
+    [
+     "=Químic",
+     "Indústria i transport",
+     "164 indústries Seveso"
+    ]
+   ],
+   "trampes": [
+    "Gasoductes submarins",
+    "52 instal·lacions, pla INFOCAT"
+   ],
+   "ic": [
+    "⚛️",
+    "☢️",
+    "🦠",
+    "🧪"
+   ],
+   "truc": "Nuclear és el reactor (Vandellòs II, Ascó I i Ascó II). Radiològic és tota la resta de fonts: hospitals, indústria, transport de classe 7.",
+   "trampa": "Txernòbil i Fukushima són nuclears. Goiânia (Brasil, 1987) és radiològic: una font de cesi-137 d'un hospital."
+  },
+  {
+   "id": "27pla",
+   "bloc": "Els riscos",
+   "titol": "Els plans d'emergència",
+   "p": "4-6",
+   "tipus": "taula",
+   "cols": [
+    "Pla",
+    "Per a què serveix"
+   ],
+   "files": [
+    [
+     "=RADCAT",
+     "Emergències radiològiques"
+    ],
+    [
+     "=PLASEQCAT",
+     "Emergència exterior del sector químic"
+    ],
+    [
+     "=TRANSCAT",
+     "Transport de mercaderies perilloses"
+    ]
+   ],
+   "trampes": [
+    "Incendis forestals",
+    "Nevades"
+   ],
+   "ic": [
+    "☢️",
+    "🏭",
+    "🚛"
+   ],
+   "truc": "PLASEQCAT: Sector Químic. TRANSCAT: Transport, per carretera i per ferrocarril.",
+   "trampa": "(81/18) Accident greu en un nucli industrial: PLASEQCAT. Si és durant el transport: TRANSCAT."
+  },
+  {
+   "id": "27xif",
+   "bloc": "Els riscos",
+   "titol": "Xifres del tema",
+   "p": "4-32",
+   "tipus": "taula",
+   "cols": [
+    "Dada",
+    "Xifra"
+   ],
+   "files": [
+    [
+     "=Reactors nuclears a Catalunya",
+     "3"
+    ],
+    [
+     "=Indústries Seveso a Catalunya",
+     "164"
+    ],
+    [
+     "=Instal·lacions radioactives a Catalunya",
+     "234"
+    ],
+    [
+     "=Any de creació del GRIT",
+     "2020"
+    ],
+    [
+     "=Tones de mercaderia perillosa l'any",
+     {
+      "t": "9 milions",
+      "alt": [
+       "9.000.000"
+      ]
+     }
+    ],
+    [
+     "=Hipoclorit per descontaminar",
+     "0,5 %"
+    ],
+    [
+     "=Pressió dels coixins de taponament",
+     "< 1,5 bar"
+    ]
+   ],
+   "trampes": [
+    "5 %",
+    "432",
+    "2018"
+   ],
+   "ic": [
+    "⚛️",
+    "🏭",
+    "☢️",
+    "👨‍🚒",
+    "🚛",
+    "🧴",
+    "🎈"
+   ],
+   "truc": "Seveso 1-6-4 i radioactives 2-3-4: la segona és una escala.",
+   "trampa": "El GRIT es va crear el 2020. L'inici estava previst per a l'1 de gener del 2021, però la covid el va avançar."
+  },
+  {
+   "id": "27ad1",
+   "bloc": "Com s'identifica",
+   "titol": "Etiquetes ADR: de l'1 al 4",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Etiqueta",
+    "Classe",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Rombe taronja amb una explosió",
+     "1",
+     "Matèries explosives"
+    ],
+    [
+     "=Rombe vermell amb una flama i un 2",
+     "2.1",
+     "Gasos inflamables"
+    ],
+    [
+     "=Rombe verd amb una ampolla de gas",
+     "2.2",
+     "Gasos no inflamables ni tòxics"
+    ],
+    [
+     "=Rombe blanc amb una calavera i un 2",
+     "2.3",
+     "Gasos tòxics"
+    ],
+    [
+     "=Rombe vermell amb una flama i un 3",
+     "3",
+     "Líquids inflamables"
+    ],
+    [
+     "=Rombe de ratlles vermelles i blanques amb una flama",
+     "4.1",
+     "Sòlids inflamables"
+    ],
+    [
+     "=Rombe meitat blanc i meitat vermell amb una flama",
+     "4.2",
+     "Inflamació espontània"
+    ],
+    [
+     "=Rombe blau amb una flama",
+     "4.3",
+     "Amb aigua fan gasos inflamables"
+    ]
+   ],
+   "trampes": [
+    "2.4",
+    "Gasos corrosius",
+    "Líquids tòxics"
+   ],
+   "img": [
+    "data/img/t27/adr-1.svg",
+    "data/img/t27/adr-21.svg",
+    "data/img/t27/adr-22.svg",
+    "data/img/t27/adr-23.svg",
+    "data/img/t27/adr-3.svg",
+    "data/img/t27/adr-41.svg",
+    "data/img/t27/adr-42.svg",
+    "data/img/t27/adr-43.svg"
+   ],
+   "disseny": "imatges",
+   "ordre": "Per número de classe",
+   "truc": "El color ajuda: taronja explota, vermell crema, verd no fa res, blau és aigua. La 4.1 va a ratlles i la 4.2, meitat i meitat.",
+   "trampa": "(63/03) Inflamació espontània és meitat blanca i meitat vermella. La de ratlles és la dels sòlids inflamables."
+  },
+  {
+   "id": "27ad2",
+   "bloc": "Com s'identifica",
+   "titol": "Etiquetes ADR: del 5 al 9",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Etiqueta",
+    "Classe",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Rombe groc amb una flama sobre un cercle",
+     "5.1",
+     "Comburents"
+    ],
+    [
+     "=Rombe meitat vermell i meitat groc amb una flama",
+     "5.2",
+     "Peròxids orgànics"
+    ],
+    [
+     "=Rombe blanc amb una calavera i un 6",
+     "6.1",
+     "Tòxiques"
+    ],
+    [
+     "=Rombe blanc amb el símbol biològic",
+     "6.2",
+     "Infeccioses"
+    ],
+    [
+     "=Rombe groc i blanc amb un trèvol",
+     "7",
+     "Radioactives"
+    ],
+    [
+     "=Rombe blanc i negre amb dues provetes",
+     "8",
+     "Corrosives"
+    ],
+    [
+     "=Rombe blanc amb 7 barres negres a dalt",
+     "9",
+     "Perilloses diverses"
+    ]
+   ],
+   "trampes": [
+    "6.3",
+    "5.3",
+    "Explosives"
+   ],
+   "img": [
+    "data/img/t27/adr-51.svg",
+    "data/img/t27/adr-52.svg",
+    "data/img/t27/adr-61.svg",
+    "data/img/t27/adr-62.svg",
+    "data/img/t27/adr-7.svg",
+    "data/img/t27/adr-8.svg",
+    "data/img/t27/adr-9.svg"
+   ],
+   "disseny": "imatges",
+   "ordre": "Per número de classe",
+   "truc": "La calavera surt dues vegades: amb un 2 és un gas tòxic (2.3) i amb un 6, una matèria tòxica (6.1).",
+   "trampa": "(81/24) 7 barres negres a dalt i un 9 subratllat: perilloses diverses."
+  },
+  {
+   "id": "27clp",
+   "bloc": "Com s'identifica",
+   "titol": "Pictogrames CLP",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Pictograma",
+    "Perill"
+   ],
+   "files": [
+    [
+     "=Una explosió",
+     "Explosiu"
+    ],
+    [
+     "=Una flama",
+     "Inflamable"
+    ],
+    [
+     "=Una flama sobre un cercle",
+     "Comburent"
+    ],
+    [
+     "=Una ampolla de gas",
+     "Gas a pressió"
+    ],
+    [
+     "=Dues provetes que cremen una mà i un metall",
+     "Corrosiu"
+    ],
+    [
+     "=Una calavera",
+     "Tòxic"
+    ],
+    [
+     "=Un signe d'exclamació",
+     "Nociu o irritant"
+    ],
+    [
+     "=Un tors amb una estrella al pit",
+     "Perill greu per a la salut"
+    ],
+    [
+     "=Un arbre i un peix morts",
+     "Perillós per al medi ambient"
+    ]
+   ],
+   "trampes": [
+    "Radioactiu",
+    "Infecciós"
+   ],
+   "img": [
+    "data/img/t27/clp-1.svg",
+    "data/img/t27/clp-2.svg",
+    "data/img/t27/clp-3.svg",
+    "data/img/t27/clp-4.svg",
+    "data/img/t27/clp-5.svg",
+    "data/img/t27/clp-6.svg",
+    "data/img/t27/clp-7.svg",
+    "data/img/t27/clp-8.svg",
+    "data/img/t27/clp-9.svg"
+   ],
+   "disseny": "imatges",
+   "ordre": "Per número oficial, del GHS01 al GHS09",
+   "truc": "CLP: rombe blanc amb la vora vermella. És per a envasos, no per al camió.",
+   "trampa": "La flama sola és inflamable. La flama sobre un cercle (una O d'oxigen) és comburent.",
+   "nota": "El manual hi posa la imatge sense els noms. Els noms són els del reglament CLP."
+  },
+  {
+   "id": "27com",
+   "bloc": "Com s'identifica",
+   "titol": "Com es llegeix la placa taronja",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Què hi veus",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=Part superior, 2 o 3 xifres",
+     "Codi de perill"
+    ],
+    [
+     "=Part inferior, 4 xifres",
+     "Número ONU: la substància"
+    ],
+    [
+     "=La primera xifra",
+     "Perill principal"
+    ],
+    [
+     "=Una xifra repetida",
+     "El perill és més gran"
+    ],
+    [
+     "=Una X al davant",
+     "Reacciona violentament amb l'aigua"
+    ]
+   ],
+   "trampes": [
+    "Pes de la càrrega",
+    "Tipus d'extinció"
+   ],
+   "dibuix": "<svg style=\"max-width:230px\" role=\"img\" aria-label=\"Placa taronja 33 / 1203\" viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">33</text><text x=\"100\" y=\"112\">1203</text></g></svg>",
+   "truc": "33 / 1203: el 3 repetit vol dir líquid molt inflamable, i 1203 és la gasolina."
+  },
+  {
+   "id": "27num",
+   "bloc": "Com s'identifica",
+   "titol": "Què vol dir cada xifra",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Xifra",
+    "Perill"
+   ],
+   "files": [
+    [
+     "=2",
+     "Emissió de gas"
+    ],
+    [
+     "=3",
+     "Líquid o gas inflamable"
+    ],
+    [
+     "=4",
+     "Sòlid inflamable"
+    ],
+    [
+     "=5",
+     "Comburent"
+    ],
+    [
+     "=6",
+     "Tòxic o infecciós"
+    ],
+    [
+     "=7",
+     "Radioactiu"
+    ],
+    [
+     "=8",
+     "Corrosiu"
+    ],
+    [
+     "=9",
+     "Reacció violenta espontània"
+    ]
+   ],
+   "trampes": [
+    "Explosiu",
+    "Contaminant del mar"
+   ],
+   "ordre": "Per xifra",
+   "ic": [
+    "💨",
+    "🔥",
+    "🧱",
+    "⭕",
+    "☠️",
+    "☢️",
+    "🧪",
+    "💥"
+   ],
+   "truc": "Coincideixen gairebé sempre amb les classes: 3 inflamable, 5 comburent, 6 tòxic, 8 corrosiu.",
+   "trampa": "El 9 enganya: com a classe és «diverses», però com a xifra de perill és reacció violenta.",
+   "nota": "Ampliació: el manual explica com es llegeix la placa, però no què vol dir cada xifra. Surt de l'ADR."
+  },
+  {
+   "id": "27cod",
+   "bloc": "Com s'identifica",
+   "titol": "Codis de perill del manual",
+   "p": "12",
+   "tipus": "taula",
+   "cols": [
+    "Placa",
+    "Què transporta"
+   ],
+   "files": [
+    [
+     "=Placa 22",
+     "Gas refrigerat"
+    ],
+    [
+     "=Placa 44",
+     "Sòlid inflamable, fos en calent"
+    ],
+    [
+     "=Placa 90",
+     "Matèria perillosa diversa"
+    ],
+    [
+     "=Placa 99",
+     "Matèria diversa, en calent"
+    ],
+    [
+     "=Placa 323",
+     "Líquid inflamable, amb aigua fa gasos inflamables"
+    ],
+    [
+     "=Placa 333",
+     "Líquid pirofòric"
+    ],
+    [
+     "=Placa 539",
+     "Peròxid orgànic inflamable"
+    ],
+    [
+     "=Placa 606",
+     "Matèria infecciosa"
+    ],
+    [
+     "=Placa X423",
+     "Sòlid inflamable, violent amb l'aigua"
+    ]
+   ],
+   "trampes": [
+    "Gas tòxic i corrosiu",
+    "Sòlid radioactiu"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">22</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">44</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">90</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">99</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">323</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">333</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">539</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">606</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">X423</text><text x=\"100\" y=\"112\"></text></g></svg>"
+   ],
+   "disseny": "imatges",
+   "ordre": "Per número de codi",
+   "truc": "Doble 4 i doble 9: van en calent. Doble 2: va en fred. Triple 3: s'encén sol.",
+   "trampa": "(81/25) 323: líquid inflamable que amb aigua fa gasos inflamables. El 423 és el mateix, però sòlid."
+  },
+  {
+   "id": "27cex",
+   "bloc": "Com s'identifica",
+   "titol": "Codis que han sortit a l'examen",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Placa",
+    "Què transporta"
+   ],
+   "files": [
+    [
+     "=Placa 23",
+     "Gas inflamable"
+    ],
+    [
+     "=Placa 30",
+     "Líquid inflamable"
+    ],
+    [
+     "=Placa 33",
+     "Líquid molt inflamable"
+    ],
+    [
+     "=Placa 236",
+     "Gas inflamable i tòxic"
+    ],
+    [
+     "=Placa 239",
+     "Gas inflamable, amb reacció violenta"
+    ],
+    [
+     "=Placa 268",
+     "Gas tòxic i corrosiu"
+    ],
+    [
+     "=Placa 386",
+     "Líquid inflamable, corrosiu i tòxic"
+    ],
+    [
+     "=Placa 423",
+     "Sòlid que amb aigua fa gasos inflamables"
+    ],
+    [
+     "=Placa 623",
+     "Líquid tòxic que amb aigua fa gasos inflamables"
+    ],
+    [
+     "=Placa 669",
+     "Molt tòxic, amb reacció violenta"
+    ],
+    [
+     "=Placa X462",
+     "Sòlid que amb aigua fa gasos tòxics"
+    ]
+   ],
+   "trampes": [
+    "Gas comburent",
+    "Sòlid corrosiu"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">23</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">30</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">33</text><text x=\"100\" y=\"112\">1203</text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">236</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">239</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">268</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">386</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">423</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">623</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">669</text><text x=\"100\" y=\"112\"></text></g></svg>",
+    "<svg viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">X462</text><text x=\"100\" y=\"112\"></text></g></svg>"
+   ],
+   "disseny": "imatges",
+   "ordre": "Per número de codi",
+   "truc": "Llegeix xifra a xifra: 2 gas, 6 tòxic, 8 corrosiu. Ja tens el 268.",
+   "trampa": "Si acaba en 23, amb aigua fa gasos inflamables: 323, 423 i 623. La primera xifra diu què és.",
+   "nota": "Ampliació: el manual (pàg. 12) només en porta 9. Aquests han sortit a exàmens oficials."
+  },
+  {
+   "id": "27nfc",
+   "bloc": "Com s'identifica",
+   "titol": "Rombe NFPA 704: els colors",
+   "p": "13-14",
+   "tipus": "taula",
+   "cols": [
+    "Color",
+    "Què mesura",
+    "On és"
+   ],
+   "files": [
+    [
+     "=Vermell",
+     "Inflamabilitat",
+     "A dalt"
+    ],
+    [
+     "=Blau",
+     "Salut",
+     "A l'esquerra"
+    ],
+    [
+     "=Groc",
+     "Reactivitat",
+     "A la dreta"
+    ],
+    [
+     "=Blanc",
+     "Riscos específics",
+     "A baix"
+    ]
+   ],
+   "trampes": [
+    "Radioactivitat",
+    "Al mig"
+   ],
+   "ks": [
+    8,
+    0,
+    10,
+    7
+   ],
+   "dibuix": "<svg style=\"max-width:190px\" role=\"img\" aria-label=\"Rombe NFPA\" viewBox=\"0 0 190 190\"><path d=\"M95 5l45 45-45 45-45-45z\" fill=\"#d32020\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M50 50l45 45-45 45-45-45z\" fill=\"#1c63c4\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M140 50l45 45-45 45-45-45z\" fill=\"#ffd100\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M95 95l45 45-45 45-45-45z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"36\" text-anchor=\"middle\"><text x=\"95\" y=\"63\" fill=\"#fff\">3</text><text x=\"50\" y=\"108\" fill=\"#fff\">2</text><text x=\"140\" y=\"108\" fill=\"#111\">0</text><text x=\"95\" y=\"153\" fill=\"#111\">W</text></g><path d=\"M74 141H116\" stroke=\"#111\" stroke-width=\"4\"/></svg>",
+   "truc": "Vermell, foc. Blau, com un hospital. Groc, alerta que reacciona.",
+   "trampa": "El rombe és per a instal·lacions fixes i no diu si és gas o líquid. La placa ADR sí.",
+   "nota": "Els números van del 0 al 4: com més alt, més perill."
+  },
+  {
+   "id": "27nfn",
+   "bloc": "Com s'identifica",
+   "titol": "Llegir el rombe NFPA",
+   "p": "13-14",
+   "tipus": "taula",
+   "cols": [
+    "Rombe",
+    "Què indica"
+   ],
+   "files": [
+    [
+     "=Vermell 2",
+     "Cal escalfar-lo una mica, com el gasoil"
+    ],
+    [
+     "=Vermell 3",
+     "S'encén gairebé a qualsevol temperatura ambient"
+    ],
+    [
+     "=Groc 1",
+     "Inestable si s'escalfa"
+    ],
+    [
+     "=Groc 2",
+     "Canvi químic violent a pressió i temperatura altes"
+    ],
+    [
+     "=Blanc amb una W ratllada",
+     "Reacciona amb l'aigua"
+    ],
+    [
+     "=Blanc amb OX",
+     "Oxidant"
+    ],
+    [
+     "=Blanc amb SA",
+     "Gas asfixiant"
+    ]
+   ],
+   "trampes": [
+    "Risc d'explosió",
+    "No crema mai"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 190 190\"><path d=\"M95 5l45 45-45 45-45-45z\" fill=\"#d32020\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M50 50l45 45-45 45-45-45z\" fill=\"#1c63c4\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M140 50l45 45-45 45-45-45z\" fill=\"#ffd100\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M95 95l45 45-45 45-45-45z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"36\" text-anchor=\"middle\"><text x=\"95\" y=\"63\" fill=\"#fff\">2</text><text x=\"50\" y=\"108\" fill=\"#fff\"></text><text x=\"140\" y=\"108\" fill=\"#111\"></text><text x=\"95\" y=\"153\" fill=\"#111\"></text></g></svg>",
+    "<svg viewBox=\"0 0 190 190\"><path d=\"M95 5l45 45-45 45-45-45z\" fill=\"#d32020\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M50 50l45 45-45 45-45-45z\" fill=\"#1c63c4\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M140 50l45 45-45 45-45-45z\" fill=\"#ffd100\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M95 95l45 45-45 45-45-45z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"36\" text-anchor=\"middle\"><text x=\"95\" y=\"63\" fill=\"#fff\">3</text><text x=\"50\" y=\"108\" fill=\"#fff\"></text><text x=\"140\" y=\"108\" fill=\"#111\"></text><text x=\"95\" y=\"153\" fill=\"#111\"></text></g></svg>",
+    "<svg viewBox=\"0 0 190 190\"><path d=\"M95 5l45 45-45 45-45-45z\" fill=\"#d32020\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M50 50l45 45-45 45-45-45z\" fill=\"#1c63c4\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M140 50l45 45-45 45-45-45z\" fill=\"#ffd100\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M95 95l45 45-45 45-45-45z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"36\" text-anchor=\"middle\"><text x=\"95\" y=\"63\" fill=\"#fff\"></text><text x=\"50\" y=\"108\" fill=\"#fff\"></text><text x=\"140\" y=\"108\" fill=\"#111\">1</text><text x=\"95\" y=\"153\" fill=\"#111\"></text></g></svg>",
+    "<svg viewBox=\"0 0 190 190\"><path d=\"M95 5l45 45-45 45-45-45z\" fill=\"#d32020\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M50 50l45 45-45 45-45-45z\" fill=\"#1c63c4\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M140 50l45 45-45 45-45-45z\" fill=\"#ffd100\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M95 95l45 45-45 45-45-45z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"36\" text-anchor=\"middle\"><text x=\"95\" y=\"63\" fill=\"#fff\"></text><text x=\"50\" y=\"108\" fill=\"#fff\"></text><text x=\"140\" y=\"108\" fill=\"#111\">2</text><text x=\"95\" y=\"153\" fill=\"#111\"></text></g></svg>",
+    "<svg viewBox=\"0 0 190 190\"><path d=\"M95 5l45 45-45 45-45-45z\" fill=\"#d32020\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M50 50l45 45-45 45-45-45z\" fill=\"#1c63c4\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M140 50l45 45-45 45-45-45z\" fill=\"#ffd100\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M95 95l45 45-45 45-45-45z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"36\" text-anchor=\"middle\"><text x=\"95\" y=\"63\" fill=\"#fff\"></text><text x=\"50\" y=\"108\" fill=\"#fff\"></text><text x=\"140\" y=\"108\" fill=\"#111\"></text><text x=\"95\" y=\"153\" fill=\"#111\">W</text></g><path d=\"M74 141H116\" stroke=\"#111\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 190 190\"><path d=\"M95 5l45 45-45 45-45-45z\" fill=\"#d32020\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M50 50l45 45-45 45-45-45z\" fill=\"#1c63c4\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M140 50l45 45-45 45-45-45z\" fill=\"#ffd100\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M95 95l45 45-45 45-45-45z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"36\" text-anchor=\"middle\"><text x=\"95\" y=\"63\" fill=\"#fff\"></text><text x=\"50\" y=\"108\" fill=\"#fff\"></text><text x=\"140\" y=\"108\" fill=\"#111\"></text><text x=\"95\" y=\"153\" fill=\"#111\">OX</text></g></svg>",
+    "<svg viewBox=\"0 0 190 190\"><path d=\"M95 5l45 45-45 45-45-45z\" fill=\"#d32020\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M50 50l45 45-45 45-45-45z\" fill=\"#1c63c4\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M140 50l45 45-45 45-45-45z\" fill=\"#ffd100\" stroke=\"#111\" stroke-width=\"3\" opacity=\"0.28\"/><path d=\"M95 95l45 45-45 45-45-45z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"36\" text-anchor=\"middle\"><text x=\"95\" y=\"63\" fill=\"#fff\"></text><text x=\"50\" y=\"108\" fill=\"#fff\"></text><text x=\"140\" y=\"108\" fill=\"#111\"></text><text x=\"95\" y=\"153\" fill=\"#111\">SA</text></g></svg>"
+   ],
+   "disseny": "imatges",
+   "trampa": "(81/19.2) «EX» no és cap símbol del rombe.",
+   "nota": "Ampliació: el manual només explica el rombe en general. Aquests valors han sortit a exàmens oficials (72/08, 81/16, 81/19, 81/19.2 i 81/25)."
+  },
+  {
+   "id": "27cis",
+   "bloc": "Com s'identifica",
+   "titol": "La forma de la cisterna",
+   "p": "12-13",
+   "tipus": "taula",
+   "cols": [
+    "Cisterna",
+    "Forma",
+    "Què hi sol haver"
+   ],
+   "files": [
+    [
+     "=Secció ovalada",
+     "El·líptica",
+     "Líquids sense pressió"
+    ],
+    [
+     "=Secció rodona",
+     "Circular",
+     "Gasos a pressió"
+    ],
+    [
+     "=Rodona amb una capa d'aïllant",
+     "Criogènica",
+     "Nitrogen o oxigen liquats"
+    ],
+    [
+     "=Dipòsit petit",
+     {
+      "t": "Cuba petita d'inoxidable",
+      "alt": [
+       "Cuba d'acer inoxidable",
+       "Cuba inox",
+       "Cuba"
+      ]
+     },
+     "Corrosius o tòxics"
+    ]
+   ],
+   "trampes": [
+    "Quadrada",
+    "Explosius"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 135\"><ellipse cx=\"100\" cy=\"68\" rx=\"78\" ry=\"36\" fill=\"#8fb8e6\" stroke=\"#1c4f91\" stroke-width=\"5\"/><circle cx=\"58\" cy=\"118\" r=\"12\" fill=\"#333\"/><circle cx=\"142\" cy=\"118\" r=\"12\" fill=\"#333\"/><path d=\"M40 106H160\" stroke=\"#333\" stroke-width=\"6\"/></svg>",
+    "<svg viewBox=\"0 0 200 135\"><circle cx=\"100\" cy=\"54\" r=\"48\" fill=\"#e79a9a\" stroke=\"#a02020\" stroke-width=\"7\"/><circle cx=\"58\" cy=\"118\" r=\"12\" fill=\"#333\"/><circle cx=\"142\" cy=\"118\" r=\"12\" fill=\"#333\"/><path d=\"M40 106H160\" stroke=\"#333\" stroke-width=\"6\"/></svg>",
+    "<svg viewBox=\"0 0 200 135\"><circle cx=\"100\" cy=\"54\" r=\"48\" fill=\"#cfeef2\" stroke=\"#0b7285\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"54\" r=\"39\" fill=\"none\" stroke=\"#0b7285\" stroke-width=\"9\" stroke-dasharray=\"5 5\"/><circle cx=\"100\" cy=\"54\" r=\"29\" fill=\"#fff\" stroke=\"#0b7285\" stroke-width=\"4\"/><path d=\"M100 38v32M86 46l28 16M114 46l-28 16\" stroke=\"#1f7fc4\" stroke-width=\"3.5\"/><circle cx=\"58\" cy=\"118\" r=\"12\" fill=\"#333\"/><circle cx=\"142\" cy=\"118\" r=\"12\" fill=\"#333\"/><path d=\"M40 106H160\" stroke=\"#333\" stroke-width=\"6\"/></svg>",
+    "<svg viewBox=\"0 0 200 135\"><rect x=\"50\" y=\"52\" width=\"100\" height=\"46\" rx=\"22\" fill=\"#d3d9de\" stroke=\"#5b6670\" stroke-width=\"5\"/><rect x=\"90\" y=\"40\" width=\"20\" height=\"12\" fill=\"#aab4bc\" stroke=\"#5b6670\" stroke-width=\"4\"/><path d=\"M68 66H128\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M78 98v8M122 98v8\" stroke=\"#5b6670\" stroke-width=\"5\"/><circle cx=\"58\" cy=\"118\" r=\"12\" fill=\"#333\"/><circle cx=\"142\" cy=\"118\" r=\"12\" fill=\"#333\"/><path d=\"M40 106H160\" stroke=\"#333\" stroke-width=\"6\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Rodona aguanta la pressió: gasos com el GLP, l'amoníac o el clor. Ovalada baixa el centre de gravetat: líquids."
+  },
+  {
+   "id": "27sis",
+   "bloc": "Com s'identifica",
+   "titol": "Quin sistema es fa servir on",
+   "p": "10-13",
+   "tipus": "taula",
+   "cols": [
+    "Sistema",
+    "On el trobes"
+   ],
+   "files": [
+    [
+     "=ADR",
+     "Transport per carretera"
+    ],
+    [
+     "=NFPA 704",
+     "Dipòsits d'instal·lacions fixes"
+    ],
+    [
+     "=CLP",
+     "Envasos i embalums, a la Unió Europea"
+    ],
+    [
+     "=SGA",
+     "Sistema mundial de les Nacions Unides"
+    ]
+   ],
+   "trampes": [
+    "Transport per mar",
+    "Edificis públics"
+   ],
+   "ic": [
+    "🚛",
+    "🏭",
+    "🧴",
+    "🌍"
+   ],
+   "truc": "El CLP és l'SGA portat a la llei europea."
+  },
+  {
+   "id": "27det",
+   "bloc": "Com s'identifica",
+   "titol": "Amb què es detecta",
+   "p": "14-15",
+   "tipus": "arbre",
+   "arrel": "Detecció al lloc de l'incident",
+   "nodes": [
+    {
+     "t": "Química",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Tires i reactius de pH"
+      },
+      {
+       "t": "Sensors catalítics i electroquímics"
+      },
+      {
+       "t": "Espectròmetres Raman i FTIR"
+      },
+      {
+       "t": "Tubs colorimètrics"
+      }
+     ]
+    },
+    {
+     "t": "Radiològica",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Dosímetre individual"
+      },
+      {
+       "t": "Radiòmetre"
+      },
+      {
+       "t": "Detector d'isòtops"
+      }
+     ]
+    },
+    {
+     "t": "Biològica",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Proves ràpides (antigen, PCR)"
+      },
+      {
+       "t": "Sensors d'aire i superfície"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Càmera tèrmica",
+    "Anemòmetre"
+   ],
+   "truc": "4 químics, 3 radiològics i 2 biològics.",
+   "trampa": "El dosímetre mesura la dosi acumulada d'una persona. El radiòmetre, la radiació de l'ambient."
+  },
+  {
+   "id": "27ffd",
+   "bloc": "La intervenció",
+   "titol": "Font, flux i diana",
+   "p": "16-19",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Ordre en analitzar",
+    "Ordre en actuar",
+    "Què s'hi fa"
+   ],
+   "files": [
+    [
+     "=Font",
+     "1r",
+     "3r",
+     "Embridar, taponar o transvasar"
+    ],
+    [
+     "=Flux",
+     "2n",
+     "2n",
+     "Abatre, contenir o ventilar"
+    ],
+    [
+     "=Diana",
+     "3r",
+     "1r",
+     "Confinar, evacuar i avisar"
+    ]
+   ],
+   "trampes": [
+    "4t",
+    "Esperar que s'esgoti"
+   ],
+   "ic": [
+    "🛢️",
+    "🌫️",
+    "👨‍👩‍👧"
+   ],
+   "truc": "S'analitza endavant i s'actua enrere: primer, salvar les dianes.",
+   "trampa": "Actuar sobre la font és la part més arriscada, i per això va l'última."
+  },
+  {
+   "id": "27man",
+   "bloc": "La intervenció",
+   "titol": "Les 14 maniobres",
+   "p": "19-27",
+   "tipus": "arbre",
+   "arrel": "Maniobres d'intervenció NRBQ",
+   "nodes": [
+    {
+     "t": "Protecció",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Confinament"
+      },
+      {
+       "t": "Evacuació"
+      }
+     ]
+    },
+    {
+     "t": "Contenció",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Embridament"
+      },
+      {
+       "t": "Taponament"
+      },
+      {
+       "t": "Transvasament"
+      },
+      {
+       "t": "Reducció de fuita"
+      },
+      {
+       "t": "Tancament i aïllament",
+       "alt": [
+        "Tancament",
+        "Aïllament"
+       ]
+      },
+      {
+       "t": "Despressuritzar"
+      },
+      {
+       "t": "Contenció i reconducció"
+      }
+     ]
+    },
+    {
+     "t": "Mitigació",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Abatiment de núvol"
+      },
+      {
+       "t": "Supressió de vapors"
+      },
+      {
+       "t": "Diluir"
+      },
+      {
+       "t": "Absorbir"
+      },
+      {
+       "t": "Ventilació"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Descontaminació",
+    "Zonificació"
+   ],
+   "truc": [
+    "2 de protecció, 7 de contenció i 5 de mitigació.",
+    "Contenció és aturar o tancar el producte. Mitigació és fer-lo menys perillós quan ja ha sortit."
+   ],
+   "trampa": "Les de protecció són defensives (dianes). Les de contenció i mitigació són ofensives (flux o font)."
+  },
+  {
+   "id": "27com2",
+   "bloc": "La intervenció",
+   "titol": "Com es fa cada maniobra",
+   "p": "20-27",
+   "tipus": "taula",
+   "cols": [
+    "Maniobra",
+    "Com es fa"
+   ],
+   "files": [
+    [
+     "=Embridament",
+     "Mordasses o collarets a la canonada"
+    ],
+    [
+     "=Taponament",
+     "Falques i coixins a l'esquerda"
+    ],
+    [
+     "=Transvasament",
+     "Passar el producte a un contenidor segur"
+    ],
+    [
+     "=Reducció de fuita",
+     "Cobrir el recipient perquè no agafi calor"
+    ],
+    [
+     "=Despressuritzar",
+     "Obrir una vàlvula de la fase gas"
+    ],
+    [
+     "=Contenció i reconducció",
+     "Dics, barreres i recipients de fortuna"
+    ],
+    [
+     "=Abatiment de núvol",
+     "Cortina d'aigua polvoritzada"
+    ],
+    [
+     "=Supressió de vapors",
+     "Cobrir el vessament amb lona o escuma"
+    ],
+    [
+     "=Absorbir",
+     "Escampar-hi sepiolita o terres"
+    ],
+    [
+     "=Diluir",
+     "Afegir-hi molta aigua"
+    ]
+   ],
+   "trampes": [
+    "Encendre la fuita",
+    "Congelar el producte"
+   ],
+   "ic": [
+    "🔧",
+    "🔨",
+    "🔄",
+    "🛢️",
+    "🎈",
+    "🧱",
+    "🚿",
+    "🫧",
+    "🧽",
+    "💧"
+   ],
+   "truc": "Embridar va amb canonades; taponar, amb recipients.",
+   "trampa": "Diluir és poc recomanable: gasta molta aigua i genera més residu. És millor absorbir."
+  },
+  {
+   "id": "27zon",
+   "bloc": "La intervenció",
+   "titol": "El zonatge",
+   "p": "28-29",
+   "tipus": "taula",
+   "cols": [
+    "Zona",
+    "Què hi ha",
+    "Qui hi entra"
+   ],
+   "files": [
+    [
+     "=Calenta",
+     "La font de contaminació",
+     "Equips amb EPI complet i tasca assignada"
+    ],
+    [
+     "=Tèbia",
+     "Transició i logística",
+     "Personal autoritzat amb protecció lleugera"
+    ],
+    [
+     "=Freda",
+     "CCA i coordinació",
+     "Personal no operatiu o en reserva"
+    ]
+   ],
+   "trampes": [
+    "L'hospital de campanya",
+    "Només la policia"
+   ],
+   "ks": [
+    8,
+    2,
+    0
+   ],
+   "dibuix": "<svg viewBox=\"0 0 520 250\" role=\"img\" aria-label=\"Zones calenta, tèbia i freda\"><circle cx=\"190\" cy=\"125\" r=\"118\" fill=\"#1f5fbf\" opacity=\".22\"/><circle cx=\"190\" cy=\"125\" r=\"118\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"125\" r=\"80\" fill=\"#f0a04b\" opacity=\".55\"/><circle cx=\"190\" cy=\"125\" r=\"80\" fill=\"none\" stroke=\"#b35300\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"125\" r=\"42\" fill=\"#d32020\"/><rect x=\"224\" y=\"112\" width=\"40\" height=\"26\" rx=\"5\" fill=\"#1f7a3d\"/><g font-weight=\"700\" font-size=\"16\" text-anchor=\"middle\"><text x=\"186\" y=\"130\" fill=\"#fff\" font-size=\"13\">CALENTA</text><text x=\"244\" y=\"130\" fill=\"#fff\" font-size=\"14\">ABD</text><text x=\"190\" y=\"72\" fill=\"var(--ink)\">TÈBIA</text><text x=\"190\" y=\"31\" fill=\"var(--ink)\">FREDA</text></g><path d=\"M270 125H345m-12-8 12 8-12 8\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><g font-size=\"15\" fill=\"var(--ink)\"><text x=\"355\" y=\"118\">Es surt sempre</text><text x=\"355\" y=\"138\">passant per l'ABD</text></g></svg>",
+   "ic": [
+    "🔴",
+    "🟠",
+    "🔵"
+   ],
+   "truc": "Ningú passa de calenta a freda sense descontaminar.",
+   "trampa": "El manual no és clar amb l'ABD: la pàg. 28 la posa a la tèbia, i la 29 diu que ha d'estar obligatòriament dins de la calenta. La pàg. 32 ho resumeix: és la porta de sortida de la calenta cap a la tèbia."
+  },
+  {
+   "id": "27pas",
+   "bloc": "La intervenció",
+   "titol": "Passos de la descontaminació",
+   "p": "30-31",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Avaluació inicial"
+    ],
+    [
+     "=2",
+     "Desvestit controlat"
+    ],
+    [
+     "=3",
+     "Rentat i neutralització"
+    ],
+    [
+     "=4",
+     "Descontaminació d'equips i materials"
+    ],
+    [
+     "=5",
+     "Gestió de residus"
+    ],
+    [
+     "=6",
+     "Verificació final"
+    ]
+   ],
+   "trampes": [
+    "Trasllat a l'hospital",
+    "Ventilació de la zona"
+   ],
+   "ordre": "En ordre d'execució",
+   "truc": "Mirar, despullar, rentar, el material, els residus i comprovar.",
+   "trampa": "El punt de descontaminació ha d'estar a punt abans que ningú entri a la zona contaminada."
+  },
+  {
+   "id": "27des",
+   "bloc": "La intervenció",
+   "titol": "Tipus de descontaminació",
+   "p": "31-32",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=A l'aire (venteig)",
+     "Per a volàtils, com l'amoníac"
+    ],
+    [
+     "=Aigua amb alt cabal",
+     "No es recull l'aigua"
+    ],
+    [
+     "=Aigua amb baix cabal",
+     "Cal recollir l'aigua"
+    ],
+    [
+     "=Química o biològica",
+     "Neutralitza: agents amfòters o hipoclorit"
+    ],
+    [
+     "=Encapsulament",
+     "Embolica, però no elimina el contaminant"
+    ]
+   ],
+   "trampes": [
+    "Només per a vehicles",
+    "Crema el contaminant"
+   ],
+   "ic": [
+    "🌬️",
+    "🚿",
+    "🪣",
+    "🧴",
+    "📦"
+   ],
+   "truc": "Poca aigua es pot recollir; molta aigua, no."
+  },
+  {
+   "id": "27ves",
+   "bloc": "La intervenció",
+   "titol": "Els vestits de protecció",
+   "p": "33-34",
+   "tipus": "taula",
+   "cols": [
+    "Vestit",
+    "Norma i tipus",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Antiesquitxos",
+     "Tipus 3 o 4, EN 465",
+     "No és estanc a gasos"
+    ],
+    [
+     "=Estanc de bombers",
+     "Tipus 1 ET, EN 943-2",
+     "Pressió positiva, per a emergències"
+    ],
+    [
+     "=1a, encapsulat",
+     "EN 943-1",
+     "ERA a dins"
+    ],
+    [
+     "=1b, no encapsulat",
+     "EN 943-1",
+     "ERA a fora"
+    ],
+    [
+     "=1c, amb línia",
+     "EN 943-1",
+     "Aire d'una font externa"
+    ]
+   ],
+   "trampes": [
+    "EN 469",
+    "Protegeix del foc"
+   ],
+   "ic": [
+    "💦",
+    "👨‍🚀",
+    "🅰️",
+    "🅱️",
+    "🔌"
+   ],
+   "truc": "ET: Emergency Team, el dels bombers. L'1a, l'1b i l'1c són de la indústria.",
+   "trampa": "Els antiesquitxos no tenen protecció tèrmica i no serveixen amb gasos tòxics concentrats."
+  }
+ ]
+}

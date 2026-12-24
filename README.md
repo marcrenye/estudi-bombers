@@ -14,3 +14,6 @@ Aplicació web per estudiar taules, organigrames, números i codis de l'oposici�
 A les taules, una casella que comença per `=` és fixa. Als arbres, ho és un node amb `fix`.
 
 En cada versió nova, canvia el número a `data/index.json` i també als `?v=` de `index.html`, perquè el navegador no barregi fitxers vells i nous.
+
+## Imatges
+Els pictogrames CLP i les etiquetes ADR (`data/img/t27`) són del paquet `@ghs-hazard-pictograms/assets`, de Karl Norling, amb llicència MIT. La resta de dibuixos són propis.
