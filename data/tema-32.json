@@ -1,0 +1,1185 @@
+{
+ "tema": 32,
+ "titol": "Accidents de mobilitat viària",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "32mun",
+   "bloc": "El vehicle",
+   "titol": "Els muntants",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Muntant",
+    "On és"
+   ],
+   "files": [
+    [
+     "=1",
+     "A",
+     "Al costat del parabrisa"
+    ],
+    [
+     "=2",
+     "B",
+     "Darrere de les portes del davant"
+    ],
+    [
+     "=3",
+     "C",
+     "Darrere de les portes del darrere"
+    ],
+    [
+     "=4",
+     "D",
+     "Al final, en models familiars"
+    ]
+   ],
+   "trampes": [
+    "E",
+    "Sota el motor"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 160\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 120L26 88L92 76L136 28H290L352 78L386 86L390 120Z\" fill=\"#90caf9\" stroke=\"#1f3f66\" stroke-width=\"3\"/><path d=\"M104 76L142 36H284L340 78Z\" fill=\"#e3f2fd\"/><g stroke=\"#c62828\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M98 76L138 32\"/><path d=\"M204 32V116\"/><path d=\"M276 32L284 78\"/><path d=\"M292 32L346 78\"/></g><circle cx=\"88\" cy=\"122\" r=\"22\" fill=\"#222\"/><circle cx=\"88\" cy=\"122\" r=\"9.9\" fill=\"#bbb\"/><circle cx=\"322\" cy=\"122\" r=\"22\" fill=\"#222\"/><circle cx=\"322\" cy=\"122\" r=\"9.9\" fill=\"#bbb\"/><circle cx=\"98\" cy=\"40\" r=\"13\" fill=\"#c62828\"/><text x=\"98\" y=\"46\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">1</text><circle cx=\"204\" cy=\"14\" r=\"13\" fill=\"#c62828\"/><text x=\"204\" y=\"20\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">2</text><circle cx=\"266\" cy=\"14\" r=\"13\" fill=\"#c62828\"/><text x=\"266\" y=\"20\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">3</text><circle cx=\"344\" cy=\"46\" r=\"13\" fill=\"#c62828\"/><text x=\"344\" y=\"52\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">4</text><text x=\"6\" y=\"150\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">davant</text></svg>",
+   "ks": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "ordre": "De davant a darrere",
+   "truc": "Alfabet, començant pel conductor: A, B, C i D.",
+   "trampa": "El B ja va sortir a l'examen (81/24): és darrere de la porta del davant i hi pot anar ancorat el cinturó."
+  },
+  {
+   "id": "32est",
+   "bloc": "El vehicle",
+   "titol": "Estructural o no",
+   "p": "5-7",
+   "tipus": "arbre",
+   "arrel": "Peces del turisme",
+   "nodes": [
+    {
+     "t": "Estructurals",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Muntants"
+      },
+      {
+       "t": "Travessers"
+      },
+      {
+       "t": "Sostre"
+      }
+     ]
+    },
+    {
+     "t": "No estructurals",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Capó"
+      },
+      {
+       "t": "Parafangs"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Seients",
+    "Volant"
+   ],
+   "truc": "El que només tapa, capó i parafangs, no aguanta res.",
+   "trampa": "El parabrisa es pot considerar part de l'estructura: aguanta la pressió de l'airbag."
+  },
+  {
+   "id": "32vid",
+   "bloc": "El vehicle",
+   "titol": "Tipus de vidre",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Com es trenca",
+    "Vidre",
+    "On és"
+   ],
+   "files": [
+    [
+     "=Esquerdes en forma de teranyina, sencer",
+     "Laminat",
+     "Parabrisa"
+    ],
+    [
+     "=Molts trossets solts",
+     "Temperat",
+     "Finestretes i lluna del darrere"
+    ],
+    [
+     "=Un martell que rebota",
+     "Policarbonat",
+     "Cada cop més, costa de trencar"
+    ]
+   ],
+   "trampes": [
+    "Mat",
+    "Al capó"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 180 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"16\" y=\"12\" width=\"148\" height=\"96\" rx=\"8\" fill=\"#cfe8f7\" stroke=\"#5b8db0\" stroke-width=\"4\"/><path d=\"M90 60L20 20M90 60L60 14M90 60L130 14M90 60L160 40M90 60L160 96M90 60L104 106M90 60L52 106M90 60L18 80\" stroke=\"#37607d\" stroke-width=\"2.5\"/><circle cx=\"90\" cy=\"60\" r=\"22\" fill=\"none\" stroke=\"#37607d\" stroke-width=\"2.5\"/><circle cx=\"90\" cy=\"60\" r=\"42\" fill=\"none\" stroke=\"#37607d\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 180 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"68\" y=\"68\" width=\"6\" height=\"11\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(50 90 70)\"/><rect x=\"130\" y=\"49\" width=\"6\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(2 90 70)\"/><rect x=\"110\" y=\"100\" width=\"8\" height=\"12\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(7 90 70)\"/><rect x=\"64\" y=\"96\" width=\"10\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(35 90 70)\"/><rect x=\"52\" y=\"43\" width=\"8\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(3 90 70)\"/><rect x=\"74\" y=\"64\" width=\"7\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(39 90 70)\"/><rect x=\"82\" y=\"77\" width=\"6\" height=\"12\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(77 90 70)\"/><rect x=\"94\" y=\"79\" width=\"10\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(22 90 70)\"/><rect x=\"71\" y=\"90\" width=\"8\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(70 90 70)\"/><rect x=\"84\" y=\"30\" width=\"8\" height=\"10\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(39 90 70)\"/><rect x=\"138\" y=\"54\" width=\"9\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(76 90 70)\"/><rect x=\"81\" y=\"85\" width=\"9\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(29 90 70)\"/><rect x=\"86\" y=\"63\" width=\"12\" height=\"12\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(5 90 70)\"/><rect x=\"28\" y=\"35\" width=\"9\" height=\"11\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(35 90 70)\"/><rect x=\"140\" y=\"98\" width=\"11\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(43 90 70)\"/><rect x=\"45\" y=\"55\" width=\"6\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(25 90 70)\"/><rect x=\"120\" y=\"65\" width=\"7\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(55 90 70)\"/><rect x=\"158\" y=\"71\" width=\"11\" height=\"10\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(25 90 70)\"/><rect x=\"90\" y=\"42\" width=\"12\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(29 90 70)\"/><rect x=\"79\" y=\"104\" width=\"10\" height=\"12\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(30 90 70)\"/><rect x=\"39\" y=\"72\" width=\"7\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(58 90 70)\"/><rect x=\"14\" y=\"35\" width=\"8\" height=\"11\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(10 90 70)\"/><rect x=\"81\" y=\"71\" width=\"6\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(36 90 70)\"/><rect x=\"90\" y=\"49\" width=\"12\" height=\"11\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(52 90 70)\"/><rect x=\"27\" y=\"67\" width=\"10\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(56 90 70)\"/><rect x=\"82\" y=\"47\" width=\"8\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(76 90 70)\"/><rect x=\"48\" y=\"72\" width=\"10\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(46 90 70)\"/><rect x=\"19\" y=\"88\" width=\"7\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(46 90 70)\"/><rect x=\"82\" y=\"103\" width=\"6\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(26 90 70)\"/><rect x=\"116\" y=\"56\" width=\"6\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(7 90 70)\"/><rect x=\"22\" y=\"51\" width=\"10\" height=\"11\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(19 90 70)\"/><rect x=\"18\" y=\"99\" width=\"9\" height=\"10\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(31 90 70)\"/><rect x=\"90\" y=\"34\" width=\"6\" height=\"12\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(67 90 70)\"/><rect x=\"82\" y=\"82\" width=\"11\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(61 90 70)\"/><rect x=\"59\" y=\"60\" width=\"9\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(62 90 70)\"/><rect x=\"17\" y=\"58\" width=\"9\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(31 90 70)\"/><rect x=\"117\" y=\"57\" width=\"9\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(4 90 70)\"/><rect x=\"17\" y=\"62\" width=\"8\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(67 90 70)\"/><rect x=\"61\" y=\"59\" width=\"9\" height=\"12\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(33 90 70)\"/><rect x=\"44\" y=\"71\" width=\"6\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(72 90 70)\"/><rect x=\"37\" y=\"102\" width=\"9\" height=\"11\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(5 90 70)\"/><rect x=\"134\" y=\"79\" width=\"6\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(26 90 70)\"/><rect x=\"154\" y=\"51\" width=\"8\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(60 90 70)\"/><rect x=\"88\" y=\"83\" width=\"10\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(34 90 70)\"/><rect x=\"94\" y=\"80\" width=\"9\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(35 90 70)\"/><rect x=\"56\" y=\"35\" width=\"9\" height=\"10\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(16 90 70)\"/><rect x=\"76\" y=\"37\" width=\"12\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(59 90 70)\"/><rect x=\"153\" y=\"90\" width=\"11\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(49 90 70)\"/><rect x=\"63\" y=\"30\" width=\"7\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(1 90 70)\"/><rect x=\"73\" y=\"44\" width=\"9\" height=\"12\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(48 90 70)\"/><rect x=\"64\" y=\"100\" width=\"6\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(20 90 70)\"/><rect x=\"92\" y=\"101\" width=\"12\" height=\"12\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(60 90 70)\"/><rect x=\"142\" y=\"86\" width=\"6\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(4 90 70)\"/><rect x=\"160\" y=\"44\" width=\"9\" height=\"10\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(32 90 70)\"/><rect x=\"43\" y=\"35\" width=\"8\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(66 90 70)\"/><rect x=\"10\" y=\"68\" width=\"12\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(9 90 70)\"/><rect x=\"29\" y=\"99\" width=\"9\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(26 90 70)\"/><rect x=\"87\" y=\"79\" width=\"7\" height=\"12\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(62 90 70)\"/><rect x=\"110\" y=\"42\" width=\"6\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(79 90 70)\"/><rect x=\"101\" y=\"95\" width=\"9\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(56 90 70)\"/><rect x=\"25\" y=\"55\" width=\"11\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(61 90 70)\"/><rect x=\"116\" y=\"45\" width=\"12\" height=\"10\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(21 90 70)\"/><rect x=\"103\" y=\"50\" width=\"7\" height=\"11\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(19 90 70)\"/><rect x=\"91\" y=\"93\" width=\"12\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(33 90 70)\"/><rect x=\"146\" y=\"30\" width=\"11\" height=\"7\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(0 90 70)\"/><rect x=\"87\" y=\"45\" width=\"10\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(62 90 70)\"/><rect x=\"161\" y=\"91\" width=\"10\" height=\"6\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(66 90 70)\"/><rect x=\"70\" y=\"82\" width=\"12\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(45 90 70)\"/><rect x=\"66\" y=\"53\" width=\"12\" height=\"11\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(0 90 70)\"/><rect x=\"21\" y=\"70\" width=\"10\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(72 90 70)\"/><rect x=\"86\" y=\"94\" width=\"12\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(78 90 70)\"/><rect x=\"121\" y=\"80\" width=\"7\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(76 90 70)\"/><rect x=\"100\" y=\"73\" width=\"7\" height=\"9\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(10 90 70)\"/><rect x=\"44\" y=\"52\" width=\"8\" height=\"8\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(25 90 70)\"/><rect x=\"155\" y=\"74\" width=\"11\" height=\"10\" fill=\"#8fc3e0\" stroke=\"#37607d\" transform=\"rotate(11 90 70)\"/></svg>",
+    "<svg viewBox=\"0 0 180 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"16\" y=\"12\" width=\"148\" height=\"96\" rx=\"8\" fill=\"#cfe8f7\" stroke=\"#5b8db0\" stroke-width=\"4\"/><text x=\"90\" y=\"78\" text-anchor=\"middle\" font-size=\"46\">🔨</text><path d=\"M118 38l14-10M124 52h18\" stroke=\"#c62828\" stroke-width=\"4\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Laminat: làmina que el manté enganxat. Temperat: es trenca en trossets."
+  },
+  {
+   "id": "32mov",
+   "bloc": "El vehicle",
+   "titol": "Moviments d'un vehicle",
+   "p": "8-9",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Nom",
+    "Com es mou"
+   ],
+   "files": [
+    [
+     "=Cotxe de costat amb una fletxa recta",
+     "Longitudinal",
+     "Endavant i endarrere"
+    ],
+    [
+     "=Cotxe de cara amb una fletxa corba",
+     "Balanceig",
+     "Pivota a dreta i esquerra"
+    ],
+    [
+     "=Cotxe de costat amb una fletxa corba",
+     "Capcineig",
+     "Pivota de morro a cua"
+    ],
+    [
+     "=Cotxe vist de dalt amb dues fletxes rodones",
+     "Guinyada",
+     "Gira sobre un eix vertical"
+    ]
+   ],
+   "trampes": [
+    "Flotació",
+    "Salta"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M34 104L38 86L68 80L88 58H138L160 80L172 86V104Z\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"106\" r=\"12\" fill=\"#222\"/><circle cx=\"70\" cy=\"106\" r=\"5.4\" fill=\"#bbb\"/><circle cx=\"146\" cy=\"106\" r=\"12\" fill=\"#222\"/><circle cx=\"146\" cy=\"106\" r=\"5.4\" fill=\"#bbb\"/><path d=\"M46 28H160M58 18L46 28L58 38M148 18L160 28L148 38\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M66 106V78L78 50H122L134 78V106Z\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><path d=\"M82 56H118L126 76H74Z\" fill=\"#e3f2fd\"/><rect x=\"66\" y=\"104\" width=\"14\" height=\"14\" fill=\"#222\"/><rect x=\"120\" y=\"104\" width=\"14\" height=\"14\" fill=\"#222\"/><path d=\"M52 50Q100 6 148 50M52 34V50H68M148 34V50H132\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M34 104L38 86L68 80L88 58H138L160 80L172 86V104Z\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"106\" r=\"12\" fill=\"#222\"/><circle cx=\"70\" cy=\"106\" r=\"5.4\" fill=\"#bbb\"/><circle cx=\"146\" cy=\"106\" r=\"12\" fill=\"#222\"/><circle cx=\"146\" cy=\"106\" r=\"5.4\" fill=\"#bbb\"/><path d=\"M50 50Q100 4 150 50M50 34V50H66M150 34V50H134\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 200 140\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"50\" y=\"46\" width=\"100\" height=\"50\" rx=\"14\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><rect x=\"108\" y=\"54\" width=\"14\" height=\"34\" rx=\"4\" fill=\"#e3f2fd\"/><path d=\"M40 30Q100 -8 160 30M146 32H162V16M160 112Q100 148 40 112M54 110H38V126\" stroke=\"#c62828\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "CAPcineig: mou el cap (el morro). Balanceig: com un bressol. Guinyada: gira com una baldufa."
+  },
+  {
+   "id": "32seg",
+   "bloc": "El vehicle",
+   "titol": "Els 3 tipus de seguretat",
+   "p": "9-10",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Quan actua",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=Primària o activa",
+     "Abans: evita l'accident",
+     "ABS i ESP"
+    ],
+    [
+     "=Secundària o passiva",
+     "Durant: redueix lesions",
+     "Airbag i cinturó"
+    ],
+    [
+     "=Terciària",
+     "Després: facilita el rescat",
+     "eCall"
+    ]
+   ],
+   "trampes": [
+    "Quaternària",
+    "Ràdio i GPS"
+   ],
+   "ks": [
+    1,
+    2,
+    0
+   ],
+   "ordre": "En l'ordre en què actuen",
+   "truc": "Abans, durant i després.",
+   "trampa": "Ha caigut als exàmens: airbag, passiva; ABS, activa. Al tema 19, l'eCall surt com a passiva; aquí, com a terciària."
+  },
+  {
+   "id": "32pro",
+   "bloc": "El vehicle",
+   "titol": "Sistemes de propulsió",
+   "p": "7-8",
+   "tipus": "taula",
+   "cols": [
+    "Sistema",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Combustió",
+     "Gasolina o dièsel"
+    ],
+    [
+     "=Bivalent",
+     "Amb GNC o GLP"
+    ],
+    [
+     "=Elèctric",
+     "Bateries d'alt voltatge"
+    ],
+    [
+     "=Híbrid",
+     "Combustió i elèctric"
+    ],
+    [
+     "=Pila de combustible",
+     "Hidrogen i oxigen fan electricitat"
+    ]
+   ],
+   "trampes": [
+    "Querosè",
+    "Vapor d'aigua a pressió"
+   ],
+   "ic": [
+    "⛽",
+    "🔵",
+    "🔋",
+    "🔀",
+    "💧"
+   ],
+   "nota": "GLP: gas liquat del petroli, barreja de propà i butà (pregunta oficial 81/19). GNC: gas natural comprimit."
+  },
+  {
+   "id": "32bus",
+   "bloc": "Vehicles grans",
+   "titol": "Mides d'un autobús",
+   "p": "11-13",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=H: alçada màxima",
+     "4 m"
+    ],
+    [
+     "=L: longitud",
+     "13,5–18,75 m"
+    ],
+    [
+     "=Amplada",
+     "2,55 m (2,60 en casos especials)"
+    ],
+    [
+     "=Pes d'un autocar de 55 places",
+     "18 tones"
+    ],
+    [
+     "=Norma de resistència a la bolcada",
+     "ECE R66, de 1994"
+    ],
+    [
+     "=Costat de les portes",
+     "Dreta"
+    ]
+   ],
+   "trampes": [
+    "5,5 m",
+    "30 tones",
+    "ISO 9001",
+    "Esquerra"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 170\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"40\" y=\"26\" width=\"310\" height=\"86\" rx=\"10\" fill=\"#ffb74d\" stroke=\"#8d4a00\" stroke-width=\"3\"/><rect x=\"52\" y=\"38\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#e3f2fd\"/><rect x=\"94\" y=\"38\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#e3f2fd\"/><rect x=\"136\" y=\"38\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#e3f2fd\"/><rect x=\"178\" y=\"38\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#e3f2fd\"/><rect x=\"220\" y=\"38\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#e3f2fd\"/><rect x=\"262\" y=\"38\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#e3f2fd\"/><rect x=\"304\" y=\"38\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#e3f2fd\"/><circle cx=\"96\" cy=\"114\" r=\"18\" fill=\"#222\"/><circle cx=\"96\" cy=\"114\" r=\"8.1\" fill=\"#bbb\"/><circle cx=\"292\" cy=\"114\" r=\"18\" fill=\"#222\"/><circle cx=\"292\" cy=\"114\" r=\"8.1\" fill=\"#bbb\"/><path d=\"M40 148H350M52 140L40 148L52 156M338 140L350 148L338 156M370 26V130M362 38L370 26L378 38M362 118L370 130L378 118\" stroke=\"#c62828\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"195\" cy=\"148\" r=\"13\" fill=\"#c62828\"/><text x=\"195\" y=\"154\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">L</text><circle cx=\"396\" cy=\"78\" r=\"13\" fill=\"#c62828\"/><text x=\"396\" y=\"84\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">H</text></svg>",
+   "ks": [
+    8,
+    8,
+    2,
+    7,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "32aut",
+   "bloc": "Vehicles grans",
+   "titol": "Autocar o autobús",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Autocar",
+    "Autobús"
+   ],
+   "files": [
+    [
+     "=Recorregut",
+     "Mitjà o llarg",
+     "Curt i urbà"
+    ],
+    [
+     "=Passatgers",
+     "Sempre asseguts",
+     "Molts, drets"
+    ],
+    [
+     "=A sota",
+     "Bodegues d'equipatge",
+     "Pis baix"
+    ]
+   ],
+   "trampes": [
+    "Aeri",
+    "Estirats"
+   ],
+   "ic": [
+    "🛣️",
+    "💺",
+    "🧳"
+   ],
+   "trampa": "Bastidor: esquelet de sota, amb la mecànica. Superestructura: anells rígids que protegeixen els passatgers."
+  },
+  {
+   "id": "32cam",
+   "bloc": "Vehicles grans",
+   "titol": "Tipus de camió",
+   "p": "14",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Camió",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=Una sola peça",
+     "Rígid",
+     "Cabina i caixa juntes"
+    ],
+    [
+     "=Cabina i una caixa llarga recolzada a sobre",
+     "Articulat o tràiler",
+     "Cap tractor i semiremolc"
+    ],
+    [
+     "=Dues caixes, una darrere l'altra",
+     "Amb remolc",
+     "Un element de càrrega més"
+    ]
+   ],
+   "trampes": [
+    "Sense eixos",
+    "Només la cabina"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 240 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"66\" y=\"28\" width=\"94\" height=\"66\" fill=\"#b0bec5\" stroke=\"#546e7a\" stroke-width=\"2\"/><rect x=\"66\" y=\"92\" width=\"132\" height=\"8\" fill=\"#333\"/><path d=\"M160 40h26l12 26v34h-38z\" fill=\"#1f5fbf\"/><path d=\"M168 47h14l8 18h-22z\" fill=\"#bbdefb\"/><circle cx=\"92\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"92\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"180\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"180\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><path d=\"M0 113h240\" stroke=\"#777\" stroke-width=\"3\"/></svg>",
+    "<svg viewBox=\"0 0 240 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"14\" y=\"28\" width=\"148\" height=\"66\" fill=\"#b0bec5\" stroke=\"#546e7a\" stroke-width=\"2\"/><rect x=\"140\" y=\"92\" width=\"60\" height=\"8\" fill=\"#333\"/><path d=\"M186 40h26l12 26v34h-38z\" fill=\"#1f5fbf\"/><path d=\"M194 47h14l8 18h-22z\" fill=\"#bbdefb\"/><circle cx=\"36\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"36\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"62\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"62\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"156\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"156\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"204\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"204\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><path d=\"M0 113h240\" stroke=\"#777\" stroke-width=\"3\"/></svg>",
+    "<svg viewBox=\"0 0 240 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"6\" y=\"28\" width=\"78\" height=\"66\" fill=\"#ffcc80\" stroke=\"#546e7a\" stroke-width=\"2\"/><path d=\"M84 96h22\" stroke=\"#333\" stroke-width=\"6\"/><rect x=\"106\" y=\"28\" width=\"78\" height=\"66\" fill=\"#b0bec5\" stroke=\"#546e7a\" stroke-width=\"2\"/><rect x=\"106\" y=\"92\" width=\"100\" height=\"8\" fill=\"#333\"/><path d=\"M186 40h26l12 26v34h-38z\" fill=\"#1f5fbf\"/><path d=\"M194 47h14l8 18h-22z\" fill=\"#bbdefb\"/><circle cx=\"24\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"24\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"66\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"66\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"126\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"126\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><circle cx=\"204\" cy=\"102\" r=\"11\" fill=\"#222\"/><circle cx=\"204\" cy=\"102\" r=\"4.95\" fill=\"#bbb\"/><path d=\"M0 113h240\" stroke=\"#777\" stroke-width=\"3\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "trampa": "El sistema elèctric d'un camió sovint és de 24 V, amb dues bateries."
+  },
+  {
+   "id": "32tre",
+   "bloc": "Vehicles grans",
+   "titol": "Accidents de tren",
+   "p": "17-20",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Abans d'entrar a la via",
+     "Confirmació del centre de control"
+    ],
+    [
+     "=Què s'ha de confirmar",
+     "Circulació tallada i sense corrent"
+    ],
+    [
+     "=Peça que porta les rodes",
+     "Bogi"
+    ],
+    [
+     "=Cable de sobre la via",
+     "Catenària"
+    ],
+    [
+     "=Frenada",
+     "Molt llarga, per la massa"
+    ],
+    [
+     "=Per tallar l'estructura",
+     "Serres tèrmiques o discos"
+    ],
+    [
+     "=Un tren d'alta velocitat supera",
+     "300 km/h"
+    ]
+   ],
+   "trampes": [
+    "Amb el tren parat ja n'hi ha prou",
+    "Pantògraf",
+    "150 km/h"
+   ],
+   "ic": [
+    "📞",
+    "✂️",
+    "⚙️",
+    "⚡",
+    "🛑",
+    "🪚",
+    "🚄"
+   ],
+   "trampa": "Encara que el tren estigui aturat, en pot venir un altre."
+  },
+  {
+   "id": "32pos",
+   "bloc": "Valoració",
+   "titol": "Com ha quedat el vehicle",
+   "p": "21-22",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Posició",
+    "Compte amb…"
+   ],
+   "files": [
+    [
+     "=Cotxe sobre les rodes",
+     "Ordre de marxa",
+     "Que es mogui sobre les rodes"
+    ],
+    [
+     "=Cotxe vist de cara, tombat de costat",
+     "Bolcada lateral",
+     "Víctimes a sota del vehicle"
+    ],
+    [
+     "=Cotxe amb les rodes enlaire",
+     "Bolcada total",
+     "Víctimes que han sortit projectades"
+    ]
+   ],
+   "trampes": [
+    "Precipitació",
+    "Vianants"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 118H200\" stroke=\"#777\" stroke-width=\"4\"/><g transform=\"translate(0 5)\"><path d=\"M34 94L38 76L68 70L88 48H138L160 70L172 76V94Z\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"98\" r=\"14\" fill=\"#222\"/><circle cx=\"70\" cy=\"98\" r=\"6.3\" fill=\"#bbb\"/><circle cx=\"142\" cy=\"98\" r=\"14\" fill=\"#222\"/><circle cx=\"142\" cy=\"98\" r=\"6.3\" fill=\"#bbb\"/></g></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 118H200\" stroke=\"#777\" stroke-width=\"4\"/><g transform=\"rotate(90 100 84)\"><path d=\"M66 106V78L78 50H122L134 78V106Z\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><path d=\"M82 56H118L126 76H74Z\" fill=\"#e3f2fd\"/><circle cx=\"76\" cy=\"90\" r=\"5\" fill=\"#fff59d\"/><circle cx=\"124\" cy=\"90\" r=\"5\" fill=\"#fff59d\"/><rect x=\"67\" y=\"106\" width=\"14\" height=\"14\" fill=\"#222\"/><rect x=\"119\" y=\"106\" width=\"14\" height=\"14\" fill=\"#222\"/></g></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 118H200\" stroke=\"#777\" stroke-width=\"4\"/><g transform=\"translate(206 158) rotate(180)\"><path d=\"M34 94L38 76L68 70L88 48H138L160 70L172 76V94Z\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"98\" r=\"14\" fill=\"#222\"/><circle cx=\"70\" cy=\"98\" r=\"6.3\" fill=\"#bbb\"/><circle cx=\"142\" cy=\"98\" r=\"14\" fill=\"#222\"/><circle cx=\"142\" cy=\"98\" r=\"6.3\" fill=\"#bbb\"/></g></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Rodes a terra, rodes al costat o rodes enlaire."
+  },
+  {
+   "id": "32imp",
+   "bloc": "Valoració",
+   "titol": "Tipus d'impacte",
+   "p": "21",
+   "tipus": "taula",
+   "cols": [
+    "Impacte",
+    "Lesió o senyal"
+   ],
+   "files": [
+    [
+     "=Frontal",
+     "El més greu: cap, tòrax i cames"
+    ],
+    [
+     "=Lateral",
+     "Al costat del cop"
+    ],
+    [
+     "=Posterior",
+     "Fuetada cervical"
+    ],
+    [
+     "=Atropellament",
+     "Vehicle contra vianant"
+    ],
+    [
+     "=Sortida de via",
+     "Amb bolcada o sense"
+    ]
+   ],
+   "trampes": [
+    "Sempre sense lesions",
+    "Només els peus"
+   ],
+   "ic": [
+    "💥",
+    "↔️",
+    "🦒",
+    "🚶",
+    "🛣️"
+   ],
+   "truc": "Cop per darrere, coll que fa de fuet."
+  },
+  {
+   "id": "32veh",
+   "bloc": "Valoració",
+   "titol": "Vehicle A o B",
+   "p": "22",
+   "tipus": "taula",
+   "cols": [
+    "Vehicle",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=A",
+     "Hi ha víctimes a dins"
+    ],
+    [
+     "=B",
+     "No hi ha víctimes a dins"
+    ]
+   ],
+   "trampes": [
+    "El que ha xocat primer",
+    "El més gran"
+   ],
+   "ks": [
+    8,
+    7
+   ],
+   "truc": "A d'Atrapats. S'estabilitza primer.",
+   "trampa": "Si n'hi ha més d'un igual, s'hi afegeix el color o el model."
+  },
+  {
+   "id": "32atr",
+   "bloc": "Valoració",
+   "titol": "Tipus d'atrapament",
+   "p": "22",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Per què no surt"
+   ],
+   "files": [
+    [
+     "=Mecànic",
+     "Il·lès, però les portes no obren"
+    ],
+    [
+     "=Físic 1",
+     "Per les seves lesions"
+    ],
+    [
+     "=Físic 2",
+     "Enganxat entre la ferralla"
+    ]
+   ],
+   "trampes": [
+    "Té por de sortir",
+    "Està inconscient a fora"
+   ],
+   "ks": [
+    1,
+    2,
+    8
+   ],
+   "ordre": "De menys a més greu",
+   "truc": "Mecànic, el cotxe. Físic 1, el cos. Físic 2, el cos i el cotxe."
+  },
+  {
+   "id": "32ali",
+   "bloc": "Valoració",
+   "titol": "Tipus d'alliberament",
+   "p": "22-23",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Quan",
+    "Com"
+   ],
+   "files": [
+    [
+     "=Controlat",
+     "No hi ha perill imminent",
+     "Molt espai i màxima qualitat"
+    ],
+    [
+     "=Immediat",
+     "La vida corre perill",
+     "Mínimes maniobres"
+    ],
+    [
+     "=Emergència",
+     "Aturada cardíaca o foc",
+     "Maniobra de Rautek"
+    ]
+   ],
+   "trampes": [
+    "Quan ho demana la família",
+    "Esperar la grua"
+   ],
+   "ks": [
+    1,
+    2,
+    8
+   ],
+   "ordre": "De menys a més urgent",
+   "trampa": "El pla A i el pla B es preparen alhora: el B és per si la víctima empitjora."
+  },
+  {
+   "id": "32alt",
+   "bloc": "Valoració",
+   "titol": "Impacte d'alta energia",
+   "p": "23",
+   "tipus": "taula",
+   "cols": [
+    "Indicador",
+    "A partir de"
+   ],
+   "files": [
+    [
+     "=Sense cinturó",
+     "30 km/h"
+    ],
+    [
+     "=Amb cinturó",
+     "45 km/h"
+    ],
+    [
+     "=El vehicle s'ha desplaçat",
+     "7 m"
+    ],
+    [
+     "=Ha caigut des de",
+     "3 m"
+    ]
+   ],
+   "trampes": [
+    "60 km/h",
+    "15 m",
+    "1 m"
+   ],
+   "ic": [
+    "🚫",
+    "🔗",
+    "↔️",
+    "⬇️"
+   ],
+   "truc": "30 sense, 45 amb. 7 enllà, 3 avall.",
+   "nota": "També ho són: airbags activats, bolcada, víctima expulsada, habitacle deformat, trauma cranial greu i fractures."
+  },
+  {
+   "id": "32ec",
+   "bloc": "Valoració",
+   "titol": "Càlculs d'energia cinètica",
+   "p": "23",
+   "tipus": "calcul",
+   "formules": [
+    "Ec = ½ · m · v²",
+    "m en kg, v en m/s i Ec en joules (1 kJ = 1.000 J)"
+   ],
+   "problemes": [
+    {
+     "k": "a",
+     "t": "Energia d'un cotxe",
+     "v": {
+      "m": [
+       1000,
+       1200,
+       1500,
+       2000
+      ],
+      "v": [
+       10,
+       20,
+       30
+      ]
+     },
+     "q": "Un cotxe de {m} kg va a {v} m/s. Quina energia té, en kJ?",
+     "f": "0.5*m*v*v/1000",
+     "u": "kJ",
+     "s": "½ × {m} × {v}² = {r} kJ"
+    },
+    {
+     "k": "b",
+     "t": "Si puja la velocitat",
+     "v": {
+      "k": [
+       2,
+       3,
+       4
+      ]
+     },
+     "q": "Si la velocitat es multiplica per {k}, per quant es multiplica l'energia?",
+     "f": "k*k",
+     "u": "",
+     "s": "{k}² = {r}"
+    },
+    {
+     "k": "c",
+     "t": "Si puja la massa",
+     "v": {
+      "k": [
+       2,
+       3,
+       5
+      ]
+     },
+     "q": "Si la massa es multiplica per {k}, per quant es multiplica l'energia?",
+     "f": "k",
+     "u": "",
+     "s": "La massa no va al quadrat: × {r}"
+    }
+   ],
+   "truc": "La velocitat compta al quadrat: el doble de velocitat, quatre vegades l'energia.",
+   "nota": "Per passar de km/h a m/s, divideix per 3,6."
+  },
+  {
+   "id": "32les",
+   "bloc": "Valoració",
+   "titol": "Mecanismes de lesió",
+   "p": "23-24",
+   "tipus": "taula",
+   "cols": [
+    "Força",
+    "Què fa",
+    "Lesió"
+   ],
+   "files": [
+    [
+     "=Flexió",
+     "Doblega",
+     "Fractura transversal"
+    ],
+    [
+     "=Extensió",
+     "Contrari de doblegar",
+     "Transversal i luxació"
+    ],
+    [
+     "=Tracció",
+     "Estira",
+     "Estrips i luxacions"
+    ],
+    [
+     "=Compressió",
+     "Escurça",
+     "Fractura comminuta"
+    ],
+    [
+     "=Torsió",
+     "Gira",
+     "Fractura espiroide"
+    ]
+   ],
+   "trampes": [
+    "Crema",
+    "Fractura oberta"
+   ],
+   "ic": [
+    "↪️",
+    "↩️",
+    "⬌",
+    "🗜️",
+    "🌀"
+   ],
+   "truc": "Torsió fa espiral. Compressió fa trossets (comminuta)."
+  },
+  {
+   "id": "32eds",
+   "bloc": "Maniobres",
+   "titol": "Punts d'estabilització",
+   "p": "26",
+   "tipus": "taula",
+   "cols": [
+    "Tacs (vist de dalt)",
+    "Estabilització",
+    "Per a quin vehicle"
+   ],
+   "files": [
+    [
+     "=Tres tacs",
+     "Mínima",
+     "B, sense víctimes"
+    ],
+    [
+     "=Quatre tacs",
+     "Intermèdia",
+     "A o B, sense extracció posterior"
+    ],
+    [
+     "=Cinc tacs, un al darrere",
+     "Completa",
+     "A, amb extracció posterior"
+    ]
+   ],
+   "trampes": [
+    "Secundària",
+    "Només camions"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"46\" y=\"34\" width=\"108\" height=\"62\" rx=\"16\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><rect x=\"62\" y=\"42\" width=\"14\" height=\"46\" rx=\"4\" fill=\"#e3f2fd\"/><text x=\"100\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">davant, a l'esquerra</text><rect x=\"65\" y=\"23\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"65\" y=\"93\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"153\" y=\"58\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"46\" y=\"34\" width=\"108\" height=\"62\" rx=\"16\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><rect x=\"62\" y=\"42\" width=\"14\" height=\"46\" rx=\"4\" fill=\"#e3f2fd\"/><text x=\"100\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">davant, a l'esquerra</text><rect x=\"65\" y=\"23\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"121\" y=\"23\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"65\" y=\"93\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"121\" y=\"93\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"46\" y=\"34\" width=\"108\" height=\"62\" rx=\"16\" fill=\"#64b5f6\" stroke=\"#1f3f66\" stroke-width=\"2.5\"/><rect x=\"62\" y=\"42\" width=\"14\" height=\"46\" rx=\"4\" fill=\"#e3f2fd\"/><text x=\"100\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">davant, a l'esquerra</text><rect x=\"65\" y=\"23\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"121\" y=\"23\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"65\" y=\"93\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"121\" y=\"93\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/><rect x=\"153\" y=\"58\" width=\"14\" height=\"14\" fill=\"#fb8c00\" stroke=\"#8d4a00\" stroke-width=\"2\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "3, 4 i 5 punts. La cinquena falca va al darrere, mai sota el para-xocs.",
+   "nota": "La posició exacta dels 3 punts és orientativa."
+  },
+  {
+   "id": "32niv",
+   "bloc": "Maniobres",
+   "titol": "Nivells d'estabilització",
+   "p": "25-27",
+   "tipus": "taula",
+   "cols": [
+    "Nivell",
+    "Amb què",
+    "Quan"
+   ],
+   "files": [
+    [
+     "=Manual d'emergència",
+     "4 bombers, com a mínim",
+     "Víctima inconscient"
+    ],
+    [
+     "=Primària",
+     "Tacs i cunyes",
+     "La bàsica"
+    ],
+    [
+     "=Secundària",
+     "Puntals, eslingues i coixins",
+     "Casos complexos o inestables"
+    ]
+   ],
+   "trampes": [
+    "1 bomber",
+    "Ciment ràpid"
+   ],
+   "ks": [
+    8,
+    0,
+    1
+   ],
+   "ordre": "De més ràpida a més completa",
+   "trampa": "A la secundària, tots els elements han d'anar lligats entre ells."
+  },
+  {
+   "id": "32bol",
+   "bloc": "Maniobres",
+   "titol": "Estabilitzar un vehicle bolcat",
+   "p": "26",
+   "tipus": "taula",
+   "cols": [
+    "Posició",
+    "On van les falques"
+   ],
+   "files": [
+    [
+     "=Bolcada lateral",
+     "Banda del sostre, sobretot al muntant B"
+    ],
+    [
+     "=Bolcada total",
+     "Sota els muntants A"
+    ]
+   ],
+   "trampes": [
+    "Sota el capó",
+    "Només a les rodes"
+   ],
+   "ks": [
+    2,
+    8
+   ],
+   "truc": "De costat, B. Cap per avall, A.",
+   "trampa": "De costat és molt inestable: si es pot, estabilització secundària."
+  },
+  {
+   "id": "32tip",
+   "bloc": "Maniobres",
+   "titol": "Els 4 tipus de maniobra",
+   "p": "24-33",
+   "tipus": "arbre",
+   "arrel": "Maniobres de rescat",
+   "nodes": [
+    {
+     "t": "Abordatge: accés i espai",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Gestió de vidres"
+      },
+      {
+       "t": "Obertura de portes"
+      },
+      {
+       "t": "Desmunt lateral"
+      },
+      {
+       "t": "Desmunt de sostre"
+      }
+     ]
+    },
+    {
+     "t": "Excarceració: físic 2",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Desplaçar el volant"
+      },
+      {
+       "t": "Desplaçar el davantal"
+      },
+      {
+       "t": "Desplaçar el muntant B"
+      },
+      {
+       "t": "Desplaçar el sostre"
+      }
+     ]
+    },
+    {
+     "t": "Complementàries",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Tall de pedals"
+      },
+      {
+       "t": "Abatiment de seient"
+      },
+      {
+       "t": "Tall de volant"
+      },
+      {
+       "t": "Elevar el sostre"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Triatge",
+    "Evacuació aèria"
+   ],
+   "truc": "La quarta, que va primer, és l'estabilització.",
+   "trampa": "El manual deia tres tipus; la correcció oficial diu quatre."
+  },
+  {
+   "id": "32noms",
+   "bloc": "Maniobres",
+   "titol": "Maniobres amb sobrenom",
+   "p": "22-33",
+   "tipus": "taula",
+   "cols": [
+    "Sobrenom",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Llauna de sardines",
+     "Desmunt parcial de sostre amb serra de sabre"
+    ],
+    [
+     "=Catalana",
+     "Abatiment de seient"
+    ],
+    [
+     "=Tenda",
+     "Elevar el sostre amb el separador"
+    ],
+    [
+     "=Cinquena falca",
+     "El tac del darrere del vehicle"
+    ],
+    [
+     "=Rautek",
+     "Extracció d'emergència"
+    ]
+   ],
+   "trampes": [
+    "Tall del parabrisa",
+    "Tall del seient"
+   ],
+   "ic": [
+    "🥫",
+    "💺",
+    "⛺",
+    "🔶",
+    "🏃"
+   ],
+   "trampa": "La catalana és abatre el seient, no tallar-lo: ho va corregir la fe d'errades oficial."
+  },
+  {
+   "id": "32qui",
+   "bloc": "Maniobres",
+   "titol": "Quina maniobra allibera què",
+   "p": "31-33",
+   "tipus": "taula",
+   "cols": [
+    "Què està atrapat",
+    "Maniobra"
+   ],
+   "files": [
+    [
+     "=El tors, contra el volant",
+     "Desplaçar volant i columna"
+    ],
+    [
+     "=Les cames, al davant",
+     "Desplaçar el davantal"
+    ],
+    [
+     "=Els braços, per un cop lateral",
+     "Desplaçar el muntant B"
+    ],
+    [
+     "=El cap, pel sostre",
+     "Desplaçar el sostre"
+    ],
+    [
+     "=Els peus, entre els pedals",
+     "Desplaçar o tallar pedals"
+    ]
+   ],
+   "trampes": [
+    "Treure el capó",
+    "Obrir la porta del darrere"
+   ],
+   "ic": [
+    "🫁",
+    "🦵",
+    "💪",
+    "🧠",
+    "🦶"
+   ],
+   "trampa": "Moure el volant no serveix si el que està atrapat són les cames."
+  },
+  {
+   "id": "32ago",
+   "bloc": "Seguretat",
+   "titol": "Zones a l'accident",
+   "p": "34",
+   "tipus": "taula",
+   "cols": [
+    "Lloc",
+    "Què hi va"
+   ],
+   "files": [
+    [
+     "=Calenta",
+     "Qui fa el rescat i els sanitaris"
+    ],
+    [
+     "=Tèbia",
+     "Vehicles i mitjans"
+    ],
+    [
+     "=Freda",
+     "Personal aliè"
+    ],
+    [
+     "=Àrea d'eines",
+     "Eines que no s'usen"
+    ],
+    [
+     "=Àrea de ferralla",
+     "Portes i sostres retirats"
+    ],
+    [
+     "=Àrea de relleu i SOS",
+     "Bombers en espera"
+    ]
+   ],
+   "trampes": [
+    "La premsa, a primera fila",
+    "Les víctimes mortals"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"10\" y=\"6\" width=\"400\" height=\"178\" rx=\"12\" fill=\"#bbdefb\"/><rect x=\"50\" y=\"22\" width=\"320\" height=\"146\" rx=\"10\" fill=\"#ffe0b2\"/><rect x=\"110\" y=\"34\" width=\"200\" height=\"78\" rx=\"8\" fill=\"#ef9a9a\"/><text x=\"210\" y=\"88\" text-anchor=\"middle\" font-size=\"44\">🚗</text><rect x=\"66\" y=\"122\" width=\"88\" height=\"36\" rx=\"6\" fill=\"#fff\"/><text x=\"110\" y=\"147\" text-anchor=\"middle\" font-size=\"22\">🔧</text><rect x=\"166\" y=\"122\" width=\"88\" height=\"36\" rx=\"6\" fill=\"#fff\"/><text x=\"210\" y=\"147\" text-anchor=\"middle\" font-size=\"22\">🗑️</text><rect x=\"266\" y=\"122\" width=\"88\" height=\"36\" rx=\"6\" fill=\"#fff\"/><text x=\"310\" y=\"147\" text-anchor=\"middle\" font-size=\"22\">🧑‍🚒</text></svg>",
+   "ks": [
+    8,
+    2,
+    0,
+    7,
+    9,
+    1
+   ],
+   "trampa": "Les tres àrees són entre la zona calenta i la tèbia."
+  },
+  {
+   "id": "32ris",
+   "bloc": "Seguretat",
+   "titol": "Riscos i mesures",
+   "p": "35-37",
+   "tipus": "taula",
+   "cols": [
+    "Risc",
+    "Mesura"
+   ],
+   "files": [
+    [
+     "=Trànsit",
+     "Senyalitzar i armilla d'alta visibilitat"
+    ],
+    [
+     "=Vehicle inestable",
+     "Estabilitzar abans de tocar res"
+    ],
+    [
+     "=Fuites i foc",
+     "Mànega a punt i bateria desconnectada"
+    ],
+    [
+     "=Vidres i xapes",
+     "Guants, ulleres i mascareta FFP3"
+    ],
+    [
+     "=Híbrids i elèctrics",
+     "Guants aïllants"
+    ],
+    [
+     "=Sang i fluids",
+     "Guants i rentar-se les mans"
+    ]
+   ],
+   "trampes": [
+    "Apagar els llums",
+    "Treballar sense casc"
+   ],
+   "ic": [
+    "🚗",
+    "⚖️",
+    "🔥",
+    "🪟",
+    "⚡",
+    "🩸"
+   ]
+  }
+ ]
+}

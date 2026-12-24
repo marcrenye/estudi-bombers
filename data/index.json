@@ -1,5 +1,5 @@
 {
- "versio": "1.24",
+ "versio": "1.25",
  "temes": [
   {
    "tema": 1,
@@ -84,6 +84,10 @@
   {
    "tema": 29,
    "fitxer": "tema-29.json"
+  },
+  {
+   "tema": 32,
+   "fitxer": "tema-32.json"
   }
  ],
  "cataleg": [
