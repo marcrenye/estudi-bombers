@@ -41,7 +41,7 @@ function igualEscrit(v,x){
   const curt=s=>(/^[<>≈\s]*[-–−]\s*\d/.test(s)?"m":"")+s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/(\d)\.(\d{3})(?!\d)/g,"$1$2").replace(/(\d)[.,](\d)/g,(m,a,b)=>a+"d"+b).replace(/d0+(?!\d)/g,"").replace(/[^a-z0-9]+/g,"");
   const a=norm(v);if(!a&&!curt(v))return false;
   return [x.t,...(x.alt||[])].some(t=>{
-    if(t.length<=7||/^[A-F](, | i )/.test(t))return curt(t)===curt(v);
+    if(t.length<=7||/^[A-F](, | i )/.test(t)){const sg=s=>/[<≤]/.test(s)?1:/[>≥]/.test(s)?2:0;return curt(t)===curt(v)&&(!sg(t)||!sg(v)||sg(t)===sg(v))}
     let b=norm(t);if(!TIPUS.test(a+" "))b=b.replace(TIPUS,"");
     const xf=t=>(t.match(/\d+/g)||[]).join();return a===b||xf(a)===xf(b)&&dist(a,b)<=Math.min(3,Math.floor(b.length*.12))});
 }

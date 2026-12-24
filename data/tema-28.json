@@ -1,0 +1,1051 @@
+{
+ "tema": 28,
+ "titol": "Assistència sanitària bàsica",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "28xab",
+   "bloc": "La valoració",
+   "titol": "La valoració primària: XABCDE",
+   "p": "12-17",
+   "tipus": "taula",
+   "cols": [
+    "Lletra",
+    "En anglès",
+    "Què es valora"
+   ],
+   "files": [
+    [
+     "=X",
+     "eXsanguination",
+     "Hemorràgia massiva"
+    ],
+    [
+     "=A",
+     "Airway",
+     "Via aèria"
+    ],
+    [
+     "=B",
+     "Breathing",
+     "Respiració"
+    ],
+    [
+     "=C",
+     "Circulation",
+     "Circulació"
+    ],
+    [
+     "=D",
+     "Disability",
+     "Disfunció neurològica"
+    ],
+    [
+     "=E",
+     "Exposure",
+     "Exposició i temperatura"
+    ]
+   ],
+   "trampes": [
+    "Dolor",
+    "Defibrillation",
+    "Ossos trencats"
+   ],
+   "ic": [
+    "🩸",
+    "👄",
+    "🫁",
+    "❤️",
+    "🧠",
+    "🌡️"
+   ],
+   "ordre": "En ordre de prioritat",
+   "truc": "La X va abans que la A: una hemorràgia massiva pot matar abans que un problema de via aèria.",
+   "trampa": "(81/16) L'estat neurològic es valora a la D. (81/25) Els polsos, a la C."
+  },
+  {
+   "id": "28con",
+   "bloc": "La valoració",
+   "titol": "Constants: normal, alt i baix",
+   "p": "14-17",
+   "tipus": "taula",
+   "cols": [
+    "Constant",
+    "Normal",
+    "Alt",
+    "Baix"
+   ],
+   "files": [
+    [
+     "=Freqüència respiratòria (rpm)",
+     "12–20",
+     "> 20",
+     "< 12"
+    ],
+    [
+     "=Freqüència cardíaca (bpm)",
+     "60–100",
+     "> 100",
+     "< 60"
+    ],
+    [
+     "=Saturació d'oxigen (%)",
+     "95–100",
+     "=—",
+     "< 90"
+    ],
+    [
+     "=Pressió arterial (mmHg)",
+     "120/80",
+     "> 140/90",
+     "< 90/60"
+    ],
+    [
+     "=Ompliment capil·lar (s)",
+     "< 2",
+     "> 2",
+     "=—"
+    ],
+    [
+     "=Temperatura (°C)",
+     "36–37,5",
+     "≥ 38",
+     "≤ 35"
+    ]
+   ],
+   "trampes": [
+    "> 30",
+    "80–85",
+    "< 5"
+   ],
+   "ic": [
+    "🫁",
+    "❤️",
+    "🩸",
+    "💪",
+    "👆",
+    "🌡️"
+   ],
+   "truc": "Respirar, de 12 a 20. El cor, de 60 a 100. Oxigen, 95 o més.",
+   "trampa": "Taquipnea és més de 20 rpm, però el que demana actuar de seguida és més de 30."
+  },
+  {
+   "id": "28ter",
+   "bloc": "La valoració",
+   "titol": "Com es diu cada alteració",
+   "p": "14-17",
+   "tipus": "taula",
+   "cols": [
+    "Valor",
+    "Nom"
+   ],
+   "files": [
+    [
+     "=Respira a més de 20 rpm",
+     "Taquipnea"
+    ],
+    [
+     "=Respira a menys de 12 rpm",
+     "Bradipnea"
+    ],
+    [
+     "=El cor va a més de 100 bpm",
+     "Taquicàrdia"
+    ],
+    [
+     "=El cor va a menys de 60 bpm",
+     "Bradicàrdia"
+    ],
+    [
+     "=Pressió de més de 140/90",
+     "Hipertensió"
+    ],
+    [
+     "=Pressió de menys de 90/60",
+     "Hipotensió"
+    ],
+    [
+     "=Saturació del 90 al 94 %",
+     "Hipòxia lleu"
+    ],
+    [
+     "=Saturació de menys del 90 %",
+     "Hipòxia greu"
+    ],
+    [
+     "=Temperatura de 38 °C o més",
+     "Hipertèrmia"
+    ],
+    [
+     "=Temperatura de 35 °C o menys",
+     "Hipotèrmia"
+    ]
+   ],
+   "trampes": [
+    "Apnea",
+    "Arítmia"
+   ],
+   "truc": "Taqui, ràpid. Bradi, lent. Hiper, per sobre. Hipo, per sota."
+  },
+  {
+   "id": "28pol",
+   "bloc": "La valoració",
+   "titol": "El pols: on i què indica",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Pols",
+    "On es palpa",
+    "Es manté fins a"
+   ],
+   "files": [
+    [
+     "=Radial",
+     "Al canell",
+     "80–90 mmHg"
+    ],
+    [
+     "=Carotidi",
+     "Al coll, al costat de la tràquea",
+     "60 mmHg"
+    ]
+   ],
+   "trampes": [
+    "Al turmell",
+    "120 mmHg",
+    "A l'engonal"
+   ],
+   "ic": [
+    "✋",
+    "🧣"
+   ],
+   "truc": "Si no trobes el radial, busca el carotidi: aguanta amb la pressió més baixa.",
+   "trampa": "Al coll, palpa sempre un sol costat, per no tallar el flux al cervell."
+  },
+  {
+   "id": "28avd",
+   "bloc": "La valoració",
+   "titol": "Escala AVDN",
+   "p": "16-17",
+   "tipus": "taula",
+   "cols": [
+    "Lletra",
+    "Què vol dir",
+    "Com està la víctima"
+   ],
+   "files": [
+    [
+     "=A",
+     "Alerta",
+     "Desperta i orientada"
+    ],
+    [
+     "=V",
+     "Respon a la veu",
+     "Reacciona quan se li parla"
+    ],
+    [
+     "=D",
+     "Respon al dolor",
+     "Només reacciona a un estímul dolorós"
+    ],
+    [
+     "=N",
+     "No respon",
+     "Cap resposta"
+    ]
+   ],
+   "trampes": [
+    "Atordida",
+    "Respon a la llum"
+   ],
+   "ic": [
+    "🙂",
+    "🗣️",
+    "😖",
+    "⛔"
+   ],
+   "ordre": "De millor a pitjor",
+   "trampa": "La V és de verbal, no de víctima ni de valoració."
+  },
+  {
+   "id": "28pup",
+   "bloc": "La valoració",
+   "titol": "Les pupil·les",
+   "p": "17",
+   "tipus": "taula",
+   "cols": [
+    "Pupil·les",
+    "Nom",
+    "Què pot indicar"
+   ],
+   "files": [
+    [
+     "=Dues pupil·les iguals i mitjanes",
+     "Normals",
+     "Reaccionen a la llum"
+    ],
+    [
+     "=Una pupil·la gran i l'altra petita",
+     "Anisocòria",
+     "Lesió intracranial"
+    ],
+    [
+     "=Dues pupil·les molt grans",
+     "Midriasi",
+     "TCE greu, hipòxia, estimulants o aturada"
+    ],
+    [
+     "=Dues pupil·les molt petites",
+     "Miosi",
+     "Opioides o hemorràgia intracranial"
+    ]
+   ],
+   "trampes": [
+    "Nistagme",
+    "Febre alta"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 260 120\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"70\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"70\" cy=\"60\" r=\"10\" fill=\"#111\"/><ellipse cx=\"190\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"190\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"190\" cy=\"60\" r=\"10\" fill=\"#111\"/></svg>",
+    "<svg viewBox=\"0 0 260 120\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"70\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"70\" cy=\"60\" r=\"20\" fill=\"#111\"/><ellipse cx=\"190\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"190\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"190\" cy=\"60\" r=\"8\" fill=\"#111\"/></svg>",
+    "<svg viewBox=\"0 0 260 120\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"70\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"70\" cy=\"60\" r=\"22\" fill=\"#111\"/><ellipse cx=\"190\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"190\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"190\" cy=\"60\" r=\"22\" fill=\"#111\"/></svg>",
+    "<svg viewBox=\"0 0 260 120\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"70\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"70\" cy=\"60\" r=\"4\" fill=\"#111\"/><ellipse cx=\"190\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"190\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"190\" cy=\"60\" r=\"4\" fill=\"#111\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "MiDriasi, Dilatades. Miosi, mínimes. An-iso-còria: no iguals."
+  },
+  {
+   "id": "28gla",
+   "bloc": "La valoració",
+   "titol": "Escala de coma de Glasgow",
+   "p": "19-20",
+   "tipus": "taula",
+   "cols": [
+    "Punts",
+    "Ocular",
+    "Verbal",
+    "Motora"
+   ],
+   "files": [
+    [
+     "=6",
+     "=—",
+     "=—",
+     "Obeeix ordres"
+    ],
+    [
+     "=5",
+     "=—",
+     "Orientat",
+     "Localitza el dolor"
+    ],
+    [
+     "=4",
+     "Obre els ulls espontàniament",
+     "Confús",
+     "Es retira del dolor"
+    ],
+    [
+     "=3",
+     "Els obre a la veu",
+     "Paraules inadequades",
+     "Flexió anormal"
+    ],
+    [
+     "=2",
+     "Els obre al dolor",
+     "Sons incomprensibles",
+     "Extensió anormal"
+    ],
+    [
+     "=1",
+     "No els obre",
+     "Cap paraula",
+     "Cap moviment"
+    ]
+   ],
+   "trampes": [
+    "Parpelleja ràpid",
+    "Parla en un altre idioma"
+   ],
+   "ordre": "De més a menys punts",
+   "truc": "Ulls 4, paraula 5, moviment 6: O-V-M, 4-5-6.",
+   "trampa": "El mínim és 3, no 0: cada resposta val com a mínim 1 punt. El màxim és 15."
+  },
+  {
+   "id": "28tce",
+   "bloc": "La valoració",
+   "titol": "Gravetat del TCE segons Glasgow",
+   "p": "20",
+   "tipus": "taula",
+   "cols": [
+    "Gravetat",
+    "Punts"
+   ],
+   "files": [
+    [
+     "=Lleu",
+     "13 o més"
+    ],
+    [
+     "=Moderat",
+     "De 9 a 12"
+    ],
+    [
+     "=Greu, amb risc vital",
+     "8 o menys"
+    ]
+   ],
+   "trampes": [
+    "De 5 a 10",
+    "3 o menys"
+   ],
+   "disseny": "escala",
+   "ic": [
+    "🟢",
+    "🟠",
+    "🔴"
+   ],
+   "ordre": "De menys a més greu, de baix a dalt",
+   "truc": "Els talls són el 8 i el 13."
+  },
+  {
+   "id": "28spu",
+   "bloc": "La valoració",
+   "titol": "Anamnesi: SPUMA",
+   "p": "18",
+   "tipus": "taula",
+   "cols": [
+    "Lletra",
+    "Què es pregunta"
+   ],
+   "files": [
+    [
+     "=S",
+     "Succés: què ha passat"
+    ],
+    [
+     "=P",
+     "Patologies prèvies"
+    ],
+    [
+     "=U",
+     "Última ingesta"
+    ],
+    [
+     "=M",
+     "Medicació habitual"
+    ],
+    [
+     "=A",
+     "Al·lèrgies"
+    ]
+   ],
+   "trampes": [
+    "Alçada i pes",
+    "Professió"
+   ],
+   "ic": [
+    "💥",
+    "🏥",
+    "🍽️",
+    "💊",
+    "🤧"
+   ],
+   "trampa": "És de la valoració secundària, quan la víctima està conscient."
+  },
+  {
+   "id": "28pel",
+   "bloc": "La valoració",
+   "titol": "La pell i els sons",
+   "p": "14-16",
+   "tipus": "taula",
+   "cols": [
+    "Signe",
+    "Què indica"
+   ],
+   "files": [
+    [
+     "=Pell blavosa (cianosi)",
+     "Mala oxigenació"
+    ],
+    [
+     "=Pell vermella cirera",
+     "Intoxicació per monòxid"
+    ],
+    [
+     "=Pell pàl·lida i freda",
+     "Xoc, hemorràgia o hipotèrmia"
+    ],
+    [
+     "=Xiulet en treure l'aire",
+     "Sibilàncies"
+    ],
+    [
+     "=Xiulet en agafar l'aire",
+     "Estridor"
+    ],
+    [
+     "=Petits cruixits",
+     "Crepitants"
+    ]
+   ],
+   "trampes": [
+    "Icterícia",
+    "Singlot"
+   ],
+   "ic": [
+    "🔵",
+    "🍒",
+    "⚪",
+    "😮‍💨",
+    "😮",
+    "🫧"
+   ],
+   "trampa": "Amb monòxid, el pulsioxímetre enganya: cal un pulsicooxímetre."
+  },
+  {
+   "id": "28pos",
+   "bloc": "La valoració",
+   "titol": "Les postures",
+   "p": "10",
+   "tipus": "taula",
+   "cols": [
+    "Postura",
+    "Nom",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=Persona dreta",
+     "Bipedestació",
+     "Dret, dempeus"
+    ],
+    [
+     "=Persona estirada que mira amunt",
+     "Decúbit supí",
+     "Estirat d'esquena"
+    ],
+    [
+     "=Persona estirada que mira avall",
+     "Decúbit pron",
+     "Estirat de panxa"
+    ],
+    [
+     "=Persona estirada de costat amb un genoll doblegat",
+     "Decúbit lateral",
+     "Estirat de costat"
+    ],
+    [
+     "=Persona estirada en un pla inclinat, amb el cap avall",
+     "Trendelemburg",
+     "Cap més avall que els peus"
+    ],
+    [
+     "=Persona mig asseguda, amb el tronc aixecat",
+     "Fowler",
+     "Tronc aixecat de 30 a 90 graus"
+    ]
+   ],
+   "trampes": [
+    "Genupectoral",
+    "Assegut a terra"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 260 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 118H250\" stroke=\"#8a8f94\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"24\" r=\"15\" fill=\"#f2b98a\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M130 46V78\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 78L120 112M130 78L141 112\" fill=\"none\" stroke=\"#444\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 50L112 76M130 50L148 76\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 260 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 118H250\" stroke=\"#8a8f94\" stroke-width=\"5\"/><circle cx=\"42\" cy=\"98\" r=\"15\" fill=\"#f2b98a\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M42 83l0 -6\" stroke=\"#333\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M66 104H140\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M146 106H232\" fill=\"none\" stroke=\"#444\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 260 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 118H250\" stroke=\"#8a8f94\" stroke-width=\"5\"/><circle cx=\"42\" cy=\"98\" r=\"15\" fill=\"#f2b98a\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M42 113l0 3\" stroke=\"#333\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M66 104H140\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M146 106H232\" fill=\"none\" stroke=\"#444\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M96 86l10 10 10-10\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"5\"/></svg>",
+    "<svg viewBox=\"0 0 260 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 118H250\" stroke=\"#8a8f94\" stroke-width=\"5\"/><circle cx=\"42\" cy=\"92\" r=\"15\" fill=\"#f2b98a\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M36 90l0 1\" stroke=\"#333\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M48 90l0 1\" stroke=\"#333\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M66 98H138\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 98L178 78L206 102\" fill=\"none\" stroke=\"#444\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M144 106H226\" fill=\"none\" stroke=\"#444\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 92L96 112\" fill=\"none\" stroke=\"#7fb0ff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 260 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 118H250\" stroke=\"#8a8f94\" stroke-width=\"5\"/><path d=\"M20 116L240 62V116Z\" fill=\"#c9ced3\"/><circle cx=\"36\" cy=\"92\" r=\"15\" fill=\"#f2b98a\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M33 78l-2 -6\" stroke=\"#333\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M58 90L132 71\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M138 70L228 47\" fill=\"none\" stroke=\"#444\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "<svg viewBox=\"0 0 260 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 118H250\" stroke=\"#8a8f94\" stroke-width=\"5\"/><path d=\"M40 40L104 114H60Z\" fill=\"#c9ced3\"/><circle cx=\"48\" cy=\"30\" r=\"15\" fill=\"#f2b98a\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M58 20l4 -4\" stroke=\"#333\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M62 48L108 100\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M112 104H222\" fill=\"none\" stroke=\"#444\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Supí, mirant amunt. Pron, panxa avall. Fowler ajuda a respirar; Trendelemburg, a la circulació.",
+   "trampa": "(81/19) Decúbit lateral esquerre: estirat sobre el costat esquerre."
+  },
+  {
+   "id": "28ana",
+   "bloc": "La valoració",
+   "titol": "Termes per localitzar lesions",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Terme",
+    "Vol dir"
+   ],
+   "files": [
+    [
+     "=Proximal",
+     "Més a prop del tronc"
+    ],
+    [
+     "=Distal",
+     "Més lluny del tronc"
+    ],
+    [
+     "=Intern",
+     "Més a prop de la línia mitjana"
+    ],
+    [
+     "=Extern",
+     "Més lluny de la línia mitjana"
+    ],
+    [
+     "=Cranial",
+     "Cap al cap"
+    ],
+    [
+     "=Caudal",
+     "Cap al còccix"
+    ],
+    [
+     "=Homolateral",
+     "Al mateix costat"
+    ],
+    [
+     "=Contralateral",
+     "Al costat oposat"
+    ]
+   ],
+   "trampes": [
+    "Més a prop del cor",
+    "Cap als dits"
+   ],
+   "truc": "Proximal, pròxim. Distal, distant.",
+   "trampa": "Dreta i esquerra són sempre les de la víctima, no les teves."
+  },
+  {
+   "id": "28eda",
+   "bloc": "La valoració",
+   "titol": "Les edats de la víctima",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Nom",
+    "Edat"
+   ],
+   "files": [
+    [
+     "=Nadó o nounat",
+     "Just després del part"
+    ],
+    [
+     "=Lactant",
+     "De 0 a 12 mesos"
+    ],
+    [
+     "=Nen",
+     "D'1 any a la pubertat"
+    ],
+    [
+     "=Adult",
+     "A partir de la pubertat"
+    ]
+   ],
+   "trampes": [
+    "De 0 a 3 anys",
+    "A partir dels 18 anys"
+   ],
+   "ic": [
+    "👶",
+    "🍼",
+    "🧒",
+    "🧑"
+   ],
+   "ordre": "De més petit a més gran",
+   "nota": "La pubertat, segons el manual, és cap als 12-14 anys."
+  },
+  {
+   "id": "28cad",
+   "bloc": "Les maniobres",
+   "titol": "La cadena de supervivència",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Baula",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Prevenir, reconèixer l'aturada i trucar al 112"
+    ],
+    [
+     "=2",
+     "RCP i desfibril·lació precoces"
+    ],
+    [
+     "=3",
+     "Suport vital avançat"
+    ],
+    [
+     "=4",
+     "Supervivència i recuperació"
+    ]
+   ],
+   "trampes": [
+    "Trasllat en helicòpter",
+    "Donar oxigen i esperar"
+   ],
+   "ic": [
+    "📞",
+    "🫀",
+    "🚑",
+    "💚"
+   ],
+   "ordre": "En ordre d'actuació",
+   "truc": "Trucar, comprimir, especialistes, recuperar.",
+   "trampa": "Els bombers participen sobretot en les dues primeres baules."
+  },
+  {
+   "id": "28rcp",
+   "bloc": "Les maniobres",
+   "titol": "Xifres de la RCP",
+   "p": "24-25",
+   "tipus": "taula",
+   "cols": [
+    "Dada",
+    "Xifra"
+   ],
+   "files": [
+    [
+     "=Compressions i ventilacions",
+     "30:2"
+    ],
+    [
+     "=Ritme de compressions per minut",
+     "100–120"
+    ],
+    [
+     "=Profunditat en un adult",
+     "5–6 cm"
+    ],
+    [
+     "=Ventilacions inicials en nens i ofegats",
+     "5"
+    ],
+    [
+     "=RCP abans d'anar a buscar ajuda, si estàs sol amb un nen",
+     "1 minut"
+    ],
+    [
+     "=RCP entre anàlisis del DEA",
+     "2 minuts"
+    ]
+   ],
+   "trampes": [
+    "15:2",
+    "60–80",
+    "3–4 cm"
+   ],
+   "ic": [
+    "🔁",
+    "🥁",
+    "📏",
+    "👶",
+    "⏱️",
+    "⚡"
+   ],
+   "trampa": "Mentre es posen els pegats del DEA no s'aturen les compressions. Només es para quan analitza o descarrega."
+  },
+  {
+   "id": "28ova",
+   "bloc": "Les maniobres",
+   "titol": "Ennuegament (OVACE)",
+   "p": "22-23",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=Pot tossir amb força",
+     "Animar-lo a tossir"
+    ],
+    [
+     "=No pot tossir",
+     "5 cops a l'esquena i 5 compressions abdominals"
+    ],
+    [
+     "=Perd la consciència",
+     "RCP 30:2"
+    ],
+    [
+     "=Lactant",
+     "5 cops a l'esquena i 5 compressions toràciques"
+    ],
+    [
+     "=Embarassada o persona amb obesitat",
+     "Compressions toràciques, sense Heimlich"
+    ]
+   ],
+   "trampes": [
+    "Donar-li aigua",
+    "Buscar l'objecte amb els dits"
+   ],
+   "ic": [
+    "😷",
+    "🫢",
+    "😵",
+    "👶",
+    "🤰"
+   ],
+   "truc": "Primer esquena, després panxa: 5 i 5, alternant.",
+   "trampa": "Als lactants, mai compressions abdominals. Dels objectes, només es treu el que es veu."
+  },
+  {
+   "id": "28hem",
+   "bloc": "Les maniobres",
+   "titol": "Control d'hemorràgies",
+   "p": "21",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Pressió directa sobre la ferida"
+    ],
+    [
+     "=2",
+     "Embenat estàndard i pressió manual"
+    ],
+    [
+     "=3",
+     "Embenat compressiu, un cop controlada"
+    ],
+    [
+     "=4",
+     "Torniquet, si és una extremitat i no para"
+    ]
+   ],
+   "trampes": [
+    "Elevar l'extremitat",
+    "Comprimir l'artèria proximal"
+   ],
+   "ic": [
+    "✋",
+    "🩹",
+    "🎗️",
+    "⛓️"
+   ],
+   "ordre": "En ordre d'actuació",
+   "truc": "La gasa que toca la ferida no es treu mai: s'hi afegeixen capes, i es compten o es guarden.",
+   "trampa": "Elevar l'extremitat i comprimir l'artèria ja no són tècniques prioritàries. El torniquet va a 5 cm de la ferida, mai sobre una articulació, i amb l'hora apuntada."
+  },
+  {
+   "id": "28via",
+   "bloc": "Les maniobres",
+   "titol": "Obrir la via aèria",
+   "p": "22-25",
+   "tipus": "taula",
+   "cols": [
+    "Víctima",
+    "Maniobra"
+   ],
+   "files": [
+    [
+     "=Inconscient sense trauma",
+     "Front-mentó"
+    ],
+    [
+     "=Inconscient amb trauma",
+     "Tracció mandibular"
+    ],
+    [
+     "=Lactant",
+     "Cap en posició neutra"
+    ],
+    [
+     "=Nen",
+     "Cap lleugerament estès"
+    ],
+    [
+     "=Inconscient que respira, sense trauma",
+     "Posició lateral de seguretat"
+    ]
+   ],
+   "trampes": [
+    "Heimlich",
+    "Cap flexionat cap endavant"
+   ],
+   "ic": [
+    "😴",
+    "🤕",
+    "👶",
+    "🧒",
+    "🛌"
+   ],
+   "trampa": "La via aèria sempre és el primer, encara que calgui moure el coll: la vida per sobre de la qualitat de vida."
+  },
+  {
+   "id": "28cre",
+   "bloc": "Les maniobres",
+   "titol": "Les cremades",
+   "p": "26-27",
+   "tipus": "taula",
+   "cols": [
+    "Grau",
+    "Com és",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=Primer",
+     "Vermellor i dolor",
+     "Aigua freda uns minuts i apòsit no adherent"
+    ],
+    [
+     "=Segon",
+     "Butllofes",
+     "No rebentar-les, netejar i apòsit no adherent"
+    ],
+    [
+     "=Tercer",
+     "Pell blanca, negra o carbonitzada",
+     "Gasa estèril, sense aplicar-hi res"
+    ]
+   ],
+   "trampes": [
+    "Rebentar les butllofes i desinfectar",
+    "Picor sense canvi de color"
+   ],
+   "ks": [
+    2,
+    8,
+    9
+   ],
+   "ordre": "De menys a més greu",
+   "trampa": "Ni gel, ni cremes, ni olis. Amb el pacient, vigila la hipotèrmia."
+  },
+  {
+   "id": "28tem",
+   "bloc": "Les maniobres",
+   "titol": "Hipotèrmia i cop de calor",
+   "p": "27-28",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Hipotèrmia",
+    "Cop de calor"
+   ],
+   "files": [
+    [
+     "=Temperatura",
+     "Menys de 35 °C",
+     "Més de 40 °C"
+    ],
+    [
+     "=Primer",
+     "Treure'l del fred i la roba humida",
+     "Portar-lo a l'ombra"
+    ],
+    [
+     "=Com es tracta",
+     "Escalfar a poc a poc",
+     "Refredar aixelles, engonals i coll"
+    ],
+    [
+     "=Compte amb",
+     "Els moviments bruscos: arítmies",
+     "Les convulsions"
+    ]
+   ],
+   "trampes": [
+    "Fregues amb alcohol",
+    "Menys de 30 °C"
+   ],
+   "ic": [
+    "🌡️",
+    "🏃",
+    "🧣",
+    "⚠️"
+   ],
+   "trampa": "En cap dels dos casos es donen begudes si la víctima no està ben conscient."
+  },
+  {
+   "id": "28mob",
+   "bloc": "Les maniobres",
+   "titol": "Mobilitzar la víctima",
+   "p": "28-29",
+   "tipus": "taula",
+   "cols": [
+    "Tècnica",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Pont",
+     "3 rescatadors que aixequen"
+    ],
+    [
+     "=Pont millorat",
+     "4 rescatadors, si hi ha sospita vertebral"
+    ],
+    [
+     "=Volteig en bloc",
+     "Girar-lo de costat sense torsions"
+    ],
+    [
+     "=Llitera de cullera",
+     "S'obre i es tanca per sota"
+    ],
+    [
+     "=Fusta espinal",
+     "Taula rígida amb aranya i dama d'Elx"
+    ]
+   ],
+   "trampes": [
+    "2 rescatadors, si va conscient",
+    "S'infla al voltant del cos"
+   ],
+   "ic": [
+    "🌉",
+    "🏗️",
+    "🔄",
+    "🥄",
+    "🪵"
+   ],
+   "truc": "A tots dos ponts, a més, cal algú que hi posi la fusta a sota.",
+   "trampa": "Mana una sola persona, la que és al cap, i es manté l'eix cap-tronc-extremitats."
+  },
+  {
+   "id": "28pic",
+   "bloc": "Les maniobres",
+   "titol": "Picades i mossegades",
+   "p": "27",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=Abella o vespa",
+     "Treure el fibló sense esprémer i posar-hi fred"
+    ],
+    [
+     "=Paparra",
+     "Pinces fines i estirar suau, sense girar"
+    ],
+    [
+     "=Gos, serp o rosegador",
+     "Consulta urgent per a les profilaxis"
+    ]
+   ],
+   "trampes": [
+    "Tallar i xuclar",
+    "Posar un torniquet"
+   ],
+   "ic": [
+    "🐝",
+    "🕷️",
+    "🐍"
+   ],
+   "truc": "En tots els casos, primer aigua i sabó."
+  }
+ ]
+}
