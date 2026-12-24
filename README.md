@@ -3,6 +3,7 @@
 Aplicació web per estudiar taules, organigrames, números i codis de l'oposició de Bomber/a de la Generalitat de Catalunya. Complementa Test Bombers.
 
 - Tries el tema, la làmina i el nivell: mirar, arrossegar, arrossegar amb trampes o escriure.
+- L'apartat «Errors» mostra, per temes, les caselles fallades l'últim cop i enllaça a la làmina.
 - Les estadístiques diuen quines làmines i caselles fallen més, i permeten repassar només aquestes.
 - El progrés es desa al navegador i, si es connecta, a Google Drive.
 

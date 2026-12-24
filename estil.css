@@ -151,3 +151,5 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .brand svg{flex:none}.hdr-r{gap:8px!important}
 @media(display-mode:standalone){html,body{overscroll-behavior-y:contain}}
 .trucs{align-items:flex-start}.trucs h3{font-size:20px;margin:3px 0 8px}.trucs ul{margin:0;padding:0;list-style:none}.trucs li{padding:8px 0;border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}.trucs li:last-child{padding-bottom:0}
+.nerr{display:inline-block;min-width:22px;margin-left:7px;padding:0 6px;border-radius:11px;background:#ffd100;color:#1b1617;font-size:13px;line-height:22px}.nerr[hidden]{display:none}
+.errl{margin-bottom:12px}.errl ul{list-style:none;margin:10px 0 14px;padding:0}.errl li{display:flex;flex-direction:column;gap:2px;padding:9px 0;border-top:1px solid var(--line);line-height:1.35}.errl li small{color:var(--mute);font-size:14px}.errl li b{color:var(--ok);font-weight:600}.errl .teva{font-size:15px;color:var(--ko)}.errl .acc .btn{flex:1}

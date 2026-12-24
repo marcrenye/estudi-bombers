@@ -89,7 +89,8 @@ const col=p=>p==null?"var(--mute)":p>=85?"var(--ok)":p>=60?"var(--mid)":"var(--k
 
 /* ---------- VISTES ---------- */
 const app=$("#app"),bar=$("#bar");
-function pestanya(v){vista=v;run=null;confirma=false;$$("button.tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));bar.hidden=true;document.body.classList.remove("fent","lat");document.body.style.paddingBottom="";$("#syncTop").hidden=false;v==="estudi"?vEstudi():vStats();scrollTo(0,0)}
+function pestanya(v){vista=v;run=null;confirma=false;$$("button.tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));bar.hidden=true;document.body.classList.remove("fent","lat");document.body.style.paddingBottom="";$("#syncTop").hidden=false;mostraVista();scrollTo(0,0)}
+function mostraVista(){({estudi:vEstudi,errors:vErrors,stats:vStats})[vista]();comptaErrors()}
 /* Llista de temes: grups, ordre i sentit (es recorden al dispositiu) */
 const GRUPS=[["molt","Molt vàlids"],["mig","Mig vàlids"],["poc","No recomanats"]];
 const ORDRES={tema:["Número de tema","De l'1 al 34","Del 34 a l'1"],pes:["Pes a l'examen","De menys a més preguntat","De més a menys preguntat"],feina:["Treballat","De menys a més treballat","De més a menys treballat"]};
@@ -141,6 +142,27 @@ function vStats(){
   ${pitjors.length?`<section class="card sec"><h2>Caselles que més falles</h2>${pitjors.slice(0,20).map(o=>`<div class="srow"><div class="sn"><b>${esc(o.x.t)}</b><span class="hint">${esc(o.x.cami||"")}. ${esc(o.l.titol)}</span></div><strong style="color:${col(o.p)}">${o.e} de ${o.h.length}</strong></div>`).join("")}<p class="hint">El número són les vegades que l'has fallada. Una casella deixa de ser fluixa quan l'encertes dues vegades seguides.</p></section>`:""}
   <button class="btn s" id="clr">${confirma?"Segur? Prem un altre cop per esborrar":"Esborra les estadístiques"}</button>`;
   $("#clr").onclick=()=>{if(!confirma){confirma=true;vStats();return}confirma=false;store.clr=Date.now();store.runs=[];save();vStats()};
+  lligaLams();
+}
+/* ---------- ERRORS: només per veure'ls. Hi són les caselles que vas fallar l'últim cop que les vas fer ---------- */
+let errTema=0;
+function errorsActuals(){
+  const u=new Map();for(const r of runs()){r.ok.forEach(i=>u.delete(i));r.ko.forEach(i=>u.set(i,r))}
+  return TEMES.map(T=>({T,L:T.lamines.map(l=>({l,E:l.items.filter(x=>u.has(x.id)).map(x=>({x,r:u.get(x.id)}))})).filter(o=>o.E.length)})).filter(o=>o.L.length).map(o=>({...o,n:o.L.reduce((a,b)=>a+b.E.length,0)}));
+}
+function comptaErrors(){const n=errorsActuals().reduce((a,o)=>a+o.n,0),b=$("#nErr");if(b){b.textContent=n;b.hidden=!n}}
+function vErrors(){
+  const T=errorsActuals(),tot=T.reduce((a,o)=>a+o.n,0);
+  if(!tot){app.innerHTML=`<div class="card empty">${runs().length?"Ara mateix no tens cap error pendent.":"Encara no hi ha errors. Quan corregeixis una làmina, aquí veuràs les caselles que has fallat."}</div>`;return}
+  if(!T.some(o=>o.T.tema===errTema))errTema=0;
+  const dia=t=>new Date(t).toLocaleDateString("ca-ES",{day:"numeric",month:"short"});
+  const fila=({x,r},l)=>{const v=r.v?.[x.id];
+    return l.tipus==="calcul"?`<li>${esc(x.t)}</li>`:`<li><small>${esc(x.cami||l.titol)}</small><b>${esc(x.t)}</b>${r.v?`<span class="teva">${v?`Vas posar: <s>${esc(v)}</s>`:"La vas deixar buida"}</span>`:""}</li>`};
+  app.innerHTML=`<div class="card ord"><div class="ordf"><span>Tema</span><div class="tria" role="group" aria-label="Filtra per tema"><button data-et="0" aria-pressed="${!errTema}">Tots (${tot})</button>${T.map(o=>`<button data-et="${o.T.tema}" aria-pressed="${errTema===o.T.tema}" title="${esc(o.T.titol)}">${o.T.tema} (${o.n})</button>`).join("")}</div></div><p class="hint">Les caselles que vas fallar l'últim cop. Quan n'encertes una, surt de la llista.</p></div>`+
+  T.filter(o=>!errTema||o.T.tema===errTema).map(o=>`<section class="sec"><h2>Tema ${o.T.tema} · ${esc(o.T.titol)}</h2>${o.L.map(({l,E})=>{const u=E.reduce((a,e)=>e.r.t>a.t?e.r:a,E[0].r);
+    return `<article class="card errl"><h3>${esc(l.titol)}</h3><p class="hint">${E.length} error${E.length===1?"":"s"} · ${nomNiv(l,u.n)} · ${dia(u.t)} · pàg. ${l.p}</p><ul>${E.map(e=>fila(e,l)).join("")}</ul><div class="acc"><button class="btn s" data-l="${l.id}" data-n="0">Obre la làmina</button><button class="btn s" data-er="${l.id}" data-n="${u.n}">Repeteix ${E.length===1?"l'error":`els ${E.length} errors`}</button></div></article>`}).join("")}</section>`).join("");
+  $$("[data-et]").forEach(b=>b.onclick=()=>{errTema=+b.dataset.et;vErrors()});
+  $$("[data-er]").forEach(b=>b.onclick=()=>{const o=T.flatMap(o=>o.L).find(o=>o.l.id===b.dataset.er);comenca(o.l,+b.dataset.n,o.E.map(e=>e.x.id))});
   lligaLams();
 }
 /* ---------- EXERCICI ---------- */
@@ -248,9 +270,11 @@ function corregeix(){
   const l=run.l,r=l.tipus==="arbre"?encaixa(l.nodes,l.nodes).m:l.tipus==="calcul"?l.items.filter(obert).map(x=>{const v=llegeix(run.val[x.id]||""),e=run.prob[x.id].r;return[x,x,Math.abs(v-e)<=Math.max(Math.abs(e)*.015,.006)]}):l.items.filter(obert).map(x=>[x,x,igual(run.val[x.id],x)]);
   run.fet=new Map(r.map(([s,x,ok])=>[s.id,{x,ok}]));
   run.reg={t:Date.now(),l:l.id,n:run.niv,ok:r.filter(q=>q[2]).map(q=>q[1].id),ko:r.filter(q=>!q[2]).map(q=>q[1].id)};if(run.parcial)run.reg.p=1;
-  store.runs.push(run.reg);save();vRun();scrollTo(0,0);
+  /* què s'havia posat a cada casella fallada, per veure-ho a «Errors» */
+  if(run.reg.ko.length)run.reg.v=Object.fromEntries(r.filter(q=>!q[2]&&run.val[q[0].id]).map(q=>[q[1].id,run.val[q[0].id]]));
+  store.runs.push(run.reg);save();comptaErrors();vRun();scrollTo(0,0);
 }
-function daBona(id){const r=run.fet.get(id);r.ok=true;run.reg.ko=run.reg.ko.filter(i=>i!==r.x.id);run.reg.ok.push(r.x.id);save();const y=scrollY;vRun();scrollTo(0,y)}
+function daBona(id){const r=run.fet.get(id);r.ok=true;run.reg.ko=run.reg.ko.filter(i=>i!==r.x.id);run.reg.ok.push(r.x.id);if(run.reg.v)delete run.reg.v[r.x.id];save();comptaErrors();const y=scrollY;vRun();scrollTo(0,y)}
 
 /* ---------- SINCRONITZACIÓ AMB GOOGLE DRIVE (mateixa carpeta oculta que Test Bombers, un altre fitxer) ---------- */
 const CLIENT_ID="351666353815-u6rpkdh4glnajjkt2bhn58joq76dkcs1.apps.googleusercontent.com",SCOPE="https://www.googleapis.com/auth/drive.appdata",FNAME="estudi-progres.json",DRV="https://www.googleapis.com/drive/v3/files",UPL="https://www.googleapis.com/upload/drive/v3/files";
@@ -273,7 +297,7 @@ async function push(){const body=JSON.stringify(store),id=await findFile();
   fileId=(await(await api(UPL+"?uploadType=multipart&fields=id",{method:"POST",headers:{"Content-Type":"multipart/related; boundary="+b},body:mp})).json()).id}
 async function syncNow(){if(busy||!tokenOk())return;busy=true;setSync("");
   try{const id=await findFile();if(id){store=fusiona(store,await(await api(DRV+"/"+id+"?alt=media")).json());desa()}
-    await push();sync.last=Date.now();saveSync();if(!run)vista==="estudi"?vEstudi():vStats()}
+    await push();sync.last=Date.now();saveSync();if(!run)mostraVista()}
   catch(e){syncMsg=e?.message==="401"?"Sessió caducada: torna a sincronitzar":"Error en sincronitzar"}
   finally{busy=false;setSync(syncMsg)}}
 const connect=()=>getToken(sync.linked?"":"consent").then(()=>{sync.linked=true;saveSync();return syncNow()}).catch(()=>setSync("No s'ha pogut connectar"));
