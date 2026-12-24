@@ -157,3 +157,6 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .ptp{flex:none;text-align:center;line-height:1.1}.ptp b{display:block;font:700 32px/1 "Barlow Condensed",Barlow,sans-serif}.ptp small{color:var(--mute);font-size:14px}
 .nivs{grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr) minmax(0,.95fr) minmax(0,1fr)}.torna{flex:none;white-space:nowrap}
 .vegades{margin:4px 0 0;font-size:14px;font-weight:600}.vegades.cap0{color:var(--mute);font-weight:400}
+/* làmines amb errors: cercle vermell amb el número i vora vermella */
+.lam.amberr{position:relative;border-color:#d3122e;box-shadow:inset 0 0 0 1.5px #d3122e}.lam.amberr h3{padding-right:44px}
+.cerr{position:absolute;top:12px;right:12px;min-width:36px;height:36px;padding:0 8px;border-radius:18px;display:grid;place-items:center;background:#d3122e;color:#fff;font:700 21px/1 "Barlow Condensed",Barlow,sans-serif}
