@@ -92,6 +92,18 @@ table .fixa,table .forat{padding:7px 9px;font-size:15px}table .fixa:not(.resp){b
 .ar .ar>li.amb{padding-top:12px}.ar .ar>li.amb::before{top:58px}.ar .ar>li.amb:last-child::after{top:61px}
 .n0>li.amb::before{left:50%;height:13px}.n0>li.amb>.pista{text-align:center;font-size:21px;margin-bottom:4px}
 .truc p{margin:0}.truc p+p{margin-top:5px}.trampa{background:var(--kobg)}
+/* Dibuixos, barres i càlculs */
+:root{--k0:light-dark(#1f5fbf,#7fb0ff);--k8:light-dark(#c62828,#ff8a80);--k9:light-dark(#5d4037,#d7b8ab)}
+.dib{margin-bottom:12px;padding:10px}.dib svg{display:block;width:100%;max-width:520px;margin:auto;font-family:Barlow,system-ui,sans-serif}
+.barres{display:grid;gap:10px}.barres section{border:2px solid var(--c);border-radius:12px;overflow:hidden;background:color-mix(in srgb,var(--c) 8%,var(--card));display:grid;grid-template-columns:170px 1fr;align-items:stretch}
+.barres h3{background:var(--c);color:#fff;font-size:19px;padding:10px 12px;display:flex;align-items:center;grid-row:1}.barres .cs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:8px}.barres small{display:block;font-size:13px;color:var(--mute);line-height:1.2}
+.barres .fixa{background:none;font-weight:600}.barres .forat:not(.ok,.ko,.sobre){background:var(--card)}
+.rang{grid-column:1/-1;height:16px;background:var(--line);position:relative}.rang i{position:absolute;inset-block:0;background:var(--c)}
+.eix{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+.formules p{margin:0 0 6px;padding:9px 14px;border-radius:8px;background:var(--sel);font-weight:600}
+.prob{border-left:5px solid var(--c);padding:4px 0 4px 14px;margin-top:16px}.prob p{margin:0 0 8px}.prob label{display:flex;align-items:center;gap:10px;font-weight:600}.prob input.forat{width:170px;font-size:18px}
+.sol{padding:9px 12px;border-radius:8px;background:light-dark(#f1edea,#2a2627);font-weight:500}.sol.ok{background:var(--okbg)}.sol.ko{background:var(--kobg)}.sol s,.sol em{color:var(--ko)}
+@media(max-width:680px){.barres section{grid-template-columns:1fr}}
 /* PC: les fitxes van a la dreta, i el tauler queda sencer a l'esquerra */
 @media(min-width:1000px) and (orientation:landscape){
 .lat main{max-width:none;padding-right:404px}
@@ -117,3 +129,4 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .temac .tt{flex:1;min-width:0}.temac .tt b{display:block;font-size:18px;line-height:1.25}
 .temac .tt small{display:block;color:var(--mute);font-size:14px;margin-top:3px}.temac .tt em{font-style:normal;color:var(--ko);font-weight:600}
 .temac .tp{font:700 22px/1 "Barlow Condensed",sans-serif}.temac .ta{font-size:26px;color:var(--mute)}
+.taula :is(.barres,.mapa,.escala) .forat{height:auto}

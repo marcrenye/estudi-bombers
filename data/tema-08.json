@@ -1,0 +1,1301 @@
+{
+ "tema": 8,
+ "titol": "Teoria del foc i agents extintors",
+ "icones": {
+  "Tèrmiques": "🌡️",
+  "Mecàniques": "⚙️",
+  "Elèctriques": "⚡",
+  "Químiques": "🧪",
+  "Fonts d'ignició": "🔥",
+  "Puja (< 1)": "⬆️",
+  "Es barreja (≈ 1)": "↔️",
+  "Baixa (> 1)": "⬇️",
+  "Densitat respecte de l'aire (aire = 1)": "🎈",
+  "Flames obertes": "🕯️",
+  "Materials incandescents": "🚬",
+  "Superfícies calentes": "♨️",
+  "Soldadura i oxitall": "👨‍🏭",
+  "Radiació solar i llamps": "☀️",
+  "Fricció i fregament": "🛞",
+  "Guspires per impacte": "🪚",
+  "Sobrecàrregues i curtcircuits": "🔌",
+  "Arcs voltaics": "⚡",
+  "Reaccions exotèrmiques": "⚗️",
+  "Combustió espontània": "🌾",
+  "Descomposició tèrmica": "🪵",
+  "Falta d'oxigen": "💨"
+ },
+ "lamines": [
+  {
+   "id": "8tet",
+   "bloc": "El foc",
+   "titol": "El tetraedre i com s'apaga",
+   "p": "8 i 26-27",
+   "tipus": "taula",
+   "cols": [
+    "Costat del foc",
+    "Tècnica d'extinció",
+    "Com es fa"
+   ],
+   "files": [
+    [
+     "=Combustible",
+     {
+      "t": "Inanició",
+      "alt": [
+       "Separació",
+       "Eliminació"
+      ]
+     },
+     "Retirar o separar el material"
+    ],
+    [
+     "=Comburent",
+     "Sufocació",
+     "Baixar l'oxigen per sota del 16 %"
+    ],
+    [
+     "=Calor",
+     "Refredament",
+     "Absorbir la calor amb aigua"
+    ],
+    [
+     "=Reacció en cadena",
+     {
+      "t": "Inhibició",
+      "alt": [
+       "Interrupció química"
+      ]
+     },
+     "Bloquejar els radicals lliures"
+    ]
+   ],
+   "trampes": [
+    "Dilució",
+    "Dispersar els fums"
+   ],
+   "ic": [
+    "🪵",
+    "💨",
+    "🌡️",
+    "🔗"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 210\" role=\"img\" aria-label=\"Tetraedre del foc\"><path d=\"M210 22 L62 172 H358 Z\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"210\" cy=\"122\" r=\"37\" fill=\"#7a3db8\"/><g font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"210\" y=\"117\" fill=\"#fff\" font-size=\"14\">reacció</text><text x=\"210\" y=\"135\" fill=\"#fff\" font-size=\"14\">en cadena</text><text x=\"300\" y=\"42\" fill=\"var(--k8)\">Calor</text><text x=\"72\" y=\"200\" fill=\"var(--k9)\">Combustible</text><text x=\"350\" y=\"200\" fill=\"var(--k0)\">Comburent</text></g></svg>",
+   "truc": [
+    "N'hi ha prou de treure un sol costat per apagar el foc.",
+    "Sense menjar: inanició. Sense aire: sufocació."
+   ],
+   "trampa": "El triangle té 3 costats. El quart, la reacció en cadena, només és al tetraedre."
+  },
+  {
+   "id": "8pts",
+   "bloc": "El foc",
+   "titol": "Punts d'inflamació, combustió i autoignició",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Punt",
+    "Què passa",
+    "Font externa",
+    "A què s'aplica"
+   ],
+   "files": [
+    [
+     "=Inflamació",
+     "La flama dura un moment",
+     "Sí",
+     "Sòlids i líquids"
+    ],
+    [
+     "=Combustió",
+     "La flama continua",
+     "Sí",
+     "Sòlids i líquids"
+    ],
+    [
+     "=Autoignició",
+     "S'encén sol",
+     "No",
+     "Sòlids, líquids i gasos"
+    ]
+   ],
+   "trampes": [
+    "Només líquids",
+    "S'apaga sol"
+   ],
+   "disseny": "escala",
+   "ic": [
+    "✨",
+    "🔥",
+    "💥"
+   ],
+   "truc": "De menys a més temperatura. Entre inflamació i combustió només hi ha uns pocs graus; l'autoignició és molt més alta."
+  },
+  {
+   "id": "8tem",
+   "bloc": "El foc",
+   "titol": "Temperatures de sòlids i líquids (°C)",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Substància",
+    "Inflamació",
+    "Autoignició"
+   ],
+   "files": [
+    [
+     "=Gasolina",
+     "< –20",
+     "≈ 220"
+    ],
+    [
+     "=Acetona",
+     "–19",
+     "465"
+    ],
+    [
+     "=Alcohol etílic",
+     "12",
+     "370"
+    ],
+    [
+     "=Aiguarràs",
+     "35",
+     "253"
+    ],
+    [
+     "=Gasoil",
+     "60",
+     "220–300"
+    ],
+    [
+     "=Fusta de pi",
+     "225",
+     "280"
+    ],
+    [
+     "=Polietilè",
+     "340",
+     "350"
+    ],
+    [
+     "=Poliestirè",
+     "345",
+     "490"
+    ]
+   ],
+   "trampes": [
+    "0",
+    "180",
+    "540"
+   ],
+   "ic": [
+    "⛽",
+    "💅",
+    "🍸",
+    "🖌️",
+    "🚛",
+    "🌲",
+    "🛍️",
+    "🥤"
+   ],
+   "truc": "Estan ordenades per punt d'inflamació: com més baix, més fàcil d'encendre.",
+   "trampa": "La gasolina s'inflama a menys de –20 °C, però s'autoencén a 220: molt abans que l'alcohol (370) o l'acetona (465)."
+  },
+  {
+   "id": "8tga",
+   "bloc": "El foc",
+   "titol": "Autoignició dels gasos (°C)",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Gas",
+    "Autoignició"
+   ],
+   "files": [
+    [
+     "=Acetilè",
+     "350"
+    ],
+    [
+     "=Butà",
+     "360"
+    ],
+    [
+     "=Etilè",
+     "425"
+    ],
+    [
+     "=Propà",
+     "465"
+    ],
+    [
+     "=Metà",
+     "540"
+    ],
+    [
+     "=Hidrogen",
+     "560"
+    ]
+   ],
+   "trampes": [
+    "220",
+    "600"
+   ],
+   "truc": "Els gasos no tenen punt d'inflamació ni de combustió: ja són vapor. Butà, propà i metà van de menys a més."
+  },
+  {
+   "id": "8lim",
+   "bloc": "El foc",
+   "titol": "Límits d'inflamabilitat (% en aire)",
+   "p": "12",
+   "tipus": "taula",
+   "cols": [
+    "Substància",
+    "LII",
+    "LSI",
+    "Rang"
+   ],
+   "files": [
+    [
+     "=Hidrogen",
+     "4",
+     "75",
+     "71"
+    ],
+    [
+     "=Monòxid de carboni",
+     "12,5",
+     "74",
+     "61,5"
+    ],
+    [
+     "=Metà",
+     "5",
+     "15",
+     "10"
+    ],
+    [
+     "=Propà",
+     "2,1",
+     "9,5",
+     "7,4"
+    ],
+    [
+     "=Butà",
+     "1,8",
+     "8,4",
+     "6,6"
+    ],
+    [
+     "=Gasolina",
+     "1,4",
+     "7,6",
+     "6,2"
+    ]
+   ],
+   "trampes": [
+    "21",
+    "3",
+    "16"
+   ],
+   "disseny": "barres",
+   "truc": [
+    "Rang = LSI − LII. Com més ample, més perill: l'hidrogen guanya de molt.",
+    "Per LII, de menys a més: gasolina, butà, propà, hidrogen, metà i CO."
+   ],
+   "trampa": "(81/25) El LII més alt és el del CO (12,5 %)."
+  },
+  {
+   "id": "8den",
+   "bloc": "El foc",
+   "titol": "On va cada gas?",
+   "p": "13",
+   "tipus": "arbre",
+   "arrel": "Densitat respecte de l'aire (aire = 1)",
+   "nodes": [
+    {
+     "t": "Puja (< 1)",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Hidrogen"
+      },
+      {
+       "t": "Metà"
+      }
+     ],
+     "k": 0
+    },
+    {
+     "t": "Es barreja (≈ 1)",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Monòxid de carboni",
+       "alt": [
+        "CO"
+       ]
+      }
+     ],
+     "k": 7
+    },
+    {
+     "t": "Baixa (> 1)",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Propà"
+      },
+      {
+       "t": "Butà"
+      },
+      {
+       "t": "Vapors de gasolina"
+      },
+      {
+       "t": "Acetona"
+      },
+      {
+       "t": "Toluè"
+      }
+     ],
+     "k": 2
+    }
+   ],
+   "trampes": [
+    "Aire"
+   ],
+   "truc": "Pugen els dos més lleugers, hidrogen i metà. Baixen el propà, el butà i els vapors dels líquids, que s'acumulen a soterranis i fosses."
+  },
+  {
+   "id": "8dev",
+   "bloc": "El foc",
+   "titol": "Densitats dels vapors (aire = 1)",
+   "p": "13",
+   "tipus": "taula",
+   "cols": [
+    "Gas o vapor",
+    "Densitat"
+   ],
+   "files": [
+    [
+     "=Hidrogen",
+     "0,07"
+    ],
+    [
+     "=Metà",
+     "0,55"
+    ],
+    [
+     "=Monòxid de carboni",
+     "0,97"
+    ],
+    [
+     "=Propà",
+     "1,55"
+    ],
+    [
+     "=Butà",
+     "2,0"
+    ],
+    [
+     "=Acetona",
+     "2,0"
+    ],
+    [
+     "=Toluè",
+     "3,1"
+    ],
+    [
+     "=Gasolina",
+     "3–4"
+    ]
+   ],
+   "trampes": [
+    "1,2",
+    "0,79"
+   ],
+   "truc": "El butà pesa el doble que l'aire i el metà, la meitat.",
+   "trampa": "(81/24) De més dens a menys: butà, propà, aire i gas natural."
+  },
+  {
+   "id": "8oxi",
+   "bloc": "El foc",
+   "titol": "Què passa segons l'oxigen",
+   "p": "14, 16 i 34",
+   "tipus": "taula",
+   "cols": [
+    "Oxigen a l'aire",
+    "Què passa"
+   ],
+   "files": [
+    [
+     "=5–8 %",
+     "Brases sense flama, risc de backdraft"
+    ],
+    [
+     "=10–12,5 %",
+     "Apaga el foc i encara s'hi pot evacuar"
+    ],
+    [
+     "=≈ 14 %",
+     "La flama s'extingeix"
+    ],
+    [
+     "=16 %",
+     "Mínim per mantenir la majoria de focs"
+    ],
+    [
+     "=21 %",
+     "Aire normal"
+    ],
+    [
+     "=24 %",
+     "Crema el doble de ràpid"
+    ],
+    [
+     "=40 %",
+     "Crema 4 vegades més ràpid"
+    ]
+   ],
+   "trampes": [
+    "Crema 10 vegades més ràpid",
+    "No hi ha cap risc"
+   ],
+   "disseny": "escala",
+   "trampa": "Que no hi hagi flama no vol dir que estigui apagat: amb un 5–8 % encara hi pot haver brases."
+  },
+  {
+   "id": "8com",
+   "bloc": "El foc",
+   "titol": "Combustió segons la velocitat",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Velocitat",
+    "Com es reconeix"
+   ],
+   "files": [
+    [
+     "=Lenta",
+     "Molt baixa",
+     "Sense flama visible: brasa, cigarreta"
+    ],
+    [
+     "=Ràpida",
+     "Moderada",
+     "Amb flama: el foc de sempre"
+    ],
+    [
+     "=Deflagració",
+     "Més d'1 m/s, subsònica",
+     "Pressió notable, sense ona de xoc"
+    ],
+    [
+     "=Detonació",
+     "Supersònica",
+     "Ona de xoc destructiva"
+    ]
+   ],
+   "trampes": [
+    "Més de 100 m/s, subsònica",
+    "Es fonen metalls"
+   ],
+   "disseny": "escala",
+   "ic": [
+    "🚬",
+    "🔥",
+    "💨",
+    "💥"
+   ],
+   "truc": "Deflagració i detonació són explosions. La detonació trona: va més de pressa que el so."
+  },
+  {
+   "id": "8cvi",
+   "bloc": "El foc",
+   "titol": "Combustió completa i incompleta",
+   "p": "7-8",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Completa",
+    "Incompleta"
+   ],
+   "files": [
+    [
+     "=Oxigen",
+     "Suficient",
+     "Insuficient"
+    ],
+    [
+     "=Flama",
+     "Blava i estable",
+     "Taronja o groga"
+    ],
+    [
+     "=Productes",
+     "CO₂ i aigua",
+     "CO i sutge"
+    ],
+    [
+     "=Energia",
+     "Màxima",
+     "Menys"
+    ]
+   ],
+   "trampes": [
+    "Vermella i estable",
+    "Nitrogen"
+   ],
+   "ic": [
+    "💨",
+    "🔥",
+    "🧪",
+    "⚡"
+   ],
+   "truc": "Blava, bona. Groga, tòxica: fa CO."
+  },
+  {
+   "id": "8bvf",
+   "bloc": "El foc",
+   "titol": "Backdraft i flashover",
+   "p": "22-23",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Backdraft",
+    "Flashover"
+   ],
+   "files": [
+    [
+     "=Què el provoca",
+     "L'entrada d'aire",
+     "La calor i la radiació"
+    ],
+    [
+     "=Ventilació",
+     "Limitada",
+     "Bona o limitada"
+    ],
+    [
+     "=Què s'encén",
+     "Els gasos acumulats",
+     "Totes les superfícies alhora"
+    ],
+    [
+     "=Com és",
+     "Explosió cap a l'obertura",
+     "L'incendi passa a total"
+    ],
+    [
+     "=Senyals",
+     "Fum marró o groc que pulsa",
+     "=—"
+    ]
+   ],
+   "trampes": [
+    "El vent exterior",
+    "Només el sostre"
+   ],
+   "ic": [
+    "❓",
+    "🪟",
+    "🔥",
+    "💥",
+    "👀"
+   ],
+   "truc": "Back: el foc torna enrere cap a la porta quan hi entra aire. Flash: tot s'encén de cop.",
+   "trampa": "El flashover és un fenomen tèrmic. El que depèn de la falta d'oxigen és el backdraft."
+  },
+  {
+   "id": "8pci",
+   "bloc": "El foc",
+   "titol": "Poder calorífic (MJ/kg)",
+   "p": "14",
+   "tipus": "taula",
+   "cols": [
+    "Combustible",
+    "PCI"
+   ],
+   "files": [
+    [
+     "=Hidrogen",
+     "120"
+    ],
+    [
+     "=Metà",
+     "50"
+    ],
+    [
+     "=Propà",
+     "46,3"
+    ],
+    [
+     "=Butà",
+     "45,7"
+    ],
+    [
+     "=Gasolina",
+     "44"
+    ],
+    [
+     "=Gasoil",
+     "43"
+    ],
+    [
+     "=Polietilè",
+     "43"
+    ],
+    [
+     "=Fusta de pi seca",
+     "18,5"
+    ]
+   ],
+   "trampes": [
+    "30",
+    "75"
+   ],
+   "truc": "L'hidrogen es dispara (120), la fusta es queda enrere (18,5) i la resta va del 43 al 50."
+  },
+  {
+   "id": "8ign",
+   "bloc": "El foc",
+   "titol": "Fonts d'ignició",
+   "p": "15",
+   "tipus": "arbre",
+   "arrel": "Fonts d'ignició",
+   "nodes": [
+    {
+     "t": "Tèrmiques",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Flames obertes"
+      },
+      {
+       "t": "Materials incandescents"
+      },
+      {
+       "t": "Superfícies calentes"
+      },
+      {
+       "t": "Soldadura i oxitall"
+      },
+      {
+       "t": "Radiació solar i llamps"
+      }
+     ],
+     "k": 8
+    },
+    {
+     "t": "Mecàniques",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Fricció i fregament"
+      },
+      {
+       "t": "Guspires per impacte"
+      }
+     ],
+     "k": 9
+    },
+    {
+     "t": "Elèctriques",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Sobrecàrregues i curtcircuits"
+      },
+      {
+       "t": "Arcs voltaics"
+      }
+     ],
+     "k": 0
+    },
+    {
+     "t": "Químiques",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Reaccions exotèrmiques"
+      },
+      {
+       "t": "Combustió espontània"
+      }
+     ],
+     "k": 1
+    }
+   ],
+   "trampes": [
+    "Descomposició tèrmica",
+    "Falta d'oxigen"
+   ],
+   "trampa": "(81/16) Els raigs solars són una font tèrmica. El manual també hi posa els llamps, com a fenomen natural."
+  },
+  {
+   "id": "8tra",
+   "bloc": "La calor",
+   "titol": "Transmissió de la calor",
+   "p": "18-20",
+   "tipus": "taula",
+   "cols": [
+    "Mecanisme",
+    "Com passa",
+    "On es veu"
+   ],
+   "files": [
+    [
+     "=Conducció",
+     "Per contacte directe",
+     "Bigues i parets"
+    ],
+    [
+     "=Convecció",
+     "Pel moviment d'un fluid",
+     "Fums que pugen al sostre"
+    ],
+    [
+     "=Radiació",
+     "Per ones electromagnètiques",
+     "En línia recta, fins i tot pel buit"
+    ]
+   ],
+   "trampes": [
+    "Per reacció en cadena",
+    "Per projecció de partícules"
+   ],
+   "ic": [
+    "🤝",
+    "♨️",
+    "☀️"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 520 210\" role=\"img\" aria-label=\"Conducció, convecció i radiació\"><rect x=\"12\" y=\"8\" width=\"496\" height=\"40\" rx=\"6\" fill=\"#8d99a3\" opacity=\".45\"/><path d=\"M100 190c-24-20-20-46 0-72 20 26 24 52 0 72z\" fill=\"#ef7a00\"/><path d=\"M100 188c-10-10-9-22 0-36 9 14 10 26 0 36z\" fill=\"#ffd100\"/><g fill=\"none\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M86 104V58m-9 11 9-11 9 11M114 104V58m-9 11 9-11 9 11\" stroke=\"#1f7a3d\"/><path d=\"M150 122q10 14 0 28M176 116q14 20 0 40M202 110q18 26 0 52\" stroke=\"#1f5fbf\"/><path d=\"M285 95H470\" stroke=\"#8d99a3\" stroke-width=\"14\"/><path d=\"M300 72H452m-11-9 11 9-11 9\" stroke=\"#b35300\"/></g><rect x=\"240\" y=\"122\" width=\"74\" height=\"60\" rx=\"8\" fill=\"#8a6f63\"/><g font-size=\"17\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"140\" y=\"80\">Convecció</text><text x=\"146\" y=\"194\">Radiació</text><text x=\"340\" y=\"126\">Conducció</text><text x=\"20\" y=\"34\" font-size=\"14\">fums calents</text></g></svg>",
+   "truc": "La radiació depèn de la temperatura a la quarta (T⁴) i baixa amb el quadrat de la distància: al doble de lluny, una quarta part.",
+   "trampa": "La conducció no és el mecanisme més important en un incendi; la radiació és dels que més."
+  },
+  {
+   "id": "8mat",
+   "bloc": "La calor",
+   "titol": "La calor i els materials",
+   "p": "21-22",
+   "tipus": "taula",
+   "cols": [
+    "Material",
+    "Què li passa"
+   ],
+   "files": [
+    [
+     "=Acer a partir de 300 °C",
+     "Comença a perdre capacitat de càrrega"
+    ],
+    [
+     "=Acer a 550–600 °C",
+     "És pràcticament inútil"
+    ],
+    [
+     "=Formigó",
+     "Spalling: es desprèn la capa superficial"
+    ],
+    [
+     "=Fusta",
+     "La capa carbonitzada aïlla l'interior"
+    ]
+   ],
+   "trampes": [
+    "Es fon del tot",
+    "Augmenta la resistència"
+   ],
+   "ic": [
+    "🏗️",
+    "⚠️",
+    "🧱",
+    "🪵"
+   ],
+   "truc": "300 comença, 600 s'acaba.",
+   "trampa": "(72/08) L'spalling és del formigó, no de l'acer. Deixa el ferro al descobert."
+  },
+  {
+   "id": "8cla",
+   "bloc": "L'extinció",
+   "titol": "Classes de foc (UNE-EN 2)",
+   "p": "27-28",
+   "tipus": "taula",
+   "cols": [
+    "Classe",
+    "Què crema",
+    "Exemples"
+   ],
+   "files": [
+    [
+     "=A",
+     "Sòlids que fan brases",
+     "Fusta, paper i teixits"
+    ],
+    [
+     "=B",
+     "Líquids i sòlids liquables",
+     "Gasolina, olis i ceres"
+    ],
+    [
+     "=C",
+     "Gasos",
+     "Propà, butà i metà"
+    ],
+    [
+     "=D",
+     "Metalls",
+     "Magnesi, alumini i sodi"
+    ],
+    [
+     "=F",
+     "Olis i greixos de cuina",
+     "Una fregidora"
+    ]
+   ],
+   "trampes": [
+    "Aparells elèctrics",
+    "Un quadre elèctric"
+   ],
+   "ic": [
+    "🪵",
+    "⛽",
+    "🫧",
+    "🔩",
+    "🍳"
+   ],
+   "truc": "La F s'apaga per saponificació: el greix es torna sabó.",
+   "trampa": "No existeix la classe E. L'electricitat no crema: hi ha focs A, B o C amb tensió."
+  },
+  {
+   "id": "8age",
+   "bloc": "L'extinció",
+   "titol": "Agents extintors: com apaguen",
+   "p": "28-35",
+   "tipus": "taula",
+   "cols": [
+    "Agent",
+    "Efecte principal",
+    "Efecte secundari",
+    "Focs"
+   ],
+   "files": [
+    [
+     "=Aigua",
+     "Refredament",
+     "Sufocació",
+     "A"
+    ],
+    [
+     "=Escuma",
+     "Sufocació",
+     "Refredament",
+     {
+      "t": "B i A",
+      "alt": [
+       "A i B"
+      ]
+     }
+    ],
+    [
+     "=Pols química",
+     "Inhibició",
+     "Sufocació",
+     "A, B, C o D, segons el tipus"
+    ],
+    [
+     "=CO₂",
+     "Sufocació",
+     "Refredament",
+     "B i C"
+    ],
+    [
+     "=Gasos inerts",
+     "Sufocació",
+     "=Cap",
+     "B i C"
+    ],
+    [
+     "=Agents nets",
+     "Inhibició",
+     "Refredament",
+     "B i C"
+    ]
+   ],
+   "trampes": [
+    "Inanició",
+    "D i F"
+   ],
+   "ic": [
+    "💧",
+    "🫧",
+    "🧂",
+    "❄️",
+    "💨",
+    "🧯"
+   ],
+   "truc": [
+    "L'aigua i l'escuma són al revés: l'aigua refreda i després sufoca; l'escuma sufoca i després refreda.",
+    "Trenquen la reacció en cadena la pols i els agents nets (substituts dels halons)."
+   ],
+   "trampa": "El CO₂ és tòxic i mortal a la concentració d'extinció. Els inerts només redueixen l'oxigen."
+  },
+  {
+   "id": "8exp",
+   "bloc": "L'extinció",
+   "titol": "Escumes segons l'expansió",
+   "p": "31",
+   "tipus": "taula",
+   "cols": [
+    "Expansió",
+    "Coeficient",
+    "Per a què serveix"
+   ],
+   "files": [
+    [
+     "=Baixa",
+     "Fins a 20:1",
+     "Projectar lluny i superfícies verticals"
+    ],
+    [
+     "=Mitjana",
+     "De 20:1 a 200:1",
+     "Volums mitjans i vessaments"
+    ],
+    [
+     "=Alta",
+     "Més de 200:1",
+     "Omplir grans espais tancats"
+    ]
+   ],
+   "trampes": [
+    "Més de 1.000:1",
+    "Focs de metalls"
+   ],
+   "disseny": "escala",
+   "ic": [
+    "🫧",
+    "🛁",
+    "🏭"
+   ],
+   "truc": "Els talls són 20 i 200."
+  },
+  {
+   "id": "8sig",
+   "bloc": "L'extinció",
+   "titol": "Sigles de les escumes",
+   "p": "30",
+   "tipus": "taula",
+   "cols": [
+    "Sigla",
+    "Què és",
+    "Dada clau"
+   ],
+   "files": [
+    [
+     "=P",
+     "Proteínica",
+     "Molt estable i resistent a la calor"
+    ],
+    [
+     "=FP",
+     "Fluoroproteínica",
+     "Més fluida que la P"
+    ],
+    [
+     "=FFFP",
+     "Fluoroproteínica que forma pel·lícula",
+     "Prohibida des del 4/7/2025"
+    ],
+    [
+     "=AFFF",
+     "Formadora de pel·lícula aquosa",
+     "Prohibida des del 4/7/2025"
+    ],
+    [
+     "=FFF",
+     "Lliure de fluor",
+     "L'opció prioritària ara"
+    ],
+    [
+     "=AR",
+     "Resistent a alcohols",
+     "Per a combustibles polars"
+    ]
+   ],
+   "trampes": [
+    "Forestal ràpida",
+    "Només per a metalls"
+   ],
+   "truc": "Les dues prohibides són les que formen pel·lícula: FFFP i AFFF. La FFF és «Fluorine-Free Foam», sense fluor.",
+   "trampa": "(81/25) FFFP-AR: forma pel·lícula, té base proteica i resisteix líquids polars."
+  },
+  {
+   "id": "8pol",
+   "bloc": "L'extinció",
+   "titol": "Tipus de pols química",
+   "p": "32-33",
+   "tipus": "taula",
+   "cols": [
+    "Pols",
+    "De què està feta",
+    "Focs"
+   ],
+   "files": [
+    [
+     "=ABC (polivalent)",
+     "Fosfat monoamònic",
+     "A, B i C"
+    ],
+    [
+     "=BC (convencional)",
+     "Bicarbonat de sodi o potassi",
+     "B i C"
+    ],
+    [
+     "=Especial",
+     "Una fórmula per a cada metall",
+     "D"
+    ]
+   ],
+   "trampes": [
+    "Sals de coure",
+    "F"
+   ],
+   "truc": "La polivalent porta fosfat; la convencional, bicarbonat.",
+   "trampa": "La pols no condueix l'electricitat, però fa malbé els equips electrònics."
+  },
+  {
+   "id": "8xif",
+   "bloc": "L'extinció",
+   "titol": "Xifres de l'extinció",
+   "p": "26-34",
+   "tipus": "taula",
+   "cols": [
+    "Dada",
+    "Xifra"
+   ],
+   "files": [
+    [
+     "=Litres de vapor per cada litre d'aigua",
+     "1.700"
+    ],
+    [
+     "=Mida de les partícules de pols",
+     "10–20 micres"
+    ],
+    [
+     "=Dosificació habitual de l'escumogen",
+     {
+      "t": "1, 3 o 6 %",
+      "alt": [
+       "1%, 3% i 6%",
+       "1 3 6"
+      ]
+     }
+    ],
+    [
+     "=Oxigen amb gasos inerts",
+     "10–12,5 %"
+    ],
+    [
+     "=Oxigen mínim per a la majoria de focs",
+     "16 %"
+    ],
+    [
+     "=Any de prohibició dels halons",
+     "1994"
+    ],
+    [
+     "=Data de prohibició de les escumes amb PFAS",
+     {
+      "t": "4 de juliol del 2025",
+      "alt": [
+       "4/7/2025",
+       "4-7-25",
+       "4/7/25"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "1.200",
+    "21 %",
+    "1987"
+   ],
+   "ic": [
+    "💧",
+    "🧂",
+    "🫧",
+    "💨",
+    "🔥",
+    "🚫",
+    "📅"
+   ]
+  },
+  {
+   "id": "8cal",
+   "bloc": "L'extinció",
+   "titol": "Càlculs d'escuma",
+   "p": "31",
+   "tipus": "calcul",
+   "formules": [
+    "Barreja (aigua + escumogen) = escumogen ÷ dosi",
+    "Aigua = barreja − escumogen",
+    "Escuma = barreja × coeficient d'expansió",
+    "Temps = barreja ÷ cabal"
+   ],
+   "nota": "El manual (pàg. 31) dona les definicions de dosi i d'expansió. Els càlculs són com els que han sortit a la 81/23 i la 81/24.",
+   "problemes": [
+    {
+     "k": "barreja",
+     "t": "Litres de barreja",
+     "v": {
+      "e": [
+       6,
+       12,
+       18,
+       24,
+       30,
+       60,
+       120
+      ],
+      "d": [
+       1,
+       3,
+       6
+      ]
+     },
+     "q": "Tens {e} litres d'escumogen al {d} %. Quants litres de barreja pots fer?",
+     "f": "e/(d/100)",
+     "u": "L",
+     "s": "{e} ÷ 0,0{d} = {r} L"
+    },
+    {
+     "k": "aigua",
+     "t": "Litres d'aigua",
+     "v": {
+      "e": [
+       6,
+       12,
+       18,
+       24,
+       30,
+       60
+      ],
+      "d": [
+       1,
+       3,
+       6
+      ]
+     },
+     "q": "Quanta aigua necessites per gastar {e} litres d'escumogen al {d} %?",
+     "f": "e/(d/100)-e",
+     "u": "L",
+     "s": "Barreja: {e} ÷ 0,0{d}. Menys els {e} L d'escumogen = {r} L"
+    },
+    {
+     "k": "escuma",
+     "t": "Litres d'escuma",
+     "v": {
+      "e": [
+       6,
+       12,
+       18,
+       24
+      ],
+      "d": [
+       3,
+       6
+      ],
+      "x": [
+       7,
+       10,
+       15,
+       50,
+       100,
+       300
+      ]
+     },
+     "q": "Amb {e} litres d'escumogen al {d} % i una expansió de {x}, quants litres d'escuma surten?",
+     "f": "e/(d/100)*x",
+     "u": "L",
+     "s": "Barreja: {e} ÷ 0,0{d}. Per {x} = {r} L"
+    },
+    {
+     "k": "temps",
+     "t": "Temps d'escuma",
+     "v": {
+      "e": [
+       60,
+       120,
+       180,
+       240
+      ],
+      "d": [
+       1,
+       2,
+       3
+      ],
+      "c": [
+       200,
+       400,
+       500,
+       1000
+      ]
+     },
+     "q": "El camió porta {e} litres d'escumogen i en llances al {d} %. Si la bomba dona {c} L/min de barreja, quants minuts durarà?",
+     "f": "e/(d/100)/c",
+     "u": "min",
+     "s": "Barreja: {e} ÷ 0,0{d}. Dividit per {c} = {r} min"
+    },
+    {
+     "k": "omplir",
+     "t": "Escumogen per omplir un espai",
+     "v": {
+      "m": [
+       100,
+       200,
+       300,
+       600
+      ],
+      "x": [
+       100,
+       200,
+       500
+      ],
+      "d": [
+       3,
+       6
+      ]
+     },
+     "q": "Has d'omplir {m} m³ amb escuma d'expansió {x} i escumogen al {d} %. Quants litres d'escumogen gastaràs?",
+     "f": "m*1000/x*(d/100)",
+     "u": "L",
+     "s": "Barreja: {m}.000 ÷ {x}. Per 0,0{d} = {r} L"
+    },
+    {
+     "k": "vapor",
+     "t": "Litres de vapor",
+     "v": {
+      "a": [
+       2,
+       3,
+       5,
+       10,
+       20
+      ]
+     },
+     "q": "Si es vaporitzen {a} litres d'aigua, quants litres de vapor es fan, aproximadament?",
+     "f": "a*1700",
+     "u": "L",
+     "s": "{a} × 1.700 = {r} L"
+    }
+   ],
+   "truc": "Primer troba sempre la barreja. Amb la barreja surt tota la resta.",
+   "trampa": "El coeficient d'expansió multiplica la barreja, no l'escumogen."
+  }
+ ]
+}

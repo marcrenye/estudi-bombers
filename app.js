@@ -20,24 +20,30 @@ const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().re
 function prepara(l){
   l.items=[];
   const visita=(ns,cami,c)=>ns.forEach((x,i)=>{x.c=x.k??c??(l.color==="fills"&&x.f?7:i%8);x.id=l.id+":"+slug(x.t);x.cami=cami;if(!x.fix)l.items.push(x);if(x.f)l.color==="fills"?x.f.forEach((y,j)=>visita([y],x.t,j%7)):visita(x.f,x.t,x.c)});
-  if(l.tipus==="arbre")visita(l.nodes,l.arrel);
+  if(l.tipus==="calcul")l.items=l.problemes.map((p,i)=>({id:l.id+":"+p.k,t:p.t,cami:"Càlcul",p,c:i%8}));
+  else if(l.tipus==="arbre")visita(l.nodes,l.arrel);
   else l.cel=l.files.map((f,r)=>f.map((c,k)=>{
     if(typeof c==="string"&&c[0]==="=")return{t:c.slice(1),fix:1,c:r%8};
     const x=typeof c==="string"?{t:c}:Object.assign({},c);x.c=r%8;x.id=l.id+":"+r+"-"+k;x.cami=f[0].slice(1)+(l.cols.length>2?" · "+l.cols[k]:"");l.items.push(x);return x}));
   LAM[l.id]=l;
 }
+/* Càlculs: cada intent tria dades noves de les llistes de l'enunciat */
+const num=v=>v.toLocaleString("ca-ES",{maximumFractionDigits:2,useGrouping:"always"});
+function genera(p){const v={};for(const k in p.v)v[k]=p.v[k][Math.floor(Math.random()*p.v[k].length)];
+  const r=Function(...Object.keys(v),"return "+p.f)(...Object.values(v)),om=s=>s.replace(/\{(\w+)\}/g,(m,k)=>num(k==="r"?r:v[k]));return{q:om(p.q),s:om(p.s),r}}
+const llegeix=s=>parseFloat(String(s).replace(/\s/g,"").replace(/\.(?=\d{3}(\D|$))/g,"").replace(",","."));
 /* ---------- COMPARACIÓ ---------- */
 const TIPUS=/^(subdireccio general|direccio general|area|unitats?|divisio|serveis?|grup de recolzament|grup)\s+/;
-const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/l·l|l\.l/g,"ll").replace(/['’`]/g," ").replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(w=>!/^(de|del|dels|d|la|les|el|els|l|i|en|a)$/.test(w)).join(" ");
+const norm=s=>s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/l·l|l\.l/g,"ll").replace(/['’`]/g," ").replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(w=>!/^(de|del|dels|d|la|les|el|els|l|i|en|a)$/.test(w)).join(" ");
 function dist(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(q[j-1]+1,p[j]+1,p[j-1]+(a[i-1]!==b[j-1]));p=q}return p[b.length]}
 function igualEscrit(v,x){
   /* sigles i valors curts: exactes, però amb els separadors lliures */
-  const curt=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"");
+  const curt=s=>(/^[<>≈\s]*[-–−]\s*\d/.test(s)?"m":"")+s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/(\d)\.(\d{3})(?!\d)/g,"$1$2").replace(/(\d)[.,](\d)/g,(m,a,b)=>a+"d"+b).replace(/d0+(?!\d)/g,"").replace(/[^a-z0-9]+/g,"");
   const a=norm(v);if(!a&&!curt(v))return false;
   return [x.t,...(x.alt||[])].some(t=>{
-    if(t.length<=7)return curt(t)===curt(v);
+    if(t.length<=7||/^[A-F](, | i )/.test(t))return curt(t)===curt(v);
     let b=norm(t);if(!TIPUS.test(a+" "))b=b.replace(TIPUS,"");
-    return a===b||dist(a,b)<=Math.min(3,Math.floor(b.length*.12))});
+    const xf=t=>(t.match(/\d+/g)||[]).join();return a===b||xf(a)===xf(b)&&dist(a,b)<=Math.min(3,Math.floor(b.length*.12))});
 }
 const igual=(v,x)=>!v?false:run.niv===3?igualEscrit(v,x):v===x.t;
 /* ---------- CORRECCIÓ: els germans iguals es poden posar en qualsevol ordre ---------- */
@@ -88,7 +94,7 @@ function vEstudi(){
   /* Nivell 2: dins el tema */
   const blocs=[...new Set(T.lamines.map(l=>l.bloc))];
   app.innerHTML=`<div class="cap"><button class="btn s torna" id="temes">‹ Temes</button><div><h2>Tema ${T.tema} · ${esc(T.titol)}</h2><p class="hint">${T.lamines.length} làmin${T.lamines.length===1?"a":"es"}</p></div></div>`+
-  blocs.map(b=>`<section class="sec"><h2>${esc(b)}</h2><div class="lams">${T.lamines.filter(l=>l.bloc===b).map(l=>{const f=fluixos(l).length;return `<article class="card lam"><h3>${esc(l.titol)}</h3><p class="hint">${l.items.length} caselles · pàg. ${l.p}</p><div class="nivs">${NIV.map((n,i)=>{const d=i?darrer(l,i):null;return `<button class="niv" data-l="${l.id}" data-n="${i}" title="${n[1]}">${n[0]}${i?`<small style="color:${col(d)}">${d==null?"–":d+"%"}</small>`:"<small>&nbsp;</small>"}</button>`}).join("")}</div>${f?`<button class="lnk" data-rep="${l.id}">Repassa ${f===1?"la casella fluixa":`les ${f} caselles fluixes`}</button>`:""}</article>`}).join("")}</div></section>`).join("");
+  blocs.map(b=>`<section class="sec"><h2>${esc(b)}</h2><div class="lams">${T.lamines.filter(l=>l.bloc===b).map(l=>{const f=fluixos(l).length;return `<article class="card lam"><h3>${esc(l.titol)}</h3><p class="hint">${l.items.length} ${l.tipus==="calcul"?"càlculs":"caselles"} · pàg. ${l.p}</p><div class="nivs">${NIV.map((n,i)=>{if(l.tipus==="calcul"&&(i===1||i===2))return"";const d=i?darrer(l,i):null;return `<button class="niv" data-l="${l.id}" data-n="${i}" title="${l.tipus==="calcul"&&i?"Problemes amb números nous cada cop":n[1]}">${nomNiv(l,i)}${i?`<small style="color:${col(d)}">${d==null?"–":d+"%"}</small>`:"<small>&nbsp;</small>"}</button>`}).join("")}</div>${f?`<button class="lnk" data-rep="${l.id}">Repassa ${f===1?"la casella fluixa":`les ${f} caselles fluixes`}</button>`:""}</article>`}).join("")}</div></section>`).join("");
   $("#temes").onclick=()=>{temaSel=null;try{localStorage.removeItem(KEY+"_tema")}catch(e){}vEstudi();scrollTo(0,0)};
   lligaLams();
 }
@@ -107,7 +113,9 @@ function vStats(){
 }
 /* ---------- EXERCICI ---------- */
 function comenca(l,niv,nomes){
+  if(l.tipus==="calcul"&&niv)niv=3;
   run={l,niv,buits:new Set(niv===0?[]:nomes||l.items.map(x=>x.id)),val:{},fet:null,sel:null,parcial:!!nomes};
+  if(l.tipus==="calcul")run.prob=Object.fromEntries(l.items.map(x=>[x.id,genera(x.p)]));
   const T=l.items.filter(obert).map(x=>x.t);
   run.pool=niv===1||niv===2?shuffle(niv===2?[...T,...l.trampes.filter(t=>!l.items.some(x=>x.t===t))]:T):[];
   $("#syncTop").hidden=true;document.body.classList.add("fent");vRun();scrollTo(0,0);
@@ -123,7 +131,16 @@ function casella(x){
 const avis=(c,i,n,t)=>t?`<div class="${c}"><i class="ic" aria-hidden="true">${i}</i><span>${[].concat(t).map((x,k)=>`<p>${k?"":`<b>${n}</b> `}${esc(x)}</p>`).join("")}</span></div>`:"";
 const pista=(ns,i)=>{if(!ajuda())return"";const x=ns[i];if(run.niv<2)return x.pista&&x.pista!==ns[i-1]?.pista?x.pista:"";return(run.fet.get(x.id)?.x||x).pista||""};
 const arbre=(ns,n)=>`<ul class="ar n${n}">${ns.map((x,i)=>{const p=pista(ns,i);return `<li class="${mena(x).startsWith("Unitat")?"un":""} ${p?"amb":""}" style="--c:${ajuda()?COL[(run.fet?.get(x.id)?.x||x).c]:"var(--dash)"}">${p?`<small class="pista">${esc(p)}</small>`:""}${casella(x)}${x.f?arbre(x.f,n+1):""}</li>`}).join("")}</ul>`;
+const nomNiv=(l,i)=>l.tipus==="calcul"&&i===3?"Calcular":NIV[i][0];
+function calculs(l){const m=run.niv===0;
+  return `<div class="formules">${m||run.fet?l.formules.map(f=>`<p>${esc(f)}</p>`).join(""):""}</div>${l.items.filter(x=>m||obert(x)).map(x=>{const p=run.prob[x.id],f=run.fet?.get(x.id);
+    return `<section class="prob" style="--c:${COL[x.c]}"><p>${esc(p.q)}</p>${m||f?`<div class="sol ${f?(f.ok?"ok":"ko"):""}">${f?`<b>${f.ok?"✓":"✗"}</b> ${f.ok?"":run.val[x.id]?`<s>${esc(run.val[x.id])}</s> `:"<em>Buida</em> "}`:""}${esc(p.s)}</div>`:`<label><input class="forat esc" inputmode="decimal" data-s="${x.id}" value="${esc(run.val[x.id]||"")}" aria-label="${esc(x.t)}" autocomplete="off"> ${esc(x.p.u)}</label>`}</section>`}).join("")}`}
+/* Barres: el dibuix del rang només surt mirant o un cop corregit, perquè no doni les xifres */
+function barres(l){const v=run.niv===0||run.fet,n=t=>parseFloat(t.replace(",","."));
+  return `<div class="barres">${l.cel.map((f,i)=>`<section style="--c:${COL[i%8]}"><h3>${esc(f[0].t)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div><small>${esc(l.cols[k+1])}</small>${casella(x)}</div>`).join("")}</div>${v?`<div class="rang"><i style="left:${n(f[1].t)/.8}%;width:${(n(f[2].t)-n(f[1].t))/.8}%"></i></div>`:""}</section>`).join("")}</div>${v?`<div class="eix"><span>0 %</span><span>20</span><span>40</span><span>60</span><span>80 %</span></div>`:""}`}
 function tauler(l){
+  if(l.tipus==="calcul")return calculs(l);
+  if(l.disseny==="barres")return barres(l);
   if(l.tipus==="arbre")return `<div class="arrel">${ic(l.arrel)}<span>${esc(l.arrel)}</span></div>${arbre(l.nodes,0)}`;
   const cap=(f,i)=>`<span class="cp">${ajuda()&&l.ic?`<i class="ic" aria-hidden="true">${l.ic[i]}</i>`:""}<span>${esc(f[0].t)}</span></span>`;
   if(l.disseny)return `<div class="${l.disseny} ${l.id}">${l.cel.map((f,i)=>{const p=l.pos?.[i];return `<section style="--c:${COL[l.disseny==="escala"?0:i%8]};--i:${i};${p?`grid-area:${p[0]}/${p[1]}/auto/span ${p[2]||1}`:""}"><h3>${cap(l.id==="sis"?[{t:"Nivell "+f[0].t}]:f,i)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</div></section>`}).join("")}</div>`;
@@ -131,9 +148,9 @@ function tauler(l){
 }
 function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
-  app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${NIV[niv][0]}</p></div></div>
+  app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p></div></div>
   ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
-  <div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?avis("truc","🧠","Truc",l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${l.nota?`<p class="nota">${esc(l.nota)}</p>`:""}`;
+  ${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?avis("truc","🧠","Truc",l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${l.nota?`<p class="nota">${esc(l.nota)}</p>`:""}`;
   $("#surt").onclick=()=>pestanya(vista);
   $$("[data-bo]").forEach(b=>b.onclick=()=>daBona(b.dataset.bo));
   if(niv===3&&!fet)$$("input.esc").forEach((i,k,a)=>{i.oninput=()=>{run.val[i.dataset.s]=i.value.trim();peu(true)};i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();(a[k+1]||$("#cor")).focus()}}});
@@ -146,7 +163,8 @@ function peu(nomesText){
   bar.hidden=false;const {l,niv,fet}=run,falten=[...run.buits].filter(i=>!run.val[i]).length;
   if(nomesText){$("#cor").textContent=falten?`Corregeix (${falten} buides)`:"Corregeix";return}
   let h="";
-  if(niv===0)h=`<div class="acc"><button class="btn p" data-go="1">Arrossegar</button><button class="btn s" data-go="2">Amb trampes</button><button class="btn s" data-go="3">Escriure</button></div>`;
+  if(niv===0&&l.tipus==="calcul")h=`<div class="acc"><button class="btn p" data-go="3">Calcular</button><button class="btn s" data-go="0">Uns altres números</button></div>`;
+  else if(niv===0)h=`<div class="acc"><button class="btn p" data-go="1">Arrossegar</button><button class="btn s" data-go="2">Amb trampes</button><button class="btn s" data-go="3">Escriure</button></div>`;
   else if(fet){const ko=[...fet.values()].filter(r=>!r.ok).map(r=>r.x.id);run.ko=ko;h=`<div class="acc">${ko.length?`<button class="btn p" id="err">Repeteix els ${ko.length} errors</button>`:""}<button class="btn s" id="tot">Torna-hi sencera</button>${niv<3?`<button class="btn s" data-go="${niv+1}">${NIV[niv+1][0]}</button>`:""}</div>`}
   else{const g=new Map();run.pool.forEach(t=>g.set(t,(g.get(t)||0)+1));
     h=(niv<3?`<div class="pool" id="pool">${[...g].map(([t,n])=>`<button class="fx" data-f="${esc(t)}" aria-pressed="${run.sel===t}">${ic(t)}${esc(t)}${n>1?`<i>×${n}</i>`:""}</button>`).join("")||`<span class="hint">Ja has col·locat totes les fitxes.</span>`}</div>`:"")+
@@ -189,7 +207,7 @@ function lligaFitxa(b,t,de){
   if(!de)b.onclick=()=>{if(arr.just){arr.just=false;return}run.sel=run.sel===t?null:t;$$(".fx").forEach(f=>f.setAttribute("aria-pressed",f.dataset.f===run.sel))};
 }
 function corregeix(){
-  const l=run.l,r=l.tipus==="arbre"?encaixa(l.nodes,l.nodes).m:l.items.filter(obert).map(x=>[x,x,igual(run.val[x.id],x)]);
+  const l=run.l,r=l.tipus==="arbre"?encaixa(l.nodes,l.nodes).m:l.tipus==="calcul"?l.items.filter(obert).map(x=>{const v=llegeix(run.val[x.id]||""),e=run.prob[x.id].r;return[x,x,Math.abs(v-e)<=Math.max(Math.abs(e)*.015,.006)]}):l.items.filter(obert).map(x=>[x,x,igual(run.val[x.id],x)]);
   run.fet=new Map(r.map(([s,x,ok])=>[s.id,{x,ok}]));
   run.reg={t:Date.now(),l:l.id,n:run.niv,ok:r.filter(q=>q[2]).map(q=>q[1].id),ko:r.filter(q=>!q[2]).map(q=>q[1].id)};if(run.parcial)run.reg.p=1;
   store.runs.push(run.reg);save();vRun();scrollTo(0,0);
