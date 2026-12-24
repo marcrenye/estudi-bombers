@@ -1,0 +1,214 @@
+/* Estudi Bombers */
+const KEY="estudi_bombers_v1",SK="estudi_bombers_sync_v1";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const NIV=[["Mirar","La làmina completa, per llegir-la"],["Arrossegar","Només les fitxes bones"],["Amb trampes","Hi sobren fitxes que es confonen"],["Escriure","De memòria, sense fitxes"]];
+let TEMES=[],LAM={},run=null,vista="estudi",temaSel=null,confirma=false;
+let store={runs:[],clr:0};
+try{store=Object.assign(store,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+const desa=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}};
+const save=()=>{desa();if(sync.linked&&tokenOk()){clearTimeout(pushT);pushT=setTimeout(syncNow,1500)}};
+
+/* ---------- MODEL: cada làmina és un arbre de nodes; una taula és un node fix per casella ---------- */
+const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+function prepara(l){
+  l.items=[];
+  const visita=(ns,cami)=>ns.forEach(x=>{x.id=l.id+":"+slug(x.t);x.cami=cami;if(!x.fix)l.items.push(x);if(x.f)visita(x.f,x.t)});
+  if(l.tipus==="arbre")visita(l.nodes,l.arrel);
+  else l.cel=l.files.map((f,r)=>f.map((c,k)=>{
+    if(typeof c==="string"&&c[0]==="=")return{t:c.slice(1),fix:1};
+    const x=typeof c==="string"?{t:c}:Object.assign({},c);x.id=l.id+":"+r+"-"+k;x.cami=f[0].slice(1)+(l.cols.length>2?" · "+l.cols[k]:"");l.items.push(x);return x}));
+  LAM[l.id]=l;
+}
+/* ---------- COMPARACIÓ ---------- */
+const TIPUS=/^(subdireccio general|direccio general|area|unitats?|divisio|serveis?|grup de recolzament|grup)\s+/;
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/l·l|l\.l/g,"ll").replace(/['’`]/g," ").replace(/[^a-z0-9]+/g," ").trim().split(" ").filter(w=>!/^(de|del|dels|d|la|les|el|els|l|i|en|a)$/.test(w)).join(" ");
+function dist(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(q[j-1]+1,p[j]+1,p[j-1]+(a[i-1]!==b[j-1]));p=q}return p[b.length]}
+function igualEscrit(v,x){
+  /* sigles i valors curts: exactes, però amb els separadors lliures */
+  const curt=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"");
+  const a=norm(v);if(!a&&!curt(v))return false;
+  return [x.t,...(x.alt||[])].some(t=>{
+    if(t.length<=7)return curt(t)===curt(v);
+    let b=norm(t);if(!TIPUS.test(a+" "))b=b.replace(TIPUS,"");
+    return a===b||dist(a,b)<=Math.min(3,Math.floor(b.length*.12))});
+}
+const igual=(v,x)=>!v?false:run.niv===3?igualEscrit(v,x):v===x.t;
+/* ---------- CORRECCIÓ: els germans iguals es poden posar en qualsevol ordre ---------- */
+const obert=x=>run.buits.has(x.id);
+const mena=x=>(x.t.match(/^(Subdirecció General|Direcció General|Secretaria General|Àrea|Unitats?|Divisió|Serveis?|Parcs)/)||[""])[0].replace("Unitats","Unitat").replace("Serveis","Servei");
+const forma=x=>(obert(x)?"?"+mena(x):"="+x.t)+"("+(x.f||[]).map(forma).sort().join(",")+")";
+function perms(a){if(a.length<2)return[a];return a.flatMap((x,i)=>perms([...a.slice(0,i),...a.slice(i+1)]).map(p=>[x,...p]))}
+function encaixa(S,T){ /* S: forats, T: respostes; retorna {n, m:[[forat,resposta,bé]]} */
+  const out={n:0,m:[]},gs={},gt={};
+  S.forEach(x=>(gs[forma(x)]??=[]).push(x));T.forEach(x=>(gt[forma(x)]??=[]).push(x));
+  for(const k in gs){const s=gs[k],t=gt[k];
+    if(!s[0].f){
+      const lliu=t.slice(),pend=[];
+      s.forEach(a=>{if(!obert(a))return;const i=lliu.findIndex(b=>igual(run.val[a.id],b));if(i>=0){out.n++;out.m.push([a,lliu[i],true]);lliu.splice(i,1)}else pend.push(a)});
+      pend.forEach(a=>{const j=lliu.indexOf(a),i=j>=0?j:0;out.m.push([a,lliu[i],false]);lliu.splice(i,1)});
+    }else{
+      let best=null;
+      for(const p of perms(t)){const r={n:0,m:[]};
+        s.forEach((a,i)=>{const b=p[i];if(obert(a)){const ok=igual(run.val[a.id],b);if(ok)r.n+=1;r.m.push([a,b,ok])}const c=encaixa(a.f,b.f);r.n+=c.n;r.m.push(...c.m)});
+        if(!best||r.n>best.n)best=r}
+      out.n+=best.n;out.m.push(...best.m)}}
+  return out;
+}
+/* ---------- ESTADÍSTICA: surt tota dels intents desats ---------- */
+const runs=()=>store.runs.filter(r=>r.t>store.clr);
+function histo(id){const h=[];const lam=id.split(":")[0];for(const r of runs())if(r.l===lam){if(r.ok.includes(id))h.push(1);else if(r.ko.includes(id))h.push(0)}return h}
+const pct=h=>h.length?Math.round(100*h.reduce((a,b)=>a+b,0)/h.length):null;
+const fluix=id=>histo(id).slice(-2).includes(0);
+const fluixos=l=>l.items.filter(x=>fluix(x.id));
+const resum=l=>{const h=l.items.flatMap(x=>histo(x.id).slice(-5));return pct(h)};
+const darrer=(l,n)=>{const r=runs().filter(r=>r.l===l.id&&r.n===n&&!r.p).pop();return r?Math.round(100*r.ok.length/(r.ok.length+r.ko.length)):null};
+const col=p=>p==null?"var(--mute)":p>=85?"var(--ok)":p>=60?"var(--mid)":"var(--ko)";
+
+/* ---------- VISTES ---------- */
+const app=$("#app"),bar=$("#bar");
+function pestanya(v){vista=v;run=null;confirma=false;$$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));bar.hidden=true;document.body.classList.remove("fent","lat");document.body.style.paddingBottom="";$("#syncTop").hidden=false;v==="estudi"?vEstudi():vStats();scrollTo(0,0)}
+function vEstudi(){
+  const T=TEMES.find(t=>t.tema===temaSel)||TEMES[0];temaSel=T.tema;
+  const blocs=[...new Set(T.lamines.map(l=>l.bloc))];
+  app.innerHTML=`<section class="sec"><h2>Tema</h2><div class="temes">${TEMES.map(t=>`<button class="tema" data-t="${t.tema}" aria-pressed="${t===T}"><b>${t.tema}</b><span>${esc(t.titol)}</span></button>`).join("")}</div></section>`+
+  blocs.map(b=>`<section class="sec"><h2>${esc(b)}</h2><div class="lams">${T.lamines.filter(l=>l.bloc===b).map(l=>{const f=fluixos(l).length;return `<article class="card lam"><h3>${esc(l.titol)}</h3><p class="hint">${l.items.length} caselles · pàg. ${l.p}</p><div class="nivs">${NIV.map((n,i)=>{const d=i?darrer(l,i):null;return `<button class="niv" data-l="${l.id}" data-n="${i}" title="${n[1]}">${n[0]}${i?`<small style="color:${col(d)}">${d==null?"–":d+"%"}</small>`:"<small>&nbsp;</small>"}</button>`}).join("")}</div>${f?`<button class="lnk" data-rep="${l.id}">Repassa ${f===1?"la casella fluixa":`les ${f} caselles fluixes`}</button>`:""}</article>`}).join("")}</div></section>`).join("");
+  $$("[data-t]").forEach(b=>b.onclick=()=>{temaSel=+b.dataset.t;vEstudi()});
+  lligaLams();
+}
+function lligaLams(){$$("[data-l]").forEach(b=>b.onclick=()=>comenca(LAM[b.dataset.l],+b.dataset.n));$$("[data-rep]").forEach(b=>b.onclick=()=>{const l=LAM[b.dataset.rep];comenca(l,1,fluixos(l).map(x=>x.id))})}
+function vStats(){
+  const R=runs();
+  if(!R.length){app.innerHTML=`<div class="card empty">Encara no hi ha dades. Quan corregeixis una làmina, aquí veuràs quines caselles falles més.</div>`;return}
+  const tot=R.reduce((a,r)=>[a[0]+r.ok.length,a[1]+r.ko.length],[0,0]);
+  const pitjors=Object.values(LAM).flatMap(l=>l.items.map(x=>{const h=histo(x.id);return{l,x,h,e:h.filter(v=>!v).length,p:pct(h.slice(-5))}})).filter(o=>o.e&&fluix(o.x.id)).sort((a,b)=>a.p-b.p||b.e-a.e);
+  app.innerHTML=`<div class="kpis"><div class="kpi"><b>${R.length}</b><span>làmines corregides</span></div><div class="kpi"><b style="color:${col(pct([].concat(Array(tot[0]).fill(1),Array(tot[1]).fill(0))))}">${Math.round(100*tot[0]/(tot[0]+tot[1]))}%</b><span>encerts en total</span></div><div class="kpi"><b>${pitjors.length}</b><span>caselles fluixes</span></div></div>
+  ${TEMES.map(T=>{const ls=T.lamines.map(l=>({l,p:resum(l),f:fluixos(l).length})).sort((a,b)=>(a.p??101)-(b.p??101));return `<section class="card sec"><h2>Tema ${T.tema}: on falles més</h2><p class="hint">Percentatge d'encerts dels 5 últims intents de cada casella.</p>${ls.map(o=>`<div class="srow"><div class="sn"><b>${esc(o.l.titol)}</b><div class="trk"><i style="width:${o.p??0}%;background:${col(o.p)}"></i></div></div><strong style="color:${col(o.p)}">${o.p==null?"–":o.p+"%"}</strong>${o.f?`<button class="btn s pet" data-rep="${o.l.id}">Repassa ${o.f}</button>`:o.p==null?`<button class="btn s pet" data-l="${o.l.id}" data-n="1">Comença</button>`:`<span class="pet okk">Bé</span>`}</div>`).join("")}</section>`}).join("")}
+  ${pitjors.length?`<section class="card sec"><h2>Caselles que més falles</h2>${pitjors.slice(0,20).map(o=>`<div class="srow"><div class="sn"><b>${esc(o.x.t)}</b><span class="hint">${esc(o.x.cami||"")}. ${esc(o.l.titol)}</span></div><strong style="color:${col(o.p)}">${o.e} de ${o.h.length}</strong></div>`).join("")}<p class="hint">El número són les vegades que l'has fallada. Una casella deixa de ser fluixa quan l'encertes dues vegades seguides.</p></section>`:""}
+  <button class="btn s" id="clr">${confirma?"Segur? Prem un altre cop per esborrar":"Esborra les estadístiques"}</button>`;
+  $("#clr").onclick=()=>{if(!confirma){confirma=true;vStats();return}confirma=false;store.clr=Date.now();store.runs=[];save();vStats()};
+  lligaLams();
+}
+/* ---------- EXERCICI ---------- */
+function comenca(l,niv,nomes){
+  run={l,niv,buits:new Set(niv===0?[]:nomes||l.items.map(x=>x.id)),val:{},fet:null,sel:null,parcial:!!nomes};
+  const T=l.items.filter(obert).map(x=>x.t);
+  run.pool=niv===1||niv===2?shuffle(niv===2?[...T,...l.trampes.filter(t=>!l.items.some(x=>x.t===t))]:T):[];
+  $("#syncTop").hidden=true;document.body.classList.add("fent");vRun();scrollTo(0,0);
+}
+function casella(x){
+  if(!obert(x))return `<div class="fixa ${x.id&&run.niv===0?"resp":""}">${esc(x.t)}</div>`;
+  const v=run.val[x.id]||"",r=run.fet&&run.fet.get(x.id),m=mena(x);
+  if(r)return `<div class="forat ${r.ok?"ok":"ko"}"><span class="mk" aria-hidden="true">${r.ok?"✓":"✗"}</span><span>${r.ok?esc(r.x.t):`${v?`<s>${esc(v)}</s>`:"<em>Buida</em>"}<b>${esc(r.x.t)}</b>${v&&run.niv===3?`<button class="lnk" data-bo="${x.id}">La meva era bona</button>`:""}`}</span></div>`;
+  if(run.niv===3)return `<input class="forat esc" data-s="${x.id}" value="${esc(v)}" placeholder="${m?m+"…":""}" aria-label="${esc(x.cami||"Casella")}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
+  return `<button class="forat ${v?"ple":""}" data-s="${x.id}" aria-label="${v?esc(v):"Casella buida"}">${v?esc(v):`<span class="ph">${m}</span>`}</button>`;
+}
+const arbre=(ns,n)=>`<ul class="ar n${n}">${ns.map(x=>`<li>${casella(x)}${x.f?arbre(x.f,n+1):""}</li>`).join("")}</ul>`;
+function tauler(l){
+  if(l.tipus==="arbre")return `<div class="arrel">${esc(l.arrel)}</div>${arbre(l.nodes,0)}`;
+  return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${l.cel.map(f=>`<tr>${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${x.fix?esc(x.t):casella(x)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function vRun(){
+  const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
+  app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${NIV[niv][0]}</p></div></div>
+  ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
+  <div class="card tauler ${l.tipus}">${tauler(l)}</div>${l.nota?`<p class="nota">${esc(l.nota)}</p>`:""}`;
+  $("#surt").onclick=()=>pestanya(vista);
+  $$("[data-bo]").forEach(b=>b.onclick=()=>daBona(b.dataset.bo));
+  if(niv===3&&!fet)$$("input.esc").forEach((i,k,a)=>{i.oninput=()=>{run.val[i.dataset.s]=i.value.trim();peu(true)};i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();(a[k+1]||$("#cor")).focus()}}});
+  if((niv===1||niv===2)&&!fet)$$("button.forat").forEach(lligaForat);
+  peu();
+}
+function peu(nomesText){
+  bar.hidden=false;const {l,niv,fet}=run,falten=[...run.buits].filter(i=>!run.val[i]).length;
+  if(nomesText){$("#cor").textContent=falten?`Corregeix (${falten} buides)`:"Corregeix";return}
+  let h="";
+  if(niv===0)h=`<div class="acc"><button class="btn p" data-go="1">Arrossegar</button><button class="btn s" data-go="2">Amb trampes</button><button class="btn s" data-go="3">Escriure</button></div>`;
+  else if(fet){const ko=[...fet.values()].filter(r=>!r.ok).map(r=>r.x.id);run.ko=ko;h=`<div class="acc">${ko.length?`<button class="btn p" id="err">Repeteix els ${ko.length} errors</button>`:""}<button class="btn s" id="tot">Torna-hi sencera</button>${niv<3?`<button class="btn s" data-go="${niv+1}">${NIV[niv+1][0]}</button>`:""}</div>`}
+  else{const g=new Map();run.pool.forEach(t=>g.set(t,(g.get(t)||0)+1));
+    h=(niv<3?`<div class="pool" id="pool">${[...g].map(([t,n])=>`<button class="fx" data-f="${esc(t)}" aria-pressed="${run.sel===t}">${esc(t)}${n>1?`<i>×${n}</i>`:""}</button>`).join("")||`<span class="hint">Ja has col·locat totes les fitxes.</span>`}</div>`:"")+
+    `<div class="acc"><button class="btn p" id="cor">${falten?`Corregeix (${falten} buides)`:"Corregeix"}</button></div>`}
+  const st=$("#pool")?.scrollTop||0;$("#barIn").innerHTML=h;if($("#pool"))$("#pool").scrollTop=st;
+  $$("[data-go]").forEach(b=>b.onclick=()=>comenca(l,+b.dataset.go));
+  if($("#cor"))$("#cor").onclick=corregeix;
+  if($("#err"))$("#err").onclick=()=>comenca(l,niv,run.ko);
+  if($("#tot"))$("#tot").onclick=()=>comenca(l,niv);
+  $$(".fx").forEach(b=>lligaFitxa(b,b.dataset.f,null));
+  document.body.classList.toggle("lat",!!$("#pool"));document.body.style.paddingBottom=bar.getBoundingClientRect().top>0?bar.offsetHeight+20+"px":"";
+}
+function lligaForat(b){const id=b.dataset.s;
+  b.onclick=()=>{if(arr.just){arr.just=false;return}if(run.sel){posa(id,run.sel,null)}else if(run.val[id])treu(id)};
+  if(run.val[id])lligaFitxa(b,run.val[id],id);
+}
+function pinta(id){const b=$(`button.forat[data-s="${CSS.escape(id)}"]`);const x=run.l.items.find(i=>i.id===id);b.outerHTML=casella(x);lligaForat($(`button.forat[data-s="${CSS.escape(id)}"]`))}
+function treu(id){run.pool.push(run.val[id]);delete run.val[id];pinta(id);peu()}
+function posa(id,t,de){
+  if(de===id)return;const abans=run.val[id];
+  if(de){if(abans)run.val[de]=abans;else delete run.val[de];pinta(de)}
+  else{run.pool.splice(run.pool.indexOf(t),1);if(abans)run.pool.push(abans)}
+  run.val[id]=t;run.sel=null;pinta(id);peu();
+}
+/* Arrossegar amb ratolí, dit o llapis */
+const arr={just:false};
+function lligaFitxa(b,t,de){
+  b.addEventListener("pointerdown",e=>{
+    if(e.button)return;arr.just=false;const x0=e.clientX,y0=e.clientY;let g=null,sobre=null,X=x0,Y=y0,raf=0;
+    const mou=e=>{if(e.pointerId!==id)return;X=e.clientX;Y=e.clientY;
+      if(!g){if(Math.hypot(X-x0,Y-y0)<7)return;g=document.createElement("div");g.className="fantasma";g.textContent=t;document.body.append(g);b.classList.add("fora");const roda=()=>{if(!g)return;const R=bar.getBoundingClientRect(),lim=R.top>0?R.top:innerHeight;if(Y<70)scrollBy(0,-9);else if(Y>lim-60&&Y<lim+10&&y0<lim-60)scrollBy(0,9);else if(Y>lim-34&&Y<=lim)scrollBy(0,7);mira();raf=requestAnimationFrame(roda)};raf=requestAnimationFrame(roda)}
+      g.style.transform=`translate(${X}px,${Y}px) translate(-50%,-70%)`;e.preventDefault()};
+    const mira=()=>{const s=document.elementFromPoint(X,Y)?.closest("button.forat")||null;if(s!==sobre){sobre?.classList.remove("sobre");s?.classList.add("sobre");sobre=s}};
+    const fi=e=>{if(e.pointerId!==id)return;removeEventListener("pointermove",mou);removeEventListener("pointerup",fi);removeEventListener("pointercancel",fi);cancelAnimationFrame(raf);
+      if(!g)return;g.remove();g=null;b.classList.remove("fora");sobre?.classList.remove("sobre");arr.just=true;setTimeout(()=>arr.just=false,60);
+      if(e.type==="pointercancel")return;
+      const el=document.elementFromPoint(X,Y),s=el?.closest("button.forat");
+      if(s)posa(s.dataset.s,t,de);else if(de&&el?.closest("#bar"))treu(de)};
+    const id=e.pointerId;addEventListener("pointermove",mou,{passive:false});addEventListener("pointerup",fi);addEventListener("pointercancel",fi)});
+  if(!de)b.onclick=()=>{if(arr.just){arr.just=false;return}run.sel=run.sel===t?null:t;$$(".fx").forEach(f=>f.setAttribute("aria-pressed",f.dataset.f===run.sel))};
+}
+function corregeix(){
+  const l=run.l,r=l.tipus==="arbre"?encaixa(l.nodes,l.nodes).m:l.items.filter(obert).map(x=>[x,x,igual(run.val[x.id],x)]);
+  run.fet=new Map(r.map(([s,x,ok])=>[s.id,{x,ok}]));
+  run.reg={t:Date.now(),l:l.id,n:run.niv,ok:r.filter(q=>q[2]).map(q=>q[1].id),ko:r.filter(q=>!q[2]).map(q=>q[1].id)};if(run.parcial)run.reg.p=1;
+  store.runs.push(run.reg);save();vRun();scrollTo(0,0);
+}
+function daBona(id){const r=run.fet.get(id);r.ok=true;run.reg.ko=run.reg.ko.filter(i=>i!==r.x.id);run.reg.ok.push(r.x.id);save();const y=scrollY;vRun();scrollTo(0,y)}
+
+/* ---------- SINCRONITZACIÓ AMB GOOGLE DRIVE (mateixa carpeta oculta que Test Bombers, un altre fitxer) ---------- */
+const CLIENT_ID="351666353815-u6rpkdh4glnajjkt2bhn58joq76dkcs1.apps.googleusercontent.com",SCOPE="https://www.googleapis.com/auth/drive.appdata",FNAME="estudi-progres.json",DRV="https://www.googleapis.com/drive/v3/files",UPL="https://www.googleapis.com/upload/drive/v3/files";
+var sync={linked:false,last:0},tok=null,tokExp=0,tokenClient=null,fileId=null,busy=false,pushT=null,syncMsg="";
+try{sync=Object.assign(sync,JSON.parse(localStorage.getItem(SK)||"{}"))}catch(e){}
+if(sync.linked)syncMsg="Pendent de sincronitzar";
+const saveSync=()=>{try{localStorage.setItem(SK,JSON.stringify(sync))}catch(e){}};
+function tokenOk(){return !!tok&&Date.now()<tokExp-60000}
+function fusiona(a,b){const m=new Map();for(const r of [...(b.runs||[]),...(a.runs||[])])m.set(r.t+r.l,r);const clr=Math.max(a.clr||0,b.clr||0);return{clr,runs:[...m.values()].filter(r=>r.t>clr).sort((x,y)=>x.t-y.t)}}
+const getToken=prompt=>new Promise((res,rej)=>{
+  if(!window.google?.accounts?.oauth2)return rej(new Error("gis"));
+  tokenClient??=google.accounts.oauth2.initTokenClient({client_id:CLIENT_ID,scope:SCOPE,callback:()=>{}});
+  tokenClient.callback=r=>{if(r.error)return rej(r);tok=r.access_token;tokExp=Date.now()+(r.expires_in||3600)*1000;res()};
+  tokenClient.error_callback=rej;tokenClient.requestAccessToken({prompt})});
+async function api(url,opt={}){opt.headers=Object.assign({Authorization:"Bearer "+tok},opt.headers||{});const r=await fetch(url,opt);if(r.status===401){tok=null;throw new Error("401")}if(!r.ok)throw new Error("HTTP "+r.status);return r}
+async function findFile(){if(fileId)return fileId;const j=await(await api(DRV+"?spaces=appDataFolder&fields=files(id,name)&q="+encodeURIComponent("name='"+FNAME+"'"))).json();return fileId=j.files?.[0]?.id||null}
+async function push(){const body=JSON.stringify(store),id=await findFile();
+  if(id){await api(UPL+"/"+id+"?uploadType=media",{method:"PATCH",headers:{"Content-Type":"application/json"},body});return}
+  const b="b"+Math.random().toString(36).slice(2),mp=`--${b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify({name:FNAME,parents:["appDataFolder"]})}\r\n--${b}\r\nContent-Type: application/json\r\n\r\n${body}\r\n--${b}--`;
+  fileId=(await(await api(UPL+"?uploadType=multipart&fields=id",{method:"POST",headers:{"Content-Type":"multipart/related; boundary="+b},body:mp})).json()).id}
+async function syncNow(){if(busy||!tokenOk())return;busy=true;setSync("");
+  try{const id=await findFile();if(id){store=fusiona(store,await(await api(DRV+"/"+id+"?alt=media")).json());desa()}
+    await push();sync.last=Date.now();saveSync();if(!run)vista==="estudi"?vEstudi():vStats()}
+  catch(e){syncMsg=e?.message==="401"?"Sessió caducada: torna a sincronitzar":"Error en sincronitzar"}
+  finally{busy=false;setSync(syncMsg)}}
+const connect=()=>getToken(sync.linked?"":"consent").then(()=>{sync.linked=true;saveSync();return syncNow()}).catch(()=>setSync("No s'ha pogut connectar"));
+function setSync(m){syncMsg=m;const w=sync.last?new Date(sync.last).toLocaleString("ca-ES",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"";
+  $("#syncTop").innerHTML=`<div class="synctop ${sync.linked?"on":""}"><i class="dot"></i><div class="st"><b>${sync.linked?"Drive connectat":"Drive no connectat"}</b><span>${syncMsg?esc(syncMsg):sync.linked?"Sincronitzat: "+w:"Per tenir el progrés al PC i a la tablet"}</span></div><button class="btn s" id="syncBtn" ${busy?"disabled":""}>${busy?"Sincronitzant…":sync.linked?"Sincronitzar":"Connectar"}</button></div>`;
+  $("#syncBtn").onclick=()=>tokenOk()?syncNow():connect()}
+/* ---------- INICI ---------- */
+(async()=>{
+  try{
+    let idx,fs;
+    if(window.DADES){idx=DADES.idx;fs=DADES.temes}
+    else{const j=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});idx=await j("data/index.json");fs=await Promise.all(idx.temes.map(t=>j("data/"+t.fitxer)))}
+    TEMES=fs;fs.forEach(t=>t.lamines.forEach(l=>{l.tema=t.tema;prepara(l)}));$("#ver").textContent="v"+idx.versio;
+    $$(".tab").forEach(t=>t.onclick=()=>pestanya(t.dataset.v));setSync(syncMsg);pestanya("estudi");
+  }catch(e){console.error(e);app.innerHTML=`<div class="card empty">No s'han pogut carregar les làmines. Torna a carregar la pàgina.</div>`}
+})();

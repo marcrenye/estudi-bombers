@@ -1,0 +1,1013 @@
+{
+ "tema": 7,
+ "titol": "Decret de guàrdia i Decret d'Interior",
+ "lamines": [
+  {
+   "id": "dep",
+   "bloc": "Decret 12/2023",
+   "titol": "Departament d'Interior",
+   "p": "137",
+   "tipus": "arbre",
+   "arrel": "Conseller o consellera d'Interior",
+   "nodes": [
+    {
+     "t": "En depenen",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Secretaria General",
+       "alt": [
+        "SG"
+       ]
+      },
+      {
+       "t": "Direcció General de la Policia",
+       "alt": [
+        "DGP"
+       ]
+      },
+      {
+       "t": "Direcció General de Prevenció, Extinció d'Incendis i Salvaments",
+       "alt": [
+        "DGPEIS"
+       ]
+      },
+      {
+       "t": "Direcció General dels Agents Rurals",
+       "alt": [
+        "DGAR"
+       ]
+      },
+      {
+       "t": "Direcció General de Coordinació de les Policies Locals",
+       "alt": [
+        "DGCPL"
+       ]
+      },
+      {
+       "t": "Direcció General d'Administració de Seguretat",
+       "alt": [
+        "DGAS"
+       ]
+      },
+      {
+       "t": "Direcció General de Protecció Civil",
+       "alt": [
+        "DGPC"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hi estan adscrits",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Servei Català del Trànsit",
+       "alt": [
+        "SCT",
+        "Servei Català de Trànsit"
+       ]
+      },
+      {
+       "t": "Institut de Seguretat Pública de Catalunya",
+       "alt": [
+        "ISPC"
+       ]
+      },
+      {
+       "t": "Centre d'Atenció i Gestió de Trucades 112",
+       "alt": [
+        "112",
+        "CAT112",
+        "Centre d'Atenció i Gestió de Trucades d'Urgències 112"
+       ]
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Direcció General de Seguretat Ciutadana",
+    "Direcció General de Trànsit",
+    "Direcció General d'Emergències",
+    "Institut Català de Salvaments"
+   ]
+  },
+  {
+   "id": "dgpeis",
+   "bloc": "Decret 12/2023",
+   "titol": "DGPEIS: subdireccions generals",
+   "p": "137",
+   "tipus": "arbre",
+   "arrel": "Direcció General de Prevenció, Extinció d'Incendis i Salvaments",
+   "nodes": [
+    {
+     "t": "Subdirecció General Operativa",
+     "alt": [
+      "SGO"
+     ]
+    },
+    {
+     "t": "Subdirecció General Tècnica",
+     "alt": [
+      "SGT"
+     ]
+    },
+    {
+     "t": "Subdirecció General de Persones i Organització",
+     "alt": [
+      "SGPO"
+     ]
+    },
+    {
+     "t": "Subdirecció General de Contractació i Pressupost",
+     "alt": [
+      "SGCP"
+     ]
+    },
+    {
+     "t": "Subdirecció General d'Assumptes Jurídics i Institucionals"
+    },
+    {
+     "t": "Àrea de Comunicació i Premsa"
+    }
+   ],
+   "trampes": [
+    "Subdirecció General d'Administració i Recursos",
+    "Subdirecció General de Coordinació d'Emergències",
+    "Subdirecció General de Prevenció",
+    "Àrea de Relacions Institucionals"
+   ]
+  },
+  {
+   "id": "sgo1",
+   "bloc": "Decret 12/2023",
+   "titol": "SGO: divisions i els seus òrgans",
+   "p": "137-141",
+   "tipus": "arbre",
+   "arrel": "Subdirecció General Operativa (SGO)",
+   "nodes": [
+    {
+     "t": "Divisió de Planificació i Gestió",
+     "alt": [
+      "DPG"
+     ],
+     "f": [
+      {
+       "t": "Àrea de Planificació de Recursos"
+      },
+      {
+       "t": "Àrea de Bombers Voluntaris"
+      },
+      {
+       "t": "Àrea de Logística"
+      }
+     ]
+    },
+    {
+     "t": "Divisió d'Emergències Climàtiques i Grups Operatius Especials",
+     "alt": [
+      "DECGOE"
+     ],
+     "f": [
+      {
+       "t": "Àrea de Gestió dels Grups Operatius Especials",
+       "alt": [
+        "Àrea de Gestió dels GOE"
+       ]
+      },
+      {
+       "t": "Àrea d'Emergències Meteorològiques i Climàtiques"
+      },
+      {
+       "t": "Àrea del Grup d'Actuació Forestal"
+      },
+      {
+       "t": "Àrea del Grup d'Actuacions Especials"
+      },
+      {
+       "t": "Unitat del Grup d'Emergències Mèdiques",
+       "alt": [
+        "Unitat del GEM"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Divisió d'Operacions",
+     "alt": [
+      "DO"
+     ],
+     "f": [
+      {
+       "t": "Àrea d'Innovació i Desenvolupament Operatiu"
+      },
+      {
+       "t": "Àrea Tècnica d'Emergències"
+      },
+      {
+       "t": "Unitat de Prevenció Operativa"
+      }
+     ]
+    },
+    {
+     "t": "Divisió de Coordinació d'Emergències",
+     "alt": [
+      "DCE"
+     ],
+     "f": [
+      {
+       "t": "Àrea de Mitjans Aeris"
+      },
+      {
+       "t": "Àrea de la Sala Central de Coordinació d'Emergències"
+      },
+      {
+       "t": "Unitat de Suport Operatiu"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Divisió de la Sala Central de Bombers",
+    "Divisió de Mitjans Aeris",
+    "Àrea d'Equipaments Operatius",
+    "Unitat de Prevenció Tècnica",
+    "Àrea de Mobilitat Operativa"
+   ]
+  },
+  {
+   "id": "sgo2",
+   "bloc": "Decret 12/2023",
+   "titol": "SGO: unitats de cada àrea",
+   "p": "137-141",
+   "tipus": "arbre",
+   "arrel": "Subdirecció General Operativa (SGO)",
+   "nodes": [
+    {
+     "t": "Divisió de Planificació i Gestió (DPG)",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Àrea de Planificació de Recursos",
+       "fix": 1,
+       "f": [
+        {
+         "t": "Unitat de Planificació i Gestió de Personal"
+        },
+        {
+         "t": "Unitat de Planificació i Gestió de Vehicles i Materials"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Divisió d'Emergències Climàtiques i Grups Operatius Especials (DECGOE)",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Àrea del Grup d'Actuacions Especials",
+       "fix": 1,
+       "f": [
+        {
+         "t": "Unitat de Recerques i de Rescat de Muntanya"
+        },
+        {
+         "t": "Unitat Aquàtica i d'Incidents Marítims"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Divisió d'Operacions (DO)",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Àrea d'Innovació i Desenvolupament Operatiu",
+       "fix": 1,
+       "f": [
+        {
+         "t": "Unitat de Desenvolupament Operatiu"
+        },
+        {
+         "t": "Unitat de Relacions i Desplegaments en Emergències Exteriors"
+        }
+       ]
+      },
+      {
+       "t": "Àrea Tècnica d'Emergències",
+       "fix": 1,
+       "f": [
+        {
+         "t": "Unitat de Riscos Tecnològics"
+        },
+        {
+         "t": "Unitat de Col·lapses Estructurals"
+        },
+        {
+         "t": "Unitat d'Incendis Estructurals"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Unitat de Suport Operatiu",
+    "Unitat de Prevenció Operativa",
+    "Unitat del Grup d'Emergències Mèdiques",
+    "Unitat d'Incendis Forestals"
+   ]
+  },
+  {
+   "id": "sgo3",
+   "bloc": "Decret 12/2023",
+   "titol": "SGO completa",
+   "p": "137-141",
+   "tipus": "arbre",
+   "arrel": "Subdirecció General Operativa (SGO)",
+   "nodes": [
+    {
+     "t": "Divisió de Planificació i Gestió",
+     "alt": [
+      "DPG"
+     ],
+     "f": [
+      {
+       "t": "Àrea de Planificació de Recursos",
+       "f": [
+        {
+         "t": "Unitat de Planificació i Gestió de Personal"
+        },
+        {
+         "t": "Unitat de Planificació i Gestió de Vehicles i Materials"
+        }
+       ]
+      },
+      {
+       "t": "Àrea de Bombers Voluntaris"
+      },
+      {
+       "t": "Àrea de Logística"
+      }
+     ]
+    },
+    {
+     "t": "Divisió d'Emergències Climàtiques i Grups Operatius Especials",
+     "alt": [
+      "DECGOE"
+     ],
+     "f": [
+      {
+       "t": "Àrea de Gestió dels Grups Operatius Especials",
+       "alt": [
+        "Àrea de Gestió dels GOE"
+       ]
+      },
+      {
+       "t": "Àrea d'Emergències Meteorològiques i Climàtiques"
+      },
+      {
+       "t": "Àrea del Grup d'Actuació Forestal"
+      },
+      {
+       "t": "Àrea del Grup d'Actuacions Especials",
+       "f": [
+        {
+         "t": "Unitat de Recerques i de Rescat de Muntanya"
+        },
+        {
+         "t": "Unitat Aquàtica i d'Incidents Marítims"
+        }
+       ]
+      },
+      {
+       "t": "Unitat del Grup d'Emergències Mèdiques",
+       "alt": [
+        "Unitat del GEM"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Divisió d'Operacions",
+     "alt": [
+      "DO"
+     ],
+     "f": [
+      {
+       "t": "Àrea d'Innovació i Desenvolupament Operatiu",
+       "f": [
+        {
+         "t": "Unitat de Desenvolupament Operatiu"
+        },
+        {
+         "t": "Unitat de Relacions i Desplegaments en Emergències Exteriors"
+        }
+       ]
+      },
+      {
+       "t": "Àrea Tècnica d'Emergències",
+       "f": [
+        {
+         "t": "Unitat de Riscos Tecnològics"
+        },
+        {
+         "t": "Unitat de Col·lapses Estructurals"
+        },
+        {
+         "t": "Unitat d'Incendis Estructurals"
+        }
+       ]
+      },
+      {
+       "t": "Unitat de Prevenció Operativa"
+      }
+     ]
+    },
+    {
+     "t": "Divisió de Coordinació d'Emergències",
+     "alt": [
+      "DCE"
+     ],
+     "f": [
+      {
+       "t": "Àrea de Mitjans Aeris"
+      },
+      {
+       "t": "Àrea de la Sala Central de Coordinació d'Emergències"
+      },
+      {
+       "t": "Unitat de Suport Operatiu"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Divisió de la Sala Central de Bombers",
+    "Àrea d'Equipaments Operatius",
+    "Unitat de Prevenció Tècnica",
+    "Àrea de Mobilitat Operativa",
+    "Unitat d'Incendis Forestals"
+   ]
+  },
+  {
+   "id": "reg",
+   "bloc": "Decret 12/2023",
+   "titol": "Estructura d'una regió d'emergències",
+   "p": "137 i 141",
+   "tipus": "arbre",
+   "arrel": "Regió d'emergències",
+   "nodes": [
+    {
+     "t": "Àrea d'Operacions",
+     "f": [
+      {
+       "t": "Unitats territorials"
+      },
+      {
+       "t": "Unitat de Sala Territorial de Coordinació d'Emergències",
+       "alt": [
+        "Unitat de Sala Territorial",
+        "Unitat de sala control regió"
+       ]
+      },
+      {
+       "t": "Parcs de bombers"
+      }
+     ]
+    },
+    {
+     "t": "Àrea de Gestió"
+    }
+   ],
+   "trampes": [
+    "Unitat de Suport Operatiu",
+    "Àrea de Logística",
+    "Unitats territorials de prevenció"
+   ],
+   "nota": "L'esquema de la pàg. 137 encara diu «Unitat de sala control regió». El Decret 16/2026 li va canviar el nom pel que surt aquí."
+  },
+  {
+   "id": "sgt",
+   "bloc": "Decret 12/2023",
+   "titol": "SGT: àrees i unitats",
+   "p": "142-143",
+   "tipus": "arbre",
+   "arrel": "Subdirecció General Tècnica (SGT)",
+   "nodes": [
+    {
+     "t": "Àrea d'Equipaments Operatius",
+     "f": [
+      {
+       "t": "Unitat d'Equips i Materials Operatius"
+      },
+      {
+       "t": "Unitat de Vestuari"
+      }
+     ]
+    },
+    {
+     "t": "Àrea de Prevenció i Inspecció d'Incendis",
+     "f": [
+      {
+       "t": "Unitat de Prevenció Tècnica"
+      },
+      {
+       "t": "Unitats territorials de prevenció"
+      }
+     ]
+    },
+    {
+     "t": "Àrea de Tecnologia"
+    },
+    {
+     "t": "Àrea de Mobilitat Operativa"
+    },
+    {
+     "t": "Àrea d'Infraestructures i Sostenibilitat"
+    }
+   ],
+   "trampes": [
+    "Unitat de Prevenció Operativa",
+    "Àrea de Logística",
+    "Àrea de Mitjans Aeris",
+    "Unitat de Vehicles"
+   ]
+  },
+  {
+   "id": "ser",
+   "bloc": "Decret 12/2023",
+   "titol": "SGPO i SGCP: serveis",
+   "p": "142-144",
+   "tipus": "arbre",
+   "arrel": "DGPEIS",
+   "nodes": [
+    {
+     "t": "Subdirecció General de Persones i Organització (SGPO)",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Servei de Convocatòries"
+      },
+      {
+       "t": "Servei de Persones, Cura i Talent"
+      },
+      {
+       "t": "Serveis d'Administració de les regions d'emergències"
+      },
+      {
+       "t": "Servei d'Administració Central"
+      },
+      {
+       "t": "Servei d'Organització i Dades"
+      }
+     ]
+    },
+    {
+     "t": "Subdirecció General de Contractació i Pressupost (SGCP)",
+     "fix": 1,
+     "f": [
+      {
+       "t": "Servei de Contractació i Patrimoni"
+      },
+      {
+       "t": "Servei de Gestió Econòmica i Pressupostària"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Servei d'Inspecció i Disciplina",
+    "Servei de Logística",
+    "Servei de Formació"
+   ]
+  },
+  {
+   "id": "niv",
+   "bloc": "Decret 12/2023",
+   "titol": "Nivells de l'estructura del cos (art. 37)",
+   "p": "138",
+   "tipus": "taula",
+   "cols": [
+    "Òrgan central",
+    "Òrgan territorial",
+    "Quina feina fa",
+    "És a dir"
+   ],
+   "files": [
+    [
+     "=Divisió",
+     "Regió",
+     "Direcció estratègica",
+     "Decidir què fer"
+    ],
+    [
+     "=Àrea central",
+     "Àrea regional",
+     "Direcció tàctica",
+     "Decidir com fer-ho"
+    ],
+    [
+     "=Unitat central",
+     "Unitat regional",
+     "Direcció operativa",
+     "Fer-ho a la pràctica"
+    ],
+    [
+     "=Grup",
+     "Parc",
+     "Supervisió i execució directa",
+     "=—"
+    ]
+   ],
+   "trampes": [
+    "Zona",
+    "Direcció logística",
+    "Decidir qui ho fa"
+   ]
+  },
+  {
+   "id": "rt",
+   "bloc": "Decret 12/2023",
+   "titol": "Les 8 regions d'emergències",
+   "p": "141 i 143",
+   "tipus": "taula",
+   "cols": [
+    "Regió",
+    "Sigla",
+    "Unitats territorials",
+    "Sala territorial",
+    "Unitat de prevenció"
+   ],
+   "files": [
+    [
+     "=Metropolitana Nord",
+     "REMN",
+     "3",
+     "Pròpia",
+     "Pròpia"
+    ],
+    [
+     "=Metropolitana Sud",
+     "REMS",
+     "3",
+     "Pròpia",
+     "Pròpia"
+    ],
+    [
+     "=Girona",
+     "REG",
+     "3",
+     "Pròpia",
+     "Pròpia"
+    ],
+    [
+     "=Lleida",
+     "REL",
+     "2",
+     "Pròpia",
+     "Pròpia"
+    ],
+    [
+     "=Centre",
+     "REC",
+     "2",
+     "Pròpia",
+     "Pròpia"
+    ],
+    [
+     "=Tarragona",
+     "RET",
+     "2",
+     "Pròpia",
+     "Pròpia"
+    ],
+    [
+     "=Terres de l'Ebre",
+     "RETE",
+     "2",
+     "Suport de Tarragona",
+     "Pròpia"
+    ],
+    [
+     "=Pirineus",
+     "REP",
+     "2",
+     "Suport de Lleida",
+     "Suport de Lleida"
+    ]
+   ],
+   "trampes": [
+    "4",
+    "1",
+    "Suport de Girona",
+    "REE"
+   ]
+  },
+  {
+   "id": "qui",
+   "bloc": "Decret 12/2023",
+   "titol": "Quin òrgan fa què",
+   "p": "139-143",
+   "tipus": "taula",
+   "cols": [
+    "Funció",
+    "Òrgan"
+   ],
+   "files": [
+    [
+     "=Desplega els centres de comandament avançat",
+     "Unitat de Suport Operatiu"
+    ],
+    [
+     "=Fixa els criteris de rereguarda en esdeveniments de risc",
+     "Unitat de Prevenció Operativa"
+    ],
+    [
+     "=Dona suport a la normativa de prevenció i controla projectes",
+     "Unitat de Prevenció Tècnica"
+    ],
+    [
+     "=Pot proposar sancions en matèria de prevenció",
+     "Àrea de Prevenció i Inspecció d'Incendis"
+    ],
+    [
+     "=Gestiona desplegaments fora de Catalunya",
+     "Unitat de Relacions i Desplegaments en Emergències Exteriors"
+    ],
+    [
+     "=Porta la PRL dels grups especials",
+     "Àrea de Gestió dels Grups Operatius Especials"
+    ],
+    [
+     "=Marca l'estratègia en incendis de vegetació",
+     "Àrea del Grup d'Actuació Forestal"
+    ],
+    [
+     "=Supervisa les bases dels mitjans aeris",
+     "Àrea de Mitjans Aeris"
+    ],
+    [
+     "=Defineix com han de ser vehicles, embarcacions i aeronaus",
+     "Àrea de Mobilitat Operativa"
+    ],
+    [
+     "=Controla els centres logístics",
+     "Àrea de Logística"
+    ],
+    [
+     "=Gestiona la cartografia operativa (SIG)",
+     "Àrea de Tecnologia"
+    ],
+    [
+     "=Dona suport psicològic al personal operatiu",
+     "Unitat del Grup d'Emergències Mèdiques"
+    ]
+   ],
+   "trampes": [
+    "Divisió d'Operacions",
+    "Àrea d'Equipaments Operatius",
+    "Unitat de Desenvolupament Operatiu"
+   ]
+  },
+  {
+   "id": "gop",
+   "bloc": "Decret 276/2016",
+   "titol": "Guàrdia: posicions de l'àmbit operatiu",
+   "p": "130",
+   "tipus": "taula",
+   "cols": [
+    "Posició",
+    "Comandament",
+    "Rang",
+    "Modalitat",
+    "Nivell"
+   ],
+   "files": [
+    [
+     "=Cap operatiu",
+     "Màxim comandament operatiu",
+     "I",
+     "DLMI-DI",
+     "4"
+    ],
+    [
+     "=Cap territorial",
+     "Alt comandament operatiu",
+     "I-SI",
+     "DLMI-DI",
+     "3"
+    ],
+    [
+     "=Sotscap territorial",
+     "Comandament operatiu intermedi",
+     "SI-O-S",
+     "DI",
+     "2"
+    ],
+    [
+     "=Cap de sortida",
+     "Comandament operatiu bàsic",
+     "S-C-B1",
+     "DI",
+     "1"
+    ]
+   ],
+   "trampes": [
+    "DLMI",
+    "5",
+    "O-S-C",
+    "Comandament tècnic"
+   ],
+   "nota": "I: inspector · SI: sotsinspector · O: oficial · S: sergent · C: caporal · B1: bomber de primera"
+  },
+  {
+   "id": "gco",
+   "bloc": "Decret 276/2016",
+   "titol": "Guàrdia: centres de l'àmbit de coordinació",
+   "p": "131",
+   "tipus": "taula",
+   "cols": [
+    "Centre",
+    "Rang del centre",
+    "Rang",
+    "Modalitat",
+    "Posició",
+    "Responsable de"
+   ],
+   "files": [
+    [
+     "=Sala Central de Bombers (SCB)",
+     "Centre superior de coordinació",
+     "I",
+     "DI",
+     "Cap de coordinació de la SCB",
+     "La guàrdia de Catalunya"
+    ],
+    [
+     "=Sales de control territorial (SCT)",
+     "Centre de la guàrdia",
+     "I-SI",
+     "DI",
+     "Cap de coordinació territorial",
+     "La guàrdia de la seva SCT"
+    ],
+    [
+     "=Parcs",
+     "Unitat territorial bàsica",
+     "S-C-B1",
+     "DI",
+     "Cap de torn",
+     "La guàrdia del parc"
+    ]
+   ],
+   "trampes": [
+    "DLMI",
+    "SI-O-S",
+    "Cap de sortida",
+    "Centre de comandament avançat"
+   ],
+   "nota": "I: inspector · SI: sotsinspector · S: sergent · C: caporal · B1: bomber de primera, només excepcionalment"
+  },
+  {
+   "id": "sis",
+   "bloc": "Decret 276/2016",
+   "titol": "SISCOM: els 5 nivells de comandament",
+   "p": "135",
+   "tipus": "taula",
+   "cols": [
+    "Nivell",
+    "Cap d'intervenció"
+   ],
+   "files": [
+    [
+     "=1",
+     "Cap de sortida"
+    ],
+    [
+     "=2",
+     "Sotscap territorial"
+    ],
+    [
+     "=3",
+     "Cap territorial"
+    ],
+    [
+     "=4",
+     "Cap operatiu"
+    ],
+    [
+     "=5",
+     {
+      "t": "Subdirector general operatiu",
+      "alt": [
+       "SGO",
+       "Subdirecció General Operativa"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Cap de torn",
+    "Director general",
+    "Cap de coordinació territorial"
+   ]
+  },
+  {
+   "id": "sig",
+   "bloc": "Decret 276/2016",
+   "titol": "Sigles de la guàrdia",
+   "p": "130-135",
+   "tipus": "taula",
+   "cols": [
+    "Sigla",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=DI",
+     "Disponibilitat immediata"
+    ],
+    [
+     "=DLMI",
+     "Disponibilitat de localització i mobilització immediata"
+    ],
+    [
+     "=SCB",
+     "Sala Central de Bombers"
+    ],
+    [
+     "=SCT",
+     "Sala de control territorial"
+    ],
+    [
+     "=CCB",
+     "Centre de Comandament de Bombers"
+    ],
+    [
+     "=TRI",
+     "Taula de recursos d'intervenció"
+    ],
+    [
+     "=PAGI",
+     "Pla d'Actuació del Grup d'Intervenció"
+    ],
+    [
+     "=SISCOM",
+     "Sistema de comandament"
+    ]
+   ],
+   "trampes": [
+    "Centre de Coordinació de Bombers",
+    "Taula de resposta immediata",
+    "Pla d'Actuació General d'Intervenció"
+   ]
+  },
+  {
+   "id": "gr",
+   "bloc": "Decret 276/2016",
+   "titol": "Grups de l'àmbit de suport",
+   "p": "134",
+   "tipus": "taula",
+   "cols": [
+    "Grup",
+    "Grup de Recolzament…"
+   ],
+   "files": [
+    [
+     "=GRAF",
+     "Actuacions Forestals"
+    ],
+    [
+     "=GRAE",
+     "Actuacions Especials"
+    ],
+    [
+     "=GRIT",
+     {
+      "t": "Intervencions Tecnològiques",
+      "alt": [
+       "Incendis Tecnològics"
+      ]
+     }
+    ],
+    [
+     "=GREC",
+     "Estructures Col·lapsades"
+    ],
+    [
+     "=GROS",
+     "Operatiu de Suport"
+    ]
+   ],
+   "trampes": [
+    "Incidents Territorials",
+    "Emergències Climàtiques"
+   ],
+   "nota": "El tema 7 diu que GRIT és d'«Incendis Tecnològics», però el manual del tema 27 diu «Intervencions Tecnològiques». Escrivint, es donen per bones totes dues."
+  }
+ ]
+}
