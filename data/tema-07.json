@@ -111,8 +111,10 @@
    ],
    "color": "fills",
    "truc": [
-    "«2 policies, 2 emergències, 1 bosc, 1 despatx».",
-    "Imagina la façana amb 6 portes: 2 de blaves, 2 de vermelles, 1 de verda i 1 de lila. Al costat, 3 cabines: Trànsit, ISPC i 112."
+    "**«2 policies, 2 emergències, 1 bosc, 1 despatx».** Policia i policies locals; Bombers i Protecció Civil; Agents Rurals; Administració de Seguretat. Són 6 direccions generals.",
+    "**La façana amb 6 portes.** Imagina-la: 2 portes blaves, 2 de vermelles, 1 de verda i 1 de lila. La Secretaria General és l'entrada.",
+    "**Els adscrits són 3 cabines al carrer.** No són dins de l'edifici: Trànsit, l'Institut de Seguretat (ISPC) i el 112.",
+    "**Direcció, a dins; servei, institut o centre, a fora.** Si el nom no comença per «Direcció» ni «Secretaria», és adscrit."
    ],
    "trampa": "(81/24) La «DG de Seguretat Ciutadana» no existeix. Si una opció no encaixa en policies, emergències, bosc o despatx, és falsa."
   },
@@ -174,8 +176,9 @@
     "Àrea de Relacions Institucionals"
    ],
    "truc": [
-    "«Organitzem Tot Per Cada Jornada… i ho Publiquem»: Operativa, Tècnica, Persones, Contractació, Jurídics, Premsa.",
-    "Pensa en un camió de bombers: qui el condueix, el camió, la dotació, qui l'ha pagat, l'advocat i el periodista."
+    "**«Organitzem Tot Per Cada Jornada… i ho Publiquem».** Les inicials: Operativa, Tècnica, Persones, Contractació, Jurídics i Premsa.",
+    "**Pensa en un camió de bombers.** Qui hi actua (Operativa), el camió (Tècnica), la dotació (Persones), qui l'ha pagat (Contractació), l'advocat (Jurídics) i el periodista (Premsa).",
+    "**5 subdireccions i 1 àrea.** Premsa és l'única que és només una àrea."
    ],
    "trampa": "Són 5 subdireccions i 1 àrea: una «Subdirecció de Comunicació» és falsa."
   },
@@ -301,9 +304,11 @@
     "Àrea de Mobilitat Operativa"
    ],
    "truc": [
-    "«PECO + 8 regions»: Planificació, Emergències climàtiques, Coordinació, Operacions.",
-    "DECGOE «FEMM» + Gestió: Forestal (GRAF), Especials (GRAE), Metge (GEM) i Meteo.",
-    "El parc: el despatx del cap (P), el pati de les especialitats (E), la sala de control (C) i l'aula (O). A la paret, el mapa amb les 8 regions."
+    "**«PECO + 8 regions».** Quatre divisions: Planificació, Emergències climàtiques, Coordinació i Operacions. I a part, les 8 regions.",
+    "**P = preparar.** Recursos, Voluntaris i Logística: tot el que cal tenir a punt abans de sortir.",
+    "**E = «FEMM» + Gestió.** Forestal (GRAF), Especials (GRAE), Metge (GEM) i Meteo. Són els especialistes.",
+    "**C = coordinar des de dalt.** Mitjans Aeris, Sala Central i Suport Operatiu: l'helicòpter, la ràdio i el centre de comandament.",
+    "**O = aprendre a fer-ho millor.** Innovació, Tècnica i Prevenció Operativa."
    ],
    "trampa": "Si una opció diu «Servei de…» dins la SGO, desconfia: a la SGO i la SGT hi ha àrees i unitats; els serveis són de la SGPO i la SGCP."
   },
@@ -395,8 +400,10 @@
     "Unitat d'Incendis Forestals"
    ],
    "truc": [
-    "Les 3 de l'Àrea Tècnica: «Química, Ruïna i Foc» (riscos tecnològics, col·lapses, incendis estructurals).",
-    "Les del GRAE: muntanya i aigua."
+    "**Planificar recursos = gent i coses.** Una unitat per al personal i una altra per als vehicles i materials.",
+    "**GRAE = muntanya i aigua.** Una unitat puja (recerques i muntanya) i l'altra es mulla (aquàtica i marítima).",
+    "**Innovació = aquí i fora.** Desenvolupament operatiu, a casa. Desplegaments exteriors, a l'estranger.",
+    "**Àrea Tècnica = «Química, Ruïna i Foc».** Riscos tecnològics, col·lapses estructurals i incendis estructurals."
    ]
   },
   {
@@ -570,8 +577,11 @@
     "Unitat d'Incendis Forestals"
    ],
    "truc": [
-    "«PECO + 8 regions».",
-    "P: Recursos, Voluntaris i Logística · E: FEMM + Gestió · C: Aire, Sala i Suport · O: Innovar, Tècnica i Prevenir."
+    "**Primer, «PECO + 8 regions».** Posa les 4 divisions en aquest ordre i després omple-les.",
+    "**P: gent, coses, voluntaris i logística.** L'Àrea de Recursos es parteix en personal i vehicles.",
+    "**E: «FEMM» + Gestió.** Forestal, Especials, Metge i Meteo. Només la d'Especials té unitats a sota: muntanya i aigua.",
+    "**C: Aire, Sala i Suport. O: Innovar, Tècnica i Prevenir.** Tres i tres.",
+    "**Les unitats soltes són tres.** Metge (GEM), Suport Operatiu i Prevenció Operativa: pengen directament de la divisió, sense àrea al mig."
    ]
   },
   {
@@ -611,7 +621,12 @@
     "Àrea de Logística",
     "Unitats territorials de prevenció"
    ],
-   "nota": "L'esquema de la pàg. 137 encara diu «Unitat de sala control regió». El Decret 16/2026 li va canviar el nom pel que surt aquí."
+   "nota": "L'esquema de la pàg. 137 encara diu «Unitat de sala control regió». El Decret 16/2026 li va canviar el nom pel que surt aquí.",
+   "truc": [
+    "**Dues àrees: fer i pagar.** Operacions fa la feina al carrer; Gestió porta els papers.",
+    "**Operacions té «zona, sala i parc».** Les unitats territorials són la zona; la sala rep l'avís; els parcs surten.",
+    "**De gran a petit.** Regió, àrea, unitat i parc."
+   ]
   },
   {
    "id": "sgt",
@@ -664,7 +679,12 @@
     "Àrea de Mitjans Aeris",
     "Unitat de Vehicles"
    ],
-   "truc": "«El Tècnic Mou Infraestructures i Prevé»: Equipaments, Tecnologia, Mobilitat, Infraestructures, Prevenció. Només la primera i l'última tenen unitats."
+   "truc": [
+    "**«El Tècnic Mou Infraestructures i Prevé».** E d'Equipaments, T de Tecnologia, M de Mobilitat, I d'Infraestructures i P de Prevenció.",
+    "**Només tenen unitats la primera i l'última.** Són com els dos extrems d'un prestatge; les tres del mig van soles.",
+    "**Equipaments: material i roba.** Equips operatius i vestuari.",
+    "**Prevenció: una a la central i una altra al territori.** La Unitat de Prevenció Tècnica i les unitats territorials."
+   ]
   },
   {
    "id": "ser",
@@ -716,8 +736,9 @@
     "Servei de Formació"
    ],
    "truc": [
-    "SGPO: «Persones Convocades, Administració ×2 i Organització».",
-    "SGCP: «Comprar i pagar», 2 serveis, com el nom de la subdirecció."
+    "**«Servei» és paraula de despatx.** Aquestes dues subdireccions tenen serveis, no àrees ni unitats.",
+    "**SGPO: «Persones Convocades, Administració ×2 i Organització».** Entren (Persones, Convocatòries), els administren (regions i central) i s'organitzen (Dades). En són 5.",
+    "**SGCP: «comprar i pagar».** Contractació compra i Gestió Econòmica paga. En són 2, com les dues paraules del seu nom."
    ]
   },
   {
@@ -763,7 +784,12 @@
     "Direcció logística",
     "Decidir qui ho fa"
    ],
-   "truc": "Decidir què fer, decidir com fer-ho i fer-ho.",
+   "truc": [
+    "**Què, com i fer-ho.** L'estratègia decideix què; la tàctica, com; l'operativa ho fa.",
+    "**D-A-U-G, de gran a petit.** Divisió, Àrea, Unitat i Grup, a la central.",
+    "**Al territori només canvien els extrems.** Divisió passa a ser Regió i Grup passa a ser Parc. Àrea i Unitat es diuen igual, però «regional».",
+    "**E, T, O, de dalt a baix.** Estratègica, Tàctica i Operativa."
+   ],
    "disseny": "escala",
    "ic": [
     "🧭",
@@ -850,9 +876,11 @@
     "REE"
    ],
    "truc": [
-    "«2 metros, 3 capitals, i Centre, Ebre i Pirineus».",
-    "3 unitats territorials: les 2 metros i Girona. La resta, 2.",
-    "Els petits s'arrepengen al gran del costat: Terres de l'Ebre en Tarragona (sala) i Pirineus en Lleida (sala i prevenció)."
+    "**«2 metros, 3 capitals, i Centre, Ebre i Pirineus».** 2 + 3 + 3 = 8 regions. Les capitals són Girona, Lleida i Tarragona.",
+    "**3 unitats, les 2 metros i Girona.** Totes les altres en tenen 2.",
+    "**Els petits s'arrepengen al gran del costat.** Terres de l'Ebre fa servir la sala de Tarragona. Pirineus fa servir la de Lleida.",
+    "**Pirineus, el més petit de tots.** També demana a Lleida la prevenció. L'Ebre, en canvi, sí que en té de pròpia.",
+    "**La sigla: RE + les inicials.** Regió d'Emergències + MN, MS, G, L, C, T, TE o P."
    ],
    "disseny": "mapa",
    "pos": [
@@ -1051,7 +1079,13 @@
     "Regió",
     "Secretaria General"
    ],
-   "truc": "Primer mira la paraula: «Servei» és de la SGPO o la SGCP. Si és «Àrea» o «Unitat», busca-la a la SGO (PECO) o a la SGT.",
+   "truc": [
+    "**Mira la primera paraula.** «Servei» només pot ser de la SGPO (gent) o de la SGCP (diners).",
+    "**Prevenció, dues i diferents.** Prevenció Tècnica és a la SGT, que té la mateixa paraula. Prevenció Operativa és a la DO, d'Operacions.",
+    "**DCE = l'aire i el suport.** Mitjans Aeris i Suport Operatiu ajuden des de fora.",
+    "**DECGOE = especialistes.** Metges (GEM) i aquàtics. DO = foc, química i ruïna.",
+    "**DPG = preparar.** Voluntaris i logística."
+   ],
    "nota": "Les dues de prevenció es confonen: l'Operativa és de la DO i la Tècnica, de la SGT."
   },
   {
@@ -1118,6 +1152,13 @@
     "Divisió d'Operacions",
     "Àrea d'Equipaments Operatius",
     "Unitat de Desenvolupament Operatiu"
+   ],
+   "truc": [
+    "**Busca la paraula clau.** Bases aèries: Mitjans Aeris. Vegetació: Forestal. Centres logístics: Logística. Vehicles: Mobilitat.",
+    "**Prevenció, tres nivells.** Prevenció Tècnica fa normes i projectes; l'Àrea d'Inspecció pot proposar sancions; Prevenció Operativa va als esdeveniments.",
+    "**Un mapa és Tecnologia.** El SIG és un programa: per això va a l'Àrea de Tecnologia.",
+    "**El cap i el cos, tots dos al GEM.** Els metges també porten el suport psicològic.",
+    "**Suport Operatiu munta la carpa.** Desplega el centre de comandament avançat (CCA)."
    ]
   },
   {
@@ -1170,7 +1211,12 @@
     "Comandament tècnic"
    ],
    "nota": "I: inspector · SI: sotsinspector · O: oficial · S: sergent · C: caporal · B1: bomber de primera",
-   "truc": "De dalt a baix, el rang va baixant un graó: I, I-SI, SI-O-S, S-C-B1. Els dos de dalt són DLMI-DI i els dos de baix, DI.",
+   "truc": [
+    "**Els nivells van 4, 3, 2, 1.** De dalt a baix: cap operatiu, cap territorial, sotscap territorial i cap de sortida.",
+    "**El rang baixa un graó cada vegada.** I · I-SI · SI-O-S · S-C-B1. Cada fila comparteix una lletra amb la següent, com una cadena.",
+    "**Els dos de dalt poden ser a casa; els dos de baix, al parc.** Els caps fan DLMI-DI (localitzables); els altres, només DI.",
+    "**Màxim, alt, intermedi i bàsic.** Els quatre adjectius també van baixant."
+   ],
    "ic": [
     "🎖️",
     "🚩",
@@ -1229,6 +1275,12 @@
     "🖥️",
     "🎧",
     "🏠"
+   ],
+   "truc": [
+    "**Tots tres fan DI.** Una sala o un parc no es poden portar des de casa.",
+    "**Catalunya, territori i parc.** La Sala Central vigila tot el país; cada SCT, la seva zona; el cap de torn, el seu parc.",
+    "**El rang també baixa.** I a la central, I-SI a la territorial i S-C-B1 al parc.",
+    "**Superior, guàrdia i bàsica.** El nom del centre ja diu si és gran, mitjà o petit."
    ]
   },
   {
@@ -1274,7 +1326,11 @@
     "Director general",
     "Cap de coordinació territorial"
    ],
-   "truc": "La sortida, el sotscap, el cap, l'operatiu i, a dalt de tot, el SGO.",
+   "truc": [
+    "**Compte amb la mà.** 1 cap de sortida, 2 sotscap, 3 cap territorial, 4 cap operatiu, 5 subdirector general.",
+    "**El sotscap va abans que el cap.** Sota del cap: 2 i després 3.",
+    "**1 a 4 són de guàrdia; el 5 és el gran cap.** Els quatre primers són les posicions de l'àmbit operatiu; el 5 és qui mana la SGO."
+   ],
    "disseny": "escala",
    "ic": [
     "🚒",
@@ -1342,6 +1398,13 @@
     "📋",
     "📝",
     "🎖️"
+   ],
+   "truc": [
+    "**DI o DLMI: la L és de localitzable.** Amb L pots ser a casa amb el telèfon. Sense L, has de ser-hi.",
+    "**SC = sala.** SCB, B de Bombers, la central. SCT, T de territorial.",
+    "**CCB, dues C: Centre de Comandament.** No el confonguis amb la SCB, que és la sala.",
+    "**TRI = els recursos; PAGI = el pla.** La TRI és una taula; el PAGI comença per P de pla.",
+    "**SISCOM = SIStema de COMandament.** La paraula ja ho diu."
    ]
   },
   {
@@ -1425,7 +1488,13 @@
     "🏚️",
     "📦"
    ],
-   "truc": "GRAF i GRAE són a la E. GRIT i GREC, a l'Àrea Tècnica de la O. GROS, a la Unitat de Suport Operatiu de la C."
+   "truc": [
+    "**Traducció ràpida.** GRAF, Foc de bosc. GRAE, Especials (muntanya i aigua). GRIT, Tecnològic. GREC, Col·lapsades. GROS, Suport.",
+    "**La 3a lletra ajuda.** GR-A són Actuacions; GR-I, Intervencions; GR-E, Estructures; GR-O, Operatiu.",
+    "**Els dos GRA, a la DECGOE.** GRAF i GRAE són especialistes de bosc i de rescat.",
+    "**GRIT i GREC, a la DO.** Química i ruïna: són a l'Àrea Tècnica d'Emergències.",
+    "**GROS, a la DCE.** O de «Operatiu de suport»: és la Unitat de Suport Operatiu."
+   ]
   }
  ],
  "icones": {

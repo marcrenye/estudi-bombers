@@ -65,7 +65,12 @@
     "🧪",
     "💡"
    ],
-   "truc": "Les 3 primeres són les de la mecànica: longitud, massa i temps.",
+   "truc": [
+    "**Frase: «La Meva Tia Té Il·lusió Quan Lluu».** Longitud, Massa, Temps, Temperatura, Intensitat, Quantitat de substància i Lluminosa (intensitat).",
+    "**Les 3 primeres són les de tota la vida.** Metre, quilo i segon: cinta, balança i rellotge.",
+    "**Quilogram, no gram.** És l'única unitat fonamental que ja porta un prefix.",
+    "**Majúscula si és una persona.** K de Kelvin i A d'Ampere. La resta, en minúscula."
+   ],
    "trampa": "(81/24 i 81/23) La força i l'energia NO són fonamentals: són derivades."
   },
   {
@@ -130,7 +135,11 @@
     "🚀",
     "📐"
    ],
-   "truc": "Símbol en majúscula si la unitat ve d'una persona: Newton, Pascal, Joule, Watt.",
+   "truc": [
+    "**La majúscula té cognom.** Newton, Pascal, Joule i Watt eren persones: N, Pa, J i W.",
+    "**Força N, energia J, potència W.** «Newton empeny, Joule gasta i Watt corre.»",
+    "**L'acceleració porta el quadrat.** m/s és la velocitat; m/s², com canvia la velocitat cada segon."
+   ],
    "trampa": "(81/19) El kWh mesura treball o energia, no potència, i no és del SI."
   },
   {
@@ -209,7 +218,12 @@
    ],
    "majuscules": 1,
    "ordre": "De més gran a més petit",
-   "truc": "A partir de quilo van de 3 en 3: 3, 6, 9. I cap avall igual: −3, −6, −9.",
+   "truc": [
+    "**De 3 en 3.** Quilo 3, Mega 6 i Giga 9. Cap avall, el mateix en negatiu: mil·li −3, micro −6, nano −9.",
+    "**Com la memòria del mòbil.** kB, MB i GB: cada un és 1.000 vegades l'anterior.",
+    "**Al mig, d'1 en 1.** Deca 1 i hecto 2; deci −1 i centi −2.",
+    "**M gran i m petita.** Mega fa milions; mil·li fa mil·lèsimes. Confondre-les és un error de mil milions."
+   ],
    "trampa": "(81/18) 0,3 mA són 300 µA: de mil·li a micro, per 1.000. Escrivint, aquí compten les majúscules (M no és m), i micro també val com a «u»."
   },
   {
@@ -286,7 +300,14 @@
     "📐",
     "🌡️"
    ],
-   "truc": "Exacte: 1 bar = 1,02 kg/cm² = 10,2 mca. A la pràctica, tot 1 i 10."
+   "truc": [
+    "**1 bar = 10 mca = 1 kg/cm².** Tot són 1 i 10: és la que faràs servir sempre.",
+    "**3,6 surt de 3.600 ÷ 1.000.** Segons que té una hora entre metres que té un quilòmetre. De m/s a km/h multipliques; al revés, divideixes.",
+    "**1 ha = 100 × 100 m.** Un camp de futbol gran: 10.000 m².",
+    "**1 litre = un cub de 10 cm.** 10 × 10 × 10 = 1.000 cm³.",
+    "**1 kgf = 9,8 N.** És la gravetat: un quilo pesa 9,8 newtons.",
+    "**Radiant, 57,3.** És 180 ÷ π."
+   ]
   },
   {
    "id": "9esc",
@@ -342,7 +363,11 @@
     "Textura",
     "Color"
    ],
-   "truc": "Si pots preguntar «cap a on?», és un vector.",
+   "truc": [
+    "**La pregunta clau: «cap a on?».** Si té resposta, és un vector. «Fa 20 graus cap a on?» no vol dir res: escalar.",
+    "**Vectorials: les del moviment i la força.** Força, velocitat, acceleració i quantitat de moviment.",
+    "**L'energia enganya.** Sembla que tingui direcció, però és escalar."
+   ],
    "trampa": "(81/23) La temperatura és escalar. (81/24) La textura no és cap magnitud escalar."
   },
   {
@@ -378,7 +403,10 @@
     "El gruix"
    ],
    "dibuix": "<svg viewBox=\"0 0 420 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M60 100L330 40\" stroke=\"#c62828\" stroke-width=\"7\"/><path d=\"M352 35l-32-8 9 28z\" fill=\"#c62828\"/><circle cx=\"60\" cy=\"100\" r=\"9\" fill=\"#1f5fbf\"/><path d=\"M8 111L412 22\" stroke=\"#8d99a3\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/></svg>",
-   "truc": "Una mateixa direcció (nord-sud) té dos sentits: cap al nord o cap al sud."
+   "truc": [
+    "**Una fletxa té 4 coses.** Quant fa (mòdul), en quina línia (direcció), cap a quina punta (sentit) i d'on surt (punt d'aplicació).",
+    "**Direcció, la carretera; sentit, el carril.** La Barcelona-Girona és una direcció. Anar cap a Girona és el sentit."
+   ]
   },
   {
    "id": "9are",
@@ -475,7 +503,12 @@
     "<svg viewBox=\"0 0 200 130\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"100\" cy=\"65\" r=\"52\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"65\" rx=\"52\" ry=\"15\" fill=\"none\" stroke=\"#1c4f91\" stroke-width=\"3\"/><path d=\"M100 65H152\" stroke=\"#1c4f91\" stroke-width=\"3\"/><text x=\"118\" y=\"56\" font-size=\"22\" font-weight=\"700\" fill=\"#111\">r</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "El con és un terç del cilindre.",
+   "truc": [
+    "**Triangle, mig rectangle.** Talles el rectangle en diagonal: b · h ÷ 2.",
+    "**Cilindre, un cercle que creix.** Àrea del cercle per l'alçada.",
+    "**Con, un terç del cilindre.** Caben tres cucurutxos dins d'una llauna.",
+    "**Àrea al quadrat, volum al cub.** L'esfera porta r³ perquè és volum. El 4/3 només és seu."
+   ],
    "nota": "Les 3 primeres són àrees i les 3 últimes, volums. Escrivint, el número pi es pot posar com a «pi». 2·π·r és el perímetre del cercle."
   },
   {
@@ -508,8 +541,10 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 420 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M50 140H320V25Z\" fill=\"#a9c8ee\" stroke=\"#1c4f91\" stroke-width=\"5\"/><path d=\"M296 140V116H320\" fill=\"none\" stroke=\"#1c4f91\" stroke-width=\"3\"/><path d=\"M100 140A50 50 0 0 0 96 121\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"4\"/><g font-weight=\"700\" font-size=\"17\" fill=\"var(--ink)\"><text x=\"108\" y=\"133\" fill=\"#c62828\">α</text><text x=\"150\" y=\"162\">adjacent</text><text x=\"330\" y=\"92\">oposat</text><text x=\"105\" y=\"70\">hipotenusa</text></g></svg>",
    "truc": [
-    "Autoescala: l'alçada és amb el sinus i la distància a la façana, amb el cosinus.",
-    "Pitàgores: hipotenusa² = catet² + catet². I la regla 3-4-5 dona un angle recte."
+    "**SOH-CAH-TOA.** Sinus = Oposat / Hipotenusa. Cosinus = Adjacent / Hipotenusa. Tangent = Oposat / Adjacent.",
+    "**COsinus, el catet que està al COstat.** L'adjacent.",
+    "**Autoescala: sinus puja, cosinus s'allunya.** L'alçada és amb el sinus; la distància a la façana, amb el cosinus.",
+    "**3-4-5, angle recte.** Un triangle amb aquestes mides sempre és recte. Compleix Pitàgores: 9 + 16 = 25."
    ]
   },
   {
@@ -582,7 +617,12 @@
     "2"
    ],
    "ordre": "De menys a més angle",
-   "truc": "El cosinus és el sinus llegit al revés."
+   "truc": [
+    "**El cosinus és el sinus al revés.** Escriu 0 · 0,5 · 0,7 · 0,87 · 1 i, a sota, llegeix-ho de dreta a esquerra.",
+    "**A 30°, el sinus és mig.** 0,5: una autoescala de 30 m a 30° puja 15 m.",
+    "**A 45°, tot igual.** Sinus i cosinus valen 0,7 i la tangent, 1.",
+    "**La tangent va de 0 a infinit.** A 90° és una paret vertical."
+   ]
   },
   {
    "id": "9mov",
@@ -636,7 +676,14 @@
     "d · t",
     "v / a"
    ],
-   "truc": "MRU: acceleració zero. MUA: acceleració constant. La gravetat és un MUA amb a = 9,8 m/s².",
+   "truc": [
+    "**La velocitat ja porta la fórmula a sobre.** km/h: distància entre temps.",
+    "**Acceleració: el que has guanyat entre el que has trigat.** (vf − vi) / t.",
+    "**Final = inicial + el que guanyes.** vi + a · t.",
+    "**Distància: el que faries sense accelerar + l'extra.** vi · t + ½ · a · t². L'extra porta el mig i el quadrat.",
+    "**Mitjana, com la de les notes.** Sumes les dues i divideixes entre 2.",
+    "**Centrípeta: v² / r.** Com més tancada la corba (r petit), més t'estira."
+   ],
    "trampa": "Mai barregis unitats: abans de calcular, passa els km/h a m/s dividint per 3,6."
   },
   {
@@ -683,7 +730,13 @@
     "🏍️",
     "🛞"
    ],
-   "trampa": "(81/18) A velocitat constant, la resultant de les forces és zero."
+   "trampa": "(81/18) A velocitat constant, la resultant de les forces és zero.",
+   "truc": [
+    "**1a, mandra; 2a, empenta; 3a, retorn.** Inèrcia, F = m · a i acció-reacció.",
+    "**1a: tot vol seguir igual.** Per això les eines surten endavant quan frenes.",
+    "**2a: porta la fórmula.** És l'única que es calcula.",
+    "**3a: la llança et tira enrere.** L'aigua va endavant i tu notes el retrocés."
+   ]
   },
   {
    "id": "9fen",
@@ -786,7 +839,14 @@
     "⚡",
     "🧱"
    ],
-   "truc": "Moment i treball tenen la mateixa fórmula, però el moment fa girar (N·m) i el treball desplaça (J).",
+   "truc": [
+    "**El pes és una força amb g.** Força = m · a. Si l'acceleració és la gravetat, m · g.",
+    "**Cinètica, ½ i quadrat.** L'única que porta el mig i la velocitat al quadrat.",
+    "**Potencial: «m-g-h».** Massa, gravetat i «height», alçada en anglès: com més amunt, més energia.",
+    "**Moment gira, treball desplaça.** Tots dos són F · d, però el moment es diu en N·m i el treball, en J.",
+    "**Potència = feina entre temps.** Fer el mateix en menys temps demana més watts.",
+    "**Fregament: µ · N.** Com de rasposa és la superfície, per com s'hi recolza."
+   ],
    "trampa": "Al treball només compta la força en la direcció del moviment. Si va inclinada, es multiplica pel cosinus."
   },
   {
@@ -856,7 +916,11 @@
     "× 8",
     "÷ 2"
    ],
-   "truc": "Tot el que porta velocitat al quadrat es quadruplica. La resta, es dobla."
+   "truc": [
+    "**Si hi ha v, va al quadrat.** Dobles la velocitat, × 4. La meitat, ÷ 4. Val per a l'energia i per a l'aire.",
+    "**Massa i alçada, normals.** Dobles i es dobla.",
+    "**Pensa en frenar.** De 50 a 100 km/h, la frenada no és el doble: és quatre vegades més llarga."
+   ]
   },
   {
    "id": "9pal",
@@ -900,7 +964,11 @@
     "<svg viewBox=\"0 0 220 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 78H200\" stroke=\"#5d4037\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M28 84l-14 26h28z\" fill=\"#455a75\"/><path d=\"M90 122V90\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><path d=\"M81 99L90 87L99 99\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"6\"/><text x=\"84\" y=\"142\" font-size=\"21\" font-weight=\"700\" fill=\"#1f5fbf\"></text><text x=\"100\" y=\"122\" font-size=\"21\" font-weight=\"700\" fill=\"#1f5fbf\">F</text><path d=\"M188 28V68\" stroke=\"#c62828\" stroke-width=\"6\"/><path d=\"M179 59L188 71L197 59\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"6\"/><text x=\"182\" y=\"22\" font-size=\"21\" font-weight=\"700\" fill=\"#c62828\">R</text></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Al mig, per ordre: Fulcre, Resistència, Força. F-R-F.",
+   "truc": [
+    "**F-R-F al mig.** 1r, Fulcre; 2n, Resistència; 3r, Força. És el que hi ha enmig a cada gènere.",
+    "**1r balancí, 2n carretó, 3r pinces.** Tres imatges i ja tens el dibuix.",
+    "**2n sempre guanya; 3r sempre perd.** L'avantatge és més gran que 1 al segon i més petit que 1 al tercer. Al primer, depèn."
+   ],
    "nota": "El triangle és el fulcre. F és la força que fem i R, la resistència."
   },
   {
@@ -970,7 +1038,12 @@
     "Cargol",
     "Rampa"
    ],
-   "truc": "Tercer gènere: el que arriba lluny (autoescala, canya, retroexcavadora). Guanya distància, no força.",
+   "truc": [
+    "**1r: el suport és al mig.** Alicates, pota de cabra i balancí: tots giren per un punt central.",
+    "**2n: la càrrega és al mig.** Carretó, trencanous i obreampolles: el que vols vèncer queda entre la mà i el suport.",
+    "**3r: tu fas força al mig i la punta arriba lluny.** Autoescala, retroexcavadora, canya i pala.",
+    "**Compte: pota de cabra, 1r; perpalina, 2n.** Al manual són de gènere diferent."
+   ],
    "nota": "El balancí ha sortit als exàmens 81/19 i 81/21."
   },
   {
@@ -1012,7 +1085,12 @@
     "<svg viewBox=\"0 0 200 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 8H180\" stroke=\"#333\" stroke-width=\"7\"/><path d=\"M90 8V26\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"106\" r=\"19\" fill=\"#d8dee4\" stroke=\"#455a75\" stroke-width=\"5\"/><circle cx=\"100\" cy=\"106\" r=\"4\" fill=\"#455a75\"/><circle cx=\"90.5\" cy=\"38\" r=\"9.5\" fill=\"#d8dee4\" stroke=\"#455a75\" stroke-width=\"4\"/><path d=\"M100 104V38M81 38V106M119 106V26\" stroke=\"#b35300\" stroke-width=\"4\" fill=\"none\"/><path d=\"M110 34l9-12 9 12\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/><path d=\"M100 106V138\" stroke=\"#333\" stroke-width=\"4\"/><rect x=\"81\" y=\"138\" width=\"38\" height=\"26\" fill=\"#c62828\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Compta de quants trams de corda penja la càrrega: aquest és l'avantatge.",
+   "truc": [
+    "**Compta cordes.** De quants trams penja la càrrega? Aquest és l'avantatge.",
+    "**Fixa = 1, només canvia la direcció.** Estires cap avall i la càrrega puja, però pesa igual.",
+    "**Mòbil = 2, la meitat de força.** Puja amb la càrrega i hi ha dues cordes que l'aguanten.",
+    "**El que guanyes en força ho pagues en corda.** Amb 3 trams, per pujar 1 m n'has d'estirar 3."
+   ],
    "trampa": "(81/23) Amb una politja fixa i una de mòbil, el màxim és 3. (81/21) El suport d'una politja fixa aguanta el doble del pes."
   },
   {
@@ -1063,7 +1141,12 @@
     "🔄",
     "🪢"
    ],
-   "truc": "El que guanyes en força, ho pagues en recorregut.",
+   "truc": [
+    "**Sempre és gran entre petit.** El que mous tu, a dalt; el que mou la càrrega, a baix.",
+    "**Palanca: braç meu / braç d'ella.** Amb una barra més llarga, menys força.",
+    "**Pla inclinat: llarg / alt.** Una rampa més llarga costa menys.",
+    "**Torn: manovella / tambor.** Un pou: manovella gran i tambor petit."
+   ],
    "trampa": "(81/19.2) El cabestrant estira més amb gairebé tot el cable desenrotllat: el radi del tambor és el més petit."
   },
   {
@@ -1188,6 +1271,12 @@
      "u": "L",
      "s": "{a} × {b} × {c} m³, per 1.000 = {r} L"
     }
+   ],
+   "truc": [
+    "**De m/s a km/h, el número creix.** Multipliques per 3,6. De km/h a m/s, es fa petit: divideixes.",
+    "**36 km/h = 10 m/s.** Exemple fàcil per comprovar si ho fas bé.",
+    "**Kelvin, sempre suma 273.** 27 °C són 300 K.",
+    "**Bars a metres, afegeix un zero.** 3 bar són 30 mca."
    ]
   },
   {
@@ -1369,7 +1458,13 @@
     }
    ],
    "nota": "Es fa servir g = 10 m/s². Són com els que han sortit de la 81/16 a la 81/25.",
-   "trampa": "Si l'enunciat diu g = 9,8, fes-lo servir: el resultat canvia una mica."
+   "trampa": "Si l'enunciat diu g = 9,8, fes-lo servir: el resultat canvia una mica.",
+   "truc": [
+    "**Escriu primer què tens i què et demanen.** La fórmula bona és la que només té una lletra desconeguda.",
+    "**Passa sempre a m/s.** Si et donen km/h, divideix entre 3,6 abans de fer res.",
+    "**Caiguda: √(2 · g · h).** Des de 5 m, són uns 10 m/s: 2 × 9,8 × 5 = 98, i l'arrel és gairebé 10.",
+    "**Dues energies: ½·m·v² i m·g·h.** La que es mou porta v; la que és a dalt porta h."
+   ]
   },
   {
    "id": "9c3",
@@ -1542,7 +1637,13 @@
      "s": "{h} × {n} = {r} m"
     }
    ],
-   "nota": "Els de palanca, balancí, torn i polispast són com els de la 81/19 i la 81/21."
+   "nota": "Els de palanca, balancí, torn i polispast són com els de la 81/19 i la 81/21.",
+   "truc": [
+    "**Palanca: braç per força, igual als dos costats.** Com dos nens en un balancí.",
+    "**Rampa: h petita ÷ L gran.** El resultat sempre és menys que el pes. Si et surt més, l'has girat.",
+    "**Torn: igual que la palanca.** Els radis fan de braços.",
+    "**Polispast: la força es divideix i la corda es multiplica.** Pel mateix número: els trams."
+   ]
   }
  ]
 }

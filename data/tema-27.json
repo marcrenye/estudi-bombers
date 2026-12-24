@@ -55,7 +55,12 @@
     "🦠",
     "🧪"
    ],
-   "truc": "Nuclear és el reactor (Vandellòs II, Ascó I i Ascó II). Radiològic és tota la resta de fonts: hospitals, indústria, transport de classe 7.",
+   "truc": [
+    "**Nuclear = central.** Si hi ha un reactor, és nuclear. N'hi ha 3, tots a Tarragona: Ascó I, Ascó II i Vandellòs II.",
+    "**Radiològic = radiografia.** Són les fonts de fora de les centrals: hospitals, indústria i recerca. La radiografia te la fan a l'hospital.",
+    "**234, com pujar una escala.** Les instal·lacions radioactives són 2-3-4, tres números seguits.",
+    "**Biològic = bitxo.** Un microbi no es veu ni fa olor: per això és el més difícil de detectar."
+   ],
    "trampa": "Txernòbil i Fukushima són nuclears. Goiânia (Brasil, 1987) és radiològic: una font de cesi-137 d'un hospital."
   },
   {
@@ -91,7 +96,11 @@
     "🏭",
     "🚛"
    ],
-   "truc": "PLASEQCAT: Sector Químic. TRANSCAT: Transport, per carretera i per ferrocarril.",
+   "truc": [
+    "**Mira les lletres del mig.** PLA-SE-Q-CAT: SE de sector i Q de químic.",
+    "**TRANS = transport.** Si el producte es mou, per carretera o per tren, és TRANSCAT. Si està quiet a la fàbrica, és PLASEQCAT.",
+    "**RAD = radiació.** RADCAT, el pla de la radioactivitat."
+   ],
    "trampa": "(81/18) Accident greu en un nucli industrial: PLASEQCAT. Si és durant el transport: TRANSCAT."
   },
   {
@@ -153,7 +162,15 @@
     "🧴",
     "🎈"
    ],
-   "truc": "Seveso 1-6-4 i radioactives 2-3-4: la segona és una escala.",
+   "truc": [
+    "**234, com una escala.** Les instal·lacions radioactives són 2-3-4: tres números seguits, com tres graons.",
+    "**164: 4 × 4 fan 16.** Per a les indústries Seveso, pensa «16 i 4»: 164.",
+    "**3 reactors, tres dits.** Ascó I, Ascó II i Vandellòs II.",
+    "**2020, l'any de la covid.** El GRIT neix el mateix any que la pandèmia, que en va avançar l'inici.",
+    "**9 classes i 9 milions.** L'ADR té 9 classes de mercaderia perillosa i se'n mouen 9 milions de tones l'any.",
+    "**0,5 % és mig.** Lleixiu molt aigualit: mig litre d'hipoclorit per cada 100 litres. Si la resposta diu 5 %, és la trampa.",
+    "**1,5 bar, menys que una roda de cotxe.** Una roda va a més de 2 bar. El coixí ha de quedar per sota d'1,5."
+   ],
    "trampa": "El GRIT es va crear el 2020. L'inici estava previst per a l'1 de gener del 2021, però la covid el va avançar."
   },
   {
@@ -226,7 +243,12 @@
    ],
    "disseny": "imatges",
    "ordre": "Per número de classe",
-   "truc": "El color ajuda: taronja explota, vermell crema, verd no fa res, blau és aigua. La 4.1 va a ratlles i la 4.2, meitat i meitat.",
+   "truc": [
+    "**El color diu el perill.** Taronja explota, vermell crema, verd és tranquil i blau és aigua.",
+    "**La classe 2 són tres gasos, de color a color.** 2.1 vermell, crema; 2.2 verd, no fa res; 2.3 blanc amb calavera, mata.",
+    "**La classe 4 va canviant de vestit.** 4.1 a ratlles, com un pijama; 4.2 meitat i meitat; 4.3 tota blava, perquè el problema és l'aigua.",
+    "**2 gas, 3 líquid, 4 sòlid.** L'estat es va fent més dur a mesura que puja el número."
+   ],
    "trampa": "(63/03) Inflamació espontània és meitat blanca i meitat vermella. La de ratlles és la dels sòlids inflamables."
   },
   {
@@ -293,7 +315,14 @@
    ],
    "disseny": "imatges",
    "ordre": "Per número de classe",
-   "truc": "La calavera surt dues vegades: amb un 2 és un gas tòxic (2.3) i amb un 6, una matèria tòxica (6.1).",
+   "truc": [
+    "**5 = O amb flama.** El cercle sota la flama és la O d'oxigen: comburent. Si tot el rombe és groc, 5.1; si és mig vermell, a més crema: peròxid orgànic, 5.2.",
+    "**6 = calavera o microbi.** 6.1 et mata el verí; 6.2 t'infecta el bitxo.",
+    "**La calavera surt dues vegades.** Amb un 2 a baix és un gas tòxic (2.3). Amb un 6, una matèria tòxica (6.1).",
+    "**7, el trèvol.** El 7 porta sort i el trèvol també, però aquí és radioactivitat.",
+    "**8, dues provetes.** El 8 són dos cercles i a l'etiqueta hi ha dues provetes que vessen: corrosiu.",
+    "**9, el calaix de sastre.** És l'última classe: hi va tot el que no cap a les altres."
+   ],
    "trampa": "(81/24) 7 barres negres a dalt i un 9 subratllat: perilloses diverses."
   },
   {
@@ -361,7 +390,12 @@
    ],
    "disseny": "imatges",
    "ordre": "Per número oficial, del GHS01 al GHS09",
-   "truc": "CLP: rombe blanc amb la vora vermella. És per a envasos, no per al camió.",
+   "truc": [
+    "**Rombe vermell i blanc = envàs.** El CLP va a l'ampolla o al bidó. Al camió hi va l'etiqueta ADR, de colors.",
+    "**Flama sola o flama amb cercle.** La flama sola crema. Amb un cercle a sota, la O d'oxigen, ajuda a cremar: comburent.",
+    "**Calavera, exclamació i tors: de cop, poc o a la llarga.** La calavera mata de seguida, l'exclamació irrita i el tors amb l'estrella fa mal amb els anys.",
+    "**Arbre i peix = natura.** Tots dos són morts: perill per al medi ambient."
+   ],
    "trampa": "La flama sola és inflamable. La flama sobre un cercle (una O d'oxigen) és comburent.",
    "nota": "El manual hi posa la imatge sense els noms. Els noms són els del reglament CLP."
   },
@@ -402,7 +436,13 @@
     "Tipus d'extinció"
    ],
    "dibuix": "<svg style=\"max-width:230px\" role=\"img\" aria-label=\"Placa taronja 33 / 1203\" viewBox=\"0 0 200 130\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"122\" rx=\"6\" fill=\"#f07d00\" stroke=\"#111\" stroke-width=\"7\"/><path d=\"M4 65H196\" stroke=\"#111\" stroke-width=\"6\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#111\"><text x=\"100\" y=\"51\">33</text><text x=\"100\" y=\"112\">1203</text></g></svg>",
-   "truc": "33 / 1203: el 3 repetit vol dir líquid molt inflamable, i 1203 és la gasolina."
+   "truc": [
+    "**A dalt el perill, a baix el nom.** El de dalt, curt, diu què et pot fer. El de baix, de 4 xifres, diu quina substància és.",
+    "**4 xifres, com un PIN.** El número ONU sempre en té 4, com el codi del mòbil: identifica el producte.",
+    "**Repetir és cridar.** 3 és inflamable i 33 és molt inflamable.",
+    "**X = aigua prohibida.** La X és com ratllar la galleda: reacciona violentament amb l'aigua.",
+    "**L'exemple de sempre: 33 / 1203.** És la gasolina: molt inflamable (33), producte 1203."
+   ]
   },
   {
    "id": "27num",
@@ -463,7 +503,12 @@
     "🧪",
     "💥"
    ],
-   "truc": "Coincideixen gairebé sempre amb les classes: 3 inflamable, 5 comburent, 6 tòxic, 8 corrosiu.",
+   "truc": [
+    "**Són gairebé les classes ADR.** 3 inflamable, 5 comburent, 6 tòxic, 7 radioactiu, 8 corrosiu. Si saps les etiquetes, ja saps els números.",
+    "**2, 3, 4: gas, líquid i sòlid.** Com més alt el número, més dur és el producte.",
+    "**L'1 no hi és.** Es comença pel 2, el gas.",
+    "**9 al final: reacció violenta.** A la placa, el 9 és un avís de darrera hora: pot reaccionar sol i de cop. Com a classe, en canvi, és «diverses»."
+   ],
    "trampa": "El 9 enganya: com a classe és «diverses», però com a xifra de perill és reacció violenta.",
    "nota": "Ampliació: el manual explica com es llegeix la placa, però no què vol dir cada xifra. Surt de l'ADR."
   },
@@ -532,7 +577,14 @@
    ],
    "disseny": "imatges",
    "ordre": "Per número de codi",
-   "truc": "Doble 4 i doble 9: van en calent. Doble 2: va en fred. Triple 3: s'encén sol.",
+   "truc": [
+    "**Doble 2, fred.** Un gas (2) refrigerat: 22.",
+    "**Doble 4 i doble 9, calents.** 44 és un sòlid fos i 99, una matèria diversa: totes dues viatgen calentes.",
+    "**Tres 3, tres vegades foc.** 333 és tan inflamable que s'encén sol: pirofòric.",
+    "**2 al mig o 23 al final: compte amb l'aigua.** 323 i 423 fan gasos inflamables (23) quan toquen aigua. El primer número diu si és líquid (3) o sòlid (4).",
+    "**539, a trossos.** 5 comburent, 3 inflamable i 9 reacció: peròxid orgànic.",
+    "**606, un microbi entre dos 6.** La classe 6.2, infecciosa."
+   ],
    "trampa": "(81/25) 323: líquid inflamable que amb aigua fa gasos inflamables. El 423 és el mateix, però sòlid."
   },
   {
@@ -610,7 +662,13 @@
    ],
    "disseny": "imatges",
    "ordre": "Per número de codi",
-   "truc": "Llegeix xifra a xifra: 2 gas, 6 tòxic, 8 corrosiu. Ja tens el 268.",
+   "truc": [
+    "**Llegeix xifra a xifra.** 2 gas, 3 inflamable, 6 tòxic, 8 corrosiu, 9 reacció violenta. 268: gas, tòxic i corrosiu.",
+    "**El 0 no diu res.** 30 és inflamable i prou. 33 repeteix: molt inflamable.",
+    "**El primer mana.** 236 comença per 2: és un gas, i després inflamable i tòxic. 386 comença per 3: és un líquid inflamable.",
+    "**23 al final = gas inflamable amb aigua.** 423 és un sòlid (4) i 623, un tòxic (6).",
+    "**62 al final = gas tòxic amb aigua.** X462: sòlid (4) que fa gas (2) tòxic (6). La X recorda que no hi pots tirar aigua."
+   ],
    "trampa": "Si acaba en 23, amb aigua fa gasos inflamables: 323, 423 i 623. La primera xifra diu què és.",
    "nota": "Ampliació: el manual (pàg. 12) només en porta 9. Aquests han sortit a exàmens oficials."
   },
@@ -658,7 +716,12 @@
     7
    ],
    "dibuix": "<svg style=\"max-width:190px\" role=\"img\" aria-label=\"Rombe NFPA\" viewBox=\"0 0 190 190\"><path d=\"M95 5l45 45-45 45-45-45z\" fill=\"#d32020\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M50 50l45 45-45 45-45-45z\" fill=\"#1c63c4\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M140 50l45 45-45 45-45-45z\" fill=\"#ffd100\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><path d=\"M95 95l45 45-45 45-45-45z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\" opacity=\"1\"/><g font-family=\"Barlow,Arial,sans-serif\" font-weight=\"700\" font-size=\"36\" text-anchor=\"middle\"><text x=\"95\" y=\"63\" fill=\"#fff\">3</text><text x=\"50\" y=\"108\" fill=\"#fff\">2</text><text x=\"140\" y=\"108\" fill=\"#111\">0</text><text x=\"95\" y=\"153\" fill=\"#111\">W</text></g><path d=\"M74 141H116\" stroke=\"#111\" stroke-width=\"4\"/></svg>",
-   "truc": "Vermell, foc. Blau, com un hospital. Groc, alerta que reacciona.",
+   "truc": [
+    "**Vermell, foc, a dalt.** La flama puja: l'inflamable va al rombe de dalt.",
+    "**Blau, salut, a l'esquerra.** Al costat del cor.",
+    "**Groc, reacció, a la dreta.** Groc com un llamp: pot petar.",
+    "**Blanc, en blanc, a baix.** És l'espai buit per escriure-hi els riscos especials."
+   ],
    "trampa": "El rombe és per a instal·lacions fixes i no diu si és gas o líquid. La placa ADR sí.",
    "nota": "Els números van del 0 al 4: com més alt, més perill."
   },
@@ -717,7 +780,14 @@
    ],
    "disseny": "imatges",
    "trampa": "(81/19.2) «EX» no és cap símbol del rombe.",
-   "nota": "Ampliació: el manual només explica el rombe en general. Aquests valors han sortit a exàmens oficials (72/08, 81/16, 81/19, 81/19.2 i 81/25)."
+   "nota": "Ampliació: el manual només explica el rombe en general. Aquests valors han sortit a exàmens oficials (72/08, 81/16, 81/19, 81/19.2 i 81/25).",
+   "truc": [
+    "**De 0 a 4, com una nota de perill.** 0 no fa res i 4 és el màxim.",
+    "**Vermell 2, gasoil; vermell 3, gasolina.** El gasoil s'ha d'escalfar una mica. La gasolina ja s'encén al carrer.",
+    "**Groc 1 vol calor; groc 2 vol calor i pressió.** L'1 és inestable si s'escalfa. El 2 ja té un canvi violent.",
+    "**W ratllada = Water, no.** Aigua en anglès, ratllada: no n'hi tiris.",
+    "**OX i SA.** OX, oxidant. SA, «Simple Asphyxiant»: gas asfixiant."
+   ]
   },
   {
    "id": "27cis",
@@ -770,7 +840,12 @@
     "<svg viewBox=\"0 0 200 135\"><rect x=\"50\" y=\"52\" width=\"100\" height=\"46\" rx=\"22\" fill=\"#d3d9de\" stroke=\"#5b6670\" stroke-width=\"5\"/><rect x=\"90\" y=\"40\" width=\"20\" height=\"12\" fill=\"#aab4bc\" stroke=\"#5b6670\" stroke-width=\"4\"/><path d=\"M68 66H128\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M78 98v8M122 98v8\" stroke=\"#5b6670\" stroke-width=\"5\"/><circle cx=\"58\" cy=\"118\" r=\"12\" fill=\"#333\"/><circle cx=\"142\" cy=\"118\" r=\"12\" fill=\"#333\"/><path d=\"M40 106H160\" stroke=\"#333\" stroke-width=\"6\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Rodona aguanta la pressió: gasos com el GLP, l'amoníac o el clor. Ovalada baixa el centre de gravetat: líquids."
+   "truc": [
+    "**Ovalada com un ou: líquid.** No aguanta pressió i és baixa, perquè el líquid no faci bolcar el camió.",
+    "**Rodona com una bombona: gas a pressió.** El cercle reparteix la força igual per tot arreu.",
+    "**Amb abric, criogènica.** La capa d'aïllant és com un termo: conserva el nitrogen o l'oxigen líquids i molt freds.",
+    "**Petita i brillant, corrosiu o tòxic.** L'inoxidable no es fa malbé i, com que el producte és tan dolent, se'n porta poc."
+   ]
   },
   {
    "id": "27sis",
@@ -810,7 +885,12 @@
     "🧴",
     "🌍"
    ],
-   "truc": "El CLP és l'SGA portat a la llei europea."
+   "truc": [
+    "**ADR = carretera.** La R d'ADR, pensa-la com a «ruta».",
+    "**NFPA = fix.** El rombe de 4 colors és al dipòsit que no es mou.",
+    "**CLP = capsa.** Va enganxat a l'envàs, a la Unió Europea.",
+    "**SGA = Sistema Global.** El mundial, de les Nacions Unides. El CLP és la versió europea de l'SGA."
+   ]
   },
   {
    "id": "27det",
@@ -873,7 +953,12 @@
     "Càmera tèrmica",
     "Anemòmetre"
    ],
-   "truc": "4 químics, 3 radiològics i 2 biològics.",
+   "truc": [
+    "**4, 3, 2.** Quatre aparells químics, tres de radiològics i dos de biològics: compte enrere.",
+    "**Radiològica: jo, el lloc i quin.** El dosímetre diu què rebo jo; el radiòmetre, què hi ha al lloc, i el detector d'isòtops, quina font és.",
+    "**Biològica = covid.** Proves d'antigen i PCR, com durant la pandèmia, i sensors d'aire.",
+    "**Química = laboratori.** Tires de pH, tubs de colors, sensors i espectròmetres."
+   ],
    "trampa": "El dosímetre mesura la dosi acumulada d'una persona. El radiòmetre, la radiació de l'ambient."
   },
   {
@@ -917,7 +1002,11 @@
     "🌫️",
     "👨‍👩‍👧"
    ],
-   "truc": "S'analitza endavant i s'actua enrere: primer, salvar les dianes.",
+   "truc": [
+    "**Com un arquer.** La font és l'arc, el flux és la fletxa i la diana és qui la rep.",
+    "**Analitzo endavant, actuo enrere.** Miro font, flux i diana. Actuo al revés: primer aparto la gent (diana), després aturo el núvol (flux) i al final tanco la fuita (font).",
+    "**El flux sempre és el del mig.** És 2n en tots dos ordres; només canvien els extrems."
+   ],
    "trampa": "Actuar sobre la font és la part més arriscada, i per això va l'última."
   },
   {
@@ -1001,8 +1090,10 @@
     "Zonificació"
    ],
    "truc": [
-    "2 de protecció, 7 de contenció i 5 de mitigació.",
-    "Contenció és aturar o tancar el producte. Mitigació és fer-lo menys perillós quan ja ha sortit."
+    "**2 + 7 + 5 = 14.** Dues de protecció, set de contenció i cinc de mitigació.",
+    "**Protecció = persones.** O es queden a dins (confinament) o marxen (evacuació).",
+    "**Contenció = que no surti més.** Embridar, taponar, transvasar, tancar: tot és aturar el producte.",
+    "**Mitigació = ja ha sortit, ara que faci menys mal.** Abatre el núvol, tapar vapors, diluir, absorbir i ventilar."
    ],
    "trampa": "Les de protecció són defensives (dianes). Les de contenció i mitigació són ofensives (flux o font)."
   },
@@ -1074,7 +1165,13 @@
     "🧽",
     "💧"
    ],
-   "truc": "Embridar va amb canonades; taponar, amb recipients.",
+   "truc": [
+    "**Brida per al tub, tap per al forat.** Embridar abraça una canonada amb una mordassa. Taponar omple una esquerda amb falques o coixins.",
+    "**Transvasar = canviar de got.** Passes el producte a un contenidor bo.",
+    "**Reduir la fuita = posar-ho a l'ombra.** Cobreixes el recipient perquè no s'escalfi i no faci tanta pressió.",
+    "**Abatre baixa el núvol; suprimir posa la tapa.** El núvol, amb cortina d'aigua. Els vapors del vessament, amb lona o escuma.",
+    "**Absorbir és sorra; diluir és aigua.** La sepiolita és la sorra dels gats."
+   ],
    "trampa": "Diluir és poc recomanable: gasta molta aigua i genera més residu. És millor absorbir."
   },
   {
@@ -1120,7 +1217,11 @@
     "🟠",
     "🔵"
    ],
-   "truc": "Ningú passa de calenta a freda sense descontaminar.",
+   "truc": [
+    "**Com un semàfor.** Calenta, vermell: només amb EPI complet i una tasca. Tèbia, groc: personal autoritzat amb protecció lleugera. Freda, verd: comandament i reserva.",
+    "**Tèbia = al mig.** És el passadís on es fa la transició i la logística.",
+    "**De calenta a freda, sempre per la dutxa.** Ningú no se la salta: abans cal descontaminar-se."
+   ],
    "trampa": "L'ABD és dins de la zona calenta: ho diu la correcció oficial del manual (pàg. 28)."
   },
   {
@@ -1164,7 +1265,12 @@
     "Ventilació de la zona"
    ],
    "ordre": "En ordre d'execució",
-   "truc": "Mirar, despullar, rentar, el material, els residus i comprovar.",
+   "truc": [
+    "**Com quan arribes brut a casa.** Et mires, et despulles, et rentes, rentes les coses, llences la brossa i comproves que tot és net.",
+    "**Sis paraules: miro, trec, rento, coses, residus, comprovo.** Una per a cada pas, de l'1 al 6.",
+    "**Comença i acaba mirant.** El pas 1 és avaluar i el 6, verificar.",
+    "**Primer la persona, després el material.** Els passos 2 i 3 són per a la gent; el 4, per als equips."
+   ],
    "trampa": "El punt de descontaminació ha d'estar a punt abans que ningú entri a la zona contaminada."
   },
   {
@@ -1210,7 +1316,12 @@
     "🧴",
     "📦"
    ],
-   "truc": "Poca aigua es pot recollir; molta aigua, no."
+   "truc": [
+    "**Molta aigua, no la recullo; poca, sí.** Un riu no el pots posar en una galleda; quatre gotes, sí.",
+    "**Aire = volàtil.** Si el producte marxa volant, com l'amoníac, n'hi ha prou de ventilar.",
+    "**Química o biològica = lleixiu.** L'hipoclorit neutralitza el producte.",
+    "**Encapsular = fer un paquet.** Ho emboliques, però el contaminant continua a dins."
+   ]
   },
   {
    "id": "27ves",
@@ -1261,7 +1372,12 @@
     "🅱️",
     "🔌"
    ],
-   "truc": "ET: Emergency Team, el dels bombers. L'1a, l'1b i l'1c són de la indústria.",
+   "truc": [
+    "**ET = Emergency Team.** L'equip d'emergències: el tipus 1 ET és el dels bombers.",
+    "**1a, a dins; 1b, a fora; 1c, amb cable.** a: l'ERA és dins del vestit. b: la botella es veu per fora. c: l'aire arriba per una línia.",
+    "**943-1 indústria, 943-2 bombers.** El 2 és per a emergències.",
+    "**Tipus 3 i 4: només esquitxades.** Com un impermeable: atura líquids (EN 465), però els gasos hi passen."
+   ],
    "trampa": "Els antiesquitxos no tenen protecció tèrmica i no serveixen amb gasos tòxics concentrats."
   }
  ]

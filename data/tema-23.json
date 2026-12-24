@@ -51,7 +51,12 @@
     "🚒",
     "🏛️"
    ],
-   "truc": "Segueix la història: el foc creix a dins, surt a fora, la gent surt, l'edifici es defensa, arribem nosaltres i tot aguanta."
+   "truc": [
+    "**Explica-ho com una història.** El foc creix a dins, surt a fora, la gent marxa, l'edifici es defensa, arriben els bombers i l'estructura aguanta. Són les SI 1 a SI 6, en ordre.",
+    "**Interior abans que exterior.** El foc primer és a dins.",
+    "**Bombers, els penúltims.** Primer actuen les instal·lacions; després arribem nosaltres.",
+    "**L'estructura tanca la llista.** Ho aguanta tot fins al final."
+   ]
   },
   {
    "id": "23act",
@@ -119,7 +124,12 @@
     "Pla d'evacuació",
     "Simulacre anual"
    ],
-   "truc": "Activa: s'ha d'activar. Passiva: ja hi és, per disseny i materials.",
+   "truc": [
+    "**Activa = s'activa.** Ha de passar alguna cosa: sona, ruixa o algú la fa servir.",
+    "**Passiva = parets.** Ja hi és des que es va construir i no fa res visible.",
+    "**La prova del botó.** Si té polsador, aigua o corrent, és activa. Si és un mur, una porta o un material, passiva.",
+    "**Fums, activa; reacció al foc, passiva.** Són les dues que més es confonen."
+   ],
    "trampa": "(81/16) La porta tallafocs és passiva. (81/24) Els extintors són protecció activa."
   },
   {
@@ -166,7 +176,13 @@
     "🏭",
     "🧯"
    ],
-   "truc": "CTE, cases. RSCIEI, indústria (la I). RIPCI, instal·lacions.",
+   "truc": [
+    "**CTE, cases.** El Codi Tècnic de l'Edificació és per a tot el que no és indústria.",
+    "**La I de RSCIEI és Indústria.** El nou, del 2025.",
+    "**RIPCI, la I és Instal·lacions.** Extintors, BIE i el seu manteniment.",
+    "**«2010, 2006, 2025 i 2017».** Llei 3/2010, CTE 314/2006, RSCIEI 164/2025 i RIPCI 513/2017.",
+    "**Només una és llei.** La de prevenció; les altres tres són reials decrets."
+   ],
    "trampa": "El RD 2267/2004 és l'antic reglament industrial. El nou, el 164/2025, és vigent des del 10/05/2025. CTE i RSCIEI obliguen a complir el RIPCI."
   },
   {
@@ -218,7 +234,12 @@
     "🧱",
     "🌬️"
    ],
-   "truc": "9 m d'alçada d'evacuació són, més o menys, planta baixa i 3 pisos.",
+   "truc": [
+    "**9 metres, 3 pisos.** Planta baixa i tres: fins aquí hi arribes amb escala de mà.",
+    "**15 i 15.** 15 % del perímetre accessible en indústria i 15 m de l'escala a la sortida.",
+    "**120 minuts, 2 hores.** La via protegida es compartimenta amb EI 120.",
+    "**1 i 1.000.** 1 m² de finestra per planta i 1.000 m² de planta industrial."
+   ],
    "trampa": "El 15 surt dos cops: 15 % de façana i 15 m fins a la sortida."
   },
   {
@@ -252,7 +273,11 @@
     "🥇",
     "🥈"
    ],
-   "truc": "Escala especialment protegida = protegida + vestíbul d'independència a cada planta.",
+   "truc": [
+    "**Primer el camí net, després el veí net.** Vies protegides; si no n'hi ha, un altre sector.",
+    "**Sempre amb una porta entre tu i el foc.** És el que tenen en comú totes dues opcions.",
+    "**Especialment protegida = protegida + rebedor.** El vestíbul d'independència és el rebedor, a cada planta."
+   ],
    "trampa": "(81/19.2) L'escala protegida sempre està compartimentada de la resta de l'edifici."
   },
   {
@@ -310,7 +335,13 @@
     7
    ],
    "ordre": "De millor a pitjor, de baix a dalt",
-   "truc": "Reacció: com ajuda el material a cremar. A1 i A2 no són combustibles.",
+   "truc": [
+    "**Com la nevera: A millor, F pitjor.** Igual que l'etiqueta d'energia.",
+    "**A1 i A2 no cremen.** Pedra, vidre i metall. A partir de la B ja hi ha contribució.",
+    "**B, C, D i E: molt limitada, limitada, mitjana i alta.** Van pujant de grau en grau.",
+    "**F, de «falta la nota».** No classificat.",
+    "**Reacció no és resistència.** Reacció: si el material alimenta el foc. Resistència: quanta estona aguanta."
+   ],
    "trampa": "(81/16) A2 és «sense contribució en grau menor». (81/19.2) La toxicitat dels fums NO s'avalua."
   },
   {
@@ -362,7 +393,12 @@
     2
    ],
    "ordre": "De millor a pitjor",
-   "truc": "S de smoke (fum) i D de drop (gota). Com més número, pitjor.",
+   "truc": [
+    "**S, smoke; D, drop.** Fum i gota, en anglès.",
+    "**Números baixos, bons.** s1 i d0 són els millors; s3 i d2, els pitjors.",
+    "**El fum comença per 1 i les gotes per 0.** Sempre hi ha algun fum; de gotes, pot no haver-n'hi cap.",
+    "**d0 són 600 s, 10 minuts sense gotes.** d1 deixa gotes que duren menys de 10 s."
+   ],
    "trampa": "(81/24) B-s1,d0 és millor que D-s2,d1. Als sostres i parets de zones ocupables el CTE demana C-s2,d0."
   },
   {
@@ -408,7 +444,12 @@
     "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"92\" y=\"12\" width=\"26\" height=\"106\" fill=\"#8d6e63\"/><path d=\"M40 116c-26-14-24-40-8-56 2 12 8 14 10 4 4-16 0-24-4-36 24 12 34 34 30 52 4-2 6-8 6-12 12 22 2 40-12 48z\" fill=\"#f4511e\"/><rect x=\"150\" y=\"18\" width=\"14\" height=\"66\" rx=\"7\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"157\" cy=\"94\" r=\"15\" fill=\"#1f5fbf\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M157 90V72\" stroke=\"#1f5fbf\" stroke-width=\"6\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "R de Resistir el pes. E d'Estanc a les flames. I d'aÏllar la calor.",
+   "truc": [
+    "**REI = «rei».** El rei de les parets ho fa tot: aguanta, tanca i aïlla.",
+    "**R de Resistir el pes.** Bigues i pilars.",
+    "**E d'Estanc.** No passen flames ni gasos.",
+    "**I d'aïllament.** Pots posar la mà a l'altra banda sense cremar-te."
+   ],
    "trampa": "El número són els minuts que aguanta: REI 120, dues hores."
   },
   {
@@ -454,7 +495,12 @@
     "🛗",
     "🏛️"
    ],
-   "truc": "Si aguanta pes, porta R. Si separa, porta EI. La porta, a més, es tanca sola (C5).",
+   "truc": [
+    "**Aguanta? R. Separa? EI. Fa les dues coses? REI.** Dues preguntes i ja tens les lletres.",
+    "**Pilar: només R.** Sosté, però no separa res.",
+    "**La porta, EI2 i C5.** La C és de «closing»: es tanca sola.",
+    "**La de l'ascensor, només E.** Entre sectors n'hi ha prou que no hi passin flames."
+   ],
    "trampa": "(81/19 i 81/23) Forjat o paret portant que separa sectors amb 120 minuts: REI 120. (81/21) Encavallada: només R."
   },
   {
@@ -495,7 +541,12 @@
     "↕️",
     "🏠"
    ],
-   "truc": "Mur tallafocs: la mitgera que sobresurt per sobre de la coberta.",
+   "truc": [
+    "**1 metre, dues vegades.** En indústria, façana recta: 1 m en horitzontal i 1 m en vertical.",
+    "**A la façana, la meitat: t/2.** Se li demana la meitat de temps que al sector.",
+    "**Mitgera, 120.** El veí ha de tenir 2 hores.",
+    "**Mur tallafocs = la mitgera que treu el cap.** Sobresurt de la coberta perquè les flames no saltin."
+   ],
    "trampa": "(81/23) Sectoritzar no evita que el foc comenci: limita que s'estengui."
   },
   {
@@ -535,7 +586,12 @@
     "⬆️",
     "⬇️"
    ],
-   "truc": "Dos objectius: una capa inferior lliure de fums i controlar la temperatura. Es dissenya amb la UNE 23585.",
+   "truc": [
+    "**Natural, com una xemeneia.** El fum calent puja sol, surt per dalt i l'aire fresc entra per baix.",
+    "**Forçada, com la campana de la cuina.** Ventiladors i conductes.",
+    "**Dalt surt, baix entra.** Val per a tots dos sistemes.",
+    "**SCTiEF: Control de Temperatura i Evacuació de Fums.** Les sigles ja diuen els dos objectius."
+   ],
    "trampa": "(81/18) Els exutoris mantenen una capa lliure de fums. Als aparcaments només es fa un escombrat: no és un SCTiEF."
   },
   {
@@ -576,7 +632,11 @@
     "<svg viewBox=\"0 0 150 180\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M8 118H142\" stroke=\"#5d4037\" stroke-width=\"6\"/><rect x=\"8\" y=\"121\" width=\"134\" height=\"56\" fill=\"#d7ccc8\"/><rect x=\"46\" y=\"118\" width=\"60\" height=\"42\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"5\"/><path d=\"M42 116h68\" stroke=\"#b71c1c\" stroke-width=\"9\"/><path d=\"M76 166v-26\" stroke=\"#b71c1c\" stroke-width=\"14\"/><path d=\"M8 168H142\" stroke=\"#1f7fd0\" stroke-width=\"13\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Seca per al fred: si no hi ha aigua a dalt, no es glaça."
+   "truc": [
+    "**Seca, on es glaça.** A dalt no hi ha aigua, i per això no rebenta amb el fred. La vàlvula és a sota.",
+    "**Humida, a la platja.** Sempre plena: només on no gela.",
+    "**Arqueta, amagada a terra.** Busca la tapa."
+   ]
   },
   {
    "id": "23hix",
@@ -628,7 +688,12 @@
     "🎈",
     "📜"
    ],
-   "truc": "El de camió només omple: poca pressió i molta estona. El d'indústria ataca directe: molta pressió.",
+   "truc": [
+    "**Camió: poca pressió, molta estona.** 1 bar i 2 hores. Només ha d'omplir la cisterna.",
+    "**Indústria: molta pressió.** 5 bar, perquè s'hi connecta la mànega directament.",
+    "**100 i 1.000 per als camions.** Un hidrant a menys de 100 m i 1.000 litres per minut.",
+    "**40 m, dues mànegues de 20.** És el radi de l'hidrant d'indústria."
+   ],
    "trampa": "Amb 8-12 bar, un hidrant d'impulsió directa pot fer malbé la bomba del camió. Si depèn d'una reserva pròpia, la dels camions és de 240 m³."
   },
   {
@@ -686,7 +751,13 @@
     "🏃"
    ],
    "dibuix": "<svg viewBox=\"0 0 300 300\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"60\" y=\"14\" width=\"150\" height=\"262\" fill=\"#cfd8dc\" stroke=\"#333\" stroke-width=\"4\"/><path d=\"M60 276.0H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"271.0\" font-size=\"14\" fill=\"#333\">PB</text><path d=\"M60 249.8H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"244.8\" font-size=\"14\" fill=\"#333\">1</text><path d=\"M60 223.6H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"218.6\" font-size=\"14\" fill=\"#333\">2</text><path d=\"M60 197.4H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"192.4\" font-size=\"14\" fill=\"#333\">3</text><path d=\"M60 171.2H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"166.2\" font-size=\"14\" fill=\"#333\">4</text><path d=\"M60 145.0H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"140.0\" font-size=\"14\" fill=\"#333\">5</text><path d=\"M60 118.80000000000001H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"113.80000000000001\" font-size=\"14\" fill=\"#333\">6</text><path d=\"M60 92.6H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"87.6\" font-size=\"14\" fill=\"#333\">7</text><path d=\"M60 66.4H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"61.400000000000006\" font-size=\"14\" fill=\"#333\">8</text><path d=\"M60 40.20000000000002H210\" stroke=\"#78909c\" stroke-width=\"2\"/><text x=\"72\" y=\"35.20000000000002\" font-size=\"14\" fill=\"#333\">9</text><path d=\"M236 270V24\" stroke=\"#90a4ae\" stroke-width=\"9\"/><circle cx=\"236\" cy=\"213.6\" r=\"8\" fill=\"#c62828\"/><circle cx=\"236\" cy=\"161.2\" r=\"8\" fill=\"#c62828\"/><circle cx=\"236\" cy=\"108.80000000000001\" r=\"8\" fill=\"#c62828\"/><circle cx=\"236\" cy=\"56.400000000000006\" r=\"8\" fill=\"#c62828\"/><circle cx=\"236\" cy=\"30.200000000000017\" r=\"8\" fill=\"#c62828\"/><circle cx=\"236\" cy=\"268\" r=\"10\" fill=\"#1f5fbf\"/><path d=\"M8 279H292\" stroke=\"#5d4037\" stroke-width=\"6\"/></svg>",
-   "truc": "Entra per 70, puja per 80, surt per 45 i purga per 25.",
+   "truc": [
+    "**70 entra, 80 puja, 45 surt, 25 purga.** Són les teves tres mànegues (70, 45 i 25) més el tub de 80.",
+    "**La canonada és la més ampla.** Perquè no es perdi pressió pujant.",
+    "**Siamesa = dues boques.** Com dos bessons: a la façana i a les plantes.",
+    "**Boca a 90 cm.** A l'altura del cinturó.",
+    "**Cada 4 plantes, una aixeta.** Si una part falla, talles i continues."
+   ],
    "trampa": "Sortides a les plantes parelles fins a la 8a i a totes a partir d'aquí. En indústria, a totes."
   },
   {
@@ -733,7 +804,12 @@
     "🚗"
    ],
    "ordre": "De menys a més alçada",
-   "truc": "Indústria i hospital, 15. La resta, 24.",
+   "truc": [
+    "**15 i 24.** Indústria i hospital, 15 m. La resta d'edificis, 24.",
+    "**Hospital, més baix, perquè la gent no corre.** Els malalts no poden sortir sols.",
+    "**Aparcament: 3 a sota i 4 a sobre.** Sota terra és més difícil: s'exigeix abans.",
+    "**Indústria «o més», els altres «més de».** Els 15 m justos només compten a la indústria."
+   ],
    "trampa": "En indústria, els 15 m justos ja hi obliguen. A l'hospital, n'ha de tenir més de 15."
   },
   {
@@ -767,7 +843,12 @@
     "🏠",
     "🏙️"
    ],
-   "truc": "Dura 2 hores, sense cap fuita.",
+   "truc": [
+    "**15 i 25, amb el tall a 30.** Fins a 30 m, 15. Més de 30 m, 25.",
+    "**Afegeix 10 si és alt.** De 15 a 25.",
+    "**Dues hores i cap gota.** Si perd, no passa.",
+    "**kPa: multiplica per 98.** 15 × 98 = 1.470 i 25 × 98 = 2.450."
+   ],
    "trampa": "(81/19) La pressió és la màxima de servei, però com a mínim la de la taula."
   },
   {
@@ -814,7 +895,11 @@
     "✋"
    ],
    "ordre": "En ordre",
-   "truc": "La jockey manté la pressió i s'engega i s'atura sola.",
+   "truc": [
+    "**Jockey, la petita que sempre vigila.** Manté la pressió i s'engega i s'atura sola.",
+    "**La gran només surt quan la petita no arriba.** Baixa la pressió, arrenca la principal; si no basta, la segona.",
+    "**Arrenca sola, s'atura a mà.** La principal no s'atura mai sola: podria deixar el foc sense aigua."
+   ],
    "trampa": "(81/23) La jockey té arrencada i parada automàtiques. La principal sempre s'atura a mà."
   },
   {
@@ -854,7 +939,13 @@
     "🌬️",
     "🚨"
    ],
-   "trampa": "(81/21) S'obre quan es trenca l'ampolla de vidre, per la calor. (81/18) L'acció prèvia té la canonada buida d'aigua."
+   "trampa": "(81/21) S'obre quan es trenca l'ampolla de vidre, per la calor. (81/18) L'acció prèvia té la canonada buida d'aigua.",
+   "truc": [
+    "**Mullada, aigua; seca, aire; prèvia, espera.** Mira què hi ha al tub.",
+    "**Seca, per a cambres frigorífiques.** On es glaça, dins del tub hi va aire.",
+    "**Acció prèvia, doble permís.** La detecció omple el tub i després el ruixador s'obre: per a llocs on l'aigua fa mal.",
+    "**Només s'obre el ruixador que s'escalfa.** Les pel·lícules enganyen: no ruixen tots alhora."
+   ]
   },
   {
    "id": "23ext",
@@ -889,7 +980,12 @@
     "🧂",
     "🍳"
    ],
-   "trampa": "Després d'una descàrrega de gas, el recinte pot ser asfixiant."
+   "trampa": "Després d'una descàrrega de gas, el recinte pot ser asfixiant.",
+   "truc": [
+    "**Gas: dues alarmes i temps per fugir.** Com que ofega el foc i també la gent, espera que surtis.",
+    "**Pols: un extintor ABC gegant.** El mateix agent, fix.",
+    "**Cuina: potassi que fa sabó.** Reacciona amb el greix i el tapa."
+   ]
   },
   {
    "id": "23cla",
@@ -940,7 +1036,12 @@
     "⚙️",
     "🍳"
    ],
-   "truc": "A d'Arbre, B de Benzina, C de Càmping gas, D de Durs (metalls) i F de Fregir.",
+   "truc": [
+    "**A d'Arbre, B de Benzina, C de Càmping gas, D de Durs i F de Fregir.** Cinc paraules que comencen per la lletra.",
+    "**A, B i C: sòlid, líquid i gas.** Els tres estats, en ordre.",
+    "**No hi ha classe E.** De la D es salta a la F.",
+    "**El vernís és B.** És líquid, encara que vagi sobre fusta."
+   ],
    "trampa": "(81/21) Són A, B, C, D i F: la E no existeix, perquè l'electricitat no crema. La L (bateries) és de la ISO, no de la UNE-EN 2."
   },
   {
@@ -983,7 +1084,11 @@
     8
    ],
    "ordre": "De més lenta a més ràpida, de baix a dalt",
-   "truc": "El tall de la detonació és la velocitat del so: 340 m/s.",
+   "truc": [
+    "**1 i 340.** Dos números: 1 m/s separa simple i deflagrant; 340 m/s separa deflagrant i detonant.",
+    "**340 m/s és la velocitat del so.** Si el foc va més de pressa que el so, és una detonació.",
+    "**Brasa, llumí, gas i dinamita.** Lenta, simple, deflagrant i detonant."
+   ],
    "trampa": "(81/21) És fals que la deflagració superi la velocitat del so: això ho fa la detonació."
   },
   {
@@ -1029,7 +1134,12 @@
     "🛢️",
     "🔗"
    ],
-   "trampa": "(81/19) Abaixar la concentració de combustible és dilució. (81/24) L'eliminació actua sobre el combustible."
+   "trampa": "(81/19) Abaixar la concentració de combustible és dilució. (81/24) L'eliminació actua sobre el combustible.",
+   "truc": [
+    "**La tapa a la paella = sufocació.** L'exemple que no falla: treus l'aire.",
+    "**La clau del gas = eliminació.** Sense combustible no hi ha foc.",
+    "**L'aigua refreda. La pols inhibeix.** La primera treu calor; la segona talla la reacció."
+   ]
   },
   {
    "id": "23cer",
@@ -1075,7 +1185,13 @@
     "⛺",
     "🏥"
    ],
-   "nota": "També hi entren les indústries Seveso, els explosius i les urbanitzacions que toquen amb el bosc."
+   "nota": "També hi entren les indústries Seveso, els explosius i les urbanitzacions que toquen amb el bosc.",
+   "truc": [
+    "**50 i 400.** Edificis de 50 m d'alt i túnels de 400 m de llarg.",
+    "**500 m del bosc.** Els càmpings a prop dels arbres.",
+    "**20 places, un autocar petit.** Hotels de més de 20.",
+    "**24 hores = s'hi dorm.** Hospitals i geriàtrics compten si hi ha gent a la nit."
+   ]
   },
   {
    "id": "23foe",
@@ -1126,7 +1242,12 @@
     "🔄"
    ],
    "ordre": "En ordre",
-   "truc": "Codi: parc, establiment i número. BAD-HOS-00001: Badalona, hospital, el primer."
+   "truc": [
+    "**P-V-E-V-D-M.** Preparar, Visitar, Elaborar, Validar, Distribuir i Mantenir.",
+    "**Com fer un reportatge.** Quedes, hi vas, l'escrius, te'l revisen, el publiques i l'actualitzes.",
+    "**Dues V.** Primer Visita, després Validació. No es valida res que no s'hagi escrit.",
+    "**El codi: on, què i quin.** BAD-HOS-00001: Badalona, hospital, el primer."
+   ]
   }
  ]
 }

@@ -57,7 +57,14 @@
     "💧",
     "🧻"
    ],
-   "trampa": "(81/21) La viscositat dinàmica es mesura en Pa·s. Densitat i viscositat no van juntes: l'oli és més viscós que l'aigua, però menys dens."
+   "trampa": "(81/21) La viscositat dinàmica es mesura en Pa·s. Densitat i viscositat no van juntes: l'oli és més viscós que l'aigua, però menys dens.",
+   "truc": [
+    "**Densitat 1.000.** Un metre cúbic d'aigua és una tona. Un litre, un quilo.",
+    "**Viscositat = mel.** A la mel li costa fluir; l'aigua, gens: 0,001.",
+    "**Tensió superficial = gota.** La pell de l'aigua que aguanta un mosquit.",
+    "**Capil·lar = cabell.** L'aigua s'enfila per tubs fins com un cabell, com el cafè per un terròs de sucre.",
+    "**Pressió de vapor = les que s'escapen.** Molècules que volen sortir del líquid."
+   ]
   },
   {
    "id": "13den",
@@ -103,7 +110,11 @@
     "🍯"
    ],
    "ordre": "De menys a més densa",
-   "truc": "Menys d'1, sura. Més d'1, s'enfonsa."
+   "truc": [
+    "**1 és l'aigua.** Menys d'1, sura. Més d'1, s'enfonsa.",
+    "**El gasoil sura: compte amb l'aigua.** Si en tires, el foc s'hi passeja per sobre. Per això hi va escuma.",
+    "**Mar, 1,025: la sal pesa.** Per això al mar sures millor."
+   ]
   },
   {
    "id": "13uni",
@@ -159,7 +170,12 @@
     "🌡️",
     "⬆️"
    ],
-   "truc": "A la pràctica: 1 bar = 1 kg/cm² = 1 atm = 10 mca.",
+   "truc": [
+    "**Tot val 1 bar.** 1 atm, 1 kg/cm² i 10 mca són, a la pràctica, 1 bar.",
+    "**100.000 i 760.** Un bar són cent mil pascals; una atmosfera, 760 mm de mercuri, com la tensió que et prenen al metge.",
+    "**Afegeix un zero.** 8 bar aixequen l'aigua 80 m.",
+    "**psi, petita.** Una roda de cotxe porta uns 30 psi, que són 2 bar."
+   ],
    "trampa": "(81/25) Per comparar pressions, passa-ho tot a bar: 90 mca són uns 9 bar."
   },
   {
@@ -205,7 +221,12 @@
     "🕳️",
     "↕️"
    ],
-   "truc": "La relativa pot ser negativa; l'absoluta, mai.",
+   "truc": [
+    "**Absoluta = tot.** El que marca el manòmetre més l'atmosfera (1 bar).",
+    "**El manòmetre marca 0 encara que hi hagi aire.** Només veu el que passa de l'atmosfera: relativa.",
+    "**Vacuò, buit; mano, pressió; manovacuò, tots dos.** El nom ja ho diu.",
+    "**La relativa pot ser negativa; l'absoluta, mai.** No hi ha res més buit que el buit."
+   ],
    "trampa": "(81/19) El manòmetre mesura la pressió relativa."
   },
   {
@@ -245,7 +266,11 @@
     "🗜️",
     "🚢"
    ],
-   "truc": "Stevin, profunditat. Pascal, premsa. Arquímedes, aigua amunt.",
+   "truc": [
+    "**Stevin, submarinista.** Com més avall, més pressió: 1 bar cada 10 m.",
+    "**Pascal, pasta de dents.** Prems per un lloc i empeny igual per tot arreu: gat i cisalla.",
+    "**Arquímedes, banyera.** L'aigua que surt pesa el mateix que l'empenta que t'aguanta."
+   ],
    "trampa": "(81/25) La cisalla hidràulica funciona pel principi de Pascal. La forma del dipòsit no compta mai."
   },
   {
@@ -322,7 +347,13 @@
     "🏃",
     "🕳️"
    ],
-   "truc": "Escrivint, ρ es pot posar com a «ro» i l'arrel com a «arrel».",
+   "truc": [
+    "**Pressió: força repartida.** F / S. Un taló d'agulla punxa perquè la S és petita.",
+    "**«Ro-g-h» és la pressió; «ro-g-V», l'empenta.** Amb alçada, Stevin. Amb volum, Arquímedes.",
+    "**Cabal = porta per pressa.** S · v: com d'ampla és la porta i com de ràpid hi passen.",
+    "**Dinàmica: ½ · ρ · v².** Com l'energia cinètica, però amb ρ en lloc de m.",
+    "**Torricelli: √(2 · g · h).** La mateixa velocitat que si l'aigua caigués des d'aquella alçada."
+   ],
    "trampa": "(81/23 i 81/19.2) Torricelli depèn de la gravetat i de l'alçada, no de la mida del forat."
   },
   {
@@ -360,7 +391,11 @@
     "<svg viewBox=\"0 0 210 120\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"6\" y=\"20\" width=\"198\" height=\"80\" fill=\"#cfe8fb\" stroke=\"#1c4f91\" stroke-width=\"4\"/><path d=\"M16 46c14-22 34-6 22 8s-26-4-10-10M38 54q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M76 38c14-22 34-6 22 8s-26-4-10-10M98 46q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M132 52c14-22 34-6 22 8s-26-4-10-10M154 60q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M28 82c14-22 34-6 22 8s-26-4-10-10M50 90q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M88 82c14-22 34-6 22 8s-26-4-10-10M110 90q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/><path d=\"M140 86c14-22 34-6 22 8s-26-4-10-10M162 94q14 10 24-4\" stroke=\"#c62828\" stroke-width=\"4\" fill=\"none\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Laminar, en làmines. Turbulent, amb turbulències.",
+   "truc": [
+    "**Laminar, com làmines de paper.** Capes que no es barregen: tranquil·la i amb poques pèrdues.",
+    "**Turbulent, com un avió amb turbulències.** Ràpid, amb remolins i moltes pèrdues.",
+    "**Aixeta poc oberta i aixeta del tot oberta.** Primer el raig és transparent; després es torna blanc i sorollós."
+   ],
    "trampa": "El que tenim a les mànegues és el turbulent."
   },
   {
@@ -407,7 +442,11 @@
     "⬇️"
    ],
    "dibuix": "<svg viewBox=\"0 0 420 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 40H140L190 60H260L310 40H410V110H310L260 90H190L140 110H10Z\" fill=\"#cfe8fb\" stroke=\"#1c4f91\" stroke-width=\"5\"/><path d=\"M36 75h44M70 67l12 8-12 8M340 75h44M374 67l12 8-12 8\" stroke=\"#1f5fbf\" stroke-width=\"6\" fill=\"none\"/><path d=\"M180 75h88M256 66l14 9-14 9\" stroke=\"#c62828\" stroke-width=\"6\" fill=\"none\"/><g font-size=\"16\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"16\" y=\"135\">lent, més pressió</text><text x=\"172\" y=\"135\">ràpid, menys</text></g></svg>",
-   "truc": "Estret: corre més i pressiona menys. La suma sempre és constant.",
+   "truc": [
+    "**Estret corre, i qui corre no empeny.** La velocitat puja i la pressió baixa.",
+    "**Són una balança.** La suma és constant: si un plat puja, l'altre baixa.",
+    "**Pujar costa pressió; baixar la torna.** Si l'amplada és igual, la velocitat no canvia."
+   ],
    "trampa": "(81/25) Venturi: en reduir la secció puja la velocitat i baixa la pressió. El cabal no canvia mai."
   },
   {
@@ -458,7 +497,13 @@
     "🕳️",
     "🪣"
    ],
-   "trampa": "(81/19) El carburador aprofita l'efecte Venturi."
+   "trampa": "(81/19) El carburador aprofita l'efecte Venturi.",
+   "truc": [
+    "**Venturi xucla.** El carburador xucla gasolina i el premesclador, escumogen.",
+    "**Pascal aixeca.** Gat hidràulic.",
+    "**Arquímedes fa surar. Stevin mesura fondària.** Vaixell i pou.",
+    "**Torricelli, un forat al barril.** Surt més fort com més ple està."
+   ]
   },
   {
    "id": "13per",
@@ -498,7 +543,12 @@
     "⭕",
     "🎈"
    ],
-   "truc": "Longitud, normal. Cabal, al quadrat. Diàmetre, a la cinquena i al revés.",
+   "truc": [
+    "**Longitud 1, cabal 2, diàmetre 5.** Són els exponents: el doble de llarg, × 2; el doble de cabal, × 4; el doble d'ample, ÷ 32.",
+    "**32 és 2 × 2 × 2 × 2 × 2.** Cinc vegades el 2, per això el diàmetre és el que més ajuda.",
+    "**La pressió no hi pinta res.** És la trampa: la pèrdua és igual a 5 bar que a 15.",
+    "**Si perds massa, mànega més ampla.** És el canvi que més es nota."
+   ],
    "trampa": "(81/19 i 81/24) La pressió NO influeix en les pèrdues de càrrega.",
    "nota": "La fila del diàmetre val per a un mateix cabal: 2 elevat a 5 són 32."
   },
@@ -545,7 +595,12 @@
     "📍",
     "📏"
    ],
-   "truc": "En sèrie, les pèrdues se sumen. En paral·lel, baixen molt i el cabal gairebé es dobla."
+   "truc": [
+    "**LineaL = Llarga.** Es perd al llarg del tub, per fregament.",
+    "**Singular = un punt.** Un colze, una bifurcació o una vàlvula.",
+    "**Primàries i secundàries.** Primer el tub, després els accessoris.",
+    "**Sèrie suma; paral·lel descansa.** Amb dues mànegues iguals en paral·lel, cada una porta la meitat del cabal."
+   ]
   },
   {
    "id": "13cop",
@@ -590,7 +645,12 @@
     "📍",
     "✅"
    ],
-   "truc": "Ariet, puja la pressió. Cavitació, baixa. En una mànega de 70, tanca en uns 8 segons."
+   "truc": [
+    "**Ariet: un tren que frena de cop.** Els vagons xoquen els uns contra els altres: sobrepressió.",
+    "**Cavitació: bombolles que esclaten.** La pressió baixa tant que l'aigua bull freda i rosega el rodet.",
+    "**Ariet puja; cavitació baixa.** L'un per tancar de pressa, l'altra per aspirar de massa avall.",
+    "**Tanca a poc a poc.** En una mànega de 70, uns 8 segons."
+   ]
   },
   {
    "id": "13asp",
@@ -630,7 +690,11 @@
     "⛰️",
     "🏔️"
    ],
-   "truc": "No és el buit que estira: és l'atmosfera que empeny.",
+   "truc": [
+    "**10,3 en teoria, 7-8 a la pràctica.** Sempre en perds uns 3 pel camí.",
+    "**L'atmosfera empeny, la bomba no estira.** 1 atm = 10,3 m d'aigua: més no pot pujar.",
+    "**Més muntanya, menys aspiració.** Per cada 100 m, 0,129. Per 1.000 m, deu vegades més: 1,29."
+   ],
    "trampa": "(81/19) L'alçada efectiva sempre és menor que la teòrica.",
    "nota": "El 10,3 surt d'1 atm (1,033 kg/cm²) i és el valor que dona el teu formulari."
   },
@@ -684,7 +748,11 @@
     "<svg viewBox=\"0 0 210 170\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M24 56H130V118H24Z\" fill=\"#cfe8fb\" stroke=\"#455a75\" stroke-width=\"5\"/><path d=\"M130 54q-44 32 0 66\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"8\"/><path d=\"M110 87H200\" stroke=\"#455a75\" stroke-width=\"10\"/><path d=\"M152 62h36M160 55l-9 7 9 7M180 55l9 7-9 7\" stroke=\"#333\" stroke-width=\"4\" fill=\"none\"/><path d=\"M50 164v-44M42 134l8-10 8 10M50 54V10M42 20l8-10 8 10\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Si gira, rotativa. Si va i ve, alternativa.",
+   "truc": [
+    "**Centrífuga, com la rentadora.** Gira i llança l'aigua cap enfora.",
+    "**Gira o va i ve.** Engranatges i peristàltica giren: rotatives. Pistó i membrana van i venen: alternatives.",
+    "**Peristàltica, com l'intestí.** Rodets que premen un tub i empenyen el que hi ha dins."
+   ],
    "trampa": "La peristàltica i les de membrana són les del furgó de risc químic: el líquid no toca la mecànica."
   },
   {
@@ -730,7 +798,12 @@
     "🚫",
     "📈"
    ],
-   "truc": "Els bombers fem servir sobretot centrífugues.",
+   "truc": [
+    "**Centrífuga, molta aigua; volumètrica, molta força.** Una mànega contra una xeringa.",
+    "**La xeringa es ceba sola.** La volumètrica xucla; a la centrífuga l'has d'omplir abans.",
+    "**Si tapes una xeringa, peta.** Per això la volumètrica necessita vàlvula de seguretat. La centrífuga només s'escalfa.",
+    "**Centrífuga: pressió i cabal es barallen.** Si en vols més d'un, tens menys de l'altre."
+   ],
    "trampa": "(81/18) A l'hidrant i a la bomba centrífuga, la pressió és màxima quan el cabal és zero."
   },
   {
@@ -777,7 +850,13 @@
     "⏫"
    ],
    "trampa": "(81/24) A la sortida del rodet, el flux és perpendicular a l'eix.",
-   "nota": "Rodet obert: va bé amb sediments. Rodet tancat: rendeix més. La turbobomba és una centrífuga submergible, moguda per aigua."
+   "nota": "Rodet obert: va bé amb sediments. Rodet tancat: rendeix més. La turbobomba és una centrífuga submergible, moguda per aigua.",
+   "truc": [
+    "**Segueix l'aigua.** Entra pel centre, el rodet la llança, la voluta la recull i surt pel costat.",
+    "**Voluta, un cargol.** S'eixampla: l'aigua frena i es torna pressió (Bernoulli).",
+    "**Axial, per l'eix; tangencial, de costat.** Entra recta i surt a 90 graus.",
+    "**Segona etapa, un altre impuls.** És la d'alta pressió."
+   ]
   },
   {
    "id": "13man",
@@ -821,7 +900,12 @@
     "60 bar de treball"
    ],
    "ordre": "De més estreta a més ampla",
-   "truc": "Com més ampla, més aigua i menys pressió: 40, 20, 18.",
+   "truc": [
+    "**25, 45 i 70: 0,5, 1,5 i 4 litres per metre.** Cada una porta uns 3 cops més que l'anterior.",
+    "**Per 20 metres, multiplica per 20.** 10, 30 i 77 (els 4 litres són 3,85 de veritat).",
+    "**Més ampla, menys pressió: 40, 20 i 18.** La fina aguanta més.",
+    "**La de 25 es dona en treball; les altres, en prova.** És el detall que pregunten."
+   ],
    "trampa": "A la de 25 la dada és de treball; a les altres dues, de prova."
   },
   {
@@ -863,7 +947,12 @@
     10
    ],
    "ordre": "De dins a fora",
-   "trampa": "Les espires d'acer són dels manegots, no de les mànegues."
+   "trampa": "Les espires d'acer són dels manegots, no de les mànegues.",
+   "truc": [
+    "**De dins a fora: llisa, forta, impermeable i dura.** L'aigua llisca, les fibres aguanten, la goma segella i la groga protegeix.",
+    "**2a, les fibres: el múscul.** Són les que aguanten la pressió.",
+    "**1a i 3a, les dues impermeables.** Un entrepà amb les fibres al mig."
+   ]
   },
   {
    "id": "13mvm",
@@ -908,7 +997,13 @@
     "🔗",
     "⭕"
    ],
-   "truc": "Manegot de 110 a l'autobomba i de 80 a la motobomba. A la punta hi va la pinya: filtra i fa d'antiretorn.",
+   "truc": [
+    "**Mànega empeny, manegot xucla.** Pressió contra aspiració.",
+    "**El manegot és rígid com una aspiradora.** Si fos pla, el buit l'aixafaria: per això porta espires d'acer.",
+    "**Barcelona a mà; Storz amb claus.** El manegot necessita dues claus perquè no hi entri aire.",
+    "**110 i 80: camió gran i bomba petita.** Autobomba i motobomba.",
+    "**La pinya, a la punta.** Filtra i no deixa que l'aigua torni enrere."
+   ],
    "trampa": "El ràcord Barcelona no és estanc amb depressió."
   },
   {
@@ -953,7 +1048,11 @@
     "<svg viewBox=\"0 0 210 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M58 65L124 -59A140 140 0 0 1 124 189Z\" fill=\"#b9dcf7\"/><path d=\"M58 65L124 -59\" stroke=\"#1f7fd0\" stroke-width=\"5\"/><path d=\"M58 65L198 65\" stroke=\"#1f7fd0\" stroke-width=\"5\"/><path d=\"M58 65L124 189\" stroke=\"#1f7fd0\" stroke-width=\"5\"/><path d=\"M4 56h34l20-6v30l-20-6H4z\" fill=\"#b71c1c\"/><path d=\"M20 74v26\" stroke=\"#333\" stroke-width=\"9\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Com més obert, menys abast i menys reacció.",
+   "truc": [
+    "**0, 50 i 130.** Tens sense con, con d'atac fins a 50° i cortina de 50° a 130°.",
+    "**Llapis, paraigua mig obert i paraigua obert.** Arriba lluny, ataca o protegeix.",
+    "**Més obert, menys lluny i menys reacció.** La cortina gairebé no et tira enrere."
+   ],
    "trampa": "La reacció del raig és màxima amb raig tens, i puja amb la pressió i el cabal."
   },
   {
@@ -999,7 +1098,13 @@
     "🛰️",
     "🫧"
    ],
-   "truc": "El cabal nominal es dona a 6 bar. FLUSH no és per treballar: és per netejar.",
+   "truc": [
+    "**Un comandament o dos.** Cabal variable, tot en un. Selectora, separats.",
+    "**Automàtica = pensa sola.** Manté la pressió encara que canviï el cabal.",
+    "**Monitor, massa gran per agafar-lo.** Va ancorat.",
+    "**6 bar, la pressió de llança.** El cabal nominal sempre es dona a 6.",
+    "**FLUSH, com la cadena del vàter.** És per netejar, no per treballar."
+   ],
    "trampa": "Un monitor portàtil no baixa de 30° a 35°, perquè no llisqui enrere."
   },
   {
@@ -1135,7 +1240,13 @@
      "s": "{p} + 1 = {r} bar"
     }
    ],
-   "nota": "Es fa servir 1 atm = 1 bar i g = 10 m/s²."
+   "nota": "Es fa servir 1 atm = 1 bar i g = 10 m/s².",
+   "truc": [
+    "**Pascal: el factor és el mateix.** Si la superfície és 10 vegades més gran, la força també.",
+    "**Pressió per fondària: treu un zero.** 30 m són 3 bar.",
+    "**Empenta: litres = quilos.** Un cos de 50 litres submergit rep 50 kgf cap amunt.",
+    "**Absoluta: suma 1.** 7 bar al manòmetre són 8 d'absoluta."
+   ]
   },
   {
    "id": "13c2",
@@ -1297,6 +1408,12 @@
      "u": "L",
      "s": "{n} × {w} = {r} L"
     }
+   ],
+   "truc": [
+    "**Pressió a la bomba: tres coses.** El que vol la llança, el que es perd i el que puja.",
+    "**Desnivell ÷ 10.** Pujar 20 m demana 2 bar més. Si baixes, els restes.",
+    "**Continuïtat: meitat de secció, doble de velocitat.** El cabal no canvia mai pel camí.",
+    "**Compte: meitat de diàmetre, un quart de secció.** La velocitat es fa × 4."
    ]
   }
  ]

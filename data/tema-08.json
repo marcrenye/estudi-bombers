@@ -82,8 +82,10 @@
    ],
    "dibuix": "<svg viewBox=\"0 0 420 210\" role=\"img\" aria-label=\"Tetraedre del foc\"><path d=\"M210 22 L62 172 H358 Z\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"210\" cy=\"122\" r=\"37\" fill=\"#7a3db8\"/><g font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"210\" y=\"117\" fill=\"#fff\" font-size=\"14\">reacció</text><text x=\"210\" y=\"135\" fill=\"#fff\" font-size=\"14\">en cadena</text><text x=\"300\" y=\"42\" fill=\"var(--k8)\">Calor</text><text x=\"72\" y=\"200\" fill=\"var(--k9)\">Combustible</text><text x=\"350\" y=\"200\" fill=\"var(--k0)\">Comburent</text></g></svg>",
    "truc": [
-    "N'hi ha prou de treure un sol costat per apagar el foc.",
-    "Sense menjar: inanició. Sense aire: sufocació."
+    "**Quatre cares, quatre maneres.** Inanició, sufocació, refredament i inhibició: una per a cada costat del tetraedre.",
+    "**Pensa en una persona.** Sense menjar, inanició (combustible). Sense aire, sufocació (comburent). Amb una dutxa, refredament (calor).",
+    "**Inhibir = tallar la conversa.** La reacció en cadena són radicals que es passen el missatge; la pols els fa callar.",
+    "**Amb una cara n'hi ha prou.** Si en treus una, el tetraedre cau i el foc s'apaga."
    ],
    "trampa": "El triangle té 3 costats. El quart, la reacció en cadena, només és al tetraedre."
   },
@@ -129,7 +131,11 @@
     "🔥",
     "💥"
    ],
-   "truc": "De menys a més temperatura. Entre inflamació i combustió només hi ha uns pocs graus; l'autoignició és molt més alta.",
+   "truc": [
+    "**Espurna, foguera i sol.** Inflamació: fa un flaix i s'apaga. Combustió: ja es manté. Autoignició: ningú no l'encén.",
+    "**Auto = sol.** És l'únic que no necessita font externa, i l'únic que també val per als gasos.",
+    "**Sempre en aquest ordre de temperatura.** I - C - A. Entre els dos primers hi ha pocs graus; l'autoignició és molt més amunt."
+   ],
    "ordre": "De menys a més temperatura, de baix a dalt"
   },
   {
@@ -200,7 +206,13 @@
     "🛍️",
     "🥤"
    ],
-   "truc": "Estan ordenades per punt d'inflamació: com més baix, més fàcil d'encendre.",
+   "truc": [
+    "**Sota zero, perill al carrer.** La gasolina (< −20) i l'acetona (−19) ja fan vapors un dia d'hivern.",
+    "**Gasoil, 60.** El gasoil s'ha d'escalfar fins a 60 °C: per això és menys perillós que la gasolina.",
+    "**Alcohol 12, aiguarràs 35, gasoil 60.** Cada salt és d'uns 24 graus.",
+    "**Inflamar-se fàcil no vol dir encendre's sol fàcil.** L'acetona s'inflama a −19, però no s'encén sola fins als 465.",
+    "**Sòlids, tots per sobre de 200.** Fusta 225 i plàstics 340 i 345."
+   ],
    "trampa": "La gasolina s'inflama a menys de –20 °C, però s'autoencén a 220: molt abans que l'alcohol (370) o l'acetona (465).",
    "ordre": "Per punt d'inflamació, de menys a més"
   },
@@ -244,7 +256,12 @@
     "220",
     "600"
    ],
-   "truc": "Els gasos no tenen punt d'inflamació ni de combustió: ja són vapor. Butà, propà i metà van de menys a més.",
+   "truc": [
+    "**Butà, propà i metà: B, P i M, pujant.** 360, 465 i 540. És el mateix ordre que als límits d'inflamabilitat.",
+    "**L'acetilè, el més delicat: 350.** És el del bufador: s'encén sol amb menys temperatura que cap altre.",
+    "**L'hidrogen, el més alt: 560.** Sembla que hauria de ser el primer, i és l'últim.",
+    "**Propà 465, com l'acetona.** El mateix número a les dues taules."
+   ],
    "ordre": "De menys a més temperatura"
   },
   {
@@ -304,8 +321,11 @@
    ],
    "disseny": "barres",
    "truc": [
-    "Rang = LSI − LII. Com més ample, més perill: l'hidrogen guanya de molt.",
-    "Dels tres gasos de casa, per LII: butà, propà i metà."
+    "**Rang = LSI − LII.** Del límit de dalt restes el de baix. Com més ample és el rang, més perill.",
+    "**Metà, 5 i 15.** Un triple exacte: 5 × 3 = 15, i el rang és 10.",
+    "**Hidrogen, 4 i 75.** De gairebé res a tres quartes parts de l'aire: el més perillós.",
+    "**Butà, propà i metà, un altre cop pujant.** Comencen a 1,8, 2,1 i 5.",
+    "**CO, 12,5 i 74.** Li cal molta quantitat per començar, però acaba gairebé com l'hidrogen."
    ],
    "trampa": "(81/25) El LII més alt és el del CO (12,5 %).",
    "idf": [
@@ -386,7 +406,13 @@
    "trampes": [
     "Aire"
    ],
-   "truc": "Pugen els dos més lleugers, hidrogen i metà. Baixen el propà, el butà i els vapors dels líquids, que s'acumulen a soterranis i fosses.",
+   "truc": [
+    "**1 és l'aire.** Menys d'1, puja com un globus. Més d'1, cau com una pedra.",
+    "**Hidrogen i metà, amunt.** L'hidrogen omplia els dirigibles. El metà és el gas de ciutat: busca'l al sostre.",
+    "**CO, 0,97: el camaleó.** Pesa gairebé igual que l'aire i s'hi barreja: el tens a l'altura del nas.",
+    "**Bombona, avall.** Propà i butà, els gasos de bombona, van a soterranis i fosses.",
+    "**Els vapors dels líquids, tots avall.** Acetona, toluè i gasolina."
+   ],
    "ordre": "De més lleuger a més pesant"
   },
   {
@@ -437,7 +463,12 @@
     "1,2",
     "0,79"
    ],
-   "truc": "El butà pesa el doble que l'aire i el metà, la meitat.",
+   "truc": [
+    "**Metà la meitat, butà el doble.** 0,55 i 2,0: són els dos números que has de tenir segurs.",
+    "**El propà és enmig: 1,55.** El metà més 1: 0,55 → 1,55.",
+    "**Butà i acetona, bessons.** Tots dos, 2,0.",
+    "**Gasolina i toluè, els pesats.** Al voltant de 3 vegades l'aire."
+   ],
    "trampa": "(81/24) De més dens a menys: butà, propà, aire i gas natural.",
    "ordre": "De més lleuger a més pesant"
   },
@@ -487,7 +518,13 @@
    ],
    "disseny": "escala",
    "trampa": "Que no hi hagi flama no vol dir que estigui apagat: amb un 5–8 % encara hi pot haver brases.",
-   "ordre": "De menys a més oxigen, de baix a dalt"
+   "ordre": "De menys a més oxigen, de baix a dalt",
+   "truc": [
+    "**21, 16 i 14: la baixada.** 21 és l'aire normal, 16 és el mínim del foc i cap a 14 la flama s'extingeix.",
+    "**10 a 12,5, els gasos inerts.** Prou poc oxigen per apagar el foc, però encara permet evacuar.",
+    "**5 a 8, no obris la porta.** Hi ha brases sense flama: si entra aire, backdraft.",
+    "**24, el doble; 40, quatre vegades.** Tres punts més d'oxigen ja doblen la velocitat."
+   ]
   },
   {
    "id": "8com",
@@ -533,7 +570,12 @@
     "💨",
     "💥"
    ],
-   "truc": "Deflagració i detonació són explosions. La detonació trona: va més de pressa que el so.",
+   "truc": [
+    "**Cigarreta, foguera, explosió i tro.** Lenta, ràpida, deflagració i detonació: cada una va més de pressa.",
+    "**DeFLagració té la F i la L de FLama.** Avança com una flama molt ràpida, però per sota del so.",
+    "**DeTOnació té el TO de TRO.** Va més de pressa que el so i porta ona de xoc.",
+    "**1 m/s és la frontera.** A partir d'aquí ja és deflagració."
+   ],
    "ordre": "De més lenta a més ràpida, de baix a dalt"
   },
   {
@@ -579,7 +621,12 @@
     "🧪",
     "⚡"
    ],
-   "truc": "Blava, bona. Groga, tòxica: fa CO."
+   "truc": [
+    "**Blava, bona; groga, dolenta.** Com la cuina de gas: si la flama es torna groga, avisa el tècnic.",
+    "**Completa: dos oxígens, CO₂.** Té oxigen de sobres i en posa dos.",
+    "**Incompleta: un oxigen, CO.** Li'n falta, només en posa un, i surt un gas tòxic i sutge.",
+    "**Completa = màxim.** Més energia, perquè ho crema tot."
+   ]
   },
   {
    "id": "8bvf",
@@ -630,7 +677,12 @@
     "💥",
     "👀"
    ],
-   "truc": "Back: el foc torna enrere cap a la porta quan hi entra aire. Flash: tot s'encén de cop.",
+   "truc": [
+    "**Back = enrere.** Obres la porta, entra aire i el foc torna cap a tu.",
+    "**Flash = de cop.** El sostre radia calor i tota l'habitació s'encén alhora.",
+    "**Al backdraft li falta aire; al flashover li sobra calor.** Amb aquesta frase saps la causa de cada un.",
+    "**Fum que respira, perill.** Si el fum marró o groc entra i surt, polsant, espera un backdraft."
+   ],
    "trampa": "El flashover és un fenomen tèrmic. El que depèn de la falta d'oxigen és el backdraft."
   },
   {
@@ -681,7 +733,13 @@
     "30",
     "75"
    ],
-   "truc": "L'hidrogen es dispara (120), la fusta es queda enrere (18,5) i la resta va del 43 al 50.",
+   "truc": [
+    "**Hidrogen, 120: juga en una altra lliga.** Més del doble que qualsevol altre.",
+    "**Metà, 50 rodó.** I a partir d'aquí baixen de mica en mica: propà 46, butà 45, gasolina 44 i gasoil 43.",
+    "**46, 45, 44, 43: compte enrere.** Propà, butà, gasolina i gasoil. El 46,3 i el 45,7 són els dos amb decimals.",
+    "**Plàstic = gasoil sòlid.** El polietilè també dona 43: ve del petroli.",
+    "**La fusta, 18,5.** Menys de la meitat que un plàstic: per això els focs d'ara són més forts."
+   ],
    "ordre": "De més a menys energia"
   },
   {
@@ -758,7 +816,14 @@
     "Descomposició tèrmica",
     "Falta d'oxigen"
    ],
-   "trampa": "(81/16) Els raigs solars són una font tèrmica. El manual també hi posa els llamps, com a fenomen natural."
+   "trampa": "(81/16) Els raigs solars són una font tèrmica. El manual també hi posa els llamps, com a fenomen natural.",
+   "truc": [
+    "**«TMEQ»: Tèrmiques, Mecàniques, Elèctriques i Químiques.** Frase: «Tothom Mira El Que crema».",
+    "**5, 2, 2 i 2.** Les tèrmiques són 5; les altres, 2 cada una.",
+    "**Tèrmica = ja és calenta.** Flama, brasa, superfície, soldadura o sol.",
+    "**Mecànica = xoca o frega. Elèctrica = passa corrent. Química = reacciona sola.** Mira què passa i ja tens el grup.",
+    "**El llamp és a les tèrmiques.** Sembla elèctric, però el manual el posa amb la radiació solar."
+   ]
   },
   {
    "id": "8tra",
@@ -798,7 +863,13 @@
     "☀️"
    ],
    "dibuix": "<svg viewBox=\"0 0 520 210\" role=\"img\" aria-label=\"Conducció, convecció i radiació\"><rect x=\"12\" y=\"8\" width=\"496\" height=\"40\" rx=\"6\" fill=\"#8d99a3\" opacity=\".45\"/><path d=\"M100 190c-24-20-20-46 0-72 20 26 24 52 0 72z\" fill=\"#ef7a00\"/><path d=\"M100 188c-10-10-9-22 0-36 9 14 10 26 0 36z\" fill=\"#ffd100\"/><g fill=\"none\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M86 104V58m-9 11 9-11 9 11M114 104V58m-9 11 9-11 9 11\" stroke=\"#1f7a3d\"/><path d=\"M150 122q10 14 0 28M176 116q14 20 0 40M202 110q18 26 0 52\" stroke=\"#1f5fbf\"/><path d=\"M285 95H470\" stroke=\"#8d99a3\" stroke-width=\"14\"/><path d=\"M300 72H452m-11-9 11 9-11 9\" stroke=\"#b35300\"/></g><rect x=\"240\" y=\"122\" width=\"74\" height=\"60\" rx=\"8\" fill=\"#8a6f63\"/><g font-size=\"17\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"140\" y=\"80\">Convecció</text><text x=\"146\" y=\"194\">Radiació</text><text x=\"340\" y=\"126\">Conducció</text><text x=\"20\" y=\"34\" font-size=\"14\">fums calents</text></g></svg>",
-   "truc": "La radiació depèn de la temperatura a la quarta (T⁴) i baixa amb el quadrat de la distància: al doble de lluny, una quarta part.",
+   "truc": [
+    "**Una olla al foc.** La nansa crema, conducció. L'aigua es mou, convecció. Notes la calor de lluny, radiació.",
+    "**Conducció = contacte.** Totes dues comencen per «con»: cal tocar-se.",
+    "**Convecció = corrent.** El fum calent puja al sostre.",
+    "**Radiació = el Sol.** Arriba en línia recta i pel buit.",
+    "**El doble de lluny, una quarta part.** La radiació baixa amb el quadrat de la distància: 2 × 2 = 4. Amb la temperatura puja a la quarta (T⁴)."
+   ],
    "trampa": "La conducció no és el mecanisme més important en un incendi; la radiació és dels que més."
   },
   {
@@ -839,7 +910,11 @@
     "🧱",
     "🪵"
    ],
-   "truc": "300 comença, 600 s'acaba.",
+   "truc": [
+    "**300 comença, 600 s'acaba.** L'acer es debilita a 300 °C i a 550-600 ja no aguanta.",
+    "**La fusta es posa un abric.** El carbó de fora protegeix el de dins: avisa i aguanta.",
+    "**El formigó salta.** L'aigua de dins es fa vapor i la capa de fora es desprèn: spalling."
+   ],
    "trampa": "(72/08) L'spalling és del formigó, no de l'acer. Deixa el ferro al descobert."
   },
   {
@@ -891,7 +966,13 @@
     "🔩",
     "🍳"
    ],
-   "truc": "La F s'apaga per saponificació: el greix es torna sabó.",
+   "truc": [
+    "**A de «ascles», B de «benzina», C de «cuina de gas», D de «dur», F de «fregidora».** Sòlids, líquids, gasos, metalls i olis de cuina.",
+    "**A, B i C: sòlid, líquid i gas.** Els tres estats de la matèria, en ordre.",
+    "**La cera és B, no A.** És sòlida, però es fon: liquable.",
+    "**No hi ha E.** De la D es passa a la F. L'electricitat no és una classe de foc.",
+    "**La F fa sabó.** L'agent transforma el greix en sabó: saponificació."
+   ],
    "trampa": "No existeix la classe E. L'electricitat no crema: hi ha focs A, B o C amb tensió."
   },
   {
@@ -962,8 +1043,10 @@
     "🧯"
    ],
    "truc": [
-    "L'aigua i l'escuma són al revés: l'aigua refreda i després sufoca; l'escuma sufoca i després refreda.",
-    "Trenquen la reacció en cadena la pols i els agents nets (substituts dels halons)."
+    "**Aigua i escuma, al revés.** L'aigua refreda i després sufoca. L'escuma sufoca i després refreda.",
+    "**Els gasos ofeguen.** CO₂ i gasos inerts: sufocació. L'inert no refreda gens.",
+    "**Els que tallen la cadena: pols i agents nets.** Efecte principal, inhibició.",
+    "**Gasos i agents nets, tots B i C.** No serveixen per a brases: no deixen res que les mantingui apagades."
    ],
    "trampa": "El CO₂ és tòxic i mortal a la concentració d'extinció. Els inerts només redueixen l'oxigen."
   },
@@ -1005,7 +1088,11 @@
     "🛁",
     "🏭"
    ],
-   "truc": "Els talls són 20 i 200.",
+   "truc": [
+    "**20 i 200.** Dos números que només es diferencien d'un zero.",
+    "**Baixa, lluny; alta, omple.** L'escuma baixa pesa i es pot projectar. L'alta és tota aire: inunda un soterrani.",
+    "**20:1 vol dir 20 litres d'escuma per cada litre de barreja.** Com més gran el número, més bombolles."
+   ],
    "ordre": "De menys a més expansió, de baix a dalt"
   },
   {
@@ -1055,7 +1142,12 @@
     "Forestal ràpida",
     "Només per a metalls"
    ],
-   "truc": "Les dues prohibides són les que formen pel·lícula: FFFP i AFFF. La FFF és «Fluorine-Free Foam», sense fluor.",
+   "truc": [
+    "**P = Proteínica, FP = Fluor + Proteínica.** Vas afegint lletres al davant.",
+    "**AFFF i FFFP, les de pel·lícula, prohibides.** F de «film». Totes dues porten PFAS: fora des del 4 de juliol del 2025.",
+    "**FFF = Fluorine-Free Foam.** Tres F i cap fluor: és la bona ara.",
+    "**AR = Alcohol Resistant.** Per a líquids polars, com l'alcohol, que es mengen l'escuma normal."
+   ],
    "trampa": "(81/25) FFFP-AR: forma pel·lícula, té base proteica i resisteix líquids polars."
   },
   {
@@ -1090,7 +1182,11 @@
     "Sals de coure",
     "F"
    ],
-   "truc": "La polivalent porta fosfat; la convencional, bicarbonat.",
+   "truc": [
+    "**ABC porta fosfat; BC, bicarbonat.** BC de BiCarbonat: les lletres hi són.",
+    "**Polivalent = val per a tot.** A, B i C.",
+    "**D, una per a cada metall.** No n'hi ha cap d'universal: per això en diem especial."
+   ],
    "trampa": "La pols no condueix l'electricitat, però fa malbé els equips electrònics."
   },
   {
@@ -1159,6 +1255,13 @@
     "🔥",
     "🚫",
     "📅"
+   ],
+   "truc": [
+    "**1 litre, 1.700 de vapor.** Imagina una ampolla d'aigua que omple una habitació petita (1,7 m³).",
+    "**1, 3 i 6 %.** Dosis d'escumogen: 1, i després 3 i el seu doble.",
+    "**10 a 20 micres, pols finíssima.** Més fina que un cabell.",
+    "**16 fa viure el foc; 10-12,5 el mata.** Els gasos inerts baixen l'oxigen per sota del mínim.",
+    "**Halons, 1994; PFAS, 4 de juliol del 2025.** Els halons es van prohibir perquè feien malbé la capa d'ozó. El 4 de juliol és la festa dels Estats Units."
    ]
   },
   {
@@ -1320,7 +1423,12 @@
      "s": "{a} × 1.700 = {r} L"
     }
    ],
-   "truc": "Primer troba sempre la barreja. Amb la barreja surt tota la resta.",
+   "truc": [
+    "**Primer, la barreja.** És la clau: escumogen ÷ dosi. Després surt tota la resta.",
+    "**Dosi en tant per u.** 3 % és 0,03. Amb 30 litres d'escumogen al 3 %, tens 1.000 litres de barreja.",
+    "**Barreja × expansió = escuma.** Multipliques, perquè les bombolles fan volum.",
+    "**Barreja ÷ cabal = minuts.** És el mateix que buidar un dipòsit: litres entre litres per minut."
+   ],
    "trampa": "El coeficient d'expansió multiplica la barreja, no l'escumogen."
   }
  ]

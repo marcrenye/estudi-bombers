@@ -60,7 +60,13 @@
     "🌡️"
    ],
    "ordre": "En ordre de prioritat",
-   "truc": "La X va abans que la A: una hemorràgia massiva pot matar abans que un problema de via aèria.",
+   "truc": [
+    "**El que mata més de pressa va primer.** Sang (X), aire (A), pulmons (B), cor (C), cap (D) i roba fora (E).",
+    "**X d'eXsanguinar.** Una hemorràgia massiva mata abans que un ennuegament: per això va davant de l'abecedari.",
+    "**A, B i C: porta, manxa i bomba.** La via aèria és la porta, la respiració és la manxa i la circulació és la bomba.",
+    "**D de «despert?».** Disfunció neurològica: mires l'AVDN i les pupil·les.",
+    "**E d'Exposar.** Destapes per mirar-ho tot i després tapes perquè no perdi calor."
+   ],
    "trampa": "(81/16) L'estat neurològic es valora a la D. (81/25) Els polsos, a la C."
   },
   {
@@ -126,7 +132,13 @@
     "👆",
     "🌡️"
    ],
-   "truc": "Respirar, de 12 a 20. El cor, de 60 a 100. Oxigen, 95 o més.",
+   "truc": [
+    "**12-20 respira, 60-100 batega.** El cor va unes cinc vegades més de pressa: 12 × 5 = 60 i 20 × 5 = 100.",
+    "**120/80, i els extrems.** Alta a partir de 140/90; baixa per sota de 90/60. El 90 surt als dos costats: a baix de l'alta i a dalt de la baixa.",
+    "**Oxigen: 95 aprova, 90 suspèn.** Entre 90 i 94 és el terreny de la hipòxia lleu.",
+    "**Ompliment capil·lar, 2 segons.** Prems l'ungla i dius «vint-i-un, vint-i-dos»: ja ha d'haver tornat el color.",
+    "**38 febre, 35 fred.** El normal, 36 a 37,5, queda al mig."
+   ],
    "trampa": "Taquipnea és més de 20 rpm, però el que demana actuar de seguida és més de 30."
   },
   {
@@ -185,7 +197,13 @@
     "Apnea",
     "Arítmia"
    ],
-   "truc": "Taqui, ràpid. Bradi, lent. Hiper, per sobre. Hipo, per sota."
+   "truc": [
+    "**Taqui, tacòmetre: ràpid. Bradi: lent.** El tacòmetre és l'agulla que puja quan accelera el motor.",
+    "**Pnea, aire; càrdia, cor.** Taqui + pnea = respira ràpid. Bradi + càrdia = el cor va lent.",
+    "**Hiper, com l'hipermercat: gran. Hipo, per sota.** Serveix per a la tensió, l'oxigen i la temperatura.",
+    "**Òxia = oxigen; tèrmia = temperatura.** Sumes les dues peces i ja tens la paraula.",
+    "**Hipòxia: 90 és el tall.** De 90 a 94, lleu. Menys de 90, greu."
+   ]
   },
   {
    "id": "28pol",
@@ -219,7 +237,11 @@
     "✋",
     "🧣"
    ],
-   "truc": "Si no trobes el radial, busca el carotidi: aguanta amb la pressió més baixa.",
+   "truc": [
+    "**Radial, al canell, on portes el rellotge.** Es perd aviat: per sota de 80-90 mmHg ja no el trobes.",
+    "**Carotidi, al coll, l'últim que marxa.** Aguanta fins a 60 mmHg perquè és a prop del cor.",
+    "**Lluny del cor, més pressió li cal.** Si hi ha radial, la tensió és com a mínim de 80. Si només hi ha carotidi, està molt baixa."
+   ],
    "trampa": "Al coll, palpa sempre un sol costat, per no tallar el flux al cervell."
   },
   {
@@ -266,7 +288,12 @@
     "⛔"
    ],
    "ordre": "De millor a pitjor",
-   "trampa": "La V és de verbal, no de víctima ni de valoració."
+   "trampa": "La V és de verbal, no de víctima ni de valoració.",
+   "truc": [
+    "**AVDN: Alerta, Veu, Dolor i No.** Cada lletra és un pas més avall.",
+    "**Fes-ho en aquest ordre.** El mires (A), li parles (V), el pessigues (D) i, si no fa res, N.",
+    "**És com despertar algú.** Primer ja està despert, després el crides, després el sacseges."
+   ]
   },
   {
    "id": "28pup",
@@ -312,7 +339,12 @@
     "<svg viewBox=\"0 0 260 120\" font-family=\"Barlow,Arial,sans-serif\"><ellipse cx=\"70\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"70\" cy=\"60\" r=\"4\" fill=\"#111\"/><ellipse cx=\"190\" cy=\"60\" rx=\"52\" ry=\"33\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"4\"/><circle cx=\"190\" cy=\"60\" r=\"25\" fill=\"#7fa9c9\"/><circle cx=\"190\" cy=\"60\" r=\"4\" fill=\"#111\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "MiDriasi, Dilatades. Miosi, mínimes. An-iso-còria: no iguals."
+   "truc": [
+    "**MiDriasi, D de Dilatada.** Pupil·la gran. També és la paraula més llarga: la pupil·la més gran.",
+    "**Miosi, mini.** Pupil·la petita i paraula curta. Pensa en opioides: «punta d'agulla».",
+    "**An-iso-còria: no-iguals.** An és no i iso és igual. Una de gran i una de petita: lesió a dins del cap.",
+    "**Iguals i es mouen amb la llum: normals.**"
+   ]
   },
   {
    "id": "28gla",
@@ -369,7 +401,13 @@
     "Parla en un altre idioma"
    ],
    "ordre": "De més a menys punts",
-   "truc": "Ulls 4, paraula 5, moviment 6: O-V-M, 4-5-6.",
+   "truc": [
+    "**O-V-M, 4-5-6.** Ocular fins a 4, Verbal fins a 5 i Motora fins a 6. L'ordre és de dalt a baix: ulls, boca i mans.",
+    "**El mínim és 3, no 0.** Un punt de cada un. El màxim és 15: 4 + 5 + 6.",
+    "**Ulls: sols, veu, dolor, res.** 4, 3, 2 i 1: el mateix ordre que l'AVDN.",
+    "**Veu: frase, confós, paraules, sons, res.** Cada graó diu menys coses.",
+    "**Motora: obeeix, localitza, retira, flexiona, estén, res.** El 5 va a buscar el dolor; el 4 en fuig. La flexió (3) és millor que l'extensió (2)."
+   ],
    "trampa": "El mínim és 3, no 0: cada resposta val com a mínim 1 punt. El màxim és 15."
   },
   {
@@ -407,7 +445,11 @@
     "🔴"
    ],
    "ordre": "De menys a més greu, de baix a dalt",
-   "truc": "Els talls són el 8 i el 13."
+   "truc": [
+    "**8 o menys, greu.** El 8 són dos llits: mal senyal.",
+    "**13 o més, lleu.** Dels 15 punts possibles, només en perd un parell.",
+    "**Al mig, de 9 a 12.** Si saps el 8 i el 13, el moderat és el que queda."
+   ]
   },
   {
    "id": "28spu",
@@ -452,7 +494,12 @@
     "💊",
     "🤧"
    ],
-   "trampa": "És de la valoració secundària, quan la víctima està conscient."
+   "trampa": "És de la valoració secundària, quan la víctima està conscient.",
+   "truc": [
+    "**SPUMA, com l'escuma.** Succés, Patologies, Última ingesta, Medicació i Al·lèrgies.",
+    "**És una conversa.** Què ha passat? Tens malalties? Què has menjat? Què prens? Ets al·lèrgic a res?",
+    "**M i A van juntes al final.** Medicació i al·lèrgies: tot allò que té a veure amb la farmàcia."
+   ]
   },
   {
    "id": "28pel",
@@ -502,7 +549,14 @@
     "😮",
     "🫧"
    ],
-   "trampa": "Amb monòxid, el pulsioxímetre enganya: cal un pulsicooxímetre."
+   "trampa": "Amb monòxid, el pulsioxímetre enganya: cal un pulsicooxímetre.",
+   "truc": [
+    "**Blau, falta oxigen.** Cianosi ve de «cian», el color blau.",
+    "**Cirera, monòxid.** Sembla que faci bona cara, però està intoxicat.",
+    "**Pàl·lida i freda, la sang ha marxat.** Xoc, hemorràgia o hipotèrmia.",
+    "**Estridor, entra; sibilància, surt.** L'estridor sona en agafar aire (coll tancat). La sibilància, en treure'l, com l'asma.",
+    "**Crepitants, com la neu quan la trepitges.** Petits cruixits: hi ha líquid als pulmons."
+   ]
   },
   {
    "id": "28pos",
@@ -560,7 +614,13 @@
     "<svg viewBox=\"0 0 260 130\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M10 118H250\" stroke=\"#8a8f94\" stroke-width=\"5\"/><path d=\"M40 40L104 114H60Z\" fill=\"#c9ced3\"/><circle cx=\"48\" cy=\"30\" r=\"15\" fill=\"#f2b98a\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M58 20l4 -4\" stroke=\"#333\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M62 48L108 100\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M112 104H222\" fill=\"none\" stroke=\"#444\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
    ],
    "disseny": "imatges",
-   "truc": "Supí, mirant amunt. Pron, panxa avall. Fowler ajuda a respirar; Trendelemburg, a la circulació.",
+   "truc": [
+    "**SUpí, mires SUs, el sostre.** Estirat d'esquena.",
+    "**PRon, el PIt a terra.** Estirat de panxa.",
+    "**Fowler, el sofà.** Mig assegut, de 30 a 90 graus: va bé per respirar.",
+    "**Trendelemburg, el tobogan de cap.** El cap més avall que els peus: la sang va cap al cor i el cervell.",
+    "**Bi-pedestació: dos peus.** Dret."
+   ],
    "trampa": "(81/19) Decúbit lateral esquerre: estirat sobre el costat esquerre."
   },
   {
@@ -611,7 +671,12 @@
     "Més a prop del cor",
     "Cap als dits"
    ],
-   "truc": "Proximal, pròxim. Distal, distant.",
+   "truc": [
+    "**PROXimal, pròxim; DISTal, distant.** Sempre respecte del tronc: el colze és proximal i el canell, distal.",
+    "**Cranial, crani; caudal, cua.** Cap amunt o cap avall.",
+    "**Homo, el mateix; contra, el contrari.** Homolateral i contralateral.",
+    "**Intern i extern: la línia del melic.** Com més a prop de la línia que et parteix per la meitat, més intern."
+   ],
    "trampa": "Dreta i esquerra són sempre les de la víctima, no les teves."
   },
   {
@@ -658,7 +723,13 @@
     "🧑"
    ],
    "ordre": "De més petit a més gran",
-   "nota": "Edats segons la correcció oficial del manual. També és adult qui ho sembla al reanimador."
+   "nota": "Edats segons la correcció oficial del manual. També és adult qui ho sembla al reanimador.",
+   "truc": [
+    "**1, 12, 18.** Lactant fins a 1, nen fins a 12 i adolescent fins a 18.",
+    "**Lactant, encara pren llet.** Per això és fins a l'any.",
+    "**Adolescent, l'institut.** De 13 a 18.",
+    "**Nounat = nou nat.** Just després del part."
+   ]
   },
   {
    "id": "28cad",
@@ -699,7 +770,11 @@
     "💚"
    ],
    "ordre": "En ordre d'actuació",
-   "truc": "Trucar, comprimir, especialistes, recuperar.",
+   "truc": [
+    "**Truca, prem, metge i casa.** 112, RCP amb DEA, suport avançat i recuperació: quatre anelles.",
+    "**Les dues primeres són teves.** Qualsevol pot trucar i fer RCP; les dues últimes, dels sanitaris.",
+    "**«Precoç» només surt a la 2.** RCP i desfibril·lació, com més aviat millor."
+   ],
    "trampa": "Els bombers participen sobretot en les dues primeres baules."
   },
   {
@@ -757,7 +832,15 @@
     "⚡",
     "🍼"
    ],
-   "trampa": "Mentre es posen els pegats del DEA no s'aturen les compressions. Només es para quan analitza o descarrega."
+   "trampa": "Mentre es posen els pegats del DEA no s'aturen les compressions. Només es para quan analitza o descarrega.",
+   "truc": [
+    "**30:2, 100-120 i 5-6.** Repeteix-ho com un telèfon: trenta-dos, cent vint, cinc-sis.",
+    "**El ritme de «Stayin' Alive».** Va a uns 104 cops per minut: entre 100 i 120.",
+    "**5-6 cm, l'amplada d'una targeta de crèdit.** Fa uns 5,4 cm.",
+    "**5 ventilacions per a qui li falta aire.** Nens i ofegats paren per falta d'oxigen: primer, aire.",
+    "**Nen i sol, 1 minut; DEA, cada 2.** Un minut de RCP abans d'anar a buscar ajuda. Dos minuts entre anàlisis.",
+    "**Lactant, dos polzes.** L'agafes amb les mans al voltant del tòrax, com un got."
+   ]
   },
   {
    "id": "28ova",
@@ -802,7 +885,12 @@
     "👶",
     "🤰"
    ],
-   "truc": "Primer esquena, després panxa: 5 i 5, alternant.",
+   "truc": [
+    "**Si tus, no toquis.** La tos és millor que qualsevol maniobra: només l'animes.",
+    "**5 i 5.** Cinc cops a l'esquena i cinc compressions a l'abdomen, alternant.",
+    "**Si hi ha panxa que no es pot prémer, va al tòrax.** Embarassada, obesitat i lactant: compressions toràciques, mai Heimlich.",
+    "**Si cau, RCP.** Perd la consciència: 30:2."
+   ],
    "trampa": "Als lactants, mai compressions abdominals. Dels objectes, només es treu el que es veu."
   },
   {
@@ -844,7 +932,12 @@
     "⛓️"
    ],
    "ordre": "En ordre d'actuació",
-   "truc": "La gasa que toca la ferida no es treu mai: s'hi afegeixen capes, i es compten o es guarden.",
+   "truc": [
+    "**Mà, bena, bena forta i torniquet.** De menys a més, com qui va estrenyent.",
+    "**El torniquet és l'últim i només a braços i cames.** Al coll o al tronc no s'hi pot posar.",
+    "**El compressiu arriba quan ja està controlada.** No és per aturar-la, és per mantenir-la.",
+    "**La primera gasa no es treu mai.** Hi afegeixes capes al damunt; si la treus, arrenques el tap."
+   ],
    "trampa": "Elevar l'extremitat i comprimir l'artèria ja no són tècniques prioritàries. El torniquet va 5-7 cm per sobre de la lesió (correcció oficial), mai sobre una articulació, i amb l'hora apuntada."
   },
   {
@@ -890,7 +983,13 @@
     "🧒",
     "🛌"
    ],
-   "trampa": "La via aèria sempre és el primer, encara que calgui moure el coll: la vida per sobre de la qualitat de vida."
+   "trampa": "La via aèria sempre és el primer, encara que calgui moure el coll: la vida per sobre de la qualitat de vida.",
+   "truc": [
+    "**Trauma = no moguis el coll.** Només estires la mandíbula: tracció mandibular.",
+    "**Sense trauma, cap enrere.** Front-mentó: una mà al front i dos dits al mentó.",
+    "**Com més petit, menys estens el cap.** Adult, enrere; nen, una mica; lactant, neutre, com si olorés una flor.",
+    "**Respira i no hi ha cop: de costat.** Posició lateral de seguretat, perquè no s'ofegui."
+   ]
   },
   {
    "id": "28cre",
@@ -930,7 +1029,13 @@
     9
    ],
    "ordre": "De menys a més greu",
-   "trampa": "Ni gel, ni cremes, ni olis. Amb el pacient, vigila la hipotèrmia."
+   "trampa": "Ni gel, ni cremes, ni olis. Amb el pacient, vigila la hipotèrmia.",
+   "truc": [
+    "**Vermell, bombolla i carbó.** 1r, 2n i 3r grau.",
+    "**1r: aigua. 2n: no rebentis. 3r: no hi posis res.** Com més greu, menys coses hi fas tu.",
+    "**El 3r pot no fer mal.** Els nervis s'han cremat: que no es queixi no vol dir que sigui lleu.",
+    "**Apòsit no adherent.** Al 1r i al 2n: que no s'enganxi quan el treguin."
+   ]
   },
   {
    "id": "28tem",
@@ -975,7 +1080,13 @@
     "🧣",
     "⚠️"
    ],
-   "trampa": "En cap dels dos casos es donen begudes si la víctima no està ben conscient."
+   "trampa": "En cap dels dos casos es donen begudes si la víctima no està ben conscient.",
+   "truc": [
+    "**35 i 40.** Per sota de 35, hipotèrmia. Per sobre de 40, cop de calor.",
+    "**El primer és treure'l d'allà.** Del fred i la roba molla, o del sol a l'ombra.",
+    "**Escalfa a poc a poc i sense batzegades.** Un cor fred és com un vidre: un moviment brusc pot fer una arítmia.",
+    "**Refreda pels plecs.** Aixelles, engonals i coll: hi passen les artèries grosses."
+   ]
   },
   {
    "id": "28mob",
@@ -1020,7 +1131,13 @@
     "🥄",
     "🪵"
    ],
-   "truc": "A tots dos ponts, a més, cal algú que hi posi la fusta a sota.",
+   "truc": [
+    "**Pont 3, pont millorat 4.** El millorat n'afegeix un perquè hi ha sospita vertebral i algú ha d'aguantar el cap.",
+    "**I sempre un de més per a la fusta.** Als dos ponts cal algú que la posi a sota.",
+    "**Volteig en bloc: com un tronc.** Gira tot alhora, sense torçar la columna.",
+    "**Cullera: dues meitats que es tanquen per sota.** Com una pinça d'amanida.",
+    "**Fusta espinal: aranya i dama d'Elx.** L'aranya són les corretges; la dama d'Elx, els costats del cap."
+   ],
    "trampa": "Mana una sola persona, la que és al cap, i es manté l'eix cap-tronc-extremitats."
   },
   {
@@ -1056,7 +1173,12 @@
     "🕷️",
     "🐍"
    ],
-   "truc": "En tots els casos, primer aigua i sabó."
+   "truc": [
+    "**Abella: treu sense esprémer.** Si l'esprems, hi buides la bossa de verí.",
+    "**Paparra: pinces i recte.** Estires suau i sense girar: si la gires, s'hi queda el cap.",
+    "**Mossegada amb dents, metge.** Gos, serp o rosegador: consulta per les vacunes i la profilaxi.",
+    "**Sempre, aigua i sabó primer.** Val per a tots els casos."
+   ]
   }
  ]
 }
