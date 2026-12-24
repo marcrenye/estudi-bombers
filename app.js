@@ -4,6 +4,10 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const NIV=[["Mirar","La làmina completa, per llegir-la"],["Arrossegar","Només les fitxes bones"],["Amb trampes","Hi sobren fitxes que es confonen"],["Escriure","De memòria, sense fitxes"]];
+/* Un color per branca, sempre el mateix */
+const COL=["#1f5fbf","#1f7a3d","#b35300","#7a3db8","#0b7285","#a8246a","#6b5a00","#455a75"];const ICO={};
+const ic=t=>ICO[t]?`<i class="ic" aria-hidden="true">${ICO[t]}</i>`:"";
+const ajuda=()=>run.niv<2||run.fet;
 let TEMES=[],LAM={},run=null,vista="estudi",temaSel=null,confirma=false;
 let store={runs:[],clr:0};
 try{store=Object.assign(store,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
@@ -14,11 +18,11 @@ const save=()=>{desa();if(sync.linked&&tokenOk()){clearTimeout(pushT);pushT=setT
 const slug=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 function prepara(l){
   l.items=[];
-  const visita=(ns,cami)=>ns.forEach(x=>{x.id=l.id+":"+slug(x.t);x.cami=cami;if(!x.fix)l.items.push(x);if(x.f)visita(x.f,x.t)});
+  const visita=(ns,cami,c)=>ns.forEach((x,i)=>{x.c=c??(l.color==="fills"&&x.f?7:i%8);x.id=l.id+":"+slug(x.t);x.cami=cami;if(!x.fix)l.items.push(x);if(x.f)l.color==="fills"?x.f.forEach((y,j)=>visita([y],x.t,j%7)):visita(x.f,x.t,x.c)});
   if(l.tipus==="arbre")visita(l.nodes,l.arrel);
   else l.cel=l.files.map((f,r)=>f.map((c,k)=>{
-    if(typeof c==="string"&&c[0]==="=")return{t:c.slice(1),fix:1};
-    const x=typeof c==="string"?{t:c}:Object.assign({},c);x.id=l.id+":"+r+"-"+k;x.cami=f[0].slice(1)+(l.cols.length>2?" · "+l.cols[k]:"");l.items.push(x);return x}));
+    if(typeof c==="string"&&c[0]==="=")return{t:c.slice(1),fix:1,c:r%8};
+    const x=typeof c==="string"?{t:c}:Object.assign({},c);x.c=r%8;x.id=l.id+":"+r+"-"+k;x.cami=f[0].slice(1)+(l.cols.length>2?" · "+l.cols[k]:"");l.items.push(x);return x}));
   LAM[l.id]=l;
 }
 /* ---------- COMPARACIÓ ---------- */
@@ -98,28 +102,32 @@ function comenca(l,niv,nomes){
   $("#syncTop").hidden=true;document.body.classList.add("fent");vRun();scrollTo(0,0);
 }
 function casella(x){
-  if(!obert(x))return `<div class="fixa ${x.id&&run.niv===0?"resp":""}">${esc(x.t)}</div>`;
+  if(!obert(x))return `<div class="fixa ${x.id&&run.niv===0?"resp":""}" style="--c:${COL[x.c]}">${ic(x.t)}<span>${esc(x.t)}</span></div>`;
   const v=run.val[x.id]||"",r=run.fet&&run.fet.get(x.id),m=mena(x);
-  if(r)return `<div class="forat ${r.ok?"ok":"ko"}"><span class="mk" aria-hidden="true">${r.ok?"✓":"✗"}</span><span>${r.ok?esc(r.x.t):`${v?`<s>${esc(v)}</s>`:"<em>Buida</em>"}<b>${esc(r.x.t)}</b>${v&&run.niv===3?`<button class="lnk" data-bo="${x.id}">La meva era bona</button>`:""}`}</span></div>`;
+  if(r)return `<div class="forat ${r.ok?"ok":"ko"}" style="--c:${COL[r.x.c]}">${r.ok?ic(r.x.t):""}<span class="mk" aria-hidden="true">${r.ok?"✓":"✗"}</span><span>${r.ok?esc(r.x.t):`${v?`<s>${esc(v)}</s>`:"<em>Buida</em>"}<b>${esc(r.x.t)}</b>${v&&run.niv===3?`<button class="lnk" data-bo="${x.id}">La meva era bona</button>`:""}`}</span></div>`;
   if(run.niv===3)return `<input class="forat esc" data-s="${x.id}" value="${esc(v)}" placeholder="${m?m+"…":""}" aria-label="${esc(x.cami||"Casella")}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
-  return `<button class="forat ${v?"ple":""}" data-s="${x.id}" aria-label="${v?esc(v):"Casella buida"}">${v?esc(v):`<span class="ph">${m}</span>`}</button>`;
+  return `<button class="forat ${v?"ple":""}" data-s="${x.id}" aria-label="${v?esc(v):"Casella buida"}">${v?ic(v)+`<span>${esc(v)}</span>`:`<span class="ph">${m}</span>`}</button>`;
 }
-const arbre=(ns,n)=>`<ul class="ar n${n}">${ns.map(x=>`<li>${casella(x)}${x.f?arbre(x.f,n+1):""}</li>`).join("")}</ul>`;
+const arbre=(ns,n)=>`<ul class="ar n${n}">${ns.map(x=>`<li class="${mena(x).startsWith("Unitat")?"un":""}" style="--c:${ajuda()?COL[(run.fet?.get(x.id)?.x||x).c]:"var(--dash)"}">${casella(x)}${x.f?arbre(x.f,n+1):""}</li>`).join("")}</ul>`;
 function tauler(l){
-  if(l.tipus==="arbre")return `<div class="arrel">${esc(l.arrel)}</div>${arbre(l.nodes,0)}`;
-  return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${l.cel.map(f=>`<tr>${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${x.fix?esc(x.t):casella(x)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  if(l.tipus==="arbre")return `<div class="arrel">${ic(l.arrel)}<span>${esc(l.arrel)}</span></div>${arbre(l.nodes,0)}`;
+  const cap=(f,i)=>`<span class="cp">${ajuda()&&l.ic?`<i class="ic" aria-hidden="true">${l.ic[i]}</i>`:""}<span>${esc(f[0].t)}</span></span>`;
+  if(l.disseny)return `<div class="${l.disseny} ${l.id}">${l.cel.map((f,i)=>{const p=l.pos?.[i];return `<section style="--c:${COL[l.disseny==="escala"?0:i%8]};--i:${i};${p?`grid-area:${p[0]}/${p[1]}/auto/span ${p[2]||1}`:""}"><h3>${cap(l.id==="sis"?[{t:"Nivell "+f[0].t}]:f,i)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</div></section>`}).join("")}</div>`;
+  return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${l.cel.map((f,i)=>`<tr style="--c:${COL[i%8]}">${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${cap(f,i)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
   app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${NIV[niv][0]}</p></div></div>
   ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
-  <div class="card tauler ${l.tipus}">${tauler(l)}</div>${l.nota?`<p class="nota">${esc(l.nota)}</p>`:""}`;
+  <div class="card tauler ${l.tipus}">${tauler(l)}</div>${l.truc&&(niv===0||fet)?`<div class="truc"><i class="ic" aria-hidden="true">🧠</i><span><b>Truc</b> ${esc(l.truc)}</span></div>`:""}${l.nota?`<p class="nota">${esc(l.nota)}</p>`:""}`;
   $("#surt").onclick=()=>pestanya(vista);
   $$("[data-bo]").forEach(b=>b.onclick=()=>daBona(b.dataset.bo));
   if(niv===3&&!fet)$$("input.esc").forEach((i,k,a)=>{i.oninput=()=>{run.val[i.dataset.s]=i.value.trim();peu(true)};i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();(a[k+1]||$("#cor")).focus()}}});
   if((niv===1||niv===2)&&!fet)$$("button.forat").forEach(lligaForat);
-  peu();
+  peu();segonaFila();
 }
+function segonaFila(){const b=$$(".n0>li");b.forEach(x=>x.classList.toggle("baix",x.offsetTop>b[0].offsetTop+5))}
+addEventListener("resize",segonaFila);
 function peu(nomesText){
   bar.hidden=false;const {l,niv,fet}=run,falten=[...run.buits].filter(i=>!run.val[i]).length;
   if(nomesText){$("#cor").textContent=falten?`Corregeix (${falten} buides)`:"Corregeix";return}
@@ -127,7 +135,7 @@ function peu(nomesText){
   if(niv===0)h=`<div class="acc"><button class="btn p" data-go="1">Arrossegar</button><button class="btn s" data-go="2">Amb trampes</button><button class="btn s" data-go="3">Escriure</button></div>`;
   else if(fet){const ko=[...fet.values()].filter(r=>!r.ok).map(r=>r.x.id);run.ko=ko;h=`<div class="acc">${ko.length?`<button class="btn p" id="err">Repeteix els ${ko.length} errors</button>`:""}<button class="btn s" id="tot">Torna-hi sencera</button>${niv<3?`<button class="btn s" data-go="${niv+1}">${NIV[niv+1][0]}</button>`:""}</div>`}
   else{const g=new Map();run.pool.forEach(t=>g.set(t,(g.get(t)||0)+1));
-    h=(niv<3?`<div class="pool" id="pool">${[...g].map(([t,n])=>`<button class="fx" data-f="${esc(t)}" aria-pressed="${run.sel===t}">${esc(t)}${n>1?`<i>×${n}</i>`:""}</button>`).join("")||`<span class="hint">Ja has col·locat totes les fitxes.</span>`}</div>`:"")+
+    h=(niv<3?`<div class="pool" id="pool">${[...g].map(([t,n])=>`<button class="fx" data-f="${esc(t)}" aria-pressed="${run.sel===t}">${ic(t)}${esc(t)}${n>1?`<i>×${n}</i>`:""}</button>`).join("")||`<span class="hint">Ja has col·locat totes les fitxes.</span>`}</div>`:"")+
     `<div class="acc"><button class="btn p" id="cor">${falten?`Corregeix (${falten} buides)`:"Corregeix"}</button></div>`}
   const st=$("#pool")?.scrollTop||0;$("#barIn").innerHTML=h;if($("#pool"))$("#pool").scrollTop=st;
   $$("[data-go]").forEach(b=>b.onclick=()=>comenca(l,+b.dataset.go));
@@ -208,7 +216,7 @@ function setSync(m){syncMsg=m;const w=sync.last?new Date(sync.last).toLocaleStri
     let idx,fs;
     if(window.DADES){idx=DADES.idx;fs=DADES.temes}
     else{const j=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});idx=await j("data/index.json");fs=await Promise.all(idx.temes.map(t=>j("data/"+t.fitxer)))}
-    TEMES=fs;fs.forEach(t=>t.lamines.forEach(l=>{l.tema=t.tema;prepara(l)}));$("#ver").textContent="Versió "+idx.versio+" · "+Object.values(LAM).length+" làmines";
+    TEMES=fs;fs.forEach(t=>Object.assign(ICO,t.icones));fs.forEach(t=>t.lamines.forEach(l=>{l.tema=t.tema;prepara(l)}));$("#ver").textContent="Versió "+idx.versio+" · "+Object.values(LAM).length+" làmines";
     $$("button.tab").forEach(t=>t.onclick=()=>pestanya(t.dataset.v));setSync(syncMsg);pestanya("estudi");
   }catch(e){console.error(e);app.innerHTML=`<div class="card empty">No s'han pogut carregar les làmines. Torna a carregar la pàgina.</div>`}
 })();

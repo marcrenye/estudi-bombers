@@ -91,7 +91,9 @@
     "Direcció General de Trànsit",
     "Direcció General d'Emergències",
     "Institut Català de Salvaments"
-   ]
+   ],
+   "color": "fills",
+   "truc": "1 secretaria + 6 direccions generals, i 3 adscrits al costat."
   },
   {
    "id": "dgpeis",
@@ -234,7 +236,8 @@
     "Àrea d'Equipaments Operatius",
     "Unitat de Prevenció Tècnica",
     "Àrea de Mobilitat Operativa"
-   ]
+   ],
+   "truc": "Les inicials de les divisions fan P-E-O-C: Planificació, Emergències climàtiques, Operacions, Coordinació. Òrgans de cadascuna: 3-5-3-3."
   },
   {
    "id": "sgo2",
@@ -319,7 +322,8 @@
     "Unitat de Prevenció Operativa",
     "Unitat del Grup d'Emergències Mèdiques",
     "Unitat d'Incendis Forestals"
-   ]
+   ],
+   "truc": "Només 4 àrees tenen unitats: 2 + 2 + 2 + 3. Les de l'Àrea Tècnica fan R-I-C: Riscos, Incendis, Col·lapses."
   },
   {
    "id": "sgo3",
@@ -451,7 +455,8 @@
     "Unitat de Prevenció Tècnica",
     "Àrea de Mobilitat Operativa",
     "Unitat d'Incendis Forestals"
-   ]
+   ],
+   "truc": "Primer P-E-O-C, després 3-5-3-3 i, al final, les unitats."
   },
   {
    "id": "reg",
@@ -535,7 +540,8 @@
     "Àrea de Logística",
     "Àrea de Mitjans Aeris",
     "Unitat de Vehicles"
-   ]
+   ],
+   "truc": "Les 5 àrees fan P-E-T-I-M: Prevenció, Equipaments, Tecnologia, Infraestructures, Mobilitat. Només les dues primeres tenen unitats."
   },
   {
    "id": "ser",
@@ -583,7 +589,8 @@
     "Servei d'Inspecció i Disciplina",
     "Servei de Logística",
     "Servei de Formació"
-   ]
+   ],
+   "truc": "5 serveis per a les persones i 2 per als diners."
   },
   {
    "id": "niv",
@@ -627,6 +634,14 @@
     "Zona",
     "Direcció logística",
     "Decidir qui ho fa"
+   ],
+   "truc": "Decidir què fer, decidir com fer-ho i fer-ho.",
+   "disseny": "escala",
+   "ic": [
+    "🧭",
+    "🗺️",
+    "🧰",
+    "🚒"
    ]
   },
   {
@@ -705,6 +720,43 @@
     "1",
     "Suport de Girona",
     "REE"
+   ],
+   "truc": "Tenen 3 unitats les dues metropolitanes i Girona; la resta, 2. Pirineus es recolza en Lleida per a tot, i Terres de l'Ebre en Tarragona només per a la sala.",
+   "disseny": "mapa",
+   "pos": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     1,
+     2
+    ]
    ]
   },
   {
@@ -822,7 +874,14 @@
     "O-S-C",
     "Comandament tècnic"
    ],
-   "nota": "I: inspector · SI: sotsinspector · O: oficial · S: sergent · C: caporal · B1: bomber de primera"
+   "nota": "I: inspector · SI: sotsinspector · O: oficial · S: sergent · C: caporal · B1: bomber de primera",
+   "truc": "De dalt a baix, el rang va baixant un graó: I, I-SI, SI-O-S, S-C-B1. Els dos de dalt són DLMI-DI i els dos de baix, DI.",
+   "ic": [
+    "🎖️",
+    "🚩",
+    "🚙",
+    "🚒"
+   ]
   },
   {
    "id": "gco",
@@ -870,7 +929,12 @@
     "Cap de sortida",
     "Centre de comandament avançat"
    ],
-   "nota": "I: inspector · SI: sotsinspector · S: sergent · C: caporal · B1: bomber de primera, només excepcionalment"
+   "nota": "I: inspector · SI: sotsinspector · S: sergent · C: caporal · B1: bomber de primera, només excepcionalment",
+   "ic": [
+    "🖥️",
+    "🎧",
+    "🏠"
+   ]
   },
   {
    "id": "sis",
@@ -914,6 +978,15 @@
     "Cap de torn",
     "Director general",
     "Cap de coordinació territorial"
+   ],
+   "truc": "La sortida, el sotscap, el cap, l'operatiu i, a dalt de tot, el SGO.",
+   "disseny": "escala",
+   "ic": [
+    "🚒",
+    "🚙",
+    "🚩",
+    "🎖️",
+    "⭐"
    ]
   },
   {
@@ -964,6 +1037,16 @@
     "Centre de Coordinació de Bombers",
     "Taula de resposta immediata",
     "Pla d'Actuació General d'Intervenció"
+   ],
+   "ic": [
+    "🏠",
+    "📱",
+    "🖥️",
+    "🎧",
+    "⛺",
+    "📋",
+    "📝",
+    "🎖️"
    ]
   },
   {
@@ -1007,7 +1090,102 @@
     "Incidents Territorials",
     "Emergències Climàtiques"
    ],
-   "nota": "El tema 7 diu que GRIT és d'«Incendis Tecnològics», però el manual del tema 27 diu «Intervencions Tecnològiques». Escrivint, es donen per bones totes dues."
+   "nota": "El tema 7 diu que GRIT és d'«Incendis Tecnològics», però el manual del tema 27 diu «Intervencions Tecnològiques». Escrivint, es donen per bones totes dues.",
+   "ic": [
+    "🌲",
+    "🪢",
+    "☣️",
+    "🏚️",
+    "📦"
+   ]
   }
- ]
+ ],
+ "icones": {
+  "Conseller o consellera d'Interior": "🏛️",
+  "Secretaria General": "🗂️",
+  "Direcció General de la Policia": "👮",
+  "Direcció General de Prevenció, Extinció d'Incendis i Salvaments": "🚒",
+  "Direcció General dels Agents Rurals": "🌿",
+  "Direcció General de Coordinació de les Policies Locals": "🏘️",
+  "Direcció General d'Administració de Seguretat": "🛡️",
+  "Direcció General de Protecció Civil": "📢",
+  "Servei Català del Trànsit": "🚦",
+  "Institut de Seguretat Pública de Catalunya": "🎓",
+  "Centre d'Atenció i Gestió de Trucades 112": "☎️",
+  "Direcció General de Seguretat Ciutadana": "🚓",
+  "Direcció General de Trànsit": "🛣️",
+  "Direcció General d'Emergències": "🚨",
+  "Institut Català de Salvaments": "🛟",
+  "Subdirecció General Operativa": "👨‍🚒",
+  "Subdirecció General Operativa (SGO)": "👨‍🚒",
+  "Subdirecció General Tècnica": "🛠️",
+  "Subdirecció General Tècnica (SGT)": "🛠️",
+  "Subdirecció General de Persones i Organització": "👥",
+  "Subdirecció General de Persones i Organització (SGPO)": "👥",
+  "Subdirecció General de Contractació i Pressupost": "💶",
+  "Subdirecció General de Contractació i Pressupost (SGCP)": "💶",
+  "Subdirecció General d'Assumptes Jurídics i Institucionals": "⚖️",
+  "Àrea de Comunicació i Premsa": "📰",
+  "Subdirecció General d'Administració i Recursos": "🗃️",
+  "Subdirecció General de Coordinació d'Emergències": "🚨",
+  "Subdirecció General de Prevenció": "🧯",
+  "Àrea de Relacions Institucionals": "🤝",
+  "DGPEIS": "🚒",
+  "Divisió de Planificació i Gestió": "📋",
+  "Divisió d'Emergències Climàtiques i Grups Operatius Especials": "🌪️",
+  "Divisió d'Operacions": "🔥",
+  "Divisió de Coordinació d'Emergències": "🎧",
+  "Divisió de la Sala Central de Bombers": "🖥️",
+  "Divisió de Mitjans Aeris": "✈️",
+  "Àrea de Planificació de Recursos": "🧮",
+  "Àrea de Bombers Voluntaris": "🙋",
+  "Àrea de Logística": "📦",
+  "Unitat de Planificació i Gestió de Personal": "👷",
+  "Unitat de Planificació i Gestió de Vehicles i Materials": "🚛",
+  "Àrea de Gestió dels Grups Operatius Especials": "🗄️",
+  "Àrea d'Emergències Meteorològiques i Climàtiques": "⛈️",
+  "Àrea del Grup d'Actuació Forestal": "🌲",
+  "Àrea del Grup d'Actuacions Especials": "🪢",
+  "Unitat del Grup d'Emergències Mèdiques": "🚑",
+  "Unitat de Recerques i de Rescat de Muntanya": "🏔️",
+  "Unitat Aquàtica i d'Incidents Marítims": "🌊",
+  "Àrea d'Innovació i Desenvolupament Operatiu": "💡",
+  "Àrea Tècnica d'Emergències": "📐",
+  "Unitat de Prevenció Operativa": "🚧",
+  "Unitat de Desenvolupament Operatiu": "📈",
+  "Unitat de Relacions i Desplegaments en Emergències Exteriors": "🌍",
+  "Unitat de Riscos Tecnològics": "☣️",
+  "Unitat de Col·lapses Estructurals": "🏚️",
+  "Unitat d'Incendis Estructurals": "🏢",
+  "Àrea de Mitjans Aeris": "🚁",
+  "Àrea de la Sala Central de Coordinació d'Emergències": "🖥️",
+  "Unitat de Suport Operatiu": "⛺",
+  "Unitat d'Incendis Forestals": "🌳",
+  "Regió d'emergències": "🗺️",
+  "Àrea d'Operacions": "🔥",
+  "Àrea de Gestió": "📋",
+  "Unitats territorials": "📍",
+  "Unitat de Sala Territorial de Coordinació d'Emergències": "🎧",
+  "Parcs de bombers": "🏠",
+  "Àrea d'Equipaments Operatius": "⛑️",
+  "Unitat d'Equips i Materials Operatius": "🪓",
+  "Unitat de Vestuari": "🧥",
+  "Àrea de Prevenció i Inspecció d'Incendis": "🧯",
+  "Unitat de Prevenció Tècnica": "📏",
+  "Unitats territorials de prevenció": "🔍",
+  "Àrea de Tecnologia": "💻",
+  "Àrea de Mobilitat Operativa": "🚒",
+  "Àrea d'Infraestructures i Sostenibilitat": "🏗️",
+  "Unitat de Vehicles": "🚙",
+  "Servei de Convocatòries": "📣",
+  "Servei de Persones, Cura i Talent": "❤️",
+  "Serveis d'Administració de les regions d'emergències": "🗺️",
+  "Servei d'Administració Central": "🏢",
+  "Servei d'Organització i Dades": "📊",
+  "Servei de Contractació i Patrimoni": "✍️",
+  "Servei de Gestió Econòmica i Pressupostària": "💰",
+  "Servei d'Inspecció i Disciplina": "🔎",
+  "Servei de Logística": "📦",
+  "Servei de Formació": "🎓"
+ }
 }

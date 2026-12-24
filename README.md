@@ -12,3 +12,5 @@ Aplicació web per estudiar taules, organigrames, números i codis de l'oposici�
 - `data/tema-XX.json`: làmines de cada tema (`arbre` o `taula`).
 
 A les taules, una casella que comença per `=` és fixa. Als arbres, ho és un node amb `fix`.
+
+En cada versió nova, canvia el número a `data/index.json` i també als `?v=` de `index.html`, perquè el navegador no barregi fitxers vells i nous.

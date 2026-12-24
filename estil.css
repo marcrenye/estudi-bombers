@@ -26,7 +26,7 @@ main{padding:16px max(3vw,14px) 40px}#syncTop{padding:14px max(3vw,14px) 0}
 .tema b{font:700 24px/1 "Barlow Condensed",sans-serif;color:var(--redd)}.tema[aria-pressed=true]{border-color:var(--red)}
 .lams{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
 .lam h3{font-size:20px}.nivs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
-.niv{border:1.5px solid var(--line);border-radius:10px;background:none;padding:7px 2px;min-height:54px;font-size:14px;font-weight:600;line-height:1.25;letter-spacing:-.1px}
+.nivs .niv{border:1.5px solid var(--line);border-radius:10px;background:none;padding:7px 2px;min-height:54px;font-size:14px;font-weight:600;line-height:1.25;letter-spacing:-.1px}
 .niv small{display:block;font-size:13px;font-weight:600}.niv:hover,.btn.s:hover,.tema:hover{border-color:var(--mute)}
 .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;line-height:1.25}
 .kpi b{display:block;font:700 34px/1.1 "Barlow Condensed",sans-serif}.kpi span{font-size:14px;color:var(--mute)}
@@ -64,6 +64,30 @@ table .fixa,table .forat{padding:7px 9px;font-size:15px}table .fixa:not(.resp){b
 .fantasma{position:fixed;left:0;top:0;z-index:20;max-width:300px;background:var(--yel);color:#1b1617;border-radius:8px;padding:9px 13px;font-size:15px;font-weight:600;line-height:1.25;pointer-events:none;box-shadow:0 6px 18px rgb(0 0 0/.25)}
 .acc{display:flex;gap:8px;flex-wrap:wrap}.acc .btn{flex:1 1 150px}
 @media(max-width:680px){.taula thead{display:none}.taula tr,.taula th,.taula td{display:block;width:auto!important}.taula tbody tr{padding:10px 0}.taula td::before{content:attr(data-c);display:block;font-size:13px;color:var(--mute)}.kpis{gap:6px}.pet{width:96px;font-size:14px}}
+/* Esquemes: un color per branca; divisió plena, àrea tenyida, unitat blanca */
+.ic{font-style:normal;font-size:1.35em;line-height:1;flex:none}.fx .ic{margin:0 7px 0 0;font-size:1.2em;color:inherit}
+.fixa,.forat{gap:10px}
+.arrel{display:flex;justify-content:center;align-items:center;gap:12px;font-size:19px;padding:14px;border-radius:12px;position:relative}
+.arrel::after{content:"";position:absolute;left:50%;bottom:-16px;height:16px;border-left:3px solid var(--red)}
+.ar.n0{border-top:3px solid var(--red);padding-top:16px}
+.n0>li{position:relative}.n0>li::before{content:"";position:absolute;top:-16px;left:32px;height:16px;border-left:3px solid var(--c)}
+.n0>li>.fixa,.n0>li>.forat{min-height:58px;font-size:17px;border-radius:12px}
+.n0>li>.fixa,.n0>li>.forat.ok{background:var(--c);color:#fff;border-color:var(--c)}.n0>li>.forat.ok .mk{color:#fff}
+.ar .ar{margin-left:20px;border-left:3px solid var(--c)}.ar .ar>li::before{border-top:3px solid var(--c)}.ar .ar>li:last-child::after{left:-3px;width:3px;top:33px}
+.ar .ar .fixa,.ar .ar .forat.ok{background:color-mix(in srgb,var(--c) 15%,var(--card));border:1.5px solid color-mix(in srgb,var(--c) 45%,var(--card));font-weight:600}
+.ar .ar .un>.fixa,.ar .ar .un>.forat.ok{background:var(--card);border:1.5px solid var(--c);border-radius:23px;font-weight:500}
+.ar .forat:not(.ok,.ko,.ple,.sobre,.esc){border-color:var(--c);background:color-mix(in srgb,var(--c) 5%,var(--card))}.ar .un>.forat{border-radius:23px;padding-left:16px}
+.cp{display:flex;align-items:center;gap:10px}.taula table{border-collapse:separate;border-spacing:0 7px}.taula tbody tr{border:0}
+.taula tbody th{background:var(--c);color:#fff;border-radius:10px;padding:9px 12px}.taula tbody td{padding:0 0 0 7px}
+.taula .fixa.resp{background:color-mix(in srgb,var(--c) 13%,var(--card))}.taula .forat{height:100%}
+.mapa{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mapa section{background:color-mix(in srgb,var(--c) 13%,var(--card));border:2px solid var(--c);border-radius:12px;overflow:hidden}
+.mapa h3{background:var(--c);color:#fff;font-size:19px;padding:8px 12px}.mapa .cs{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;padding:9px}.mapa small,.escala small{display:block;font-size:13px;color:var(--mute);line-height:1.2;margin-bottom:3px}.mapa .cs>div{display:flex;flex-direction:column;justify-content:flex-end}
+.mapa .fixa,.mapa .forat{padding:6px 8px;font-size:15px;min-height:42px;background:var(--card)}.mapa .fixa{font-weight:600}.mapa .forat.ok{background:var(--okbg)}.mapa .forat.ko{background:var(--kobg)}.mapa .forat.sobre{background:var(--sel)}
+.escala{display:flex;flex-direction:column-reverse;gap:7px}.escala section{display:flex;align-items:stretch;margin-left:calc(var(--i)*5%);border-radius:12px;overflow:hidden;background:color-mix(in srgb,var(--red) calc(12% + var(--i)*5%),var(--card))}
+.escala h3{display:flex;align-items:center;gap:8px;flex:0 0 176px;padding:12px 14px;font-size:20px;color:#fff;background:color-mix(in srgb,var(--red),#d97800 calc(75% - var(--i)*18%))}.escala .cs{flex:1;display:flex;gap:8px;padding:9px}.escala .cs>div{flex:1;display:flex;flex-direction:column;justify-content:center}
+.escala.niv{flex-direction:column}.taula .escala .fixa{background:none;font-weight:600;font-size:16px}.n0>li.baix::before{display:none}.escala .forat:not(.ok,.ko,.sobre){background:var(--card)}
+.truc{display:flex;gap:12px;align-items:center;margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--sel);line-height:1.4}.truc .ic{font-size:26px}
+@media(max-width:680px){.mapa{grid-template-columns:1fr}.mapa section{grid-area:auto!important}.escala section{margin-left:0;flex-direction:column}.escala h3{flex:none}.escala .cs{flex-direction:column}.taula tbody th{display:block}}
 /* PC: les fitxes van a la dreta, i el tauler queda sencer a l'esquerra */
 @media(min-width:1000px) and (orientation:landscape){
 .lat main{max-width:none;padding-right:404px}
