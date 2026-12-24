@@ -1,0 +1,748 @@
+{
+ "tema": 29,
+ "titol": "Incidents de múltiples víctimes (IMV)",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "29def",
+   "bloc": "Què és un IMV",
+   "titol": "Quan és un IMV",
+   "p": "3",
+   "tipus": "taula",
+   "cols": [
+    "Criteri de l'APCAT",
+    "Mínim"
+   ],
+   "files": [
+    [
+     "=Víctimes greus o mortals",
+     "6 o més"
+    ],
+    [
+     "=Víctimes que necessiten hospital",
+     "10 o més"
+    ]
+   ],
+   "trampes": [
+    "3 o més",
+    "20 o més"
+   ],
+   "ic": [
+    "🚨",
+    "🏥"
+   ],
+   "truc": "6 de greus o 10 a l'hospital.",
+   "trampa": "No depèn només del nombre: és quan les víctimes superen els recursos que hi ha."
+  },
+  {
+   "id": "29car",
+   "bloc": "Què és un IMV",
+   "titol": "És un IMV o una altra cosa",
+   "p": "3",
+   "tipus": "arbre",
+   "arrel": "L'emergència",
+   "nodes": [
+    {
+     "t": "Incident de múltiples víctimes",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Moltes víctimes"
+      },
+      {
+       "t": "Espai limitat"
+      },
+      {
+       "t": "Societat amb normalitat"
+      },
+      {
+       "t": "Risc inicial mal definit"
+      }
+     ]
+    },
+    {
+     "t": "Catàstrofe més gran",
+     "fix": 1,
+     "k": 7,
+     "f": [
+      {
+       "t": "Tota una regió afectada"
+      },
+      {
+       "t": "Guerra"
+      },
+      {
+       "t": "Pandèmia descontrolada"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Un sol ferit lleu",
+    "Simulacre"
+   ],
+   "truc": "Molta gent, en un lloc concret, en un dia normal."
+  },
+  {
+   "id": "29tip",
+   "bloc": "Què és un IMV",
+   "titol": "Tipus d'IMV segons la causa",
+   "p": "5-7",
+   "tipus": "taula",
+   "cols": [
+    "Escena",
+    "Tipus",
+    "Exemple real"
+   ],
+   "files": [
+    [
+     "=Un autocar accidentat",
+     "Transport col·lectiu",
+     "Pineda de Mar, 2024"
+    ],
+    [
+     "=Molta gent en una festa",
+     "Pública concurrència",
+     "Madrid Arena, 2012"
+    ],
+    [
+     "=Una nau que crema",
+     "Estructural o tecnològic",
+     "Badalona, 2020"
+    ],
+    [
+     "=Una riuada",
+     "Catàstrofe natural",
+     "Riu Francolí, 2019"
+    ],
+    [
+     "=Un vehicle contra vianants",
+     "Il·lícit penal",
+     "La Rambla, 2017"
+    ]
+   ],
+   "trampes": [
+    "Accident laboral lleu",
+    "Girona, 1999"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚌</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💥</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🎉</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">👥</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏭</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔥</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏚️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚐</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚷</text></svg>"
+   ],
+   "disseny": "imatges",
+   "trampa": "En l'il·lícit penal mana la policia i els bombers no hi entren sense autorització."
+  },
+  {
+   "id": "29sta",
+   "bloc": "Triatge",
+   "titol": "El mètode START, pregunta a pregunta",
+   "p": "9-10",
+   "tipus": "taula",
+   "cols": [
+    "Pregunta",
+    "Si la resposta és…",
+    "Color"
+   ],
+   "files": [
+    [
+     "=1. Camina?",
+     "Sí",
+     "Verd"
+    ],
+    [
+     "=2. Respira després d'obrir la via?",
+     "No, encara no",
+     "Negre"
+    ],
+    [
+     "=2. Respira després d'obrir la via? ",
+     "Sí, ara sí",
+     "Vermell"
+    ],
+    [
+     "=3. Respira a més de 30?",
+     "Sí, molt ràpid",
+     "Vermell"
+    ],
+    [
+     "=4. Té pols radial?",
+     "No en té",
+     "Vermell"
+    ],
+    [
+     "=5. Obeeix ordres?",
+     "No, està confús",
+     "Vermell"
+    ],
+    [
+     "=5. Obeeix ordres? ",
+     "Sí, les segueix",
+     "Groc"
+    ]
+   ],
+   "trampes": [
+    "Blau",
+    "Blanc"
+   ],
+   "ks": [
+    1,
+    7,
+    8,
+    8,
+    8,
+    8,
+    10
+   ],
+   "dibuix": "<svg viewBox=\"0 0 424 306\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"8\" y=\"6\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"29\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Camina?</text><path d=\"M148 23H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"18\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><rect x=\"198\" y=\"6\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#1f7a3d\"/><text x=\"244.0\" y=\"29\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERD</text><path d=\"M78 40V58\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"54\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"8\" y=\"58\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"81\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Respira?</text><path d=\"M78 92V110\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"106\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><rect x=\"8\" y=\"110\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"133\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Més de 30 rpm?</text><path d=\"M148 127H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"122\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><rect x=\"198\" y=\"110\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#c62828\"/><text x=\"244.0\" y=\"133\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERMELL</text><path d=\"M78 144V162\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"158\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"8\" y=\"162\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"185\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Pols radial?</text><path d=\"M148 179H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"174\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"198\" y=\"162\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#c62828\"/><text x=\"244.0\" y=\"185\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERMELL</text><path d=\"M78 196V214\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"210\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><rect x=\"8\" y=\"214\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"237\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Obeeix ordres?</text><path d=\"M148 231H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"226\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"198\" y=\"214\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#c62828\"/><text x=\"244.0\" y=\"237\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERMELL</text><path d=\"M78 248V266\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"262\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><path d=\"M148 75H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"70\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"198\" y=\"58\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#1f5fbf\"/><text x=\"244.0\" y=\"81\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Obrir via</text><path d=\"M290 75H322V50H330M322 75V98H330\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"0\" y=\"0\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\"></text><text x=\"333\" y=\"40\" font-size=\"0\"></text><rect x=\"330\" y=\"33\" width=\"88\" height=\"34\" rx=\"7\" fill=\"#c62828\"/><text x=\"374.0\" y=\"56\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERMELL</text><rect x=\"330\" y=\"81\" width=\"88\" height=\"34\" rx=\"7\" fill=\"#111\"/><text x=\"374.0\" y=\"104\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">NEGRE</text><text x=\"300\" y=\"46\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><text x=\"298\" y=\"110\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"8\" y=\"266\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#fbc02d\"/><text x=\"78.0\" y=\"289\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#111\">GROC</text></svg>",
+   "ordre": "En l'ordre en què es pregunta",
+   "truc": "Camina, Respira, Pols i Cap: verd si camina, vermell si alguna cosa falla, groc si tot va bé.",
+   "trampa": "Només es dona el groc quan ha passat totes les preguntes."
+  },
+  {
+   "id": "29col",
+   "bloc": "Triatge",
+   "titol": "Els 4 colors",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Color",
+    "Prioritat",
+    "Com està"
+   ],
+   "files": [
+    [
+     "=Vermell",
+     "1",
+     "Crític, però es pot salvar"
+    ],
+    [
+     "=Groc",
+     "2",
+     "Greu, pot esperar una mica"
+    ],
+    [
+     "=Verd",
+     "3",
+     "Lleu"
+    ],
+    [
+     "=Negre",
+     "4",
+     "Mort o sense possibilitats"
+    ]
+   ],
+   "trampes": [
+    "5",
+    "En observació"
+   ],
+   "ks": [
+    8,
+    10,
+    1,
+    7
+   ],
+   "ordre": "Per prioritat",
+   "truc": "Un semàfor i, al final, el negre.",
+   "trampa": "El negre és l'últim, no el primer: els recursos van on poden salvar algú."
+  },
+  {
+   "id": "29reg",
+   "bloc": "Triatge",
+   "titol": "Les regles del START",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Regla",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Temps màxim per víctima",
+     "1 minut"
+    ],
+    [
+     "=Maniobres permeses",
+     "2: via aèria i hemorràgia greu"
+    ],
+    [
+     "=Què es valora",
+     "Respiració, circulació i estat mental"
+    ],
+    [
+     "=En cas de dubte",
+     "El color més greu"
+    ],
+    [
+     "=Per mirar la perfusió, millor",
+     "El pols radial"
+    ],
+    [
+     "=Qui el pot fer",
+     "Sanitaris i no sanitaris"
+    ]
+   ],
+   "trampes": [
+    "5 minuts",
+    "El color més lleu",
+    "Només metges"
+   ],
+   "ic": [
+    "⏱️",
+    "🖐️",
+    "🧠",
+    "❓",
+    "✋",
+    "🧑‍🚒"
+   ],
+   "trampa": "No es fa RCP durant el triatge. El reompliment capil·lar ja no és la primera opció.",
+   "nota": "START: Simple Triage And Rapid Treatment."
+  },
+  {
+   "id": "29ca1",
+   "bloc": "Triatge",
+   "titol": "Classifica: casos del manual",
+   "p": "12-13",
+   "tipus": "taula",
+   "cols": [
+    "Víctima",
+    "Color",
+    "Per què"
+   ],
+   "files": [
+    [
+     "=Home confús, 40 rpm i pols feble",
+     "Vermell",
+     "Respira a més de 30"
+    ],
+    [
+     "=Dona amb ferida a la cama, parla, 20 rpm i pols",
+     "Groc",
+     "Tot estable, però no camina"
+    ],
+    [
+     "=Noi que camina, amb dolor al braç",
+     "Verd",
+     "Pot caminar"
+    ],
+    [
+     "=Dona que no respira ni amb la via oberta",
+     "Negre",
+     "No respira"
+    ],
+    [
+     "=Nen que camina, amb cremada a la cara",
+     "Verd",
+     "Camina; se'n fa seguiment"
+    ],
+    [
+     "=Home que no respon, 28 rpm i pols",
+     "Vermell",
+     "No obeeix ordres"
+    ],
+    [
+     "=Dona conscient, 22 rpm, sense pols al canell",
+     "Vermell",
+     "Perfusió deficient"
+    ]
+   ],
+   "trampes": [
+    "Blau",
+    "Té molt dolor"
+   ],
+   "ic": [
+    "😵",
+    "🩸",
+    "🧍",
+    "🚫",
+    "🧒",
+    "😶",
+    "✋"
+   ],
+   "truc": "Fes sempre les preguntes en ordre i para't a la primera que falla.",
+   "trampa": "28 respiracions són normals per al START: el que el fa vermell és que no respon."
+  },
+  {
+   "id": "29ca2",
+   "bloc": "Triatge",
+   "titol": "Classifica: casos nous",
+   "p": "9-10",
+   "tipus": "taula",
+   "cols": [
+    "Víctima",
+    "Color"
+   ],
+   "files": [
+    [
+     "=Camina i sagna una mica del cap",
+     "Verd"
+    ],
+    [
+     "=Torna a respirar quan li obres la via",
+     "Vermell"
+    ],
+    [
+     "=No camina, 24 rpm, pols i et dona la mà quan li ho demanes",
+     "Groc"
+    ],
+    [
+     "=No camina, 34 rpm, pols i obeeix",
+     "Vermell"
+    ],
+    [
+     "=No camina, 18 rpm i no té pols radial",
+     "Vermell"
+    ],
+    [
+     "=Sense respiració, i segueix igual amb la via oberta",
+     "Negre"
+    ],
+    [
+     "=Cama trencada, 26 rpm, pols i orientat",
+     "Groc"
+    ],
+    [
+     "=No camina, 20 rpm, pols, però no entén ordres senzilles",
+     "Vermell"
+    ]
+   ],
+   "trampes": [
+    "Blau"
+   ],
+   "ic": [
+    "🚶",
+    "👃",
+    "🤝",
+    "😮‍💨",
+    "✋",
+    "🚫",
+    "🦵",
+    "😕"
+   ],
+   "nota": "Casos inventats per practicar les regles del manual (Ampliació)."
+  },
+  {
+   "id": "29bas",
+   "bloc": "Triatge",
+   "titol": "Triatge bàsic o avançat",
+   "p": "9-12",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "START",
+    "META"
+   ],
+   "files": [
+    [
+     "=Tipus",
+     "Bàsic",
+     "Avançat"
+    ],
+    [
+     "=Qui el fa",
+     "Bombers i altres intervinents",
+     "Personal mèdic"
+    ],
+    [
+     "=On",
+     "Al lloc de l'incident",
+     "A l'Àrea sanitària"
+    ],
+    [
+     "=Què mira",
+     "Funcions vitals",
+     "Diagnòstic i necessitats"
+    ],
+    [
+     "=Per a què",
+     "Decidir qui va primer",
+     "Ordre i destí de l'evacuació"
+    ]
+   ],
+   "trampes": [
+    "Els familiars",
+    "A l'hospital"
+   ],
+   "ic": [
+    "🏷️",
+    "🧑‍⚕️",
+    "📍",
+    "🔎",
+    "🎯"
+   ]
+  },
+  {
+   "id": "29met",
+   "bloc": "Triatge",
+   "titol": "Altres mètodes",
+   "p": "13-14",
+   "tipus": "taula",
+   "cols": [
+    "Mètode",
+    "Tipus",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=START",
+     "Funcional",
+     "Molt ràpid i senzill"
+    ],
+    [
+     "=CareFlight",
+     "Funcional, d'Austràlia",
+     "No valora l'estat mental"
+    ],
+    [
+     "=SALT",
+     "Mixt",
+     "Més complet, però més lent"
+    ],
+    [
+     "=TSI i RTS",
+     "Per lesions",
+     "Precisos, per a hospitals"
+    ]
+   ],
+   "trampes": [
+    "Psicològic",
+    "Només per a cremats"
+   ],
+   "ic": [
+    "🏃",
+    "🦘",
+    "🧂",
+    "🏥"
+   ],
+   "truc": "SALT: una mica de sal i una mica de pebre, és mixt."
+  },
+  {
+   "id": "29man",
+   "bloc": "Organització i seguretat",
+   "titol": "Qui mana",
+   "p": "16",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Comandament"
+   ],
+   "files": [
+    [
+     "=Atemptat o tiroteig",
+     "Mossos d'Esquadra"
+    ],
+    [
+     "=Accident d'autobús",
+     "Bombers"
+    ],
+    [
+     "=Explosió intencionada",
+     "Mossos, també"
+    ],
+    [
+     "=Ensorrament accidental",
+     "Bombers, també"
+    ],
+    [
+     "=Atenció sanitària i evacuació",
+     "SEM"
+    ]
+   ],
+   "trampes": [
+    "Protecció Civil",
+    "L'alcalde"
+   ],
+   "ks": [
+    0,
+    8,
+    0,
+    8,
+    1
+   ],
+   "truc": "Hi ha delicte? Mossos. No n'hi ha? Bombers. Curar? SEM.",
+   "trampa": "No mana qui arriba primer: mana segons el tipus d'incident."
+  },
+  {
+   "id": "29pas",
+   "bloc": "Organització i seguretat",
+   "titol": "Com s'organitza",
+   "p": "15-19",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "El primer que arriba valora i activa l'APCAT"
+    ],
+    [
+     "=2",
+     "Es forma la cèl·lula d'avaluació"
+    ],
+    [
+     "=3",
+     "Es decideix qui té el comandament"
+    ],
+    [
+     "=4",
+     "Es marquen les zones"
+    ],
+    [
+     "=5",
+     "Triatge i Àrea sanitària"
+    ],
+    [
+     "=6",
+     "Evacuació repartida entre hospitals"
+    ]
+   ],
+   "trampes": [
+    "S'espera el jutge",
+    "Tothom al mateix hospital"
+   ],
+   "ordre": "En ordre",
+   "truc": "Cèl·lula d'avaluació: SEM, Bombers i Mossos. Després la relleva el CCA.",
+   "trampa": "La cèl·lula només és per al principi."
+  },
+  {
+   "id": "29zon",
+   "bloc": "Organització i seguretat",
+   "titol": "Les zones i els cercles",
+   "p": "16-18",
+   "tipus": "taula",
+   "cols": [
+    "Zona",
+    "Nom de Bombers",
+    "Cercle dels Mossos",
+    "Què hi ha"
+   ],
+   "files": [
+    [
+     "=1",
+     "Calenta",
+     "Primer",
+     "El perill"
+    ],
+    [
+     "=2",
+     "Tèbia",
+     "Primer, encara",
+     "Accés restringit"
+    ],
+    [
+     "=3",
+     "Freda",
+     "Segon",
+     "Àrea sanitària i CCA"
+    ]
+   ],
+   "trampes": [
+    "Neutra",
+    "Tercer"
+   ],
+   "ks": [
+    8,
+    2,
+    0
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 210\" font-family=\"Barlow,Arial,sans-serif\"><circle cx=\"150\" cy=\"105\" r=\"98\" fill=\"#bbdefb\" stroke=\"#1f5fbf\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"105\" r=\"64\" fill=\"#ffe0b2\" stroke=\"#ef6c00\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"105\" r=\"32\" fill=\"#ef9a9a\" stroke=\"#c62828\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"105\" r=\"66\" fill=\"none\" stroke=\"#111\" stroke-width=\"5\" stroke-dasharray=\"9 7\"/><g font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#111\"><text x=\"150\" y=\"110\">1</text><text x=\"150\" y=\"60\">2</text><text x=\"150\" y=\"26\">3</text></g><g font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"262\" y=\"100\">línia de punts:</text><text x=\"262\" y=\"120\">1r cercle</text></g></svg>",
+   "ordre": "De dins a fora",
+   "truc": "Primer cercle = calenta + tèbia. Segon cercle = freda.",
+   "trampa": "L'Àrea sanitària i el CCA van sempre a la zona freda."
+  },
+  {
+   "id": "29eva",
+   "bloc": "Organització i seguretat",
+   "titol": "Àrea sanitària, evacuació i filiació",
+   "p": "18-20",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Qui gestiona l'Àrea sanitària",
+     "El SEM"
+    ],
+    [
+     "=Entrades i sortides",
+     "Una de sola, controlada"
+    ],
+    [
+     "=Qui s'evacua primer",
+     "Els vermells"
+    ],
+    [
+     "=A quins hospitals",
+     "Repartits entre diversos"
+    ],
+    [
+     "=Qui fa la filiació",
+     "Policia i SEM"
+    ],
+    [
+     "=A qui es filia",
+     "A tothom: ferits, il·lesos i morts"
+    ]
+   ],
+   "trampes": [
+    "Els verds",
+    "Només els ferits greus",
+    "El més proper"
+   ],
+   "ic": [
+    "⛑️",
+    "🚪",
+    "🔴",
+    "🏥",
+    "📝",
+    "👥"
+   ]
+  },
+  {
+   "id": "29seg",
+   "bloc": "Organització i seguretat",
+   "titol": "Si hi ha sospita de delicte",
+   "p": "20-21",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=Entrar a la zona",
+     "Només amb autorització policial"
+    ],
+    [
+     "=Objectes sospitosos",
+     "No tocar-los: són proves o explosius"
+    ],
+    [
+     "=El risc més gran",
+     "Un segon atac o explosió"
+    ],
+    [
+     "=Desgast emocional",
+     "Relleus i suport psicològic"
+    ]
+   ],
+   "trampes": [
+    "Entrar de seguida a salvar gent",
+    "Guardar-los al camió"
+   ],
+   "ic": [
+    "🚷",
+    "📦",
+    "💣",
+    "🧠"
+   ]
+  }
+ ]
+}
