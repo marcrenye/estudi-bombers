@@ -1,0 +1,1096 @@
+{
+ "tema": 6,
+ "titol": "Llei de Bombers i Llei de Protecció Civil",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "6nor",
+   "bloc": "Llei de Bombers (5/1994)",
+   "titol": "Dues lleis i dos reglaments",
+   "p": "109-131",
+   "tipus": "taula",
+   "cols": [
+    "Norma",
+    "De què va"
+   ],
+   "files": [
+    [
+     "=Llei 5/1994, de 4 de maig",
+     "Serveis de prevenció, extinció i salvaments"
+    ],
+    [
+     "=Llei 4/1997, de 20 de maig",
+     "Protecció civil de Catalunya"
+    ],
+    [
+     "=Decret 8/2015",
+     "Bombers voluntaris"
+    ],
+    [
+     "=Decret 155/2014",
+     "Plans de protecció civil municipals"
+    ]
+   ],
+   "trampes": [
+    "Prevenció de riscos laborals",
+    "Guàrdies del Cos de Bombers"
+   ],
+   "ic": [
+    "🚒",
+    "🛡️",
+    "🤝",
+    "🏘️"
+   ],
+   "truc": "Bombers, el 4 de maig del 94. Protecció civil, el 20 de maig del 97. Totes dues, al maig."
+  },
+  {
+   "id": "6est",
+   "bloc": "Llei de Bombers (5/1994)",
+   "titol": "Els 7 títols de la Llei 5/1994",
+   "p": "116",
+   "tipus": "taula",
+   "cols": [
+    "Títol",
+    "De què tracta"
+   ],
+   "files": [
+    [
+     "=I",
+     "Disposicions generals"
+    ],
+    [
+     "=II",
+     "Cos de Bombers de la Generalitat"
+    ],
+    [
+     "=III",
+     "Serveis municipals"
+    ],
+    [
+     "=IV",
+     "Bombers voluntaris"
+    ],
+    [
+     "=V",
+     "Bombers d'empresa"
+    ],
+    [
+     "=VI",
+     "Escola de Bombers (avui, ISPC)"
+    ],
+    [
+     "=VII",
+     "Finançament"
+    ]
+   ],
+   "trampes": [
+    "Règim electoral",
+    "Protecció civil"
+   ],
+   "ic": [
+    "📖",
+    "🚒",
+    "🏘️",
+    "🤝",
+    "🏭",
+    "🎓",
+    "💶"
+   ],
+   "ordre": "En l'ordre de la llei",
+   "nota": "Té 79 articles, 7 títols, 11 disposicions addicionals i 14 transitòries."
+  },
+  {
+   "id": "6spe",
+   "bloc": "Llei de Bombers (5/1994)",
+   "titol": "Qui forma els serveis de bombers",
+   "p": "117",
+   "tipus": "arbre",
+   "arrel": "SPEIS de Catalunya",
+   "nodes": [
+    {
+     "t": "Professionals",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Cos de Bombers de la Generalitat"
+      },
+      {
+       "t": "Serveis de les entitats locals"
+      }
+     ]
+    },
+    {
+     "t": "Altres bombers",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Bombers voluntaris"
+      },
+      {
+       "t": "Bombers d'empresa"
+      }
+     ]
+    },
+    {
+     "t": "Suport",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Personal tècnic laboral especialitzat"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Protecció civil",
+    "Agents rurals"
+   ],
+   "trampa": "(81/16) Ha sortit a l'examen. L'entitat local amb bombers propis és l'Ajuntament de Barcelona."
+  },
+  {
+   "id": "6esc",
+   "bloc": "Llei de Bombers (5/1994)",
+   "titol": "Escales i categories",
+   "p": "118",
+   "tipus": "taula",
+   "cols": [
+    "Escala",
+    "Categories",
+    "Funció"
+   ],
+   "files": [
+    [
+     "=Superior",
+     "Inspector/a",
+     "Direcció, coordinació i orientació"
+    ],
+    [
+     "=Executiva",
+     "Sotsinspector/a",
+     "Coordinació i comandament"
+    ],
+    [
+     "=Tècnica",
+     "Oficial, sergent, caporal i bomber de 1a",
+     "Inspecció i comandament d'unitats"
+    ],
+    [
+     "=Bàsica, a extingir",
+     "Bomber/a",
+     "Operatives en prevenció i extinció"
+    ]
+   ],
+   "trampes": [
+    "Cap de guàrdia i oficial",
+    "Gestió del pressupost"
+   ],
+   "ks": [
+    8,
+    2,
+    0,
+    7
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 190\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M180 2L240 2L272 46H148Z\" fill=\"#c62828\"/><text x=\"210\" y=\"31\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\">A1</text><path d=\"M146 48L274 48L306 92H114Z\" fill=\"#b35300\"/><text x=\"210\" y=\"77\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\">A2</text><path d=\"M112 94L308 94L340 138H80Z\" fill=\"#1f5fbf\"/><text x=\"210\" y=\"123\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\">C1</text><path d=\"M78 140L342 140L374 184H46Z\" fill=\"#6d6466\"/><text x=\"210\" y=\"169\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\">bàsica</text></svg>",
+   "ordre": "De dalt a baix",
+   "truc": "S-E-T-B: Superior, Executiva, Tècnica i Bàsica.",
+   "trampa": "(81/19 i 81/19.2) El sotsinspector és de l'escala executiva. (65/05) De cap de guàrdia, només la superior i l'executiva.",
+   "nota": "També hi ha l'escala de suport. La Llei encara diu grup B per al sotsinspector, però avui s'entén A2. Des de la 81/23 s'entra directament com a bomber/a de 1a."
+  },
+  {
+   "id": "6sup",
+   "bloc": "Llei de Bombers (5/1994)",
+   "titol": "L'escala de suport",
+   "p": "118",
+   "tipus": "taula",
+   "cols": [
+    "Sigles",
+    "Categoria"
+   ],
+   "files": [
+    [
+     "=TECOR",
+     "Gestor/a de sala de coordinació"
+    ],
+    [
+     "=TEOV",
+     "Especialista d'operacions de vol"
+    ],
+    [
+     "=TELOG",
+     "Gestió logística"
+    ],
+    [
+     "=EPAF",
+     "Auxiliar de prevenció activa forestal"
+    ]
+   ],
+   "trampes": [
+    "Tècnic/a sanitari/ària",
+    "Pilot de drons"
+   ],
+   "ic": [
+    "🎧",
+    "🚁",
+    "📦",
+    "🌲"
+   ],
+   "truc": "COR de COoRdinació, OV d'Operacions de Vol, LOG de LOGística i AF d'Activa Forestal."
+  },
+  {
+   "id": "6acc",
+   "bloc": "Llei de Bombers (5/1994)",
+   "titol": "Accés i promoció en xifres",
+   "p": "118-121",
+   "tipus": "taula",
+   "cols": [
+    "Dada",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Places reservades per a promoció a sotsinspector i inspector",
+     "Fins al 65 %"
+    ],
+    [
+     "=Antiguitat per promocionar a sotsinspector o inspector",
+     "3 anys"
+    ],
+    [
+     "=Reserva de places per a dones",
+     "Del 25 % al 40 %"
+    ],
+    [
+     "=Jubilació forçosa",
+     "65 anys"
+    ],
+    [
+     "=Tribunal mèdic de segona activitat",
+     "3 metges"
+    ]
+   ],
+   "trampes": [
+    "Del 10 % al 20 %",
+    "60 anys",
+    "5 anys"
+   ],
+   "ic": [
+    "📈",
+    "⏳",
+    "👩‍🚒",
+    "👴",
+    "🩺"
+   ],
+   "trampa": "(81/25) Dones: ni menys del 25 % ni més del 40 % de les places convocades."
+  },
+  {
+   "id": "6trr",
+   "bloc": "Llei de Bombers (5/1994)",
+   "titol": "L'organització territorial",
+   "p": "119",
+   "tipus": "taula",
+   "cols": [
+    "Nivell",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Parc",
+     "Mitjans i personal en un municipi"
+    ],
+    [
+     "=Àrea regional",
+     "Conjunt de parcs, d'àmbit comarcal"
+    ],
+    [
+     "=Regió",
+     "Agrupa diverses àrees regionals"
+    ]
+   ],
+   "trampes": [
+    "Conjunt de províncies",
+    "Un sol vehicle"
+   ],
+   "disseny": "escala",
+   "ic": [
+    "🚒",
+    "🏘️",
+    "🗺️"
+   ],
+   "ordre": "De més petit a més gran, de baix a dalt",
+   "truc": "Les 8 regions: 2 metros, 3 capitals, i Centre, Ebre i Pirineus.",
+   "trampa": "(41/98) Parcs, àrees regionals i regions d'emergències."
+  },
+  {
+   "id": "6mun",
+   "bloc": "Llei de Bombers (5/1994)",
+   "titol": "Municipis i bombers",
+   "p": "120",
+   "tipus": "taula",
+   "cols": [
+    "Municipi",
+    "Què passa"
+   ],
+   "files": [
+    [
+     "=Més de 20.000 habitants",
+     "Obligatori tenir servei"
+    ],
+    [
+     "=20.000 habitants o menys",
+     "És voluntari"
+    ],
+    [
+     "=Si no el presta i hi està obligat",
+     "El fa la Generalitat i el municipi paga"
+    ],
+    [
+     "=La Vall d'Aran",
+     "El presta el Conselh Generau"
+    ]
+   ],
+   "trampes": [
+    "Prohibit tenir servei",
+    "El fa l'Estat"
+   ],
+   "ic": [
+    "🏙️",
+    "🏡",
+    "💶",
+    "🏔️"
+   ],
+   "truc": "20.000 és la xifra que es repeteix a les dues lleis."
+  },
+  {
+   "id": "6com",
+   "bloc": "Llei de Bombers (5/1994)",
+   "titol": "Voluntaris i d'empresa",
+   "p": "120-121",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Voluntaris",
+    "D'empresa"
+   ],
+   "files": [
+    [
+     "=Relació",
+     "Altruista: ni funcionaris ni laborals",
+     "Depenen de l'empresa"
+    ],
+    [
+     "=Qui mana en un servei",
+     "Conseller/a d'Interior",
+     "Bombers de la Generalitat, si hi van"
+    ],
+    [
+     "=Formació i títol",
+     "ISPC",
+     "ISPC expedeix l'acreditació"
+    ]
+   ],
+   "trampes": [
+    "Funcionaris de carrera",
+    "L'ajuntament"
+   ],
+   "ic": [
+    "🪪",
+    "🫡",
+    "🎓"
+   ],
+   "trampa": "(72/08) Qui té habilitació per fer de bomber a la seva empresa: bomber d'empresa."
+  },
+  {
+   "id": "6dre",
+   "bloc": "Drets, deures i faltes",
+   "titol": "Drets i deures del bomber",
+   "p": "119",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Dret o deure"
+   ],
+   "files": [
+    [
+     "=Portar l'uniforme reglamentari",
+     "Deure"
+    ],
+    [
+     "=Defensa jurídica",
+     "Dret"
+    ],
+    [
+     "=Fer les revisions mèdiques",
+     "Deure"
+    ],
+    [
+     "=Assegurança de mort o invalidesa",
+     "Dret"
+    ],
+    [
+     "=Seguir de servei si no hi ha relleu",
+     "Deure"
+    ],
+    [
+     "=Retribució segons la perillositat",
+     "Dret"
+    ],
+    [
+     "=Anar als cursos de formació",
+     "Deure"
+    ]
+   ],
+   "trampes": [
+    "Falta lleu"
+   ],
+   "ic": [
+    "👕",
+    "⚖️",
+    "🩺",
+    "🛡️",
+    "🔄",
+    "💶",
+    "📚"
+   ],
+   "trampa": "(81/25) Portar l'uniforme és un deure específic. Obeir no obliga a complir ordres delictives."
+  },
+  {
+   "id": "6fal",
+   "bloc": "Drets, deures i faltes",
+   "titol": "Les faltes del Cos de Bombers",
+   "p": "120",
+   "tipus": "taula",
+   "cols": [
+    "Conducta",
+    "Falta"
+   ],
+   "files": [
+    [
+     "=Insubordinació",
+     "Molt greu"
+    ],
+    [
+     "=No acudir a un sinistre estant de servei",
+     "Molt greu"
+    ],
+    [
+     "=Embriagar-se o drogar-se",
+     "Molt greu"
+    ],
+    [
+     "=Sostreure material",
+     "Molt greu"
+    ],
+    [
+     "=Demanar o rebre gratificacions",
+     "Molt greu"
+    ],
+    [
+     "=No presentar-se estant lliure de servei",
+     "Greu"
+    ],
+    [
+     "=Fer servir l'uniforme fora del servei",
+     "Greu"
+    ],
+    [
+     "=Negar-se a les revisions mèdiques preventives",
+     "Greu"
+    ],
+    [
+     "=No presentar-se amb l'uniforme",
+     "Lleu"
+    ],
+    [
+     "=Anar deixat sense motiu",
+     "Lleu"
+    ]
+   ],
+   "trampes": [
+    "Delicte"
+   ],
+   "ks": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "ordre": "De més a menys greu",
+   "truc": "Estant de servei, molt greu. Estant lliure, greu.",
+   "trampa": "(81/24) Insubordinació: molt greu. (81/21) Uniforme en situacions alienes: greu. (68/06) Compte amb estar de servei o no.",
+   "nota": "Consumir begudes alcohòliques, sense arribar a embriagar-se, consta com a falta greu."
+  },
+  {
+   "id": "6san",
+   "bloc": "Drets, deures i faltes",
+   "titol": "Qui sanciona al Cos",
+   "p": "120",
+   "tipus": "taula",
+   "cols": [
+    "Acte",
+    "Qui"
+   ],
+   "files": [
+    [
+     "=Obrir l'expedient, sigui quina sigui la falta",
+     "Director/a general"
+    ],
+    [
+     "=Sancionar una falta lleu o greu",
+     "Director/a general, també"
+    ],
+    [
+     "=Sancionar una falta molt greu",
+     "Conseller/a d'Interior"
+    ]
+   ],
+   "trampes": [
+    "Cap de la regió",
+    "El Parlament"
+   ],
+   "ic": [
+    "📂",
+    "⚖️",
+    "🏛️"
+   ],
+   "truc": "El director obre sempre; el conseller només tanca les molt greus.",
+   "trampa": "(81/21) La incoació correspon a la direcció general."
+  },
+  {
+   "id": "6fin",
+   "bloc": "Protecció civil: plans",
+   "titol": "Les 6 actuacions de protecció civil",
+   "p": "122-128",
+   "tipus": "taula",
+   "cols": [
+    "Actuació",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Previsió",
+     "Analitzar els riscos i localitzar-los"
+    ],
+    [
+     "=Prevenció",
+     "Disminuir els riscos i vigilar"
+    ],
+    [
+     "=Planificació",
+     "Preparar la resposta en plans"
+    ],
+    [
+     "=Intervenció",
+     "Anul·lar les causes i reduir els efectes"
+    ],
+    [
+     "=Rehabilitació",
+     "Tornar a la normalitat"
+    ],
+    [
+     "=Informació i formació",
+     "Preparar la població amb campanyes i simulacres"
+    ]
+   ],
+   "trampes": [
+    "Sancionar els infractors",
+    "Cobrar taxes"
+   ],
+   "ic": [
+    "🔎",
+    "🛡️",
+    "📋",
+    "🚨",
+    "🏗️",
+    "📢"
+   ],
+   "ordre": "En ordre: abans, durant i després",
+   "truc": "Tres P, després I, R, I: Previsió, Prevenció, Planificació; Intervenció, Rehabilitació i Informació.",
+   "trampa": "Previsió és saber què pot passar. Prevenció és fer que passi menys."
+  },
+  {
+   "id": "6esp",
+   "bloc": "Protecció civil: plans",
+   "titol": "Cada risc, el seu pla",
+   "p": "126",
+   "tipus": "taula",
+   "cols": [
+    "Risc",
+    "Pla"
+   ],
+   "files": [
+    [
+     "=Foc al bosc",
+     "INFOCAT"
+    ],
+    [
+     "=Aigua que entra a les cases",
+     "INUNCAT"
+    ],
+    [
+     "=Neu a la carretera",
+     "NEUCAT"
+    ],
+    [
+     "=Neu que baixa de la muntanya",
+     "ALLAUCAT"
+    ],
+    [
+     "=Fuita en una indústria química",
+     "PLASEQCAT"
+    ],
+    [
+     "=Camió amb mercaderies perilloses",
+     "TRANSCAT"
+    ],
+    [
+     "=Terratrèmol",
+     "SISMICAT"
+    ],
+    [
+     "=Accident radiològic que no és de central nuclear",
+     "RADCAT"
+    ],
+    [
+     "=Accident d'aviació",
+     "AEROCAT"
+    ],
+    [
+     "=Contaminació del mar",
+     "CAMCAT"
+    ],
+    [
+     "=Ventada forta",
+     "VENTCAT"
+    ]
+   ],
+   "trampes": [
+    "PENTA",
+    "PROCICAT",
+    "AIGUACAT"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔥</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌲</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏠</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌨️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚗</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏔️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">❄️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏭</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🧪</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚛</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">☣️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏚️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">〰️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"100\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">☢️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">✈️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💥</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🛢️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌪️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌳</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Treu el CAT i surt el risc: INFO de foc, INUN d'inundació, SISMI de sisme, CAM de contaminació marina.",
+   "trampa": "(81/18) Accident greu en un nucli industrial: PLASEQCAT. Una central nuclear és el PENTA, que és de l'Estat."
+  },
+  {
+   "id": "6tip",
+   "bloc": "Protecció civil: plans",
+   "titol": "Els tres tipus de pla",
+   "p": "124-126",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Per a què",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=Territorial",
+     "Emergències en general d'un territori",
+     "PROCICAT i PBEM"
+    ],
+    [
+     "=Especial",
+     "Un risc concret",
+     "INFOCAT"
+    ],
+    [
+     "=D'autoprotecció",
+     "Un centre, empresa o instal·lació",
+     "El pla d'un hospital"
+    ]
+   ],
+   "trampes": [
+    "Només guerres",
+    "El pla d'estudis"
+   ],
+   "ic": [
+    "🗺️",
+    "🎯",
+    "🏥"
+   ],
+   "trampa": "(81/16) Territorials, especials i d'autoprotecció. (81/19) El que integra els altres plans és el PROCICAT."
+  },
+  {
+   "id": "6tra",
+   "bloc": "Protecció civil: plans",
+   "titol": "Qui informa, aprova i homologa",
+   "p": "124-126",
+   "tipus": "taula",
+   "cols": [
+    "Pla",
+    "Informe previ",
+    "Aprova",
+    "Homologa"
+   ],
+   "files": [
+    [
+     "=De la Generalitat (PROCICAT i especials)",
+     "CPCC",
+     "Govern",
+     "Comissió Nacional"
+    ],
+    [
+     "=Municipals (PBEM, PAM i PEM)",
+     "Comissió municipal, si n'hi ha",
+     "Ple municipal",
+     "CPCC, la catalana"
+    ],
+    [
+     "=D'autoprotecció",
+     "Ajuntament",
+     "Òrgan competent",
+     "CPCC"
+    ]
+   ],
+   "trampes": [
+    "Alcalde",
+    "Parlament"
+   ],
+   "ic": [
+    "🏛️",
+    "🏘️",
+    "🏥"
+   ],
+   "truc": "Homologa sempre el de sobre: els municipals, Catalunya; els catalans, l'Estat.",
+   "trampa": "(41/98) El PBEM l'aprova el Ple, no l'alcalde. (68/06) El PROCICAT, el Govern.",
+   "nota": "CPCC: Comissió de Protecció Civil de Catalunya. PBEM: pla bàsic. PAM: aplica un pla especial. PEM: risc concret sense pla especial."
+  },
+  {
+   "id": "6xif",
+   "bloc": "Protecció civil: plans",
+   "titol": "Xifres dels plans",
+   "p": "124-130",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Quant"
+   ],
+   "files": [
+    [
+     "=Municipi obligat a tenir PBEM",
+     "Més de 20.000 habitants"
+    ],
+    [
+     "=Municipi obligat a tenir comissió",
+     "Més de 50.000 habitants"
+    ],
+    [
+     "=Revisió dels plans",
+     "Cada 4 anys"
+    ],
+    [
+     "=Simulacre d'evacuació a les escoles",
+     "1 cop l'any"
+    ],
+    [
+     "=Informe del Govern al Parlament",
+     "Anual"
+    ],
+    [
+     "=Horari del CECAT",
+     "24 hores"
+    ],
+    [
+     "=Associacions de voluntaris per municipi",
+     "Només 1"
+    ]
+   ],
+   "trampes": [
+    "Més de 10.000 habitants",
+    "Cada 2 anys",
+    "Cada 6 mesos"
+   ],
+   "ic": [
+    "🏙️",
+    "🌆",
+    "🔁",
+    "🏫",
+    "🏛️",
+    "🕐",
+    "🤝"
+   ],
+   "truc": "PBEM, 20.000. Comissió, 50.000.",
+   "trampa": "També estan obligats els municipis turístics i els de risc especial, encara que siguin petits."
+  },
+  {
+   "id": "6aut",
+   "bloc": "Protecció civil: qui mana",
+   "titol": "Autoritats i centres",
+   "p": "128-130",
+   "tipus": "taula",
+   "cols": [
+    "Qui o què",
+    "Paper"
+   ],
+   "files": [
+    [
+     "=Govern",
+     "Direcció i coordinació col·legiada"
+    ],
+    [
+     "=Conseller/a d'Interior",
+     "Autoritat superior de protecció civil"
+    ],
+    [
+     "=Alcalde o alcaldessa",
+     "Autoritat local superior"
+    ],
+    [
+     "=Municipis",
+     "Entitats bàsiques de protecció civil"
+    ],
+    [
+     "=CECAT",
+     "Centre superior de coordinació de Catalunya"
+    ],
+    [
+     "=CECOPAL",
+     "Centre de coordinació municipal"
+    ],
+    [
+     "=CPCC",
+     "Òrgan consultiu i homologador"
+    ]
+   ],
+   "trampes": [
+    "Autoritat militar",
+    "Centre de l'Estat"
+   ],
+   "ic": [
+    "🏛️",
+    "👔",
+    "🎖️",
+    "🏘️",
+    "🖥️",
+    "📟",
+    "🗳️"
+   ],
+   "trampa": "(81/19) El centre superior és el CECAT. (63/03) Les entitats bàsiques són els municipis."
+  },
+  {
+   "id": "6alc",
+   "bloc": "Protecció civil: qui mana",
+   "titol": "L'alcalde: què pot delegar",
+   "p": "130",
+   "tipus": "arbre",
+   "arrel": "Alcalde o alcaldessa",
+   "nodes": [
+    {
+     "t": "Ho pot delegar",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Activar i desactivar plans municipals"
+      },
+      {
+       "t": "Dirigir el CECOPAL"
+      },
+      {
+       "t": "Requerir col·laboració a particulars"
+      },
+      {
+       "t": "Presidir la comissió municipal"
+      }
+     ]
+    },
+    {
+     "t": "No ho pot delegar",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Presentar els plans al Ple"
+      },
+      {
+       "t": "Mantenir el catàleg de recursos"
+      },
+      {
+       "t": "Comandament superior dels serveis"
+      },
+      {
+       "t": "Potestat sancionadora"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Aprovar el PROCICAT",
+    "Declarar l'interès de Catalunya"
+   ],
+   "truc": "El que és de cada dia es delega. Manar, sancionar i presentar plans, no.",
+   "trampa": "(81/19.2) Dirigir el CECOPAL sí que es pot delegar."
+  },
+  {
+   "id": "6act",
+   "bloc": "Protecció civil: qui mana",
+   "titol": "Qui activa",
+   "p": "127",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Qui ho declara"
+   ],
+   "files": [
+    [
+     "=Un pla de protecció civil",
+     "El director/a del pla"
+    ],
+    [
+     "=Emergència en un municipi sense pla",
+     "Alcalde o alcaldessa"
+    ],
+    [
+     "=Emergència d'interès de Catalunya",
+     "Conseller/a d'Interior"
+    ],
+    [
+     "=Desactivar un pla",
+     "El seu director/a"
+    ]
+   ],
+   "trampes": [
+    "El CECAT",
+    "El president del Parlament"
+   ],
+   "ic": [
+    "🚨",
+    "🏘️",
+    "📣",
+    "✅"
+   ],
+   "truc": "Activa qui dirigeix. Si se'n va de les mans, puja un pis."
+  },
+  {
+   "id": "6ciu",
+   "bloc": "Protecció civil: qui mana",
+   "titol": "El ciutadà en una emergència",
+   "p": "117-123",
+   "tipus": "taula",
+   "cols": [
+    "Què li demanen",
+    "Indemnització"
+   ],
+   "files": [
+    [
+     "=Prestació personal: ajudar",
+     "No"
+    ],
+    [
+     "=Requisa o ocupació dels seus béns",
+     "Sí"
+    ]
+   ],
+   "trampes": [
+    "Només si és funcionari",
+    "La meitat"
+   ],
+   "ic": [
+    "🙋",
+    "🚜"
+   ],
+   "truc": "Els braços, gratis. Les coses, es paguen.",
+   "trampa": "(55/00) Hi ha l'obligació de col·laborar personalment i materialment. Els mitjans de comunicació difonen els avisos gratis."
+  },
+  {
+   "id": "6inf",
+   "bloc": "Protecció civil: qui mana",
+   "titol": "Multes de protecció civil",
+   "p": "131",
+   "tipus": "taula",
+   "cols": [
+    "Infracció",
+    "Multa màxima",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=Lleu",
+     "6.010 €",
+     "No seguir les instruccions en un simulacre"
+    ],
+    [
+     "=Greu",
+     "150.253 €",
+     "Negar-se a la prestació personal"
+    ],
+    [
+     "=Molt greu",
+     "601.012 €",
+     "No tenir el pla d'autoprotecció"
+    ]
+   ],
+   "trampes": [
+    "60.101 €",
+    "1.000.000 €"
+   ],
+   "ks": [
+    1,
+    2,
+    8
+   ],
+   "ordre": "De menys a més greu",
+   "truc": "6, 150, 600 mil. Dues lleus en 2 anys fan una greu; dues greus, una molt greu.",
+   "trampa": "(81/19.2) En un simulacre, lleu. (81/24) Negar-se a les prestacions personals és infracció greu."
+  },
+  {
+   "id": "6pot",
+   "bloc": "Protecció civil: qui mana",
+   "titol": "Fins on pot multar cadascú",
+   "p": "131",
+   "tipus": "taula",
+   "cols": [
+    "Qui",
+    "Fins a"
+   ],
+   "files": [
+    [
+     "=Alcalde, menys de 20.000 hab.",
+     "12.020 €"
+    ],
+    [
+     "=Alcalde, més de 20.000 hab.",
+     "60.101 €"
+    ],
+    [
+     "=Conseller/a",
+     "150.253 €"
+    ],
+    [
+     "=Govern",
+     "601.012 €"
+    ]
+   ],
+   "trampes": [
+    "6.010 €",
+    "30.000 €"
+   ],
+   "disseny": "escala",
+   "ordre": "De menys a més, de baix a dalt",
+   "truc": "El conseller arriba a les greus; el Govern, a les molt greus."
+  }
+ ]
+}
