@@ -156,3 +156,4 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .ptema{display:flex;align-items:center;gap:20px;margin-bottom:20px}.pt{flex:1;min-width:0}.ptl{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}.ptl span{margin-left:auto;color:var(--mute)}.ptema .trk{height:12px;border-radius:6px;margin:8px 0 0}.ptema .trk i{background:var(--red);border-radius:6px;transition:width .3s}
 .ptp{flex:none;text-align:center;line-height:1.1}.ptp b{display:block;font:700 32px/1 "Barlow Condensed",Barlow,sans-serif}.ptp small{color:var(--mute);font-size:14px}
 .nivs{grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr) minmax(0,.95fr) minmax(0,1fr)}.torna{flex:none;white-space:nowrap}
+.vegades{margin:4px 0 0;font-size:14px;font-weight:600}.vegades.cap0{color:var(--mute);font-weight:400}
