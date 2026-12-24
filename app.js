@@ -40,8 +40,8 @@ function igualEscrit(v,x){
   /* sigles i valors curts: exactes, però amb els separadors lliures */
   const curt=s=>(/^[<>≈\s]*[-–−]\s*\d/.test(s)?"m":"")+s.replace(/[µμ]/g,"u").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/(\d)\.(\d{3})(?!\d)/g,"$1$2").replace(/(\d)[.,](\d)/g,(m,a,b)=>a+"d"+b).replace(/d0+(?!\d)/g,"").replace(/[^a-z0-9]+/g,"");
   /* fórmules: compten els signes, però no els espais, els parèntesis ni el punt de multiplicar */
-  const esF=t=>/[·\/×÷½πµ=+]/.test(t)&&!/[<>≤≥]|[a-zà-ú]{4}/i.test(t)&&!/^\d+\/\d+$/.test(t);
-  const form=s=>s.replace(/[µμ]/g,"u").replace(/π/g,"pi").replace(/^\s*[×x*]\s*(?=\d)/i,"per").replace(/½/g,"1/2").normalize("NFKD").toLowerCase().replace(/[÷⁄:]/g,"/").replace(/[−–]/g,"-").replace(/(\d)[.,](\d)/g,"$1d$2").replace(/[·×*.^()\s]/g,"");
+  const esF=t=>/[·\/×÷½πµ=+√ρ]/.test(t)&&!/[<>≤≥]|[a-zà-ú]{3}/i.test(t)&&!/^\d+\/\d+$/.test(t);
+  const form=s=>s.replace(/[µμ]/g,"u").replace(/π/g,"pi").replace(/ρ|rho/gi,"ro").replace(/√|sqrt|arrel( de)?/gi,"sq").replace(/^\s*[×x*]\s*(?=\d)/i,"per").replace(/½/g,"1/2").normalize("NFKD").toLowerCase().replace(/[÷⁄:]/g,"/").replace(/[−–]/g,"-").replace(/(\d)[.,](\d)/g,"$1d$2").replace(/[·×*.^()\s]/g,"");
   const a=norm(v);if(!a&&!curt(v))return false;
   const estricte=LAM[x.id.split(":")[0]]?.majuscules;
   return [x.t,...(x.alt||[])].some(t=>{
@@ -154,7 +154,7 @@ function tauler(l){
   if(l.disseny==="imatges")return galeria(l);
   if(l.tipus==="arbre")return `<div class="arrel">${ic(l.arrel)}<span>${esc(l.arrel)}</span></div>${arbre(l.nodes,0)}`;
   const cap=(f,i)=>`<span class="cp">${ajuda()&&l.ic?`<i class="ic" aria-hidden="true">${l.ic[i]}</i>`:""}<span>${esc(f[0].t)}</span></span>`;
-  if(l.disseny)return `<div class="${l.disseny} ${l.id}">${l.cel.map((f,i)=>{const p=l.pos?.[i];return `<section style="--c:${COL[l.disseny==="escala"?0:i%8]};--i:${i};${p?`grid-area:${p[0]}/${p[1]}/auto/span ${p[2]||1}`:""}"><h3>${cap(l.id==="sis"?[{t:"Nivell "+f[0].t}]:f,i)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</div></section>`}).join("")}</div>`;
+  if(l.disseny)return `<div class="${l.disseny} ${l.id}">${l.cel.map((f,i)=>{const p=l.pos?.[i];return `<section style="--c:${COL[l.disseny==="escala"?0:i%8]};--i:${i};${l.disseny==="escala"&&l.ks?`--h:${COL[l.ks[i]]};--red:${COL[l.ks[i]]};`:""}${p?`grid-area:${p[0]}/${p[1]}/auto/span ${p[2]||1}`:""}"><h3>${cap(l.id==="sis"?[{t:"Nivell "+f[0].t}]:f,i)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</div></section>`}).join("")}</div>`;
   return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${l.cel.map((f,i)=>`<tr style="--c:${COL[l.ks?.[i]??l.k??i%8]}">${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${cap(f,i)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 function vRun(){
