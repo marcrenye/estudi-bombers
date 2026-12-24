@@ -1,0 +1,1311 @@
+{
+ "tema": 1,
+ "titol": "Constitució, Estatut i Generalitat",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "1est",
+   "bloc": "Constitució",
+   "titol": "L'estructura, en números",
+   "p": "4 · 28",
+   "tipus": "taula",
+   "cols": [
+    "Part",
+    "Constitució",
+    "Estatut"
+   ],
+   "files": [
+    [
+     "=Articles",
+     "169",
+     "223"
+    ],
+    [
+     "=Títols, a més del preliminar",
+     "10",
+     "7"
+    ],
+    [
+     "=Disposicions addicionals",
+     "4",
+     "15"
+    ],
+    [
+     "=Disposicions transitòries",
+     "9",
+     "2"
+    ],
+    [
+     "=Disposicions derogatòries",
+     "=1",
+     "=1"
+    ],
+    [
+     "=Disposicions finals",
+     "1 final",
+     "4 finals"
+    ]
+   ],
+   "trampes": [
+    "179",
+    "233",
+    "12"
+   ],
+   "ks": [
+    7,
+    8,
+    0,
+    1,
+    7,
+    2
+   ],
+   "dibuix": "<svg viewBox=\"0 0 432 94\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"6\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#455a75\"/><text x=\"32.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"32.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Preàm.</text><rect x=\"63\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#7a3db8\"/><text x=\"89.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"89.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Prelim.</text><rect x=\"120\" y=\"16\" width=\"78\" height=\"62\" rx=\"9\" fill=\"#c62828\"/><text x=\"159.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"159.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Títols</text><rect x=\"203\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#1f5fbf\"/><text x=\"229.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"229.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Addic.</text><rect x=\"260\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#1f7a3d\"/><text x=\"286.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"286.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Trans.</text><rect x=\"317\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#111\"/><text x=\"343.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"343.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Derog.</text><rect x=\"374\" y=\"16\" width=\"52\" height=\"62\" rx=\"9\" fill=\"#b35300\"/><text x=\"400.0\" y=\"46\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#fff\">?</text><text x=\"400.0\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#fff\">Finals</text></svg>",
+   "truc": [
+    "Constitució: 1-1-10-4-9-1-1, en l'ordre del dibuix.",
+    "Estatut: 1-1-7-15-2-1-4."
+   ],
+   "trampa": "Van girades: la Constitució té 9 transitòries i 4 addicionals; l'Estatut, 15 addicionals i 2 transitòries."
+  },
+  {
+   "id": "1tce",
+   "bloc": "Constitució",
+   "titol": "Els 10 títols de la Constitució",
+   "p": "4",
+   "tipus": "taula",
+   "cols": [
+    "Títol",
+    "De què va",
+    "Articles"
+   ],
+   "files": [
+    [
+     "=Preliminar",
+     "Principis bàsics",
+     "1–9"
+    ],
+    [
+     "=I",
+     "Drets i deures",
+     "10–55"
+    ],
+    [
+     "=II",
+     "La Corona",
+     "56–65"
+    ],
+    [
+     "=III",
+     "Les Corts Generals",
+     "66–96"
+    ],
+    [
+     "=IV",
+     "Govern i Administració",
+     "97–107"
+    ],
+    [
+     "=V",
+     "Relacions Govern i Corts",
+     "108–116"
+    ],
+    [
+     "=VI",
+     "Poder judicial",
+     "117–127"
+    ],
+    [
+     "=VII",
+     "Economia i finances",
+     "128–136"
+    ],
+    [
+     "=VIII",
+     "Organització territorial",
+     "137–158"
+    ],
+    [
+     "=IX",
+     "Tribunal Constitucional",
+     "159–165"
+    ],
+    [
+     "=X",
+     "Reforma",
+     "166–169"
+    ]
+   ],
+   "trampes": [
+    "Competències",
+    "170–175"
+   ],
+   "ordre": "Per número de títol",
+   "truc": "Drets, Corona, Corts, Govern, Relacions, Jutges, Diners, Territori, Tribunal i Reforma.",
+   "trampa": "Part dogmàtica = preliminar + títol I. La resta és la part orgànica."
+  },
+  {
+   "id": "1dce",
+   "bloc": "Constitució",
+   "titol": "Dates de la Constitució",
+   "p": "28",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Data"
+   ],
+   "files": [
+    [
+     "=Aprovació a les Corts",
+     "31/10/1978"
+    ],
+    [
+     "=Referèndum",
+     "6/12/1978"
+    ],
+    [
+     "=Sanció del Rei",
+     "27/12/1978"
+    ],
+    [
+     "=Entrada en vigor",
+     "29/12/1978"
+    ]
+   ],
+   "trampes": [
+    "11/9/1978",
+    "1/1/1979"
+   ],
+   "ordre": "Per data",
+   "ic": [
+    "🏛️",
+    "🗳️",
+    "👑",
+    "✅"
+   ],
+   "truc": "El 6 de desembre és festa pel referèndum, no per l'entrada en vigor."
+  },
+  {
+   "id": "1val",
+   "bloc": "Constitució",
+   "titol": "Principis i valors de la Constitució",
+   "p": "3-5",
+   "tipus": "arbre",
+   "arrel": "Article 1",
+   "nodes": [
+    {
+     "t": "Valors superiors",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Llibertat"
+      },
+      {
+       "t": "Justícia"
+      },
+      {
+       "t": "Igualtat"
+      },
+      {
+       "t": "Pluralisme polític"
+      }
+     ]
+    },
+    {
+     "t": "Com és l'Estat",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Social i democràtic de dret"
+      },
+      {
+       "t": "Monarquia parlamentària"
+      },
+      {
+       "t": "La sobirania és del poble"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Solidaritat",
+    "República",
+    "La sobirania és del Rei"
+   ],
+   "truc": "LLI-JU-I-PLU: els 4 valors.",
+   "trampa": "L'Estatut en diu 3: llibertat, justícia i igualtat, sense el pluralisme."
+  },
+  {
+   "id": "1dre",
+   "bloc": "Constitució",
+   "titol": "Drets del títol I i com es protegeixen",
+   "p": "6-7",
+   "tipus": "taula",
+   "cols": [
+    "Article",
+    "Dret",
+    "Grup"
+   ],
+   "files": [
+    [
+     "=14",
+     "Igualtat davant la llei",
+     "=Protecció especial"
+    ],
+    [
+     "=15",
+     "Vida i integritat",
+     "Secció 1a: drets fonamentals"
+    ],
+    [
+     "=17",
+     "Llibertat personal",
+     "=Secció 1a"
+    ],
+    [
+     "=18",
+     "Intimitat i domicili",
+     "=Secció 1a"
+    ],
+    [
+     "=20",
+     "Llibertat d'expressió",
+     "=Secció 1a"
+    ],
+    [
+     "=21",
+     "Reunió",
+     "=Secció 1a"
+    ],
+    [
+     "=22",
+     "Associació",
+     "=Secció 1a"
+    ],
+    [
+     "=27",
+     "Ensenyament",
+     "=Secció 1a"
+    ],
+    [
+     "=28",
+     "Sindicació",
+     "=Secció 1a"
+    ],
+    [
+     "=29",
+     "Vaga",
+     "=Secció 1a"
+    ],
+    [
+     "=30.2",
+     "Objecció de consciència",
+     "=Té recurs d'empara"
+    ],
+    [
+     "=33",
+     "Propietat",
+     "Secció 2a: drets i deures"
+    ],
+    [
+     "=35",
+     "Treball",
+     "=Secció 2a"
+    ]
+   ],
+   "trampes": [
+    "Habitatge",
+    "Medi ambient"
+   ],
+   "ordre": "Per article",
+   "truc": "Protecció màxima: del 14 al 29, més el 30.2.",
+   "trampa": "El treball i la propietat són de la secció 2a: no tenen recurs d'empara."
+  },
+  {
+   "id": "1rec",
+   "bloc": "Constitució",
+   "titol": "Recurs d'inconstitucionalitat o d'empara",
+   "p": "7 · 13",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Inconstitucionalitat",
+    "Empara"
+   ],
+   "files": [
+    [
+     "=Contra què",
+     "Una llei contrària a la Constitució",
+     "Un dret fonamental vulnerat"
+    ],
+    [
+     "=Qui el posa",
+     "President, 50 diputats, 50 senadors i CCAA",
+     "Persones i Ministeri Fiscal"
+    ],
+    [
+     "=Qui pot posar tots dos",
+     "Defensor del Poble",
+     "=Defensor del Poble"
+    ]
+   ],
+   "trampes": [
+    "El Rei",
+    "10 diputats"
+   ],
+   "ic": [
+    "⚖️",
+    "✍️",
+    "🛡️"
+   ]
+  },
+  {
+   "id": "1maj",
+   "bloc": "Constitució",
+   "titol": "Tipus de majoria",
+   "p": "8",
+   "tipus": "taula",
+   "cols": [
+    "Majoria",
+    "Quant és"
+   ],
+   "files": [
+    [
+     "=Simple",
+     "Més vots a favor, dels assistents"
+    ],
+    [
+     "=Absoluta",
+     "La meitat més un del total"
+    ],
+    [
+     "=Qualificada",
+     "3/5 del total"
+    ],
+    [
+     "=Reforçada",
+     "2/3 del total"
+    ]
+   ],
+   "trampes": [
+    "1/3 del total",
+    "Tothom"
+   ],
+   "ordre": "De menys a més exigent",
+   "ic": [
+    "🙋",
+    "🧮",
+    "🥉",
+    "🥇"
+   ],
+   "truc": "Al Congrés: absoluta, 176; 3/5, 210; 2/3, 234 (sobre 350).",
+   "nota": "Aplicació a 350 diputats calculada (Ampliació). Per la simple, el manual diu «la meitat més un dels assistents»."
+  },
+  {
+   "id": "1per",
+   "bloc": "Constitució",
+   "titol": "Quina majoria cal",
+   "p": "8-13",
+   "tipus": "taula",
+   "cols": [
+    "Per a què",
+    "Majoria"
+   ],
+   "files": [
+    [
+     "=Llei ordinària",
+     "Simple"
+    ],
+    [
+     "=Qüestió de confiança",
+     "Simple, també"
+    ],
+    [
+     "=Llei orgànica i estatuts",
+     "Absoluta"
+    ],
+    [
+     "=Moció de censura",
+     "Absoluta, també"
+    ],
+    [
+     "=Defensor del Poble",
+     "3/5"
+    ],
+    [
+     "=Reforma ordinària de la Constitució",
+     "3/5 a cada cambra"
+    ],
+    [
+     "=Reforma extraordinària",
+     "2/3, eleccions i referèndum"
+    ]
+   ],
+   "trampes": [
+    "1/4",
+    "Unanimitat"
+   ],
+   "ks": [
+    1,
+    1,
+    2,
+    2,
+    0,
+    0,
+    8
+   ],
+   "ordre": "De menys a més exigent",
+   "trampa": "La confiança la demana el president. La censura, el Congrés: 1/10 dels diputats i amb candidat."
+  },
+  {
+   "id": "1ref",
+   "bloc": "Constitució",
+   "titol": "Reforma de la Constitució",
+   "p": "13",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Ordinària",
+    "Extraordinària"
+   ],
+   "files": [
+    [
+     "=Què toca",
+     "La resta de títols",
+     "Preliminar, drets fonamentals i Corona"
+    ],
+    [
+     "=Aprovació",
+     "3/5",
+     "2/3 dues vegades"
+    ],
+    [
+     "=Eleccions pel mig",
+     "No cal",
+     "Sí, es dissolen les cambres"
+    ],
+    [
+     "=Referèndum",
+     "Si ho demana 1/10, en 15 dies",
+     "Obligatori"
+    ]
+   ],
+   "trampes": [
+    "4/5",
+    "Prohibit"
+   ],
+   "ic": [
+    "📜",
+    "🗳️",
+    "🏛️",
+    "✅"
+   ],
+   "truc": "El que és sagrat (principis, drets fonamentals i Rei) costa el doble."
+  },
+  {
+   "id": "1ale",
+   "bloc": "Constitució",
+   "titol": "Alarma, excepció i setge",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Estat",
+    "Qui el declara",
+    "Durada"
+   ],
+   "files": [
+    [
+     "=Alarma",
+     "El Govern, i en dona compte",
+     "15 dies"
+    ],
+    [
+     "=Excepció",
+     "El Govern, amb permís previ del Congrés",
+     "30 dies"
+    ],
+    [
+     "=Setge",
+     "El Congrés, per majoria absoluta",
+     "La que digui el Congrés"
+    ]
+   ],
+   "trampes": [
+    "El Rei tot sol",
+    "60 dies"
+   ],
+   "ks": [
+    10,
+    2,
+    8
+   ],
+   "ordre": "De menys a més greu",
+   "truc": "A-E-S: per ordre alfabètic i de gravetat.",
+   "trampa": "Durant aquests estats, el Congrés no es pot dissoldre."
+  },
+  {
+   "id": "1ini",
+   "bloc": "Constitució",
+   "titol": "Qui pot proposar una llei",
+   "p": "9 · 19",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Espanya",
+    "Catalunya"
+   ],
+   "files": [
+    [
+     "=Signatures de ciutadans",
+     "500.000",
+     "50.000"
+    ],
+    [
+     "=Text del Govern",
+     "=Projecte de llei",
+     "=Projecte de llei"
+    ],
+    [
+     "=Text dels parlamentaris",
+     "Proposició de llei",
+     "=Proposició de llei"
+    ],
+    [
+     "=Reforma de l'Estatut (títols I i II)",
+     "=—",
+     "300.000"
+    ]
+   ],
+   "trampes": [
+    "100.000",
+    "5.000"
+   ],
+   "ic": [
+    "✍️",
+    "🏛️",
+    "🪑",
+    "📜"
+   ],
+   "truc": "Projecte = Govern. Proposició = Parlament o poble."
+  },
+  {
+   "id": "1nor",
+   "bloc": "Constitució",
+   "titol": "Tipus de normes",
+   "p": "3 · 9",
+   "tipus": "taula",
+   "cols": [
+    "Norma",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Llei orgànica",
+     "Drets fonamentals i estatuts"
+    ],
+    [
+     "=Llei ordinària",
+     "La resta de matèries"
+    ],
+    [
+     "=Decret legislatiu",
+     "Les Corts ho encarreguen al Govern"
+    ],
+    [
+     "=Decret llei",
+     "Per urgència; es valida en 30 dies"
+    ],
+    [
+     "=Reglament",
+     "Desenvolupa una llei"
+    ]
+   ],
+   "trampes": [
+    "El dicta un jutge",
+    "El signa un alcalde"
+   ],
+   "ic": [
+    "🏛️",
+    "📘",
+    "📨",
+    "⚡",
+    "🧩"
+   ],
+   "truc": "LegislatIU = l'encàrrec és previ. Decret LLEI = corre pressa."
+  },
+  {
+   "id": "1tea",
+   "bloc": "Estatut",
+   "titol": "Els 7 títols de l'Estatut",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Títol",
+    "De què va",
+    "Articles"
+   ],
+   "files": [
+    [
+     "=Preliminar",
+     "Catalunya i els seus símbols",
+     "1–14"
+    ],
+    [
+     "=I",
+     "Drets, deures i principis rectors",
+     "15–54"
+    ],
+    [
+     "=II",
+     "Institucions",
+     "55–94"
+    ],
+    [
+     "=III",
+     "Poder judicial a Catalunya",
+     "95–109"
+    ],
+    [
+     "=IV",
+     "Competències",
+     "110–173"
+    ],
+    [
+     "=V",
+     "Relacions institucionals",
+     "174–200"
+    ],
+    [
+     "=VI",
+     "Finançament",
+     "201–221"
+    ],
+    [
+     "=VII",
+     "Reforma",
+     "222–223"
+    ]
+   ],
+   "trampes": [
+    "La Corona",
+    "224–230"
+   ],
+   "ordre": "Per número de títol",
+   "truc": "Drets, Institucions, Jutges, Competències, Relacions, Diners i Reforma."
+  },
+  {
+   "id": "1dea",
+   "bloc": "Estatut",
+   "titol": "Dates de l'Estatut",
+   "p": "28",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Data"
+   ],
+   "files": [
+    [
+     "=Aprovació al Parlament",
+     "30/9/2005"
+    ],
+    [
+     "=Aprovació al Congrés",
+     "30/3/2006"
+    ],
+    [
+     "=Aprovació al Senat",
+     "10/5/2006"
+    ],
+    [
+     "=Referèndum",
+     "18/6/2006"
+    ],
+    [
+     "=Sanció del Rei",
+     "19/7/2006"
+    ],
+    [
+     "=Entrada en vigor",
+     "9/8/2006"
+    ]
+   ],
+   "trampes": [
+    "11/9/2006",
+    "6/12/2005"
+   ],
+   "ordre": "Per data",
+   "ic": [
+    "🟨",
+    "🏛️",
+    "🏛️",
+    "🗳️",
+    "👑",
+    "✅"
+   ],
+   "truc": "Parlament, Congrés, Senat, poble i Rei."
+  },
+  {
+   "id": "1pre",
+   "bloc": "Estatut",
+   "titol": "Articles clau de l'Estatut",
+   "p": "16 · 21",
+   "tipus": "taula",
+   "cols": [
+    "Article",
+    "Què diu"
+   ],
+   "files": [
+    [
+     "=1",
+     "Catalunya, com a nacionalitat, és comunitat autònoma"
+    ],
+    [
+     "=2",
+     "Què és i qui forma la Generalitat"
+    ],
+    [
+     "=6",
+     "Llengua pròpia: el català"
+    ],
+    [
+     "=8",
+     "Símbols: bandera, festa i himne"
+    ],
+    [
+     "=9",
+     "Territori: 4 províncies"
+    ],
+    [
+     "=10",
+     "Capital: Barcelona"
+    ],
+    [
+     "=11",
+     "Reconeix l'Aran"
+    ],
+    [
+     "=76",
+     "Consell de Garanties Estatutàries"
+    ],
+    [
+     "=83",
+     "Municipis i vegueries"
+    ]
+   ],
+   "trampes": [
+    "Les comarques són l'ens bàsic",
+    "El Rei és el cap"
+   ],
+   "ordre": "Per article",
+   "ic": [
+    "🟨",
+    "🏛️",
+    "🗣️",
+    "🎏",
+    "🗺️",
+    "🏙️",
+    "⛰️",
+    "⚖️",
+    "🏘️"
+   ],
+   "trampa": "L'organització territorial bàsica són municipis i vegueries, no comarques."
+  },
+  {
+   "id": "1com",
+   "bloc": "Estatut",
+   "titol": "Tipus de competències",
+   "p": "22",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Què pot fer la Generalitat",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=Exclusives",
+     "Lleis, reglaments i execució",
+     "Protecció civil"
+    ],
+    [
+     "=Compartides",
+     "Lleis dins les bases de l'Estat",
+     "Medi ambient"
+    ],
+    [
+     "=Executives",
+     "Només reglaments i execució",
+     "Presons"
+    ]
+   ],
+   "trampes": [
+    "Només opinar",
+    "Defensa"
+   ],
+   "ks": [
+    1,
+    2,
+    0
+   ],
+   "ordre": "De més a menys poder",
+   "truc": "Les emergències són exclusives: ho pot fer tot."
+  },
+  {
+   "id": "1rea",
+   "bloc": "Estatut",
+   "titol": "Reforma de l'Estatut",
+   "p": "24-25",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Quant"
+   ],
+   "files": [
+    [
+     "=Majoria al Parlament",
+     "2/3"
+    ],
+    [
+     "=Aprovació de l'Estat",
+     "Llei orgànica de les Corts"
+    ],
+    [
+     "=Vot dels ciutadans",
+     "Referèndum a Catalunya"
+    ],
+    [
+     "=Si no s'aprova, no es torna a provar fins a",
+     "1 any"
+    ],
+    [
+     "=Signatures per demanar-la (títols I i II)",
+     "300.000"
+    ],
+    [
+     "=Diputats per demanar-la (títols I i II)",
+     "1/5"
+    ]
+   ],
+   "trampes": [
+    "3/5",
+    "50.000",
+    "6 mesos"
+   ],
+   "ic": [
+    "🏛️",
+    "📜",
+    "🗳️",
+    "⏳",
+    "✍️",
+    "🪑"
+   ]
+  },
+  {
+   "id": "1cam",
+   "bloc": "Institucions comparades",
+   "titol": "Congrés, Senat i Parlament",
+   "p": "8-9 · 18 · 29-30",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Congrés",
+    "Senat",
+    "Parlament"
+   ],
+   "files": [
+    [
+     "=Membres",
+     "350",
+     "265",
+     "135"
+    ],
+    [
+     "=Mesa",
+     "9",
+     "7 al Senat",
+     "7 al Parlament"
+    ],
+    [
+     "=Diputació permanent",
+     "21",
+     "=21",
+     "23"
+    ],
+    [
+     "=Mínim per fer grup",
+     "15",
+     "10",
+     "5"
+    ]
+   ],
+   "trampes": [
+    "400",
+    "100",
+    "12"
+   ],
+   "ic": [
+    "🪑",
+    "👥",
+    "🛎️",
+    "🤝"
+   ],
+   "truc": "Per fer grup: 15, 10 i 5, de més gran a més petit.",
+   "trampa": "Al Congrés hi ha 4 vicepresidents; al Senat i al Parlament, només 2."
+  },
+  {
+   "id": "1dip",
+   "bloc": "Institucions comparades",
+   "titol": "Els 135 diputats per província",
+   "p": "18",
+   "tipus": "taula",
+   "cols": [
+    "Província",
+    "Diputats"
+   ],
+   "files": [
+    [
+     "=Barcelona",
+     "85"
+    ],
+    [
+     "=Tarragona",
+     "18"
+    ],
+    [
+     "=Girona",
+     "17"
+    ],
+    [
+     "=Lleida",
+     "15"
+    ]
+   ],
+   "trampes": [
+    "25",
+    "13"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 420 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"10\" y=\"26\" width=\"86\" height=\"94\" rx=\"8\" fill=\"#1f5fbf\"/><text x=\"53\" y=\"18\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"113\" y=\"96\" width=\"86\" height=\"24\" rx=\"8\" fill=\"#c62828\"/><text x=\"156\" y=\"88\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"216\" y=\"98\" width=\"86\" height=\"22\" rx=\"8\" fill=\"#1f7a3d\"/><text x=\"259\" y=\"90\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"var(--ink)\">?</text><rect x=\"319\" y=\"100\" width=\"86\" height=\"20\" rx=\"8\" fill=\"#b35300\"/><text x=\"362\" y=\"92\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"var(--ink)\">?</text></svg>",
+   "ks": [
+    0,
+    8,
+    1,
+    2
+   ],
+   "ordre": "De més a menys",
+   "truc": "85 a Barcelona i després 18, 17 i 15. Sumen 135."
+  },
+  {
+   "id": "1moc",
+   "bloc": "Institucions comparades",
+   "titol": "Moció de censura",
+   "p": "11 · 19",
+   "tipus": "taula",
+   "cols": [
+    "",
+    "Congrés",
+    "Parlament"
+   ],
+   "files": [
+    [
+     "=Qui la pot presentar",
+     "1/10 dels diputats",
+     "1/5 dels diputats o 2 grups"
+    ],
+    [
+     "=Majoria per aprovar-la",
+     "Absoluta",
+     "=Absoluta"
+    ],
+    [
+     "=Ha de portar",
+     "Un candidat nou",
+     "=Un candidat nou"
+    ]
+   ],
+   "trampes": [
+    "1/3 dels diputats",
+    "Simple"
+   ],
+   "ic": [
+    "🪑",
+    "🗳️",
+    "🙋"
+   ]
+  },
+  {
+   "id": "1ins",
+   "bloc": "Institucions comparades",
+   "titol": "Qui fa el mateix a Catalunya",
+   "p": "30-31",
+   "tipus": "taula",
+   "cols": [
+    "Funció",
+    "Espanya",
+    "Catalunya"
+   ],
+   "files": [
+    [
+     "=Defensar els drets",
+     "Defensor del Poble",
+     "Síndic de Greuges"
+    ],
+    [
+     "=Controlar els comptes",
+     "Tribunal de Comptes",
+     "Sindicatura de Comptes"
+    ],
+    [
+     "=Vigilar que les lleis hi encaixin",
+     "Tribunal Constitucional",
+     "Consell de Garanties Estatutàries"
+    ],
+    [
+     "=Aconsellar el Govern",
+     "Consell d'Estat",
+     "Comissió Jurídica Assessora"
+    ],
+    [
+     "=Cim dels jutges",
+     "Tribunal Suprem",
+     "Tribunal Superior de Justícia"
+    ]
+   ],
+   "trampes": [
+    "Consell de l'Audiovisual",
+    "Consell de Justícia"
+   ],
+   "ic": [
+    "🛡️",
+    "🧾",
+    "⚖️",
+    "🧠",
+    "👨‍⚖️"
+   ],
+   "trampa": "El Síndic de Greuges defensa persones. La Sindicatura de Comptes mira diners."
+  },
+  {
+   "id": "1man",
+   "bloc": "Institucions comparades",
+   "titol": "Membres i mandats",
+   "p": "30-31",
+   "tipus": "taula",
+   "cols": [
+    "Institució",
+    "Membres",
+    "Mandat"
+   ],
+   "files": [
+    [
+     "=Defensor del Poble",
+     "1",
+     "5 anys"
+    ],
+    [
+     "=Síndic de Greuges",
+     "=1",
+     "9 anys"
+    ],
+    [
+     "=Tribunal Constitucional",
+     "12",
+     "=9 anys"
+    ],
+    [
+     "=Consell de Garanties Estatutàries",
+     "9",
+     "=9 anys"
+    ],
+    [
+     "=Consell General del Poder Judicial",
+     "20 i president",
+     "=5 anys"
+    ],
+    [
+     "=Sindicatura de Comptes",
+     "7",
+     "6 anys"
+    ]
+   ],
+   "trampes": [
+    "15",
+    "3 anys",
+    "25"
+   ],
+   "ks": [
+    0,
+    1,
+    8,
+    3,
+    2,
+    4
+   ],
+   "truc": "Els garants duren 9 anys. El Tribunal Constitucional i el Consell de Garanties renoven un terç cada 3.",
+   "nota": "Tribunal Constitucional: 4 del Congrés, 4 del Senat, 2 del Govern i 2 del Poder Judicial."
+  },
+  {
+   "id": "1gen",
+   "bloc": "Administració catalana",
+   "titol": "La Generalitat, per dins",
+   "p": "16 · 21",
+   "tipus": "arbre",
+   "arrel": "Generalitat",
+   "nodes": [
+    {
+     "t": "Institucions bàsiques",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Parlament"
+      },
+      {
+       "t": "Presidència"
+      },
+      {
+       "t": "Govern"
+      }
+     ]
+    },
+    {
+     "t": "Altres institucions",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Síndic de Greuges"
+      },
+      {
+       "t": "Consell de Garanties Estatutàries"
+      },
+      {
+       "t": "Sindicatura de Comptes"
+      },
+      {
+       "t": "Consell de l'Audiovisual"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Tribunal Suprem",
+    "Defensor del Poble"
+   ],
+   "truc": "Les tres P-P-G manen; les altres quatre vigilen."
+  },
+  {
+   "id": "1org",
+   "bloc": "Administració catalana",
+   "titol": "Òrgans de l'Administració",
+   "p": "26",
+   "tipus": "arbre",
+   "arrel": "Òrgans",
+   "nodes": [
+    {
+     "t": "Superiors",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "President"
+      },
+      {
+       "t": "Govern"
+      },
+      {
+       "t": "Consellers"
+      }
+     ]
+    },
+    {
+     "t": "Alts càrrecs",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Secretaris generals"
+      },
+      {
+       "t": "Directors generals"
+      }
+     ]
+    },
+    {
+     "t": "Funcionaris de carrera",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Subdirectors generals"
+      },
+      {
+       "t": "Caps de servei"
+      },
+      {
+       "t": "Caps de secció i negociat"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Diputats",
+    "Alcaldes"
+   ],
+   "truc": "De dalt a baix: política, confiança i ofici."
+  },
+  {
+   "id": "1fun",
+   "bloc": "Administració catalana",
+   "titol": "Qui fa què",
+   "p": "20 · 27",
+   "tipus": "taula",
+   "cols": [
+    "Tasca",
+    "Qui"
+   ],
+   "files": [
+    [
+     "=Crear departaments (per decret)",
+     "El president"
+    ],
+    [
+     "=Fixar l'estructura d'un departament",
+     "El Govern"
+    ],
+    [
+     "=Dirigir un departament",
+     "El conseller"
+    ],
+    [
+     "=Ser cap superior del personal",
+     "El secretari general"
+    ],
+    [
+     "=Dirigir els serveis d'una direcció",
+     "El director general"
+    ],
+    [
+     "=Aprovar els pressupostos",
+     "El Parlament"
+    ],
+    [
+     "=Formar el Consell Tècnic",
+     "Els secretaris generals"
+    ]
+   ],
+   "trampes": [
+    "El Síndic de Greuges",
+    "El Rei"
+   ],
+   "ic": [
+    "🏗️",
+    "🧱",
+    "💼",
+    "👥",
+    "⚙️",
+    "💶",
+    "🧑‍💻"
+   ],
+   "trampa": "El nombre de departaments, el president. L'estructura de dins, el Govern."
+  }
+ ]
+}
