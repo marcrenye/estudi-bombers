@@ -162,3 +162,9 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .cerr{position:absolute;top:12px;right:12px;min-width:36px;height:36px;padding:0 8px;border-radius:18px;display:grid;place-items:center;background:#d3122e;color:#fff;font:700 21px/1 "Barlow Condensed",Barlow,sans-serif}
 /* cada nivell: verd sense errors, vermell amb algun error, negre molt fi si no s'ha fet (clar en mode fosc) */
 .nivs .niv:is(.net,.ambko){border-width:2.5px;padding:6px 1px}.nivs .niv.net{border-color:light-dark(#1f9d46,#4cc27a)}.nivs .niv.ambko{border-color:light-dark(#d3122e,#ff5c6c)}.nivs .niv.nofet{border-width:1px;border-color:light-dark(#1b1617,#d8d0d1)}
+/* Estadístiques: un desplegable per tema; el resum només es veu plegat */
+.dtema{margin-bottom:10px}.dtema summary{list-style:none;cursor:pointer;display:block}.dtema summary::-webkit-details-marker{display:none}.dtema summary:focus-visible{outline:3px solid #ffd100;outline-offset:4px;border-radius:6px}
+.dcap{display:flex;align-items:center;gap:12px}.dcap h2{flex:1;min-width:0;font-size:21px;margin:0}.dcap .fl{font:700 26px/1 Barlow,sans-serif;color:var(--mute);transition:transform .15s}.dtema[open] .fl{transform:rotate(90deg)}
+.dres{display:block;margin-top:8px}.dtema[open] .dres{display:none}.dres .trk{display:block;height:9px;margin:0 0 8px}.dres .trk i{background:var(--red)}.dl{display:flex;flex-wrap:wrap;gap:4px 16px}.dl b{font-weight:600}.dl .de{color:var(--ko)}.dres .hint{display:block;margin-top:4px}.dtema[open] summary{margin-bottom:8px}
+.dtema:last-of-type{margin-bottom:20px}
+.dl .hint{margin:0}.dtema:not([open]) .dres:not(:has(.trk)){margin-top:2px}.dtema>.hint{margin-bottom:8px}

@@ -137,15 +137,19 @@ function vEstudi(){
   lligaLams();
 }
 function lligaLams(){$$("[data-l]").forEach(b=>b.onclick=()=>comenca(LAM[b.dataset.l],+b.dataset.n));$$("[data-rep]").forEach(b=>b.onclick=()=>{const l=LAM[b.dataset.rep];comenca(l,1,fluixos(l).map(x=>x.id))})}
+const statOb=new Set(); /* temes desplegats a Estadístiques: es mantenen en tornar d'una làmina */
 function vStats(){
-  const R=runs();
+  const R=runs(),nE=Object.fromEntries(errorsActuals().map(o=>[o.T.tema,o.n]));
   if(!R.length){app.innerHTML=`<div class="card empty">Encara no hi ha dades. Quan corregeixis una làmina, aquí veuràs quines caselles falles més.</div>`;return}
   const tot=R.reduce((a,r)=>[a[0]+r.ok.length,a[1]+r.ko.length],[0,0]);
   const pitjors=Object.values(LAM).flatMap(l=>l.items.map(x=>{const h=histo(x.id);return{l,x,h,e:h.filter(v=>!v).length,p:pct(h.slice(-5))}})).filter(o=>o.e&&fluix(o.x.id)).sort((a,b)=>a.p-b.p||b.e-a.e);
   app.innerHTML=`<div class="kpis"><div class="kpi"><b>${R.length}</b><span>làmines corregides</span></div><div class="kpi"><b style="color:${col(pct([].concat(Array(tot[0]).fill(1),Array(tot[1]).fill(0))))}">${Math.round(100*tot[0]/(tot[0]+tot[1]))}%</b><span>encerts en total</span></div><div class="kpi"><b>${pitjors.length}</b><span>caselles fluixes</span></div></div>
-  ${TEMES.map(T=>{const ls=T.lamines.map(l=>({l,p:resum(l),f:fluixos(l).length})).sort((a,b)=>(a.p??101)-(b.p??101));return `<section class="card sec"><h2>Tema ${T.tema}: on falles més</h2><p class="hint">Percentatge d'encerts dels 5 últims intents de cada casella.</p>${ls.map(o=>`<div class="srow"><div class="sn"><b>${esc(o.l.titol)}</b><div class="trk"><i style="width:${o.p??0}%;background:${col(o.p)}"></i></div></div><strong style="color:${col(o.p)}">${o.p==null?"–":o.p+"%"}</strong>${o.f?`<button class="btn s pet" data-rep="${o.l.id}">Repassa ${o.f}</button>`:o.p==null?`<button class="btn s pet" data-l="${o.l.id}" data-n="1">Comença</button>`:`<span class="pet okk">Bé</span>`}</div>`).join("")}</section>`}).join("")}
+  ${TEMES.map(T=>{const ls=T.lamines.map(l=>({l,p:resum(l),f:fluixos(l).length})).sort((a,b)=>(a.p??101)-(b.p??101));const g=progres(T),e=nE[T.tema]||0,pj=ls.find(o=>o.p!=null&&o.p<100);
+    return `<details class="card dtema" data-dt="${T.tema}" ${statOb.has(T.tema)?"open":""}><summary><span class="dcap"><h2>Tema ${T.tema} · ${esc(T.titol)}</h2><i class="fl" aria-hidden="true">›</i></span>
+      <span class="dres">${g.fetes?`<span class="trk"><i style="width:${100*g.prog}%"></i></span>`:""}<span class="dl">${g.fetes?`<span>${g.fetes} de ${g.L.length} làmines fetes</span>`:`<span class="hint">Encara no començat</span>`}${g.p==null?"":`<b style="color:${col(g.p)}">${g.p}% d'encerts</b>`}${e?`<b class="de">${e} error${e===1?"":"s"}</b>`:""}</span>${pj?`<span class="hint">On falles més: ${esc(pj.l.titol)} (${pj.p}%)</span>`:""}</span></summary><p class="hint">On falles més. Percentatge d'encerts dels 5 últims intents de cada casella.</p>${ls.map(o=>`<div class="srow"><div class="sn"><b>${esc(o.l.titol)}</b><div class="trk"><i style="width:${o.p??0}%;background:${col(o.p)}"></i></div></div><strong style="color:${col(o.p)}">${o.p==null?"–":o.p+"%"}</strong>${o.f?`<button class="btn s pet" data-rep="${o.l.id}">Repassa ${o.f}</button>`:o.p==null?`<button class="btn s pet" data-l="${o.l.id}" data-n="1">Comença</button>`:`<span class="pet okk">Bé</span>`}</div>`).join("")}</details>`}).join("")}
   ${pitjors.length?`<section class="card sec"><h2>Caselles que més falles</h2>${pitjors.slice(0,20).map(o=>`<div class="srow"><div class="sn"><b>${esc(o.x.t)}</b><span class="hint">${esc(o.x.cami||"")}. ${esc(o.l.titol)}</span></div><strong style="color:${col(o.p)}">${o.e} de ${o.h.length}</strong></div>`).join("")}<p class="hint">El número són les vegades que l'has fallada. Una casella deixa de ser fluixa quan l'encertes dues vegades seguides.</p></section>`:""}
   <button class="btn s" id="clr">${confirma?"Segur? Prem un altre cop per esborrar":"Esborra les estadístiques"}</button>`;
+  $$("[data-dt]").forEach(d=>d.ontoggle=()=>statOb[d.open?"add":"delete"](+d.dataset.dt));
   $("#clr").onclick=()=>{if(!confirma){confirma=true;vStats();return}confirma=false;store.clr=Date.now();store.runs=[];save();vStats()};
   lligaLams();
 }
