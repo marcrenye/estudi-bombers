@@ -136,7 +136,7 @@
      "Botes"
     ],
     [
-     "=EN 15614",
+     "=EN ISO 15384",
      "Vestit forestal"
     ],
     [
@@ -163,7 +163,8 @@
    ],
    "ordre": "Per número",
    "truc": "Tres xifres, foc estructural: 443 cap, 469 cos, 659 mans. Cinc xifres començant per 16, cascos lleugers: 71 forestal i 73 rescat.",
-   "trampa": "16471 i 16473 només canvien l'última xifra."
+   "trampa": "16471 i 16473 només canvien l'última xifra.",
+   "nota": "El manual diu EN 15614 per al vestit forestal, però la correcció oficial diu EN ISO 15384."
   },
   {
    "id": "20mul",
@@ -206,7 +207,7 @@
    "dibuix": "<svg viewBox=\"0 0 420 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"40\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#b71c1c\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"78\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">1</text><rect x=\"126\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#1f7fd0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"164\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">2</text><rect x=\"212\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#ef6c00\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"250\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">3</text><rect x=\"298\" y=\"14\" width=\"76\" height=\"104\" rx=\"6\" fill=\"#6d6466\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"336\" y=\"74\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"700\" fill=\"#fff\">4</text><g font-size=\"15\" font-weight=\"700\" fill=\"var(--ink)\"><text x=\"40\" y=\"142\">fora 🔥</text><text x=\"330\" y=\"142\">🧍 dins</text></g></svg>",
    "ordre": "De fora a dins",
    "truc": "Primer para el foc, després l'aigua, després la calor.",
-   "nota": "La norma EN 469 parla d'aquests 4 components. El vestit del Cos es descriu com a conjunt de 3 capes. El forestal (EN 15614) és d'una sola capa."
+   "nota": "La norma EN 469 parla d'aquests 4 components. El vestit del Cos es descriu com a conjunt de 3 capes. El forestal (EN ISO 15384) és d'una sola capa."
   },
   {
    "id": "20pes",

@@ -631,29 +631,34 @@
     ],
     [
      "=Lactant",
-     "De 0 a 12 mesos"
+     "Fins a 1 any"
     ],
     [
      "=Nen",
-     "D'1 any a la pubertat"
+     "D'1 a 12 anys"
+    ],
+    [
+     "=Adolescent",
+     "De 13 a 18 anys"
     ],
     [
      "=Adult",
-     "A partir de la pubertat"
+     "A partir dels 18 anys"
     ]
    ],
    "trampes": [
     "De 0 a 3 anys",
-    "A partir dels 18 anys"
+    "A partir de la pubertat"
    ],
    "ic": [
     "👶",
     "🍼",
     "🧒",
+    "🧑‍🎓",
     "🧑"
    ],
    "ordre": "De més petit a més gran",
-   "nota": "La pubertat, segons el manual, és cap als 12-14 anys."
+   "nota": "Edats segons la correcció oficial del manual. També és adult qui ho sembla al reanimador."
   },
   {
    "id": "28cad",
@@ -731,9 +736,14 @@
     [
      "=RCP entre anàlisis del DEA",
      "2 minuts"
+    ],
+    [
+     "=Compressions en un lactant",
+     "Encerclar el tòrax amb dos polzes"
     ]
    ],
    "trampes": [
+    "Amb els dos punys",
     "15:2",
     "60–80",
     "3–4 cm"
@@ -744,7 +754,8 @@
     "📏",
     "👶",
     "⏱️",
-    "⚡"
+    "⚡",
+    "🍼"
    ],
    "trampa": "Mentre es posen els pegats del DEA no s'aturen les compressions. Només es para quan analitza o descarrega."
   },
@@ -834,7 +845,7 @@
    ],
    "ordre": "En ordre d'actuació",
    "truc": "La gasa que toca la ferida no es treu mai: s'hi afegeixen capes, i es compten o es guarden.",
-   "trampa": "Elevar l'extremitat i comprimir l'artèria ja no són tècniques prioritàries. El torniquet va a 5 cm de la ferida, mai sobre una articulació, i amb l'hora apuntada."
+   "trampa": "Elevar l'extremitat i comprimir l'artèria ja no són tècniques prioritàries. El torniquet va 5-7 cm per sobre de la lesió (correcció oficial), mai sobre una articulació, i amb l'hora apuntada."
   },
   {
    "id": "28via",

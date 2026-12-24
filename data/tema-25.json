@@ -1,0 +1,1168 @@
+{
+ "tema": 25,
+ "titol": "Incendis forestals",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "25par",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Les parts d'un incendi",
+   "p": "9-10",
+   "tipus": "taula",
+   "cols": [
+    "Lletra",
+    "Part",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=A",
+     "Cap",
+     "La més ràpida i perillosa"
+    ],
+    [
+     "=B",
+     "Flanc esquerre",
+     "Velocitat moderada"
+    ],
+    [
+     "=C",
+     "Flanc dret",
+     "=Velocitat moderada"
+    ],
+    [
+     "=D",
+     "Cua",
+     "La menys activa"
+    ],
+    [
+     "=E",
+     "Eix de propagació",
+     "De l'inici fins a davant de tot"
+    ],
+    [
+     "=F",
+     "Focus secundari",
+     "El fan les brases que volen"
+    ]
+   ],
+   "trampes": [
+    "Perímetre",
+    "Centre",
+    "Mai s'ha de vigilar"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 424 210\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M60 20H150M140 12l12 8-12 8\" stroke=\"#1f5fbf\" stroke-width=\"4\" fill=\"none\"/><text x=\"162\" y=\"26\" font-size=\"16\" font-weight=\"700\" fill=\"var(--ink)\">vent</text><ellipse cx=\"190\" cy=\"115\" rx=\"135\" ry=\"62\" fill=\"#ffb74d\" fill-opacity=\".75\" stroke=\"#c62828\" stroke-width=\"4\"/><path d=\"M58 115H320\" stroke=\"#111\" stroke-width=\"3\" stroke-dasharray=\"7 6\"/><circle cx=\"58\" cy=\"115\" r=\"7\" fill=\"#111\"/><path transform=\"translate(318 100) scale(0.8)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(318 100) scale(0.4)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(326 122) scale(0.9)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(326 122) scale(0.45)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(316 146) scale(0.8)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(316 146) scale(0.4)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(384 78) scale(0.6)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(384 78) scale(0.3)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(392 140) scale(0.6)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(392 140) scale(0.3)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><circle cx=\"350\" cy=\"115\" r=\"14\" fill=\"#7a3db8\"/><text x=\"350\" y=\"121\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">A</text><circle cx=\"190\" cy=\"53\" r=\"14\" fill=\"#7a3db8\"/><text x=\"190\" y=\"59\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">B</text><circle cx=\"190\" cy=\"177\" r=\"14\" fill=\"#7a3db8\"/><text x=\"190\" y=\"183\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">C</text><circle cx=\"34\" cy=\"115\" r=\"14\" fill=\"#7a3db8\"/><text x=\"34\" y=\"121\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">D</text><circle cx=\"190\" cy=\"115\" r=\"14\" fill=\"#7a3db8\"/><text x=\"190\" y=\"121\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">E</text><circle cx=\"400\" cy=\"102\" r=\"14\" fill=\"#7a3db8\"/><text x=\"400\" y=\"108\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#fff\">F</text></svg>",
+   "ks": [
+    8,
+    2,
+    2,
+    1,
+    7,
+    3
+   ],
+   "truc": "Esquerre i dret, sempre mirant des de la cua cap al cap.",
+   "trampa": "Atacar el cap de cara és molt arriscat. Els flancs són el lloc habitual de l'atac directe."
+  },
+  {
+   "id": "25sec",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Els números dels sectors",
+   "p": "11",
+   "tipus": "arbre",
+   "arrel": "Mirant cap al cap",
+   "nodes": [
+    {
+     "t": "Flanc esquerre",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Sector 1"
+      },
+      {
+       "t": "Sector 3"
+      },
+      {
+       "t": "Sector 5"
+      }
+     ]
+    },
+    {
+     "t": "Flanc dret",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Sector 2"
+      },
+      {
+       "t": "Sector 4"
+      },
+      {
+       "t": "Sector 6"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Sector A",
+    "Sector 0"
+   ],
+   "truc": "eSquerre = Senars. Dret = parells.",
+   "trampa": "Als Estats Units fan servir lletres (divisions A, B, C) en sentit horari."
+  },
+  {
+   "id": "25ent",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Segons l'entorn",
+   "p": "12-13",
+   "tipus": "taula",
+   "cols": [
+    "Escena",
+    "Tipus",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Un camp de blat que crema",
+     "Agrícola",
+     "Molt ràpid i sensible al vent"
+    ],
+    [
+     "=Arbres que cremen",
+     "Forestal",
+     "Molta càrrega de combustible"
+    ],
+    [
+     "=Cases entre arbres",
+     "Interfície urbana forestal",
+     "Risc altíssim per a persones"
+    ],
+    [
+     "=Herba entre edificis",
+     "Vegetació urbana",
+     "Parcs, rieres i solars"
+    ]
+   ],
+   "trampes": [
+    "Industrial",
+    "Només crema de nit"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌾</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔥</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌲</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔥</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏡</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌲</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏙️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌿</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Interfície: doble feina, aturar el foc i protegir la gent."
+  },
+  {
+   "id": "25cap",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Segons què crema",
+   "p": "14-15",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Tipus",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=Flames sota terra",
+     "De subsòl",
+     "Lent, pot durar setmanes"
+    ],
+    [
+     "=Flames arran de terra",
+     "De superfície",
+     "El més habitual"
+    ],
+    [
+     "=Flames dalt dels arbres",
+     "De capçades",
+     "Ràpid i amb moltes brases"
+    ]
+   ],
+   "trampes": [
+    "D'arrel",
+    "D'interior"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"45\" y=\"70\" width=\"10\" height=\"50\" fill=\"#6d4c41\"/><circle cx=\"50\" cy=\"48\" r=\"28\" fill=\"#2e7d32\"/><rect x=\"135\" y=\"70\" width=\"10\" height=\"50\" fill=\"#6d4c41\"/><circle cx=\"140\" cy=\"48\" r=\"28\" fill=\"#2e7d32\"/><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path transform=\"translate(70 146) scale(0.7)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(70 146) scale(0.35)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(120 146) scale(0.7)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(120 146) scale(0.35)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"45\" y=\"70\" width=\"10\" height=\"50\" fill=\"#6d4c41\"/><circle cx=\"50\" cy=\"48\" r=\"28\" fill=\"#2e7d32\"/><rect x=\"135\" y=\"70\" width=\"10\" height=\"50\" fill=\"#6d4c41\"/><circle cx=\"140\" cy=\"48\" r=\"28\" fill=\"#2e7d32\"/><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path transform=\"translate(20 122) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(20 122) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(95 122) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(95 122) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(180 122) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(180 122) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"45\" y=\"70\" width=\"10\" height=\"50\" fill=\"#6d4c41\"/><circle cx=\"50\" cy=\"48\" r=\"28\" fill=\"#2e7d32\"/><rect x=\"135\" y=\"70\" width=\"10\" height=\"50\" fill=\"#6d4c41\"/><circle cx=\"140\" cy=\"48\" r=\"28\" fill=\"#2e7d32\"/><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path transform=\"translate(42 48) scale(1.2)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(42 48) scale(0.6)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(62 60) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(62 60) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(138 48) scale(1.3)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(138 48) scale(0.65)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(95 44) scale(0.9)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(95 44) scale(0.45)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Sota terra, arran de terra i a dalt."
+  },
+  {
+   "id": "25cpa",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Focs de capçades",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Què passa"
+   ],
+   "files": [
+    [
+     "=Antorxeig",
+     "Crema algun arbre solt"
+    ],
+    [
+     "=Passiu",
+     "Cremen alhora el terra i les capçades"
+    ],
+    [
+     "=Actiu",
+     "Salta de capçada en capçada pel seu compte"
+    ]
+   ],
+   "trampes": [
+    "Només crema el terra",
+    "S'apaga sol"
+   ],
+   "ks": [
+    10,
+    2,
+    8
+   ],
+   "ordre": "De menys a més perillós",
+   "truc": "Antorxa: un arbre. Passiu: va amb el terra. Actiu: va sol."
+  },
+  {
+   "id": "25fla",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Intensitat dels focs de superfície",
+   "p": "14-15",
+   "tipus": "taula",
+   "cols": [
+    "Intensitat",
+    "Flama",
+    "Què fa"
+   ],
+   "files": [
+    [
+     "=Baixa",
+     "Menys d'1 m",
+     "S'atura amb petits obstacles"
+    ],
+    [
+     "=Mitjana",
+     "Fins a 3 m",
+     "Pot saltar pistes"
+    ],
+    [
+     "=Alta",
+     "Més de 5 m",
+     "Salta carreteres"
+    ]
+   ],
+   "trampes": [
+    "Més de 20 m",
+    "Es queda quiet"
+   ],
+   "ks": [
+    1,
+    10,
+    8
+   ],
+   "ordre": "De menys a més",
+   "truc": "1, 3 i 5 metres.",
+   "trampa": "El manual no diu què passa entre 3 i 5 metres."
+  },
+  {
+   "id": "25mid",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Segons la mida",
+   "p": "6 · 16",
+   "tipus": "taula",
+   "cols": [
+    "Nom o dada",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Conat",
+     "Fins a 1 ha"
+    ],
+    [
+     "=Incendi forestal",
+     "Desenes o centenars d'ha"
+    ],
+    [
+     "=Gran incendi forestal (GIF)",
+     "Més de 500 ha"
+    ],
+    [
+     "=1 hectàrea",
+     "10.000 m²"
+    ],
+    [
+     "=Incendis de menys de 10 ha",
+     "99 %"
+    ],
+    [
+     "=Superfície cremada pels grans incendis",
+     "Més del 90 %"
+    ]
+   ],
+   "trampes": [
+    "100 ha",
+    "1.000 m²",
+    "50 %"
+   ],
+   "ks": [
+    1,
+    2,
+    8,
+    7,
+    0,
+    3
+   ],
+   "trampa": "És GIF també si supera la capacitat d'extinció, encara que no arribi a les 500 ha.",
+   "truc": "Paradoxa de l'extinció: com més bé apaguem, més combustible queda i pitjors són els que s'escapen."
+  },
+  {
+   "id": "25ha",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Càlculs amb hectàrees i flames",
+   "p": "16 · 23 · 39",
+   "tipus": "calcul",
+   "formules": [
+    "1 ha = 10.000 m²",
+    "Radi de la zona segura = 4 × alçada de la flama"
+   ],
+   "problemes": [
+    {
+     "k": "a",
+     "t": "De metres a hectàrees",
+     "v": {
+      "a": [
+       200,
+       300,
+       400,
+       500
+      ],
+      "b": [
+       100,
+       200,
+       250,
+       300
+      ]
+     },
+     "q": "Un camp cremat fa {a} m per {b} m. Quantes hectàrees són?",
+     "f": "a*b/10000",
+     "u": "ha",
+     "s": "{a} × {b} / 10.000 = {r} ha"
+    },
+    {
+     "k": "b",
+     "t": "D'hectàrees a metres quadrats",
+     "v": {
+      "h": [
+       3,
+       7,
+       12,
+       25
+      ]
+     },
+     "q": "S'han cremat {h} ha. Quants metres quadrats són?",
+     "f": "h*10000",
+     "u": "m²",
+     "s": "{h} × 10.000 = {r} m²"
+    },
+    {
+     "k": "c",
+     "t": "Zona segura",
+     "v": {
+      "f": [
+       2,
+       3,
+       5,
+       10,
+       15
+      ]
+     },
+     "q": "S'esperen flames de {f} m. Quin radi ha de tenir la zona segura?",
+     "f": "4*f",
+     "u": "m",
+     "s": "4 × {f} = {r} m"
+    }
+   ],
+   "truc": "Una hectàrea és un quadrat de 100 × 100 m, com un camp de futbol i mig."
+  },
+  {
+   "id": "25fit",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Fites de la història",
+   "p": "5 · 8",
+   "tipus": "taula",
+   "cols": [
+    "Any",
+    "Què passa"
+   ],
+   "files": [
+    [
+     "=1982",
+     "Neix el Cos de Bombers de la Generalitat"
+    ],
+    [
+     "=1986",
+     "Es creen les ADF, després de 65.000 ha"
+    ],
+    [
+     "=1994",
+     "Programa Foc Verd, després de 76.000 ha"
+    ],
+    [
+     "=1999",
+     "Neix el GRAF"
+    ],
+    [
+     "=2006",
+     "Es regula l'ús del foc com a eina"
+    ]
+   ],
+   "trampes": [
+    "Neix la UME",
+    "Es crea l'INFOCAT"
+   ],
+   "ordre": "Per any",
+   "ks": [
+    8,
+    1,
+    1,
+    2,
+    3
+   ],
+   "truc": "Cada estiu dolent en porta una: 86, ADF; 94, Foc Verd; 98, GRAF l'any següent.",
+   "trampa": "El GRAF neix l'1 de març de 1999, després del foc de la Catalunya Central de 1998."
+  },
+  {
+   "id": "25gen",
+   "bloc": "Conèixer l'incendi",
+   "titol": "Les 6 generacions d'incendis",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "Generació",
+    "Problema",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=1a (1950-1970)",
+     "Continuïtat del combustible",
+     "Tallafocs"
+    ],
+    [
+     "=2a (1970-1980)",
+     "Velocitat",
+     "Més recursos i més ràpids"
+    ],
+    [
+     "=3a (1980-2000)",
+     "Intensitat i focus secundaris",
+     "Anàlisi i foc tècnic"
+    ],
+    [
+     "=4a (2000-2010)",
+     "Interfície amb les cases",
+     "Defensa de nuclis habitats"
+    ],
+    [
+     "=5a (2010)",
+     "Molts incendis alhora",
+     "Coordinació entre territoris"
+    ],
+    [
+     "=6a (des de 2016)",
+     "Extrems i imprevisibles",
+     "Prevenció i resiliència"
+    ]
+   ],
+   "trampes": [
+    "Manca d'aigua",
+    "Sirenes"
+   ],
+   "ks": [
+    1,
+    0,
+    10,
+    2,
+    3,
+    8
+   ],
+   "ordre": "Per ordre en el temps",
+   "truc": "Continu, Corre, Crema fort, Cases, Coincideixen, Caos: sis C."
+  },
+  {
+   "id": "25pat",
+   "bloc": "Valorar",
+   "titol": "Què mou el foc: els patrons",
+   "p": "16-21",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Patró",
+    "Senyal"
+   ],
+   "files": [
+    [
+     "=Flames que pugen per un pendent",
+     "Topogràfic",
+     "Puja de dia i baixa de nit"
+    ],
+    [
+     "=Flames ajagudes per una fletxa blava",
+     "De vent",
+     "Allargat i ràpid"
+    ],
+    [
+     "=Una gran columna vertical en forma de bolet",
+     "Convectiu",
+     "Crea el seu propi temps"
+    ],
+    [
+     "=Núvol fosc amb un llamp",
+     "Amb tempesta",
+     "Vents que canvien de cop"
+    ]
+   ],
+   "trampes": [
+    "De sòl",
+    "Sempre baixa"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 150L170 20V150Z\" fill=\"#8d6e63\"/><path transform=\"translate(80 92) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(80 92) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(110 68) scale(1.2)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(110 68) scale(0.6)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path d=\"M40 84L110 30M98 30h14v13\" stroke=\"#111\" stroke-width=\"4\" fill=\"none\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path d=\"M10 40H80M10 60H60M68 32l14 8-14 8\" stroke=\"#1f5fbf\" stroke-width=\"5\" fill=\"none\"/><g transform=\"rotate(35 120 120)\"><path transform=\"translate(110 118) scale(1.6)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(110 118) scale(0.8)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></g><path transform=\"translate(182 122) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(182 122) scale(0.25)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path d=\"M80 100Q60 60 70 50Q40 40 66 22Q90 2 118 18Q160 20 140 46Q134 60 124 100Z\" fill=\"#90a4ae\"/><path transform=\"translate(85 122) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(85 122) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(102 122) scale(1.3)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(102 122) scale(0.65)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(120 122) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(120 122) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path d=\"M50 40q0-24 28-22q20-20 44 0q34-2 30 22z\" fill=\"#455a64\"/><path d=\"M104 42l-14 26h14l-10 26\" stroke=\"#fdd835\" stroke-width=\"6\" fill=\"none\"/><path transform=\"translate(150 122) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(150 122) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "Tres motors: terreny, vent i combustible. I una sorpresa: la tempesta."
+  },
+  {
+   "id": "25con",
+   "bloc": "Valorar",
+   "titol": "Núvols i vents perillosos",
+   "p": "18-20",
+   "tipus": "taula",
+   "cols": [
+    "Què passa",
+    "Què fa el vent"
+   ],
+   "files": [
+    [
+     "=Pirocúmul (indraft)",
+     "Aspira cap a la columna"
+    ],
+    [
+     "=Desplom de columna (downdraft)",
+     "Baixa de cop i s'escampa"
+    ],
+    [
+     "=Tempesta que s'està formant",
+     "Atreu el foc cap a ella"
+    ],
+    [
+     "=Tempesta que descarrega",
+     "Bufa cap a fora, en totes direccions"
+    ],
+    [
+     "=Vents de pendent, de dia",
+     "Pugen"
+    ],
+    [
+     "=Vents de pendent, de nit",
+     "Baixen"
+    ]
+   ],
+   "trampes": [
+    "No es mou l'aire",
+    "Gira sempre al nord"
+   ],
+   "ic": [
+    "🌋",
+    "⬇️",
+    "🧲",
+    "⛈️",
+    "☀️",
+    "🌙"
+   ],
+   "truc": "IN = cap a dins. DOWN = cap avall."
+  },
+  {
+   "id": "25fum",
+   "bloc": "Valorar",
+   "titol": "Llegir la columna: la forma",
+   "p": "21-22",
+   "tipus": "taula",
+   "cols": [
+    "Columna",
+    "Forma",
+    "Vol dir"
+   ],
+   "files": [
+    [
+     "=Fum recte cap amunt",
+     "Vertical",
+     "Poc vent"
+    ],
+    [
+     "=Fum tombat",
+     "Inclinada",
+     "Vent dominant i eix del foc"
+    ],
+    [
+     "=Fum tallat en dos trossos",
+     "Partida",
+     "Vents canviants o tempesta"
+    ]
+   ],
+   "trampes": [
+    "Rodona",
+    "Foc apagat"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path d=\"M48 100V18Q60 6 74 18V100Z\" fill=\"#90a4ae\"/><path transform=\"translate(60 122) scale(0.8)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(60 122) scale(0.4)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path d=\"M48 100L130 14L166 30L74 100Z\" fill=\"#90a4ae\"/><path transform=\"translate(60 122) scale(0.8)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(60 122) scale(0.4)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>",
+    "<svg viewBox=\"0 0 200 150\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M0 120h200v30H0z\" fill=\"#8d6e63\"/><path d=\"M48 100V60H76V100ZM90 46Q90 14 128 16Q164 20 156 44Q140 58 90 46Z\" fill=\"#90a4ae\"/><path transform=\"translate(60 122) scale(0.8)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(60 122) scale(0.4)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/></svg>"
+   ],
+   "disseny": "imatges"
+  },
+  {
+   "id": "25col",
+   "bloc": "Valorar",
+   "titol": "Llegir la columna: color i densitat",
+   "p": "21-22",
+   "tipus": "taula",
+   "cols": [
+    "Què es veu",
+    "Vol dir"
+   ],
+   "files": [
+    [
+     "=Blanca",
+     "Combustible verd o humit"
+    ],
+    [
+     "=Grisa",
+     "Humitat mitjana"
+    ],
+    [
+     "=Negra",
+     "Material sec, risc alt"
+    ],
+    [
+     "=Compacta",
+     "Foc intens"
+    ],
+    [
+     "=Difusa",
+     "Foc feble"
+    ],
+    [
+     "=Diverses columnes",
+     "Focus secundaris"
+    ]
+   ],
+   "trampes": [
+    "Foc extingit",
+    "Falta d'oxigen"
+   ],
+   "ic": [
+    "⚪",
+    "🔘",
+    "⚫",
+    "🧱",
+    "🌫️",
+    "🔥"
+   ],
+   "ordre": "De més humit a més sec, i després la densitat",
+   "truc": "Com més fosca, més seca."
+  },
+  {
+   "id": "25cps",
+   "bloc": "Valorar",
+   "titol": "El sistema CPS",
+   "p": "24-25",
+   "tipus": "taula",
+   "cols": [
+    "Factor",
+    "Suma 1 quan…"
+   ],
+   "files": [
+    [
+     "=Orientació",
+     "El combustible és calent, al sol"
+    ],
+    [
+     "=Pendent",
+     "El foc puja"
+    ],
+    [
+     "=Vent",
+     "Bufa a favor del foc"
+    ]
+   ],
+   "trampes": [
+    "El bosc és de pins",
+    "Plou"
+   ],
+   "ic": [
+    "☀️",
+    "⛰️",
+    "💨"
+   ],
+   "truc": "Pendent + vent + orientació = de 0 a 3.",
+   "trampa": "CPS: Campbell Prediction System, creat per Doug Campbell a finals dels anys 80."
+  },
+  {
+   "id": "25ali",
+   "bloc": "Valorar",
+   "titol": "L'alineació de forces",
+   "p": "25",
+   "tipus": "taula",
+   "cols": [
+    "Suma",
+    "Alineació"
+   ],
+   "files": [
+    [
+     "=0/3",
+     "Fora d'alineació"
+    ],
+    [
+     "=1/3",
+     "Poca alineació"
+    ],
+    [
+     "=2/3",
+     "Mitja alineació"
+    ],
+    [
+     "=3/3",
+     "Plena alineació"
+    ]
+   ],
+   "trampes": [
+    "Doble alineació",
+    "Sense valorar"
+   ],
+   "disseny": "escala",
+   "ks": [
+    1,
+    10,
+    2,
+    8
+   ],
+   "ordre": "De menys a més perill, de baix a dalt"
+  },
+  {
+   "id": "25exe",
+   "bloc": "Valorar",
+   "titol": "Calcula l'alineació",
+   "p": "24-25",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Suma"
+   ],
+   "files": [
+    [
+     "=Vessant sud a les 12 h, el foc puja i el vent hi va a favor",
+     "3/3"
+    ],
+    [
+     "=Vessant sud a les 12 h, el foc puja i no fa vent",
+     "2/3"
+    ],
+    [
+     "=Vessant nord i fred, el foc puja i el vent va en contra",
+     "1/3"
+    ],
+    [
+     "=Vessant fred, el foc baixa i el vent va en contra",
+     "0/3"
+    ]
+   ],
+   "trampes": [
+    "4/3"
+   ],
+   "ks": [
+    8,
+    2,
+    10,
+    1
+   ],
+   "truc": "Compta quants «sí»: calent? puja? vent a favor?",
+   "nota": "El primer i el tercer cas són del manual. Els altres, inventats (Ampliació)."
+  },
+  {
+   "id": "25pas",
+   "bloc": "Valorar",
+   "titol": "Els 5 passos per valorar",
+   "p": "25-27",
+   "tipus": "taula",
+   "cols": [
+    "Pas",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Identificar el tipus d'incendi"
+    ],
+    [
+     "=2",
+     "Calcular l'alineació actual"
+    ],
+    [
+     "=3",
+     "Buscar els punts de canvi"
+    ],
+    [
+     "=4",
+     "Dir si anirà a millor o a pitjor"
+    ],
+    [
+     "=5",
+     "Planificar on i quan actuar"
+    ]
+   ],
+   "trampes": [
+    "Demanar sempre avions",
+    "Encendre un contrafoc"
+   ],
+   "ordre": "En ordre",
+   "truc": "Què és, com està, on canvia, cap a on va i què fem."
+  },
+  {
+   "id": "25man",
+   "bloc": "Maniobres",
+   "titol": "Atac directe o indirecte",
+   "p": "27-32",
+   "tipus": "arbre",
+   "arrel": "Maniobres",
+   "nodes": [
+    {
+     "t": "Directe: a la flama",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "Línia d'aigua"
+      },
+      {
+       "t": "Eines manuals"
+      },
+      {
+       "t": "Mitjans aeris"
+      }
+     ]
+    },
+    {
+     "t": "Indirecte: al combustible",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Maquinària pesada"
+      },
+      {
+       "t": "Foc tècnic"
+      },
+      {
+       "t": "Retardants i escumes"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Evacuació",
+    "Tir vertical"
+   ],
+   "truc": "Directe, mulles o piques el foc. Indirecte, li treus el menjar."
+  },
+  {
+   "id": "25ein",
+   "bloc": "Maniobres",
+   "titol": "Eines i maniobres",
+   "p": "28-32",
+   "tipus": "taula",
+   "cols": [
+    "Maniobra",
+    "Clau"
+   ],
+   "files": [
+    [
+     "=Eines manuals",
+     "Flama de fins a 1 m i menys d'1 km/h"
+    ],
+    [
+     "=Línia de defensa",
+     "Treure-ho tot fins a sòl mineral"
+    ],
+    [
+     "=Mitjans aeris",
+     "Cal rematar per terra"
+    ],
+    [
+     "=Crema d'eixamplament",
+     "Crema entre un ancoratge i el foc"
+    ],
+    [
+     "=Contrafoc",
+     "Un front nou que va contra el foc"
+    ],
+    [
+     "=Retardants",
+     "Duren encara que s'evapori l'aigua"
+    ],
+    [
+     "=Escumes",
+     "Efecte curt, aïllen de l'oxigen"
+    ]
+   ],
+   "trampes": [
+    "Apaguen el foc sols",
+    "Flama de fins a 5 m"
+   ],
+   "ic": [
+    "⛏️",
+    "🛤️",
+    "🚁",
+    "🔥",
+    "⚔️",
+    "🧪",
+    "🫧"
+   ],
+   "trampa": "El foc tècnic només el fa personal format i amb el vistiplau del cap d'intervenció."
+  },
+  {
+   "id": "25eta",
+   "bloc": "Maniobres",
+   "titol": "Etapes i fases",
+   "p": "33-34",
+   "tipus": "taula",
+   "cols": [
+    "Moment",
+    "Etapa: què fan els bombers",
+    "Fase: com està el foc"
+   ],
+   "files": [
+    [
+     "=1",
+     "Atac",
+     "Actiu"
+    ],
+    [
+     "=2",
+     "=Atac",
+     "Estabilitzat"
+    ],
+    [
+     "=3",
+     "Remat",
+     "Controlat"
+    ],
+    [
+     "=4",
+     "Rereguarda",
+     "Extingit, al final"
+    ]
+   ],
+   "trampes": [
+    "Evacuació",
+    "Latent"
+   ],
+   "ks": [
+    8,
+    2,
+    10,
+    1
+   ],
+   "ordre": "En ordre",
+   "truc": "Fases: Actiu, Estabilitzat, Controlat i Extingit (A-E-C-E).",
+   "trampa": "Un remat dolent és la causa més habitual de les represes.",
+   "nota": "El manual diu que les etapes i les fases van en paral·lel; la correspondència exacta d'aquesta taula és orientativa."
+  },
+  {
+   "id": "25lac",
+   "bloc": "Seguretat",
+   "titol": "El protocol LACES",
+   "p": "38-39",
+   "tipus": "taula",
+   "cols": [
+    "Lletra",
+    "En anglès",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=L",
+     "Lookout",
+     "Guaita que vigila"
+    ],
+    [
+     "=A",
+     "Anchor point i Awareness",
+     "Ancoratge i consciència de situació"
+    ],
+    [
+     "=C",
+     "Communications",
+     "Ràdio clara i provada"
+    ],
+    [
+     "=E",
+     "Escape routes",
+     "Rutes per marxar"
+    ],
+    [
+     "=S",
+     "Safety zones",
+     "Zones on refugiar-se"
+    ]
+   ],
+   "trampes": [
+    "Ladder",
+    "Escales",
+    "Speed"
+   ],
+   "truc": "Mira, ancora't, parla, fuig i refugia't. En castellà, OACEL.",
+   "trampa": "Zona segura: un radi de 4 vegades l'alçada de la flama."
+  },
+  {
+   "id": "25atr",
+   "bloc": "Seguretat",
+   "titol": "Atrapament amb l'autobomba",
+   "p": "39-40",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Nom",
+    "Què es fa"
+   ],
+   "files": [
+    [
+     "=1",
+     "Prevenció",
+     "Provar finestres i ruixadors, i planificar rutes"
+    ],
+    [
+     "=2",
+     "El vehicle protegeix",
+     "Tots a la cabina, amb els ruixadors"
+    ],
+    [
+     "=3",
+     "Sortida del vehicle",
+     "Línies a l'ombra del camió i els baixos coberts"
+    ]
+   ],
+   "trampes": [
+    "Rescat aeri",
+    "Córrer davant del foc"
+   ],
+   "ks": [
+    1,
+    2,
+    8
+   ],
+   "dibuix": "<svg viewBox=\"0 0 424 190\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M20 30V170\" stroke=\"none\"/><path transform=\"translate(28 40) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(28 40) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(42 64) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(42 64) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(28 88) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(28 88) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(42 112) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(42 112) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(28 136) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(28 136) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path transform=\"translate(42 160) scale(1)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ff6d00\"/><path transform=\"translate(42 160) scale(0.5)\" d=\"M0 0C-14-12-6-22 0-34C3-24 14-20 10-8C8-2 4 0 0 0Z\" fill=\"#ffd600\"/><path d=\"M66 10V180\" stroke=\"#ff6d00\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/><g transform=\"translate(205 95) rotate(-37)\"><rect x=\"-80\" y=\"-28\" width=\"118\" height=\"56\" rx=\"6\" fill=\"#c62828\"/><rect x=\"42\" y=\"-28\" width=\"38\" height=\"56\" rx=\"8\" fill=\"#8e1b1b\"/><rect x=\"60\" y=\"-22\" width=\"14\" height=\"44\" rx=\"4\" fill=\"#bbdefb\"/></g><path d=\"M66 158L150 158\" stroke=\"none\"/><text x=\"300\" y=\"100\" font-size=\"17\" font-weight=\"700\" fill=\"var(--ink)\">ombra del foc</text><text x=\"78\" y=\"178\" font-size=\"17\" font-weight=\"700\" fill=\"var(--ink)\">front</text></svg>",
+   "ordre": "De menys a més greu",
+   "trampa": "La 3 només és si dins de la cabina ja no s'hi pot estar, o si el foc us sorprèn."
+  },
+  {
+   "id": "25atx",
+   "bloc": "Seguretat",
+   "titol": "Xifres de l'atrapament",
+   "p": "39",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Valor"
+   ],
+   "files": [
+    [
+     "=Angle del camió amb el front",
+     "45–60°"
+    ],
+    [
+     "=Mànega preparada",
+     "25 mm, amb pressió"
+    ],
+    [
+     "=Avís per ràdio",
+     "«Codi vermell»"
+    ],
+    [
+     "=On va la cabina",
+     "A l'ombra del foc"
+    ]
+   ],
+   "trampes": [
+    "90°",
+    "70 mm",
+    "«Ajuda»"
+   ],
+   "ic": [
+    "📐",
+    "🧵",
+    "📻",
+    "🚒"
+   ],
+   "nota": "El «codi vermell» és una correcció oficial del manual. A la situació 3 s'hi afegeix «dotacions atrapades en fase crítica»."
+  },
+  {
+   "id": "25ris",
+   "bloc": "Seguretat",
+   "titol": "Riscos i què s'hi fa",
+   "p": "35-36",
+   "tipus": "taula",
+   "cols": [
+    "Risc",
+    "Mesura"
+   ],
+   "files": [
+    [
+     "=Canvi brusc del foc",
+     "Vigilar la columna i aplicar LACES"
+    ],
+    [
+     "=Atrapament",
+     "Tenir sempre ruta de sortida"
+    ],
+    [
+     "=Arbres cremats",
+     "No quedar-se a sota"
+    ],
+    [
+     "=Calor i cansament",
+     "Relleus, aigua i vigilància mútua"
+    ],
+    [
+     "=Descàrregues aèries",
+     "Sortir de la seva trajectòria"
+    ]
+   ],
+   "trampes": [
+    "Treballar sol",
+    "Treure's el casc"
+   ],
+   "ic": [
+    "🌪️",
+    "🚧",
+    "🌲",
+    "🥵",
+    "🚁"
+   ]
+  }
+ ]
+}
