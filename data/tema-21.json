@@ -1,0 +1,493 @@
+{
+ "tema": 21,
+ "titol": "Protecció civil",
+ "icones": {},
+ "lamines": [
+  {
+   "id": "21cic",
+   "bloc": "Riscos i cicle",
+   "titol": "El cicle de l'emergència",
+   "p": "5-7",
+   "tipus": "taula",
+   "cols": [
+    "Fase",
+    "Nom",
+    "Exemple"
+   ],
+   "files": [
+    [
+     "=1",
+     "Reducció del risc",
+     "No construir en zona inundable"
+    ],
+    [
+     "=2",
+     "Preparació",
+     "Plans, simulacres i formació"
+    ],
+    [
+     "=3",
+     "Resposta",
+     "Rescat, evacuació i extinció"
+    ],
+    [
+     "=4",
+     "Recuperació",
+     "Reconstruir i aprendre'n"
+    ]
+   ],
+   "trampes": [
+    "Rendició",
+    "Fer vacances"
+   ],
+   "dibuix": "<svg viewBox=\"0 0 424 210\" font-family=\"Barlow,Arial,sans-serif\"><path d=\"M212 28A78 78 0 0 1 290 106\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"26\"/><path d=\"M290 106A78 78 0 0 1 212 184\" fill=\"none\" stroke=\"#b35300\" stroke-width=\"26\"/><path d=\"M212 184A78 78 0 0 1 134 106\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"26\"/><path d=\"M134 106A78 78 0 0 1 212 28\" fill=\"none\" stroke=\"#1f7a3d\" stroke-width=\"26\"/><text x=\"302\" y=\"46\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"800\" fill=\"var(--ink)\">1</text><text x=\"302\" y=\"186\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"800\" fill=\"var(--ink)\">2</text><text x=\"120\" y=\"186\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"800\" fill=\"var(--ink)\">3</text><text x=\"120\" y=\"46\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"800\" fill=\"var(--ink)\">4</text><path d=\"M204 90l16 16-16 16\" stroke=\"var(--ink)\" stroke-width=\"5\" fill=\"none\"/></svg>",
+   "ks": [
+    0,
+    2,
+    8,
+    1
+   ],
+   "ordre": "En ordre, i torna a començar",
+   "truc": "Evitar, preparar, actuar i refer.",
+   "nota": "La correcció oficial ha tret l'expressió «les 4R» del manual, però les fases són les mateixes."
+  },
+  {
+   "id": "21ris",
+   "bloc": "Riscos i cicle",
+   "titol": "Què fa un risc",
+   "p": "8-9",
+   "tipus": "taula",
+   "cols": [
+    "Factor",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=Perill",
+     "Probabilitat que passi, i amb quina força"
+    ],
+    [
+     "=Vulnerabilitat",
+     "Que l'element no ho resisteixi"
+    ],
+    [
+     "=Exposició",
+     "Quants hi ha en contacte, i quant temps"
+    ],
+    [
+     "=Si un dels tres és zero",
+     "No hi ha risc"
+    ]
+   ],
+   "trampes": [
+    "Cost del dany",
+    "Hi ha el doble de risc"
+   ],
+   "ic": [
+    "⚡",
+    "🏚️",
+    "👥",
+    "0️⃣"
+   ],
+   "truc": "Risc = Perill × Vulnerabilitat × Exposició: P-V-E.",
+   "trampa": "Un perill natural no es pot eliminar, però sí que es pot reduir la vulnerabilitat o l'exposició."
+  },
+  {
+   "id": "21cla",
+   "bloc": "Riscos i cicle",
+   "titol": "Classes de risc",
+   "p": "9-10",
+   "tipus": "arbre",
+   "arrel": "Riscos",
+   "nodes": [
+    {
+     "t": "Naturals",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "Inundació"
+      },
+      {
+       "t": "Terratrèmol"
+      },
+      {
+       "t": "Pandèmia"
+      }
+     ]
+    },
+    {
+     "t": "Tecnològics",
+     "fix": 1,
+     "k": 2,
+     "f": [
+      {
+       "t": "Accident químic"
+      },
+      {
+       "t": "Fallada elèctrica general"
+      },
+      {
+       "t": "Explosió industrial"
+      }
+     ]
+    },
+    {
+     "t": "Socials o antròpics",
+     "fix": 1,
+     "k": 3,
+     "f": [
+      {
+       "t": "Concert multitudinari"
+      },
+      {
+       "t": "Accident de trànsit col·lectiu"
+      },
+      {
+       "t": "Actes violents"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "Eclipsi",
+    "Loteria"
+   ],
+   "trampa": "La pandèmia és un risc natural: és biològica."
+  },
+  {
+   "id": "21aut",
+   "bloc": "Protecció civil",
+   "titol": "Qui mana a cada nivell",
+   "p": "13-16 · 29",
+   "tipus": "taula",
+   "cols": [
+    "Nivell",
+    "Autoritat",
+    "Centre o recurs"
+   ],
+   "files": [
+    [
+     "=Municipi",
+     "Alcalde",
+     "CECOPAL"
+    ],
+    [
+     "=Catalunya",
+     "Conseller d'Interior",
+     "CECAT"
+    ],
+    [
+     "=Estat",
+     "Ministre de l'Interior",
+     "UME"
+    ],
+    [
+     "=Europa",
+     "Mecanisme Europeu, de 2001",
+     "ERCC, a Brussel·les"
+    ]
+   ],
+   "trampes": [
+    "Governador civil",
+    "Bombers voluntaris"
+   ],
+   "ks": [
+    1,
+    10,
+    8,
+    0
+   ],
+   "ordre": "De més petit a més gran",
+   "truc": "CECOPAL: PAL de municiPAL. CECAT: CAT de Catalunya.",
+   "trampa": "Preguntes oficials: el CECAT és el centre superior de Catalunya, i els municipis són les entitats bàsiques de la protecció civil."
+  },
+  {
+   "id": "21llei",
+   "bloc": "Protecció civil",
+   "titol": "Lleis, dates i xifres",
+   "p": "13-21",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Resposta"
+   ],
+   "files": [
+    [
+     "=Llei de protecció civil de Catalunya",
+     "4/1997"
+    ],
+    [
+     "=Llei de bombers",
+     "5/1994"
+    ],
+    [
+     "=Llei estatal del Sistema Nacional",
+     "17/2015"
+    ],
+    [
+     "=Servei municipal obligatori a partir de",
+     "20.000 habitants"
+    ],
+    [
+     "=Aprovació del PROCICAT",
+     "1995"
+    ],
+    [
+     "=Revisió dels plans",
+     "Cada 4 anys, com a mínim"
+    ],
+    [
+     "=Sales de coordinació de Bombers",
+     "6 territorials i 1 central"
+    ]
+   ],
+   "trampes": [
+    "50.000 habitants",
+    "Cada 10 anys",
+    "2/2010"
+   ],
+   "ic": [
+    "📜",
+    "🚒",
+    "🇪🇸",
+    "🏘️",
+    "📋",
+    "🔄",
+    "🎧"
+   ],
+   "nota": "Aquest manual diu que el Cos es crea el 1986; el dels incendis forestals (tema 25) parla de 1982. Si t'ho pregunten, mira de quin tema és."
+  },
+  {
+   "id": "21pla",
+   "bloc": "Plans i grups",
+   "titol": "Quin pla és?",
+   "p": "19",
+   "tipus": "taula",
+   "cols": [
+    "Risc",
+    "Pla especial"
+   ],
+   "files": [
+    [
+     "=Bosc que crema",
+     "INFOCAT"
+    ],
+    [
+     "=Casa amb aigua",
+     "INUNCAT"
+    ],
+    [
+     "=Neu",
+     "NEUCAT"
+    ],
+    [
+     "=Vent fort",
+     "VENTCAT"
+    ],
+    [
+     "=La terra tremola",
+     "SISMICAT"
+    ],
+    [
+     "=Accident químic a la indústria",
+     "PLASEQCAT"
+    ],
+    [
+     "=Camió amb mercaderies perilloses",
+     "TRANSCAT"
+    ],
+    [
+     "=Petroli al mar",
+     "CAMCAT"
+    ],
+    [
+     "=Radiació",
+     "RADCAT"
+    ],
+    [
+     "=Accident d'avió",
+     "AEROCAT"
+    ],
+    [
+     "=Allau a la muntanya",
+     "ALLAUCAT"
+    ]
+   ],
+   "trampes": [
+    "PROCICAT",
+    "FERROCAT"
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌲</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔥</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏠</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">❄️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌨️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💨</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌳</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏚️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">📉</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏭</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">☣️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚛</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">☣️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🛢️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">☢️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⚠️</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">✈️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💥</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏔️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🎿</text></svg>"
+   ],
+   "disseny": "imatges",
+   "truc": "La primera part del nom és la pista: INcendis FOrestals, INUNdacions, NEU, VENT…",
+   "trampa": "El FERROCAT s'ha suprimit a la correcció oficial: el tren va pel PROCICAT. El PLASEQTA és el químic de Tarragona."
+  },
+  {
+   "id": "21tip",
+   "bloc": "Plans i grups",
+   "titol": "Tipus de plans",
+   "p": "19-20",
+   "tipus": "arbre",
+   "arrel": "Plans",
+   "nodes": [
+    {
+     "t": "Territorials: per a tot",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "PROCICAT"
+      },
+      {
+       "t": "PBEM municipal"
+      }
+     ]
+    },
+    {
+     "t": "Especials: un risc concret",
+     "fix": 1,
+     "k": 8,
+     "f": [
+      {
+       "t": "INFOCAT"
+      },
+      {
+       "t": "INUNCAT"
+      },
+      {
+       "t": "TRANSCAT"
+      }
+     ]
+    },
+    {
+     "t": "Autoprotecció: un lloc concret",
+     "fix": 1,
+     "k": 1,
+     "f": [
+      {
+       "t": "PAU d'un hospital"
+      },
+      {
+       "t": "PAU d'una fàbrica"
+      }
+     ]
+    }
+   ],
+   "trampes": [
+    "PAI",
+    "PLEGEM"
+   ],
+   "truc": "General, per risc o per edifici.",
+   "trampa": "Pregunta oficial: territorials, especials i d'autoprotecció. Al municipi, tots junts són el DUPROCIM."
+  },
+  {
+   "id": "21gru",
+   "bloc": "Plans i grups",
+   "titol": "Els grups actuants",
+   "p": "24-26",
+   "tipus": "taula",
+   "cols": [
+    "Grup",
+    "Qui el coordina",
+    "Què fa"
+   ],
+   "files": [
+    [
+     "=Intervenció",
+     "Bombers",
+     "Actua sobre el perill"
+    ],
+    [
+     "=Sanitari",
+     "SEM",
+     "Atén i trasllada ferits"
+    ],
+    [
+     "=Ordre",
+     "Mossos d'Esquadra",
+     "Accessos i evacuacions"
+    ],
+    [
+     "=Logístic",
+     "Protecció Civil",
+     "Refugis, menjar i material"
+    ],
+    [
+     "=Judicial",
+     "Poder judicial",
+     "Morts o delictes"
+    ]
+   ],
+   "trampes": [
+    "Creu Roja",
+    "ONCE"
+   ],
+   "ks": [
+    8,
+    1,
+    0,
+    2,
+    7
+   ],
+   "trampa": "Qui fa l'evacuació és el grup d'Ordre. Qui acull la gent és el Logístic. Coordina el CCA el cap del grup d'Intervenció, o el d'Ordre si és intencionat."
+  },
+  {
+   "id": "21pob",
+   "bloc": "Plans i grups",
+   "titol": "Protegir la població",
+   "p": "27-29",
+   "tipus": "taula",
+   "cols": [
+    "Mesura",
+    "Quan"
+   ],
+   "files": [
+    [
+     "=Confinament",
+     "Núvol tòxic, radiació o poc temps"
+    ],
+    [
+     "=Evacuació preventiva",
+     "Abans que el risc sigui imminent"
+    ],
+    [
+     "=Evacuació urgent",
+     "Situació crítica"
+    ],
+    [
+     "=Punt d'acollida",
+     "Per als evacuats"
+    ],
+    [
+     "=ES-Alert",
+     "Avís al mòbil"
+    ]
+   ],
+   "trampes": [
+    "Si fa sol",
+    "Per pagar menys"
+   ],
+   "ic": [
+    "🏠",
+    "🚶",
+    "🏃",
+    "⛺",
+    "📱"
+   ],
+   "trampa": "Quan evacues, la gent és més vulnerable: si no hi ha temps, millor confinar."
+  }
+ ]
+}
