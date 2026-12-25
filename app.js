@@ -323,3 +323,5 @@ function setSync(m){syncMsg=m;const w=sync.last?new Date(sync.last).toLocaleStri
     $$("button.tab").forEach(t=>t.onclick=()=>pestanya(t.dataset.v));setSync(syncMsg);pestanya("estudi");
   }catch(e){console.error(e);app.innerHTML=`<div class="card empty">No s'han pogut carregar les làmines. Torna a carregar la pàgina.</div>`}
 })();
+/* per al botó «Actualitza» (pwa.js) */
+window.fentExercici=()=>run!==null;

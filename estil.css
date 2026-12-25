@@ -148,7 +148,7 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .temac .tp{text-align:center;min-width:52px}.temac .tp small{display:block;font:500 13px/1.3 Barlow,system-ui,sans-serif;color:var(--mute)}
 .temac.buit{cursor:default;background:none;border-style:dashed}.temac.buit:hover{border-color:var(--line)}.temac.buit .tn{color:var(--mute)}
 @media(max-width:680px){.ordf>span{flex-basis:100%}.tria button{padding:9px 11px}}
-.brand svg{flex:none}.hdr-r{gap:8px!important}
+.brand{flex:none}.brand svg{flex:none}.hdr-r{gap:8px!important;flex:1;min-width:0}
 @media(display-mode:standalone){html,body{overscroll-behavior-y:contain}}
 .trucs{align-items:flex-start}.trucs>div{flex:1;min-width:0}.trucs h3{font-size:20px;margin:3px 0 8px}.trucs ul{margin:0;padding:0;list-style:none}.trucs li{padding:8px 0;border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}.trucs li:last-child{padding-bottom:0}
 .nerr{display:inline-block;min-width:22px;margin-left:7px;padding:0 6px;border-radius:11px;background:#ffd100;color:#1b1617;font-size:13px;line-height:22px}.nerr[hidden]{display:none}
@@ -170,3 +170,6 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .dl .hint{margin:0}.dtema:not([open]) .dres:not(:has(.trk)){margin-top:2px}.dtema>.hint{margin-bottom:8px}
 /* l·l: Barlow, amb el text en català, puja el punt sobre la primera l. Es desactiva a tot arreu; cal «*» perquè cada «font:» ho torna a activar */
 *,::before,::after{font-feature-settings:"locl" 0!important}
+/* botó per actualitzar l'aplicació */
+.actu{display:grid;place-items:center;flex:none;width:40px;height:34px;padding:0;color:#fff;background:none;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;cursor:pointer;position:relative}.actu::after{content:"";position:absolute;inset:-6px -3px}.actu[hidden]{display:none}.actu:hover{background:rgba(255,255,255,.15)}.actu.gira svg{animation:actu .8s linear infinite}@keyframes actu{to{transform:rotate(360deg)}}
+@media(max-width:480px){.brand{gap:6px!important}.brand h1{font-size:22px!important}.actu{width:34px;height:32px}a.estudi{padding:4px 9px!important}.hdr-r{gap:5px 6px!important}#ver{font-size:12px!important}}
