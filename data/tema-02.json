@@ -442,7 +442,7 @@
     ],
     [
      "=Triennis",
-     "Bàsica, per antiguitat",
+     "Bàsica",
      "Una quantitat cada 3 anys"
     ],
     [
@@ -452,7 +452,7 @@
     ],
     [
      "=Serveis extraordinaris",
-     "Complementària, fora de jornada",
+     "Complementària",
      "Hores de més"
     ],
     [
@@ -657,7 +657,14 @@
     [
      "=Interès particular",
      "Cal haver fet 5 anys de servei",
-     "No en té"
+     {
+      "t": "No",
+      "alt": [
+       "No en té",
+       "Cap",
+       "No reserva"
+      ]
+     }
     ],
     [
      "=Cura d'un fill o familiar",
@@ -672,12 +679,26 @@
     [
      "=Incompatibilitat",
      "De forma automàtica",
-     "No, ni compta per a triennis"
+     {
+      "t": "No",
+      "alt": [
+       "No en té",
+       "Cap",
+       "No reserva"
+      ]
+     }
     ],
     [
      "=Incentivada",
      "5 anys",
-     "No, i no pot treballar al sector públic"
+     {
+      "t": "No",
+      "alt": [
+       "No en té",
+       "Cap",
+       "No reserva"
+      ]
+     }
     ]
    ],
    "trampes": [
@@ -698,7 +719,7 @@
     "**Violència de gènere: 2 cobrant, 6 de reserva i fins a 18.** 6 × 3 = 18.",
     "**Incompatibilitat, automàtica i sense premi.** Ni reserva ni triennis."
    ],
-   "trampa": "(81/21) Cessament temporal, a petició seva i sense cobrar: excedència voluntària."
+   "trampa": "(81/21) Cessament temporal, a petició seva i sense cobrar: excedència voluntària. La incentivada i la d'incompatibilitat tampoc compten per a triennis. I amb la incentivada no pots treballar al sector públic."
   },
   {
    "id": "2exf",
@@ -890,7 +911,7 @@
     ],
     [
      "=Ser en un tribunal de selecció",
-     "Compatible, sense permís"
+     "Compatible"
     ],
     [
      "=Una segona feina",
@@ -1086,7 +1107,7 @@
     [
      "=Trasllat a la mateixa localitat",
      "=—",
-     "Sí, també",
+     "Sí",
      "=—"
     ],
     [
@@ -1105,7 +1126,7 @@
      "=Amonestació",
      "=—",
      "=—",
-     "Sí, només aquí"
+     "Sí"
     ]
    ],
    "trampes": [

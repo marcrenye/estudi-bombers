@@ -753,7 +753,7 @@
     ],
     [
      "=CareFlight",
-     "Funcional, d'Austràlia",
+     "Funcional",
      "No valora l'estat mental"
     ],
     [
@@ -796,7 +796,13 @@
    "files": [
     [
      "=Atemptat o tiroteig",
-     "Mossos d'Esquadra"
+     {
+      "t": "Mossos d'Esquadra",
+      "alt": [
+       "Mossos",
+       "Policia"
+      ]
+     }
     ],
     [
      "=Accident d'autobús",
@@ -804,11 +810,17 @@
     ],
     [
      "=Explosió intencionada",
-     "Mossos, també"
+     {
+      "t": "Mossos d'Esquadra",
+      "alt": [
+       "Mossos",
+       "Policia"
+      ]
+     }
     ],
     [
      "=Ensorrament accidental",
-     "Bombers, també"
+     "Bombers"
     ],
     [
      "=Atenció sanitària i evacuació",
@@ -902,7 +914,7 @@
     [
      "=2",
      "Tèbia",
-     "Primer, encara",
+     "Primer",
      "Accés restringit"
     ],
     [
