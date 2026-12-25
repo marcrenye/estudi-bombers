@@ -58,7 +58,8 @@ function igualEscrit(v,x){
 const igual=(v,x)=>!v?false:run.niv===3?igualEscrit(v,x):v===x.t;
 /* ---------- CORRECCIÓ: els germans iguals es poden posar en qualsevol ordre ---------- */
 const obert=x=>run.buits.has(x.id);
-const mena=x=>(x.t.match(/^(Subdirecció General|Direcció General|Secretaria General|Àrea|Unitats?|Divisió|Serveis?|Parcs)/)||[""])[0].replace("Unitats","Unitat").replace("Serveis","Servei");
+/* la pista «Àrea», «Unitat», «Servei»… només surt als organigrames del tema 7: en altres làmines donaria part de la resposta */
+const mena=x=>!(run?.l.tipus==="arbre"&&run.l.tema===7)?"":(x.t.match(/^(Subdirecció General|Direcció General|Secretaria General|Àrea|Unitats?|Divisió|Serveis?|Parcs)/)||[""])[0].replace("Unitats","Unitat").replace("Serveis","Servei");
 const forma=x=>(run.niv<2?x.pista||"":"")+(obert(x)?"?"+mena(x):"="+x.t)+"("+(x.f||[]).map(forma).sort().join(",")+")";
 function perms(a){if(a.length<2)return[a];return a.flatMap((x,i)=>perms([...a.slice(0,i),...a.slice(i+1)]).map(p=>[x,...p]))}
 function encaixa(S,T){ /* S: forats, T: respostes; retorna {n, m:[[forat,resposta,bé]]} */
@@ -229,7 +230,7 @@ function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
   app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p>${l.ordre?`<p class="hint ordre">↕ ${esc(l.ordre)}</p>`:""}</div></div>
   ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
-  ${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?trucs(l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${l.nota?`<p class="nota">${esc(l.nota)}</p>`:""}`;
+  ${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?trucs(l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${niv===0||fet?(l.nota?`<p class="nota">${esc(l.nota)}</p>`:""):l.abans?`<p class="nota">${esc(l.abans)}</p>`:""}`;
   $("#surt").onclick=()=>pestanya(vista);
   $$("[data-bo]").forEach(b=>b.onclick=()=>daBona(b.dataset.bo));
   if(niv===3&&!fet)$$("input.esc").forEach((i,k,a)=>{i.oninput=()=>{run.val[i.dataset.s]=i.value.trim();peu(true)};i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();(a[k+1]||$("#cor")).focus()}}});

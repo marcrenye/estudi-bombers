@@ -1222,7 +1222,8 @@
     "🚩",
     "🚙",
     "🚒"
-   ]
+   ],
+   "abans": "I: inspector · SI: sotsinspector · O: oficial · S: sergent · C: caporal · B1: bomber de primera"
   },
   {
    "id": "gco",
@@ -1281,7 +1282,8 @@
     "**Catalunya, territori i parc.** La Sala Central vigila tot el país; cada SCT, la seva zona; el cap de torn, el seu parc.",
     "**El rang també baixa.** I a la central, I-SI a la territorial i S-C-B1 al parc.",
     "**Superior, guàrdia i bàsica.** El nom del centre ja diu si és gran, mitjà o petit."
-   ]
+   ],
+   "abans": "I: inspector · SI: sotsinspector · S: sergent · C: caporal · B1: bomber de primera, només excepcionalment"
   },
   {
    "id": "sis",

@@ -686,7 +686,8 @@
     "**Autonomia = el que pots gastar ÷ el que gastes.** Com els quilòmetres d'un dipòsit.",
     "**Consum = el que ha baixat × litres ÷ minuts.**"
    ],
-   "nota": "Pi i Pf són la pressió inicial i la final."
+   "nota": "Pi i Pf són la pressió inicial i la final.",
+   "abans": "Pi i Pf són la pressió inicial i la final."
   },
   {
    "id": "20cal",

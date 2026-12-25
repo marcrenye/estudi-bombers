@@ -932,7 +932,8 @@
     "**Comprova-ho amb 3.** Propà, C₃H₈: 2 × 3 + 2 = 8. Propè, C₃H₆: 2 × 3 = 6.",
     "**-À senzill, -È doble.** Mira la terminació."
    ],
-   "nota": "La fórmula dels alquens és la de la correcció oficial. El guionet és opcional quan escrius."
+   "nota": "La fórmula dels alquens és la de la correcció oficial. El guionet és opcional quan escrius.",
+   "abans": "El guionet és opcional quan escrius."
   },
   {
    "id": "10alc",
@@ -1350,7 +1351,8 @@
     "**Escalfar o canviar d'estat? Mira si hi ha dues temperatures.** Si n'hi ha dues, Q = m · Ce · ΔT. Si es fon o bull, Q = m · L.",
     "**Fes-ho per trams.** De gel a vapor: escalfar gel, fondre, escalfar aigua i vaporitzar. Després, ho sumes tot.",
     "**1 litre de 20 a 100 °C, 80 kcal; fer-lo vapor, 540 més.** El vapor és el que s'endú la calor."
-   ]
+   ],
+   "abans": "Es fan servir 80 i 540, arrodonits. Amb 79,7 i 539 també es dona per bo."
   }
  ]
 }

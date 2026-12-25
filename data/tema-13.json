@@ -1246,7 +1246,8 @@
     "**Pressió per fondària: treu un zero.** 30 m són 3 bar.",
     "**Empenta: litres = quilos.** Un cos de 50 litres submergit rep 50 kgf cap amunt.",
     "**Absoluta: suma 1.** 7 bar al manòmetre són 8 d'absoluta."
-   ]
+   ],
+   "abans": "Es fa servir 1 atm = 1 bar i g = 10 m/s²."
   },
   {
    "id": "13c2",

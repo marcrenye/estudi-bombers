@@ -509,7 +509,8 @@
     "**Con, un terç del cilindre.** Caben tres cucurutxos dins d'una llauna.",
     "**Àrea al quadrat, volum al cub.** L'esfera porta r³ perquè és volum. El 4/3 només és seu."
    ],
-   "nota": "Les 3 primeres són àrees i les 3 últimes, volums. Escrivint, el número pi es pot posar com a «pi». 2·π·r és el perímetre del cercle."
+   "nota": "Les 3 primeres són àrees i les 3 últimes, volums. Escrivint, el número pi es pot posar com a «pi». 2·π·r és el perímetre del cercle.",
+   "abans": "Escrivint, el número pi es pot posar com a «pi»."
   },
   {
    "id": "9sct",
@@ -969,7 +970,8 @@
     "**1r balancí, 2n carretó, 3r pinces.** Tres imatges i ja tens el dibuix.",
     "**2n sempre guanya; 3r sempre perd.** L'avantatge és més gran que 1 al segon i més petit que 1 al tercer. Al primer, depèn."
    ],
-   "nota": "El triangle és el fulcre. F és la força que fem i R, la resistència."
+   "nota": "El triangle és el fulcre. F és la força que fem i R, la resistència.",
+   "abans": "El triangle és el fulcre. F és la força que fem i R, la resistència."
   },
   {
    "id": "9exe",
@@ -1464,7 +1466,8 @@
     "**Passa sempre a m/s.** Si et donen km/h, divideix entre 3,6 abans de fer res.",
     "**Caiguda: √(2 · g · h).** Des de 5 m, són uns 10 m/s: 2 × 9,8 × 5 = 98, i l'arrel és gairebé 10.",
     "**Dues energies: ½·m·v² i m·g·h.** La que es mou porta v; la que és a dalt porta h."
-   ]
+   ],
+   "abans": "Es fa servir g = 10 m/s². Són com els que han sortit de la 81/16 a la 81/25."
   },
   {
    "id": "9c3",

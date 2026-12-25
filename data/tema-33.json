@@ -399,7 +399,8 @@
     "**El mateix muntatge, 50 o 33.** Si la corda acaba al sostre, 2. Si acaba a la càrrega, 3: n'aprofites una més."
    ],
    "trampa": "Una politja fixa no estalvia força: només canvia la direcció.",
-   "nota": "Ampliació: el manual gairebé no ho explica, però ho pregunten molt als exàmens. Sense comptar el fregament."
+   "nota": "Ampliació: el manual gairebé no ho explica, però ho pregunten molt als exàmens. Sense comptar el fregament.",
+   "abans": "Sense comptar el fregament."
   },
   {
    "id": "33reg",
@@ -569,7 +570,8 @@
     "**Exemple: 120 kg amb avantatge 3.** 40 kg de força, i 15 m de corda per pujar-lo 5 m.",
     "**Sostre d'una fixa, × 2.**"
    ],
-   "nota": "Sense comptar el fregament."
+   "nota": "Sense comptar el fregament.",
+   "abans": "Sense comptar el fregament."
   },
   {
    "id": "33asc",
