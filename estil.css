@@ -150,7 +150,7 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 @media(max-width:680px){.ordf>span{flex-basis:100%}.tria button{padding:9px 11px}}
 .brand svg{flex:none}.hdr-r{gap:8px!important}
 @media(display-mode:standalone){html,body{overscroll-behavior-y:contain}}
-.trucs{align-items:flex-start}.trucs h3{font-size:20px;margin:3px 0 8px}.trucs ul{margin:0;padding:0;list-style:none}.trucs li{padding:8px 0;border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}.trucs li:last-child{padding-bottom:0}
+.trucs{align-items:flex-start}.trucs>div{flex:1;min-width:0}.trucs h3{font-size:20px;margin:3px 0 8px}.trucs ul{margin:0;padding:0;list-style:none}.trucs li{padding:8px 0;border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}.trucs li:last-child{padding-bottom:0}
 .nerr{display:inline-block;min-width:22px;margin-left:7px;padding:0 6px;border-radius:11px;background:#ffd100;color:#1b1617;font-size:13px;line-height:22px}.nerr[hidden]{display:none}
 .errl{margin-bottom:12px}.errl ul{list-style:none;margin:10px 0 14px;padding:0}.errl li{display:flex;flex-direction:column;gap:2px;padding:9px 0;border-top:1px solid var(--line);line-height:1.35}.errl li small{color:var(--mute);font-size:14px}.errl li b{color:var(--ok);font-weight:600}.errl .teva{font-size:15px;color:var(--ko)}.errl .acc .btn{flex:1}
 .ptema{display:flex;align-items:center;gap:20px;margin-bottom:20px}.pt{flex:1;min-width:0}.ptl{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}.ptl span{margin-left:auto;color:var(--mute)}.ptema .trk{height:12px;border-radius:6px;margin:8px 0 0}.ptema .trk i{background:var(--red);border-radius:6px;transition:width .3s}
@@ -168,3 +168,5 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .dres{display:block;margin-top:8px}.dtema[open] .dres{display:none}.dres .trk{display:block;height:9px;margin:0 0 8px}.dres .trk i{background:var(--red)}.dl{display:flex;flex-wrap:wrap;gap:4px 16px}.dl b{font-weight:600}.dl .de{color:var(--ko)}.dres .hint{display:block;margin-top:4px}.dtema[open] summary{margin-bottom:8px}
 .dtema:last-of-type{margin-bottom:20px}
 .dl .hint{margin:0}.dtema:not([open]) .dres:not(:has(.trk)){margin-top:2px}.dtema>.hint{margin-bottom:8px}
+/* l·l: Barlow, amb el text en català, puja el punt sobre la primera l. Es desactiva a tot arreu; cal «*» perquè cada «font:» ho torna a activar */
+*,::before,::after{font-feature-settings:"locl" 0!important}
