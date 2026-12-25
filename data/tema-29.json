@@ -556,7 +556,14 @@
     [
      "=Noi que camina, amb dolor al braç",
      "Verd",
-     "Pot caminar"
+     {
+      "t": "Pot caminar",
+      "alt": [
+       "Camina",
+       "Camina sol",
+       "Camina; se'n fa seguiment"
+      ]
+     }
     ],
     [
      "=Dona que no respira ni amb la via oberta",
@@ -566,7 +573,14 @@
     [
      "=Nen que camina, amb cremada a la cara",
      "Verd",
-     "Camina; se'n fa seguiment"
+     {
+      "t": "Pot caminar",
+      "alt": [
+       "Camina",
+       "Camina sol",
+       "Camina; se'n fa seguiment"
+      ]
+     }
     ],
     [
      "=Home que no respon, 28 rpm i pols",
@@ -598,7 +612,7 @@
     "**28 és menys de 30.** No et facis un embolic: continua amb la pregunta següent.",
     "**Parla i no té pols al canell: vermell.** El pols pesa més que la conversa."
    ],
-   "trampa": "28 respiracions són normals per al START: el que el fa vermell és que no respon."
+   "trampa": "28 respiracions són normals per al START: el que el fa vermell és que no respon. El nen cremat és verd perquè camina, però amb observació: la cremada es valora després i, com que és un menor, cal seguiment mèdic."
   },
   {
    "id": "29ca2",
