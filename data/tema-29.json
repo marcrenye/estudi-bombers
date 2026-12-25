@@ -104,7 +104,7 @@
    ],
    "files": [
     [
-     "=Un autocar accidentat",
+     "=Un autocar ple, accidentat",
      "Transport col·lectiu",
      "Pineda de Mar, 2024"
     ],
@@ -124,7 +124,7 @@
      "Riu Francolí, 2019"
     ],
     [
-     "=Un vehicle contra vianants",
+     "=Manilles i cinta de la policia",
      "Il·lícit penal",
      "La Rambla, 2017"
     ]
@@ -134,18 +134,19 @@
     "Girona, 1999"
    ],
    "img": [
-    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚌</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💥</text></svg>",
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><path d=\"M4 84H196V92a14 14 0 0 1-14 14H18a14 14 0 0 1-14-14z\" fill=\"#78909c\"/><path d=\"M14 95H186\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"14 9\"/><path d=\"M168 22H190V84H168z\" fill=\"#8d6e63\" stroke=\"#5d4037\" stroke-width=\"2\"/><path d=\"M168 38H190M168 53H190M168 69H190M179 22V38M175 38V53M183 53V69M176 69V84\" stroke=\"#5d4037\" stroke-width=\"2\"/><path d=\"M152 26l5 12 12-9-3 14 14 1-11 9 11 9-14 1 3 14-12-9-5 12-5-12-10 6 3-12-12-3 10-7-9-9 13 0z\" fill=\"#ff7043\" stroke=\"#ffd54f\" stroke-width=\"3\"/><g transform=\"translate(12 27)\"><rect width=\"134\" height=\"46\" rx=\"8\" fill=\"#1e63c4\"/><rect y=\"33\" width=\"134\" height=\"5\" fill=\"#fdd835\"/><rect x=\"6\" y=\"8\" width=\"17\" height=\"19\" rx=\"3\" fill=\"#fff\"/><circle cx=\"14.5\" cy=\"17\" r=\"4.5\" fill=\"#5d4037\"/><path d=\"M8 27a6.5 6 0 0 1 13 0z\" fill=\"#5d4037\"/><rect x=\"27\" y=\"8\" width=\"17\" height=\"19\" rx=\"3\" fill=\"#fff\"/><circle cx=\"35.5\" cy=\"17\" r=\"4.5\" fill=\"#5d4037\"/><path d=\"M29 27a6.5 6 0 0 1 13 0z\" fill=\"#5d4037\"/><rect x=\"48\" y=\"8\" width=\"17\" height=\"19\" rx=\"3\" fill=\"#fff\"/><circle cx=\"56.5\" cy=\"17\" r=\"4.5\" fill=\"#5d4037\"/><path d=\"M50 27a6.5 6 0 0 1 13 0z\" fill=\"#5d4037\"/><rect x=\"69\" y=\"8\" width=\"17\" height=\"19\" rx=\"3\" fill=\"#fff\"/><circle cx=\"77.5\" cy=\"17\" r=\"4.5\" fill=\"#5d4037\"/><path d=\"M71 27a6.5 6 0 0 1 13 0z\" fill=\"#5d4037\"/><rect x=\"90\" y=\"8\" width=\"17\" height=\"19\" rx=\"3\" fill=\"#fff\"/><circle cx=\"98.5\" cy=\"17\" r=\"4.5\" fill=\"#5d4037\"/><path d=\"M92 27a6.5 6 0 0 1 13 0z\" fill=\"#5d4037\"/><path d=\"M112 8h14a5 5 0 0 1 5 5v14h-19z\" fill=\"#cfe8fc\"/><path d=\"M131 40l-7-6 1 8z\" fill=\"#fff\"/><circle cx=\"28\" cy=\"47\" r=\"10\" fill=\"#212121\"/><circle cx=\"28\" cy=\"47\" r=\"4\" fill=\"#bdbdbd\"/><circle cx=\"106\" cy=\"47\" r=\"10\" fill=\"#212121\"/><circle cx=\"106\" cy=\"47\" r=\"4\" fill=\"#bdbdbd\"/></g></svg>",
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🎉</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">👥</text></svg>",
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏭</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🔥</text></svg>",
     "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🌊</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏚️</text></svg>",
-    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚐</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚷</text></svg>"
+    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><g transform=\"translate(62 40) rotate(60)\"><circle r=\"21\" fill=\"none\" stroke=\"#455a64\" stroke-width=\"8\"/><circle r=\"21\" fill=\"none\" stroke=\"#90a4ae\" stroke-width=\"3\"/><rect x=\"-10\" y=\"-31\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#455a64\"/><circle cy=\"-24\" r=\"2.6\" fill=\"#dfe7ef\"/></g><g transform=\"translate(138 40) rotate(-60)\"><circle r=\"21\" fill=\"none\" stroke=\"#455a64\" stroke-width=\"8\"/><circle r=\"21\" fill=\"none\" stroke=\"#90a4ae\" stroke-width=\"3\"/><rect x=\"-10\" y=\"-31\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#455a64\"/><circle cy=\"-24\" r=\"2.6\" fill=\"#dfe7ef\"/></g><ellipse cx=\"91\" cy=\"29\" rx=\"7\" ry=\"4.5\" fill=\"none\" stroke=\"#455a64\" stroke-width=\"3.5\"/><ellipse cx=\"100\" cy=\"30\" rx=\"7\" ry=\"4.5\" fill=\"none\" stroke=\"#455a64\" stroke-width=\"3.5\"/><ellipse cx=\"109\" cy=\"29\" rx=\"7\" ry=\"4.5\" fill=\"none\" stroke=\"#455a64\" stroke-width=\"3.5\"/><rect x=\"4\" y=\"78\" width=\"192\" height=\"22\" fill=\"#fdd835\"/><path d=\"M12 100l12-22h11l-12 22z\" fill=\"#1b1617\"/><path d=\"M34 100l12-22h11l-12 22z\" fill=\"#1b1617\"/><path d=\"M152 100l12-22h11l-12 22z\" fill=\"#1b1617\"/><path d=\"M174 100l12-22h11l-12 22z\" fill=\"#1b1617\"/><text x=\"100\" y=\"95.5\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1617\">POLICIA</text></svg>"
    ],
    "disseny": "imatges",
    "trampa": "En l'il·lícit penal mana la policia i els bombers no hi entren sense autorització.",
    "truc": [
-    "**Autocar, festa, fàbrica, riuada i furgoneta.** Cinc imatges i cinc tipus.",
-    "**Il·lícit penal = algú ho ha volgut.** La Rambla, 2017.",
-    "**Madrid Arena, concert; Badalona, nau que crema; Francolí, riu.**"
+    "**Autocar, festa, fàbrica, riuada i manilles.** Cinc imatges i cinc tipus.",
+    "**Transport = accident.** Ningú no ho volia. A Pineda de Mar, el 2024, va ser un autocar.",
+    "**Il·lícit penal = algú ho ha volgut.** Per això hi ha manilles. A la Rambla, el 2017, va ser un atemptat.",
+    "**Madrid Arena, festa; Badalona, nau que crema; Francolí, riu.**"
    ]
   },
   {
