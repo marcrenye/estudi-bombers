@@ -188,7 +188,7 @@ function casella(x){
   const v=run.val[x.id]||"",r=run.fet&&run.fet.get(x.id),m=mena(x);
   if(r)return `<div class="forat ${r.ok?"ok":"ko"}" style="--c:${COL[r.x.c]}">${r.ok?ic(r.x.t):""}<span class="mk" aria-hidden="true">${r.ok?"✓":"✗"}</span><span>${r.ok?esc(r.x.t):`${v?`<s>${esc(v)}</s>`:"<em>Buida</em>"}<b>${esc(r.x.t)}</b>${v&&run.niv===3?`<button class="lnk" data-bo="${x.id}">La meva era bona</button>`:""}`}</span>${r.x.val?`<small class="val">${esc(r.x.val)}</small>`:""}</div>`;
   if(run.niv===3)return `<input class="forat esc" data-s="${x.id}" value="${esc(v)}" placeholder="${m?m+"…":""}" aria-label="${esc(x.cami||"Casella")}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
-  return `<button class="forat ${v?"ple":""}" data-s="${x.id}" aria-label="${v?esc(v):"Casella buida"}">${v?ic(v)+`<span>${esc(v)}</span>`:`<span class="ph">${m}</span>`}</button>`;
+  return `<button class="forat ${v?"ple":""}" data-s="${x.id}" aria-label="${v?esc(v):"Casella buida"}${x.cami&&run.l.disseny==="esquema"?": "+esc(x.cami):""}">${v?ic(v)+`<span>${esc(v)}</span>`:`<span class="ph">${m}</span>`}</button>`;
 }
 /* Pista: capçalera de grup (o pregunta) a sobre de la casella; als nivells sense ajuda només surt un cop corregit */
 /* Trucs per recordar: cada un és «**la regla.** com funciona» */
@@ -206,8 +206,11 @@ function barres(l){const v=run.niv===0||run.fet,n=t=>parseFloat(t.replace(",",".
 /* Galeria: es veu la imatge i s'ha de dir què és. Una imatge és un fitxer o un SVG escrit a les dades */
 const imatge=(v,alt)=>v.startsWith("<")?`<div class="im" role="img" aria-label="${esc(alt)}">${v}</div>`:`<div class="im"><img src="${v}" alt="${esc(alt)}" draggable="false"></div>`;
 const galeria=l=>`<div class="galeria g${l.cols.length}">${l.cel.map((f,i)=>`<section>${imatge(l.img[i],f[0].t)}${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</section>`).join("")}</div>`;
+/* Esquema: cada resposta es deixa al seu lloc del dibuix. A les dades, «esq» porta les caixes [x%, y px, ample%, color], les línies i els sí/no */
+const esquema=l=>`<div class="esquema" style="height:${l.esq.h}px;--alt:${l.esq.alt}px"><svg viewBox="0 0 100 ${l.esq.h}" preserveAspectRatio="none" aria-hidden="true"><path d="${l.esq.lin}"/></svg>${l.esq.et.map(([x,y,t])=>`<span class="et" style="left:${x}%;top:${y}px" aria-hidden="true">${esc(t)}</span>`).join("")}${l.cel.map((f,i)=>{const[x,y,w,c]=l.esq.caixes[i];return `<div class="cx" style="left:${x}%;top:${y}px;width:${w}%;--cx:${c};--tx:${c==="#fbc02d"?"#111":"#fff"}">${casella(f[1])}</div>`}).join("")}</div>`;
 function tauler(l){
   if(l.tipus==="calcul")return calculs(l);
+  if(l.disseny==="esquema")return esquema(l);
   if(l.disseny==="barres")return barres(l);
   if(l.disseny==="imatges")return galeria(l);
   if(l.tipus==="arbre")return `<div class="arrel">${ic(l.arrel)}<span>${esc(l.arrel)}</span></div>${arbre(l.nodes,0)}`;

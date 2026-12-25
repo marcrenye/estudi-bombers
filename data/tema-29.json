@@ -156,61 +156,100 @@
    "p": "9-10",
    "tipus": "taula",
    "cols": [
-    "Pregunta",
-    "Si la resposta és…",
-    "Color"
+    "On",
+    "Casella"
    ],
    "files": [
     [
-     "=1. Camina?",
-     "Sí",
+     "=1a pregunta",
+     {
+      "t": "Camina?",
+      "alt": [
+       "Pot caminar?"
+      ]
+     }
+    ],
+    [
+     "=Si camina",
      "Verd"
     ],
     [
-     "=2. Respira després d'obrir la via?",
-     "No, encara no",
+     "=2a pregunta",
+     "Respira?"
+    ],
+    [
+     "=Si no respira, què fem",
+     {
+      "t": "Obrir via",
+      "alt": [
+       "Obrir la via aèria",
+       "Obrir la via",
+       "Obrir via aèria"
+      ]
+     }
+    ],
+    [
+     "=Si respira en obrir la via",
+     "Vermell"
+    ],
+    [
+     "=Si no respira ni amb la via oberta",
      "Negre"
     ],
     [
-     "=2. Respira després d'obrir la via? ",
-     "Sí, ara sí",
+     "=3a pregunta",
+     {
+      "t": "Més de 30 rpm?",
+      "alt": [
+       "Respira a més de 30?",
+       "Més de 30?",
+       "Més de 30 respiracions?",
+       "Més de 30 respiracions per minut?"
+      ]
+     }
+    ],
+    [
+     "=Si respira a més de 30",
      "Vermell"
     ],
     [
-     "=3. Respira a més de 30?",
-     "Sí, molt ràpid",
+     "=4a pregunta",
+     {
+      "t": "Pols radial?",
+      "alt": [
+       "Té pols radial?",
+       "Té pols?"
+      ]
+     }
+    ],
+    [
+     "=Si no té pols radial",
      "Vermell"
     ],
     [
-     "=4. Té pols radial?",
-     "No en té",
+     "=5a pregunta",
+     {
+      "t": "Obeeix ordres?",
+      "alt": [
+       "Obeeix?"
+      ]
+     }
+    ],
+    [
+     "=Si no obeeix ordres",
      "Vermell"
     ],
     [
-     "=5. Obeeix ordres?",
-     "No, està confús",
-     "Vermell"
-    ],
-    [
-     "=5. Obeeix ordres? ",
-     "Sí, les segueix",
+     "=Si ho passa tot",
      "Groc"
     ]
    ],
    "trampes": [
     "Blau",
-    "Blanc"
+    "Blanc",
+    "Parla?",
+    "Té febre?"
    ],
-   "ks": [
-    1,
-    7,
-    8,
-    8,
-    8,
-    8,
-    10
-   ],
-   "dibuix": "<svg viewBox=\"0 0 424 306\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"8\" y=\"6\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"29\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Camina?</text><path d=\"M148 23H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"18\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><rect x=\"198\" y=\"6\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#1f7a3d\"/><text x=\"244.0\" y=\"29\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERD</text><path d=\"M78 40V58\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"54\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"8\" y=\"58\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"81\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Respira?</text><path d=\"M78 92V110\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"106\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><rect x=\"8\" y=\"110\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"133\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Més de 30 rpm?</text><path d=\"M148 127H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"122\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><rect x=\"198\" y=\"110\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#c62828\"/><text x=\"244.0\" y=\"133\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERMELL</text><path d=\"M78 144V162\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"158\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"8\" y=\"162\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"185\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Pols radial?</text><path d=\"M148 179H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"174\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"198\" y=\"162\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#c62828\"/><text x=\"244.0\" y=\"185\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERMELL</text><path d=\"M78 196V214\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"210\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><rect x=\"8\" y=\"214\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#455a75\"/><text x=\"78.0\" y=\"237\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Obeeix ordres?</text><path d=\"M148 231H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"226\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"198\" y=\"214\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#c62828\"/><text x=\"244.0\" y=\"237\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERMELL</text><path d=\"M78 248V266\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"86\" y=\"262\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><path d=\"M148 75H196\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"160\" y=\"70\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"198\" y=\"58\" width=\"92\" height=\"34\" rx=\"7\" fill=\"#1f5fbf\"/><text x=\"244.0\" y=\"81\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">Obrir via</text><path d=\"M290 75H322V50H330M322 75V98H330\" stroke=\"var(--ink)\" stroke-width=\"3\" fill=\"none\"/><text x=\"0\" y=\"0\" font-size=\"14\" font-weight=\"700\" fill=\"var(--ink)\"></text><text x=\"333\" y=\"40\" font-size=\"0\"></text><rect x=\"330\" y=\"33\" width=\"88\" height=\"34\" rx=\"7\" fill=\"#c62828\"/><text x=\"374.0\" y=\"56\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">VERMELL</text><rect x=\"330\" y=\"81\" width=\"88\" height=\"34\" rx=\"7\" fill=\"#111\"/><text x=\"374.0\" y=\"104\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#fff\">NEGRE</text><text x=\"300\" y=\"46\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">sí</text><text x=\"298\" y=\"110\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ink)\">no</text><rect x=\"8\" y=\"266\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#fbc02d\"/><text x=\"78.0\" y=\"289\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#111\">GROC</text></svg>",
    "ordre": "En l'ordre en què es pregunta",
    "truc": [
     "**Camina, Respira, Pols i Cap.** Sempre en aquest ordre i t'atures a la primera que falla.",
@@ -218,7 +257,170 @@
     "**Verd, camina; negre, no respira ni amb la via oberta.** Són els dos més fàcils: decideix-los primer.",
     "**Groc, el que ho passa tot però no camina.**"
    ],
-   "trampa": "Només es dona el groc quan ha passat totes les preguntes."
+   "trampa": "Només es dona el groc quan ha passat totes les preguntes.",
+   "idf": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+   ],
+   "disseny": "esquema",
+   "esq": {
+    "h": 454,
+    "alt": 54,
+    "caixes": [
+     [
+      0,
+      0,
+      39,
+      "#455a75"
+     ],
+     [
+      48,
+      0,
+      22,
+      "#1f7a3d"
+     ],
+     [
+      0,
+      80,
+      39,
+      "#455a75"
+     ],
+     [
+      48,
+      80,
+      22,
+      "#1f5fbf"
+     ],
+     [
+      78,
+      48.0,
+      22,
+      "#c62828"
+     ],
+     [
+      78,
+      112.0,
+      22,
+      "#111"
+     ],
+     [
+      0,
+      160,
+      39,
+      "#455a75"
+     ],
+     [
+      48,
+      160,
+      22,
+      "#c62828"
+     ],
+     [
+      0,
+      240,
+      39,
+      "#455a75"
+     ],
+     [
+      48,
+      240,
+      22,
+      "#c62828"
+     ],
+     [
+      0,
+      320,
+      39,
+      "#455a75"
+     ],
+     [
+      48,
+      320,
+      22,
+      "#c62828"
+     ],
+     [
+      0,
+      400,
+      39,
+      "#fbc02d"
+     ]
+    ],
+    "lin": "M19.5 27.0V107.0M19.5 107.0V187.0M19.5 187.0V267.0M19.5 267.0V347.0M19.5 347.0V427.0M39 27.0H48M39 107.0H48M39 187.0H48M39 267.0H48M39 347.0H48M70 107.0H74M78 75.0H74V139.0H78",
+    "et": [
+     [
+      23,
+      67.0,
+      "no"
+     ],
+     [
+      23,
+      147.0,
+      "sí"
+     ],
+     [
+      23,
+      227.0,
+      "no"
+     ],
+     [
+      23,
+      307.0,
+      "sí"
+     ],
+     [
+      23,
+      387.0,
+      "sí"
+     ],
+     [
+      43.5,
+      16.0,
+      "sí"
+     ],
+     [
+      43.5,
+      96.0,
+      "no"
+     ],
+     [
+      43.5,
+      176.0,
+      "sí"
+     ],
+     [
+      43.5,
+      256.0,
+      "no"
+     ],
+     [
+      43.5,
+      336.0,
+      "no"
+     ],
+     [
+      74,
+      63.0,
+      "sí"
+     ],
+     [
+      74,
+      151.0,
+      "no"
+     ]
+    ]
+   }
   },
   {
    "id": "29col",
