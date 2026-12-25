@@ -181,3 +181,6 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 .esquema .cx .fixa,.esquema .cx .fixa.resp,.esquema .forat.ok{background:var(--cx);color:var(--tx);border:1.5px solid color-mix(in srgb,var(--cx) 70%,#888)}.esquema .forat.ok{outline:3px solid var(--ok);outline-offset:1px}.esquema .forat.ok .mk{color:inherit}
 .esquema .forat.ko{background:light-dark(#fdeaea,#3a1d20);outline:2px solid var(--ko)}.esquema .forat.ko .mk{display:none}.esquema .forat :is(s,em){font-size:13px}
 @media(max-width:480px){.esquema .cx>:is(.fixa,.forat){font-size:13.5px;padding:2px}.esquema .forat.ok .mk{display:none}.esquema .et{font-size:13px}}
+/* apartats d'un tema: plegats són una targeta amb el resum; desplegats, el títol i les làmines */
+.bloc{margin-bottom:12px;background:var(--card);border:1px solid var(--line);border-radius:14px}.bloc summary{list-style:none;cursor:pointer;display:block;padding:14px 16px;border-radius:14px}.bloc summary::-webkit-details-marker{display:none}.bloc summary:focus-visible{outline:3px solid #ffd100;outline-offset:2px}
+.bloc .dcap h2{font-size:22px}.bloc[open]{background:none;border-color:transparent;margin-bottom:20px}.bloc[open] summary{padding:8px 0;margin-bottom:4px}.bloc[open] .dres{display:none}.bloc[open] .fl{transform:rotate(90deg)}
