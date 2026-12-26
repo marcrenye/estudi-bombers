@@ -59,8 +59,11 @@ const igual=(v,x)=>!v?false:run.niv===3?igualEscrit(v,x):v===x.t;
 /* ---------- CORRECCIÓ: els germans iguals es poden posar en qualsevol ordre ---------- */
 const obert=x=>run.buits.has(x.id);
 /* la pista «Àrea», «Unitat», «Servei»… només surt als organigrames del tema 7: en altres làmines donaria part de la resposta */
-const mena=x=>!(run?.l.tipus==="arbre"&&run.l.tema===7)?"":(x.t.match(/^(Subdirecció General|Direcció General|Secretaria General|Àrea|Unitats?|Divisió|Serveis?|Parcs)/)||[""])[0].replace("Unitats","Unitat").replace("Serveis","Servei");
-const forma=x=>(run.niv<2?x.pista||"":"")+(obert(x)?"?"+mena(x):"="+x.t)+"("+(x.f||[]).map(forma).sort().join(",")+")";
+const menaT=x=>(x.t.match(/^(Subdirecció General|Direcció General|Secretaria General|Àrea|Unitats?|Divisió|Serveis?|Parcs)/)||[""])[0].replace("Unitats","Unitat").replace("Serveis","Servei");
+/* i només si tots els germans són del mateix tipus: si no, delataria quin va a cada lloc, i entre germans l'ordre no compta */
+const BARREJA=new WeakSet();
+const mena=x=>run?.l.tipus==="arbre"&&run.l.tema===7&&!BARREJA.has(x)?menaT(x):"";
+const forma=x=>(run.niv<2?x.pista||"":"")+(obert(x)?"?":"="+x.t)+"("+(x.f||[]).map(forma).sort().join(",")+")";
 function perms(a){if(a.length<2)return[a];return a.flatMap((x,i)=>perms([...a.slice(0,i),...a.slice(i+1)]).map(p=>[x,...p]))}
 function encaixa(S,T){ /* S: forats, T: respostes; retorna {n, m:[[forat,resposta,bé]]} */
   const out={n:0,m:[]},gs={},gt={};
@@ -203,7 +206,7 @@ function casella(x){
 const trucs=t=>Array.isArray(t)&&t[0].startsWith("**")?`<div class="truc trucs"><i class="ic" aria-hidden="true">🧠</i><div><h3>Trucs per recordar-ho</h3><ul>${t.map(x=>`<li>${esc(x).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}</li>`).join("")}</ul></div></div>`:avis("truc","🧠","Truc",t);
 const avis=(c,i,n,t)=>t?`<div class="${c}"><i class="ic" aria-hidden="true">${i}</i><span>${[].concat(t).map((x,k)=>`<p>${k?"":`<b>${n}</b> `}${esc(x)}</p>`).join("")}</span></div>`:"";
 const pista=(ns,i)=>{if(!ajuda())return"";const x=ns[i];if(run.niv<2)return x.pista&&x.pista!==ns[i-1]?.pista?x.pista:"";return(run.fet.get(x.id)?.x||x).pista||""};
-const arbre=(ns,n)=>`<ul class="ar n${n}">${ns.map((x,i)=>{const p=pista(ns,i);return `<li class="${mena(x).startsWith("Unitat")?"un":""} ${p?"amb":""}" style="--c:${ajuda()?COL[(run.fet?.get(x.id)?.x||x).c]:"var(--dash)"}">${p?`<small class="pista">${esc(p)}</small>`:""}${casella(x)}${x.f?arbre(x.f,n+1):""}</li>`}).join("")}</ul>`;
+const arbre=(ns,n)=>`<ul class="ar n${n}">${new Set(ns.map(menaT)).size>1&&ns.forEach(x=>BARREJA.add(x))||""}${ns.map((x,i)=>{const p=pista(ns,i);return `<li class="${(obert(x)&&!run.fet?mena(x):menaT(run.fet?.get(x.id)?.x||x)).startsWith("Unitat")?"un":""} ${p?"amb":""}" style="--c:${ajuda()?COL[(run.fet?.get(x.id)?.x||x).c]:"var(--dash)"}">${p?`<small class="pista">${esc(p)}</small>`:""}${casella(x)}${x.f?arbre(x.f,n+1):""}</li>`}).join("")}</ul>`;
 const nomNiv=(l,i)=>l.tipus==="calcul"&&i===3?"Calcular":NIV[i][0];
 function calculs(l){const m=run.niv===0;
   return `<div class="formules">${m||run.fet?l.formules.map(f=>`<p>${esc(f)}</p>`).join(""):""}</div>${l.items.filter(x=>m||obert(x)).map(x=>{const p=run.prob[x.id],f=run.fet?.get(x.id);
