@@ -634,6 +634,211 @@
    ]
   },
   {
+   "id": "34mar",
+   "tipus": "taula",
+   "bloc": "Seguretat",
+   "titol": "Estats de la mar (escala Douglas)",
+   "p": "23",
+   "cols": [
+    "Grau",
+    "Nom",
+    "Alçada de les onades"
+   ],
+   "files": [
+    [
+     "=0",
+     {
+      "t": "Mar plana",
+      "alt": [
+       "Plana",
+       "Calma"
+      ]
+     },
+     {
+      "t": "0 m",
+      "alt": [
+       "0"
+      ]
+     }
+    ],
+    [
+     "=1",
+     {
+      "t": "Mar arrissada",
+      "alt": [
+       "Arrissada"
+      ]
+     },
+     {
+      "t": "0 – 10 cm",
+      "alt": [
+       "0 a 10 cm",
+       "De 0 a 10 cm",
+       "0-10",
+       "0 a 10"
+      ]
+     }
+    ],
+    [
+     "=2",
+     "Marejol",
+     {
+      "t": "10 – 50 cm",
+      "alt": [
+       "10 a 50 cm",
+       "De 10 a 50 cm",
+       "10-50",
+       "10 a 50"
+      ]
+     }
+    ],
+    [
+     "=3",
+     "Maror",
+     {
+      "t": "0,5 – 1,25 m",
+      "alt": [
+       "0,5 a 1,25 m",
+       "De 0,5 a 1,25 m",
+       "0,5-1,25",
+       "0,5 a 1,25"
+      ]
+     }
+    ],
+    [
+     "=4",
+     {
+      "t": "Forta maror",
+      "alt": [
+       "Maror forta"
+      ]
+     },
+     {
+      "t": "1,25 – 2,5 m",
+      "alt": [
+       "1,25 a 2,5 m",
+       "De 1,25 a 2,5 m",
+       "1,25-2,5",
+       "1,25 a 2,5"
+      ]
+     }
+    ],
+    [
+     "=5",
+     "Maregassa",
+     {
+      "t": "2,5 – 4 m",
+      "alt": [
+       "2,5 a 4 m",
+       "De 2,5 a 4 m",
+       "2,5-4",
+       "2,5 a 4"
+      ]
+     }
+    ],
+    [
+     "=6",
+     {
+      "t": "Mar brava",
+      "alt": [
+       "Brava"
+      ]
+     },
+     {
+      "t": "4 – 6 m",
+      "alt": [
+       "4 a 6 m",
+       "De 4 a 6 m",
+       "4-6",
+       "4 a 6"
+      ]
+     }
+    ],
+    [
+     "=7",
+     {
+      "t": "Mar desfeta",
+      "alt": [
+       "Desfeta"
+      ]
+     },
+     {
+      "t": "6 – 9 m",
+      "alt": [
+       "6 a 9 m",
+       "De 6 a 9 m",
+       "6-9",
+       "6 a 9"
+      ]
+     }
+    ],
+    [
+     "=8",
+     {
+      "t": "Mar molt alta",
+      "alt": [
+       "Molt alta"
+      ]
+     },
+     {
+      "t": "9 – 14 m",
+      "alt": [
+       "9 a 14 m",
+       "De 9 a 14 m",
+       "9-14",
+       "9 a 14"
+      ]
+     }
+    ],
+    [
+     "=9",
+     {
+      "t": "Mar enorme",
+      "alt": [
+       "Enorme"
+      ]
+     },
+     {
+      "t": "Més de 14 m",
+      "alt": [
+       "> 14 m",
+       ">14",
+       "Més de 14"
+      ]
+     }
+    ]
+   ],
+   "ks": [
+    1,
+    1,
+    1,
+    4,
+    4,
+    2,
+    2,
+    8,
+    8,
+    8
+   ],
+   "ordre": "De menys a més onatge",
+   "trampes": [
+    "Mar de fons",
+    "Temporal",
+    "3 – 5 m",
+    "50 – 80 cm"
+   ],
+   "truc": [
+    "**2,5 m és la ratlla.** Fins al grau 4 (forta maror) no la passes. Del 5 (maregassa) en amunt, només hi entren especialistes.",
+    "**Marejol és una maror petita.** Primer marejol (2), després maror (3) i després forta maror (4).",
+    "**Els petits, en centímetres.** 10 cm és l'amplada d'una mà; 50 cm t'arriben al genoll.",
+    "**1,25 i el doble, 2,5.** Són els dos límits de la forta maror.",
+    "**De 4 en amunt, suma 2, 3 i 5.** 4 + 2 = 6, 6 + 3 = 9 i 9 + 5 = 14. Són els talls de la mar brava, la desfeta i la molt alta.",
+    "**Brava, desfeta, molt alta i enorme.** Imagina-la: s'enfada, es trenca, s'aixeca i ja no hi ha paraules."
+   ],
+   "trampa": "Maror i maregassa sonen semblant: la maror no passa d'1,25 m i la maregassa comença a 2,5 m.",
+   "nota": "Al manual, la taula és una imatge amb font del Meteocat. Aquests valors són els que publica el Meteocat; compara'ls amb la pàgina 23."
+  },
+  {
    "id": "34zon",
    "bloc": "Seguretat",
    "titol": "Les zones a l'aigua",
