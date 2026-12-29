@@ -429,6 +429,70 @@
    "trampa": "Pregunta oficial: territorials, especials i d'autoprotecció. Al municipi, tots junts són el DUPROCIM."
   },
   {
+   "id": "21sit",
+   "bloc": "Plans i grups",
+   "titol": "Les situacions del pla estatal (PLEGEM)",
+   "p": "21",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=0",
+     "Alerta permanent"
+    ],
+    [
+     "=1 i 2",
+     {
+      "t": "Preemergència",
+      "alt": [
+       "Pre-emergència"
+      ]
+     }
+    ],
+    [
+     "=3",
+     {
+      "t": "Emergència nacional",
+      "alt": [
+       "Emergència d'interès nacional"
+      ]
+     }
+    ],
+    [
+     "=E",
+     {
+      "t": "Suport a altres sistemes",
+      "alt": [
+       "Suport d'altres sistemes"
+      ]
+     }
+    ],
+    [
+     "=R",
+     "Recuperació"
+    ]
+   ],
+   "trampes": [
+    "Prealerta",
+    "Simulacre"
+   ],
+   "truc": [
+    "**De 0 a 3 va pujant.** Sempre alerta, preemergència i emergència nacional.",
+    "**R de recuperació.** I la E, d'ajudar algú de fora: suport a altres sistemes.",
+    "**El 3 és l'Estat.** Quan arriba a 3, l'emergència és d'interès nacional."
+   ],
+   "ks": [
+    1,
+    10,
+    8,
+    5,
+    3
+   ]
+  },
+  {
    "id": "21gru",
    "bloc": "Plans i grups",
    "titol": "Els grups actuants",

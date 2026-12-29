@@ -233,7 +233,7 @@ function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
   app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p>${l.ordre?`<p class="hint ordre">↕ ${esc(l.ordre)}</p>`:""}</div></div>
   ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
-  ${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?trucs(l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${niv===0||fet?(l.nota?`<p class="nota">${esc(l.nota)}</p>`:""):l.abans?`<p class="nota">${esc(l.abans)}</p>`:""}`;
+  ${l.figura?`<div class="card dib fig"><img src="${l.figura}" alt="Figura del manual amb les parts numerades" draggable="false"></div>`:""}${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?trucs(l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${niv===0||fet?(l.nota?`<p class="nota">${esc(l.nota)}</p>`:""):l.abans?`<p class="nota">${esc(l.abans)}</p>`:""}`;
   $("#surt").onclick=()=>pestanya(vista);
   $$("[data-bo]").forEach(b=>b.onclick=()=>daBona(b.dataset.bo));
   if(niv===3&&!fet)$$("input.esc").forEach((i,k,a)=>{i.oninput=()=>{run.val[i.dataset.s]=i.value.trim();peu(true)};i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();(a[k+1]||$("#cor")).focus()}}});

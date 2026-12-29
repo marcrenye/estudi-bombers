@@ -196,6 +196,57 @@
    "trampa": "Si plou molt, els llums llargs es reflecteixen i encara hi veus menys."
   },
   {
+   "id": "19sny",
+   "bloc": "Conduir",
+   "titol": "Els senyals del mal temps",
+   "p": "8",
+   "tipus": "taula",
+   "cols": [
+    "Senyal",
+    "Avisa de"
+   ],
+   "files": [
+    [
+     "=Un cotxe que derrapa",
+     {
+      "t": "Pluja",
+      "alt": [
+       "Calçada lliscant"
+      ]
+     }
+    ],
+    [
+     "=Un cotxe amb punts a sobre",
+     "Boira"
+    ],
+    [
+     "=Una mànega de vent",
+     "Vent"
+    ],
+    [
+     "=Un floc de neu",
+     "Neu"
+    ]
+   ],
+   "trampes": [
+    "Calamarsa",
+    "Tempesta"
+   ],
+   "truc": [
+    "**Cotxe que patina, pluja.** El terra mullat rellisca.",
+    "**Punts sobre el cotxe, boira.** És el senyal antic de visibilitat reduïda.",
+    "**Mànega inflada, vent.** Com la dels aeroports.",
+    "**Floc, neu.** L'únic que no té trampa."
+   ],
+   "img": [
+    "data/img/t19/sny-1.png",
+    "data/img/t19/sny-2.png",
+    "data/img/t19/sny-3.png",
+    "data/img/t19/sny-4.png"
+   ],
+   "disseny": "imatges"
+  },
+  {
    "id": "19xif",
    "bloc": "Conduir",
    "titol": "Xifres per conduir",

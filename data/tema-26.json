@@ -67,6 +67,91 @@
    ]
   },
   {
+   "id": "26est",
+   "bloc": "Vehicles",
+   "titol": "Quins focs urbans hi ha més (2023)",
+   "p": "3",
+   "tipus": "taula",
+   "cols": [
+    "Incendi",
+    "Intervencions"
+   ],
+   "files": [
+    [
+     "=En edificis",
+     {
+      "t": "5.303",
+      "alt": [
+       "5303"
+      ]
+     }
+    ],
+    [
+     "=De contenidors",
+     {
+      "t": "4.013",
+      "alt": [
+       "4013"
+      ]
+     }
+    ],
+    [
+     "=De vehicles a l'aire lliure",
+     {
+      "t": "2.102",
+      "alt": [
+       "2102"
+      ]
+     }
+    ],
+    [
+     "=En barraques i casetes",
+     {
+      "t": "2.075",
+      "alt": [
+       "2075"
+      ]
+     }
+    ],
+    [
+     "=De transport i serveis",
+     {
+      "t": "1.138",
+      "alt": [
+       "1138"
+      ]
+     }
+    ],
+    [
+     "=Industrials o magatzems",
+     {
+      "t": "717",
+      "alt": [
+       "717"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "10.250",
+    "36"
+   ],
+   "truc": [
+    "**Edificis, contenidors i vehicles: el podi.** 5.000, 4.000 i 2.000, en números rodons.",
+    "**Vehicles i barraques, empatats.** 2.102 i 2.075.",
+    "**De la indústria n'hi ha pocs.** 717: set vegades menys que d'edificis."
+   ],
+   "ordre": "De més a menys",
+   "ks": [
+    8,
+    2,
+    10,
+    9,
+    7,
+    0
+   ]
+  },
+  {
    "id": "26aig",
    "bloc": "Vehicles",
    "titol": "Aigua als dipòsits: sí o no?",
@@ -167,6 +252,65 @@
     "**45°, la diagonal.** Ni para-xocs ni roda."
    ],
    "trampa": "En un pendent, el camió de bombers va a dalt, mai a sota."
+  },
+  {
+   "id": "26zon",
+   "bloc": "Vehicles",
+   "titol": "Xifres del cotxe que crema",
+   "p": "10-12",
+   "tipus": "taula",
+   "cols": [
+    "Què",
+    "Xifra"
+   ],
+   "files": [
+    [
+     "=Radi de la zona de seguretat",
+     {
+      "t": "25 m",
+      "alt": [
+       "25 metres",
+       "25"
+      ]
+     }
+    ],
+    [
+     "=Angle per acostar-s'hi",
+     {
+      "t": "45°",
+      "alt": [
+       "45 graus",
+       "45"
+      ]
+     }
+    ],
+    [
+     "=D'on ha de venir el vent",
+     {
+      "t": "Per l'esquena",
+      "alt": [
+       "De darrere",
+       "A sobrevent",
+       "Per darrere"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "10 m",
+    "90°",
+    "De cara"
+   ],
+   "truc": [
+    "**25 m, un cercle.** El mateix número que la mànega que fas servir: 25.",
+    "**45°, la cantonada.** Ni de cara ni de costat: cap peça que salti et troba.",
+    "**Vent a l'esquena.** El fum se'n va i tu veus el que fas. Es diu a sobrevent."
+   ],
+   "ks": [
+    8,
+    2,
+    0
+   ]
   },
   {
    "id": "26gas",

@@ -403,6 +403,89 @@
    "abans": "Sense comptar el fregament."
   },
   {
+   "id": "33pls",
+   "bloc": "Politges",
+   "titol": "Els polispasts del manual",
+   "p": "10",
+   "tipus": "taula",
+   "cols": [
+    "Muntatge",
+    "Avantatge",
+    "Força per a 100 kg"
+   ],
+   "files": [
+    [
+     "=Una politja a la càrrega",
+     {
+      "t": "2:1",
+      "alt": [
+       "2 a 1",
+       "2"
+      ]
+     },
+     {
+      "t": "50 kg",
+      "alt": [
+       "50"
+      ]
+     }
+    ],
+    [
+     "=Dues politges i un bloquejador",
+     {
+      "t": "3:1",
+      "alt": [
+       "3 a 1",
+       "3"
+      ]
+     },
+     {
+      "t": "33 kg",
+      "alt": [
+       "33,3 kg",
+       "33"
+      ]
+     }
+    ],
+    [
+     "=Tres politges i un bloquejador",
+     {
+      "t": "6:1",
+      "alt": [
+       "6 a 1",
+       "6"
+      ]
+     },
+     {
+      "t": "17 kg",
+      "alt": [
+       "16,7 kg",
+       "16,6 kg",
+       "17"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "4:1",
+    "25 kg",
+    "75 kg"
+   ],
+   "truc": [
+    "**El 6 és un 3 que estira un 2.** 3 × 2 = 6. Per això porta una politja més, a la càrrega.",
+    "**Força = 100 entre el número.** 100 ÷ 2 = 50. 100 ÷ 3 = 33. 100 ÷ 6 = 17.",
+    "**Compta politges: 1, 2 i 3.** Donen 2:1, 3:1 i 6:1."
+   ],
+   "img": [
+    "data/img/t33/pls-1.png",
+    "data/img/t33/pls-2.png",
+    "data/img/t33/pls-3.png"
+   ],
+   "disseny": "imatges",
+   "ordre": "De menys a més avantatge",
+   "nota": "La força és la teòrica, sense comptar el fregament. L'ha calculada l'app a partir de l'avantatge."
+  },
+  {
    "id": "33reg",
    "bloc": "Politges",
    "titol": "Regles que cauen a l'examen",

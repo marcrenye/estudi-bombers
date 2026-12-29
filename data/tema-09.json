@@ -513,6 +513,86 @@
    "abans": "Escrivint, el número pi es pot posar com a «pi»."
   },
   {
+   "id": "9mes",
+   "bloc": "Geometria i trigonometria",
+   "titol": "Més àrees i volums",
+   "p": "11-12",
+   "tipus": "taula",
+   "cols": [
+    "Figura",
+    "Nom",
+    "Fórmula"
+   ],
+   "files": [
+    [
+     "=Un quadrilàter inclinat de base b i alçada h",
+     "Paral·lelogram",
+     {
+      "t": "b · h",
+      "alt": [
+       "h · b"
+      ]
+     }
+    ],
+    [
+     "=Un quadrilàter amb dues bases, a i b, i alçada h",
+     "Trapezi",
+     {
+      "t": "(a + b) / 2 · h",
+      "alt": [
+       "(a + b) · h / 2",
+       "h · (a + b) / 2",
+       "(b + a) / 2 · h",
+       "(b + a) · h / 2"
+      ]
+     }
+    ],
+    [
+     "=Un anell amb radi gran R i radi petit r",
+     "Corona",
+     {
+      "t": "π · (R² − r²)",
+      "alt": [
+       "π · R² − π · r²",
+       "(R² − r²) · π"
+      ]
+     }
+    ],
+    [
+     "=Una caixa de costats a, b i h",
+     "Ortoedre",
+     {
+      "t": "a · b · h",
+      "alt": [
+       "a · h · b",
+       "b · a · h",
+       "b · h · a",
+       "h · a · b",
+       "h · b · a"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "b · h / 2",
+    "Con",
+    "Prisma triangular"
+   ],
+   "truc": [
+    "**Inclinat, però igual.** Talla el triangle d'un costat del paral·lelogram i posa'l a l'altre: et queda un rectangle, b · h.",
+    "**Trapezi: la mitjana de les bases.** Com que una base és més curta, fas la mitjana de totes dues i la multipliques per l'alçada.",
+    "**Corona: el gran menys el petit.** Àrea del cercle gran menys la del forat. És la secció d'un tub.",
+    "**Ortoedre, una caixa de sabates.** Llarg per ample per alt."
+   ],
+   "img": [
+    "<svg viewBox=\"0 0 200 138\" font-family=\"Barlow,Arial\" font-size=\"17\" font-weight=\"700\"><path d=\"M60 25H185L140 105H15Z\" fill=\"#90caf9\" stroke=\"#0d47a1\" stroke-width=\"3\"/><path d=\"M60 25V105\" stroke=\"#c62828\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><text x=\"66\" y=\"72\">h</text><text x=\"72\" y=\"128\">b</text></svg>",
+    "<svg viewBox=\"0 0 200 138\" font-family=\"Barlow,Arial\" font-size=\"17\" font-weight=\"700\"><path d=\"M60 28H130L180 105H20Z\" fill=\"#90caf9\" stroke=\"#0d47a1\" stroke-width=\"3\"/><path d=\"M60 28V105\" stroke=\"#c62828\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><text x=\"67\" y=\"74\">h</text><text x=\"90\" y=\"20\">a</text><text x=\"96\" y=\"128\">b</text></svg>",
+    "<svg viewBox=\"0 0 200 138\" font-family=\"Barlow,Arial\" font-size=\"17\" font-weight=\"700\"><circle cx=\"100\" cy=\"69\" r=\"60\" fill=\"#90caf9\" stroke=\"#0d47a1\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"69\" r=\"28\" fill=\"#fff\" stroke=\"#0d47a1\" stroke-width=\"3\"/><path d=\"M100 69H160\" stroke=\"#c62828\" stroke-width=\"3\"/><path d=\"M100 69V41\" stroke=\"#2e7d32\" stroke-width=\"3\"/><text x=\"136\" y=\"62\">R</text><text x=\"104\" y=\"60\">r</text></svg>",
+    "<svg viewBox=\"0 0 200 138\" font-family=\"Barlow,Arial\" font-size=\"17\" font-weight=\"700\"><path d=\"M40 45H130V120H40Z\" fill=\"#90caf9\" stroke=\"#0d47a1\" stroke-width=\"3\"/><path d=\"M40 45L75 15H165L130 45Z\" fill=\"#90caf9\" stroke=\"#0d47a1\" stroke-width=\"3\"/><path d=\"M130 45L165 15V90L130 120Z\" fill=\"#90caf9\" stroke=\"#0d47a1\" stroke-width=\"3\"/><text x=\"78\" y=\"136\">b</text><text x=\"153\" y=\"116\">a</text><text x=\"22\" y=\"88\">h</text></svg>"
+   ],
+   "disseny": "imatges"
+  },
+  {
    "id": "9sct",
    "bloc": "Geometria i trigonometria",
    "titol": "Sinus, cosinus i tangent",
@@ -1094,6 +1174,100 @@
     "**El que guanyes en força ho pagues en corda.** Amb 3 trams, per pujar 1 m n'has d'estirar 3."
    ],
    "trampa": "(81/23) Amb una politja fixa i una de mòbil, el màxim és 3. (81/21) El suport d'una politja fixa aguanta el doble del pes."
+  },
+  {
+   "id": "9trm",
+   "bloc": "Màquines simples",
+   "titol": "Més trams, menys força i més corda",
+   "p": "35",
+   "tipus": "taula",
+   "cols": [
+    "Trams que aguanten la càrrega",
+    "Força que fas",
+    "Corda que estires"
+   ],
+   "files": [
+    [
+     "=1 tram",
+     {
+      "t": "100 N",
+      "alt": [
+       "100"
+      ]
+     },
+     {
+      "t": "10 cm",
+      "alt": [
+       "10"
+      ]
+     }
+    ],
+    [
+     "=2 trams",
+     {
+      "t": "50 N",
+      "alt": [
+       "50"
+      ]
+     },
+     {
+      "t": "20 cm",
+      "alt": [
+       "20"
+      ]
+     }
+    ],
+    [
+     "=3 trams",
+     {
+      "t": "33,3 N",
+      "alt": [
+       "33 N",
+       "33,3",
+       "33",
+       "33 1/3 N"
+      ]
+     },
+     {
+      "t": "30 cm",
+      "alt": [
+       "30"
+      ]
+     }
+    ],
+    [
+     "=4 trams",
+     {
+      "t": "25 N",
+      "alt": [
+       "25"
+      ]
+     },
+     {
+      "t": "40 cm",
+      "alt": [
+       "40"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "75 N",
+    "5 cm",
+    "200 N"
+   ],
+   "truc": [
+    "**La força es divideix, la corda es multiplica.** Amb 4 trams fas la quarta part de força i estires quatre vegades més corda.",
+    "**Força × corda sempre dona igual.** 100 × 10 = 50 × 20 = 25 × 40 = 1.000. No es regala feina: només es reparteix."
+   ],
+   "ordre": "De menys a més trams",
+   "abans": "Una càrrega de 100 N que ha de pujar 10 cm.",
+   "ks": [
+    8,
+    2,
+    10,
+    1
+   ]
   },
   {
    "id": "9avm",

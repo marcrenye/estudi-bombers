@@ -51,6 +51,72 @@
    "nota": "La majoria d'EPI dels bombers són de categoria III."
   },
   {
+   "id": "20pic",
+   "bloc": "Categories i normes",
+   "titol": "Els pictogrames dels EPI",
+   "p": "5",
+   "tipus": "taula",
+   "cols": [
+    "Pictograma",
+    "Protegeix de"
+   ],
+   "files": [
+    [
+     "=Un floc de neu",
+     "Fred"
+    ],
+    [
+     "=Un matràs amb vapors",
+     "Productes químics"
+    ],
+    [
+     "=Un llamp sobre una base",
+     "Electricitat estàtica"
+    ],
+    [
+     "=Una flama",
+     "Foc i calor"
+    ],
+    [
+     "=Un trèvol negre",
+     {
+      "t": "Partícules radioactives",
+      "alt": [
+       "Contaminació radioactiva",
+       "Contaminació per partícules radioactives"
+      ]
+     }
+    ],
+    [
+     "=Tres anells enllaçats",
+     {
+      "t": "Microorganismes",
+      "alt": [
+       "Microbis"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Soroll",
+    "Impactes"
+   ],
+   "truc": [
+    "**Tres anells, microbis; trèvol de tres aspes, radiació.** Els anells són rodons com bacteris.",
+    "**El llamp és electricitat estàtica, no alta tensió.** Protegeix de l'espurna, no del cable.",
+    "**Matràs amb vapors, químic.** L'únic que sembla d'un laboratori."
+   ],
+   "img": [
+    "data/img/t20/pic-1.png",
+    "data/img/t20/pic-2.png",
+    "data/img/t20/pic-3.png",
+    "data/img/t20/pic-4.png",
+    "data/img/t20/pic-5.png",
+    "data/img/t20/pic-6.png"
+   ],
+   "disseny": "imatges"
+  },
+  {
    "id": "20qui",
    "bloc": "Categories i normes",
    "titol": "De quina categoria és",
@@ -323,6 +389,84 @@
    ]
   },
   {
+   "id": "20eli",
+   "bloc": "Les peces de l'EPI",
+   "titol": "Què és obligatori a cada EPI",
+   "p": "10-11",
+   "tipus": "taula",
+   "cols": [
+    "Peça",
+    "Lleuger",
+    "Pesant"
+   ],
+   "files": [
+    [
+     "=Casc",
+     {
+      "t": "F2",
+      "alt": [
+       "Casc F2"
+      ]
+     },
+     {
+      "t": "F1",
+      "alt": [
+       "Casc F1"
+      ]
+     }
+    ],
+    [
+     "=Guants",
+     "Forestals",
+     {
+      "t": "D'intervenció",
+      "alt": [
+       "Intervenció"
+      ]
+     }
+    ],
+    [
+     "=Botes",
+     "Forestals",
+     {
+      "t": "De cuir",
+      "alt": [
+       "Cuir"
+      ]
+     }
+    ],
+    [
+     "=Llanterna",
+     "Frontal",
+     "Urbana"
+    ],
+    [
+     "=Només el porta aquest",
+     "Ulleres forestals",
+     "Sobrepantaló"
+    ]
+   ],
+   "trampes": [
+    "F3",
+    "De neoprè",
+    "Escarpins"
+   ],
+   "truc": [
+    "**F1, foc; F2, fora.** El casc F1 és el tancat, per al foc. L'F2 és el lleuger.",
+    "**Lleuger = forestal.** Guants, botes i ulleres: tots tres porten «forestal» al nom.",
+    "**Pesant, l'etiqueta amb el nom.** Amb la màscara posada no se't veu la cara.",
+    "**Comuns a tots dos: polo, pantaló, cinturó i emissora.**"
+   ],
+   "trampa": "L'aquàtic només en té tres: vestit, escarpins i guants, tots de neoprè.",
+   "ic": [
+    "⛑️",
+    "🧤",
+    "🥾",
+    "🔦",
+    "➕"
+   ]
+  },
+  {
    "id": "20bot",
    "bloc": "Les peces de l'EPI",
    "titol": "Les lletres de les botes",
@@ -434,6 +578,119 @@
     "**El complement surt sol del risc.** Talla, antitall. Crema, botxí. Taca, vestit químic i ERA. Encomana, guants d'un sol ús. Enrampa, dielèctrics.",
     "**Aigua, dues coses.** Surar i que no se t'emporti."
    ]
+  },
+  {
+   "id": "20vst",
+   "bloc": "Les peces de l'EPI",
+   "titol": "Els vestits de protecció, pel dibuix",
+   "p": "14",
+   "tipus": "taula",
+   "cols": [
+    "Dibuix",
+    "Tipus",
+    "És hermètic a"
+   ],
+   "files": [
+    [
+     "=Un núvol de gas",
+     {
+      "t": "Tipus 1",
+      "alt": [
+       "1"
+      ]
+     },
+     {
+      "t": "Gasos i vapors",
+      "alt": [
+       "Gasos o vapors",
+       "Gasos"
+      ]
+     }
+    ],
+    [
+     "=Un raig que pica de costat",
+     {
+      "t": "Tipus 3",
+      "alt": [
+       "3"
+      ]
+     },
+     {
+      "t": "Líquids a pressió",
+      "alt": [
+       "Líquids aplicats a pressió"
+      ]
+     }
+    ],
+    [
+     "=Una dutxa",
+     {
+      "t": "Tipus 4",
+      "alt": [
+       "4"
+      ]
+     },
+     {
+      "t": "Líquids en esprai",
+      "alt": [
+       "Líquids en forma d'esprai",
+       "Esprai"
+      ]
+     }
+    ],
+    [
+     "=Moltes boletes",
+     {
+      "t": "Tipus 5",
+      "alt": [
+       "5"
+      ]
+     },
+     {
+      "t": "Pols",
+      "alt": [
+       "Sòlids pulverulents",
+       "Partícules"
+      ]
+     }
+    ],
+    [
+     "=Un pot que esquitxa",
+     {
+      "t": "Tipus 6",
+      "alt": [
+       "6"
+      ]
+     },
+     {
+      "t": "Esquitxades",
+      "alt": [
+       "Líquids en forma d'esquitxades",
+       "Esquitxos"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Foc",
+    "Tipus 7"
+   ],
+   "truc": [
+    "**Com més número, menys protecció.** L'1 para gasos i el 6 només quatre gotes.",
+    "**3, 4 i 6: raig, dutxa i gotes.** El líquid cada cop pica amb menys força.",
+    "**El 5 és el sec.** L'únic que no és per a gasos ni líquids: pols.",
+    "**Es tornen a fer servir l'1 i el 2.** Del 3 al 6 són d'un sol ús."
+   ],
+   "img": [
+    "data/img/t20/vst-1.png",
+    "data/img/t20/vst-3.png",
+    "data/img/t20/vst-4.png",
+    "data/img/t20/vst-5.png",
+    "data/img/t20/vst-6.png"
+   ],
+   "disseny": "imatges",
+   "trampa": "El tipus 2 sembla igual que l'1, però les costures no són estanques.",
+   "ordre": "De més a menys protecció"
   },
   {
    "id": "20par",

@@ -716,6 +716,106 @@
    "nota": "Aquesta classificació és la del manual i no és la de l'ADR. L'acetilè, el butà i l'aigua no els classifica."
   },
   {
+   "id": "10fas",
+   "bloc": "Estats i gasos",
+   "titol": "Punt triple i punt crític: aigua i CO₂",
+   "p": "18",
+   "tipus": "taula",
+   "cols": [
+    "Punt",
+    "Temperatura",
+    "Pressió"
+   ],
+   "files": [
+    [
+     "=Punt triple de l'aigua",
+     {
+      "t": "0,0098 °C",
+      "alt": [
+       "0,01 °C",
+       "0,0098",
+       "0,01"
+      ]
+     },
+     {
+      "t": "4,58 mmHg",
+      "alt": [
+       "4,58 mm",
+       "4,58"
+      ]
+     }
+    ],
+    [
+     "=Punt crític de l'aigua",
+     {
+      "t": "374 °C",
+      "alt": [
+       "374",
+       "374,4 °C"
+      ]
+     },
+     {
+      "t": "220 atm",
+      "alt": [
+       "220"
+      ]
+     }
+    ],
+    [
+     "=Punt triple del CO₂",
+     {
+      "t": "−56,6 °C",
+      "alt": [
+       "-56,6",
+       "−56,6"
+      ]
+     },
+     {
+      "t": "5,11 atm",
+      "alt": [
+       "5,11"
+      ]
+     }
+    ],
+    [
+     "=Punt crític del CO₂",
+     {
+      "t": "31,1 °C",
+      "alt": [
+       "31,1",
+       "30,1 °C",
+       "31 °C"
+      ]
+     },
+     {
+      "t": "73 atm",
+      "alt": [
+       "73"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "100 °C",
+    "1 atm",
+    "−273 °C"
+   ],
+   "truc": [
+    "**Triple, tres estats alhora.** Sòlid, líquid i gas conviuen només en aquell punt exacte.",
+    "**El triple del CO₂ és per sobre d'1 atm.** 5,11 atm. Per això a l'aire no es fon: el gel sec passa directament de sòlid a gas, a −78,2 °C.",
+    "**El triple de l'aigua és gairebé 0 °C.** I amb molt poca pressió: 4,58 mm de mercuri.",
+    "**Més enllà del crític no hi ha líquid.** Per molt que l'apretis, serà gas."
+   ],
+   "ks": [
+    0,
+    0,
+    7,
+    7
+   ],
+   "trampa": "A 1 atm l'aigua fon a 0 °C i bull a 100 °C; el CO₂, en canvi, sublima a −78,2 °C.",
+   "nota": "A la gràfica el punt crític del CO₂ és 31,1 °C i a la taula del mateix manual, 30,1 °C. Es donen per bons tots dos."
+  },
+  {
    "id": "10caf",
    "bloc": "Calor i propietats",
    "titol": "Calor i temperatura",

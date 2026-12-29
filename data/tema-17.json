@@ -1109,6 +1109,188 @@
     "**No cau quan cauen els mòbils.** Té corrent propi i no se satura.",
     "**Compartida.** Bombers, Mossos i SEM poden parlar entre ells."
    ]
+  },
+  {
+   "id": "17dad",
+   "bloc": "La xarxa RESCAT",
+   "titol": "La xarxa RESCAT, en números",
+   "p": "17",
+   "tipus": "taula",
+   "cols": [
+    "Dada",
+    "Xifra"
+   ],
+   "files": [
+    [
+     "=Centres de commutació",
+     {
+      "t": "4",
+      "alt": [
+       "4 centres"
+      ]
+     }
+    ],
+    [
+     "=Ampliadors",
+     {
+      "t": "98",
+      "alt": [
+       "98 ampliadors"
+      ]
+     }
+    ],
+    [
+     "=Flotes adherides",
+     {
+      "t": "Més de 250",
+      "alt": [
+       "250",
+       ">250"
+      ]
+     }
+    ],
+    [
+     "=Estacions TETRA",
+     {
+      "t": "317",
+      "alt": [
+       "317 estacions"
+      ]
+     }
+    ],
+    [
+     "=Terminals",
+     {
+      "t": "37.000",
+      "alt": [
+       "37000"
+      ]
+     }
+    ],
+    [
+     "=Usuaris",
+     {
+      "t": "Més de 57.000",
+      "alt": [
+       "57.000",
+       "57000",
+       ">57.000"
+      ]
+     }
+    ],
+    [
+     "=Cobertura del territori",
+     {
+      "t": "98,5 %",
+      "alt": [
+       "98,5",
+       "98,5%"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "112",
+    "100 %",
+    "10.000"
+   ],
+   "truc": [
+    "**37 terminals i 57 usuaris, en milers.** Acaben igual: hi ha 20.000 usuaris més que ràdios, perquè es comparteixen per torns.",
+    "**4 centres manen 317 estacions.** Pocs caps i moltes antenes.",
+    "**98 ampliadors i 98,5 % de cobertura.** El 98 surt dos cops."
+   ],
+   "ordre": "De menys a més, i el percentatge al final"
+  },
+  {
+   "id": "17usr",
+   "bloc": "La xarxa RESCAT",
+   "titol": "Qui té més terminals",
+   "p": "17",
+   "tipus": "taula",
+   "cols": [
+    "Cos",
+    "Terminals"
+   ],
+   "files": [
+    [
+     "=Mossos d'Esquadra",
+     {
+      "t": "12.000",
+      "alt": [
+       "12000",
+       "12k"
+      ]
+     }
+    ],
+    [
+     "=Policies locals",
+     {
+      "t": "11.400",
+      "alt": [
+       "11400",
+       "11,4k"
+      ]
+     }
+    ],
+    [
+     "=Bombers",
+     {
+      "t": "4.400",
+      "alt": [
+       "4400",
+       "4,4k"
+      ]
+     }
+    ],
+    [
+     "=Protecció civil",
+     {
+      "t": "2.400",
+      "alt": [
+       "2400",
+       "2,4k"
+      ]
+     }
+    ],
+    [
+     "=SEM",
+     {
+      "t": "1.900",
+      "alt": [
+       "1900",
+       "1,9k"
+      ]
+     }
+    ],
+    [
+     "=Agents rurals",
+     {
+      "t": "1.500",
+      "alt": [
+       "1500",
+       "1,5k"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "8.000",
+    "20.000"
+   ],
+   "truc": [
+    "**Primer les policies, després Bombers.** Mossos 12.000 i locals 11.400: gairebé empatats.",
+    "**Bombers, 4.400; Protecció Civil, 2.400.** Es diferencien de 2.000.",
+    "**SEM i rurals, els dos últims.** Per sota de 2.000."
+   ],
+   "ordre": "De més a menys",
+   "ks": [
+    0,
+    7,
+    8,
+    2,
+    10,
+    1
+   ]
   }
  ]
 }

@@ -474,6 +474,63 @@
    "trampa": "El negre és l'últim, no el primer: els recursos van on poden salvar algú."
   },
   {
+   "id": "29tar",
+   "bloc": "Triatge",
+   "titol": "La targeta de triatge",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Color",
+    "Dibuix"
+   ],
+   "files": [
+    [
+     "=0",
+     "Negre",
+     "Creu"
+    ],
+    [
+     "=I",
+     "Vermell",
+     {
+      "t": "Llebre",
+      "alt": [
+       "Conill"
+      ]
+     }
+    ],
+    [
+     "=II",
+     "Groc",
+     "Tortuga"
+    ],
+    [
+     "=III",
+     "Verd",
+     {
+      "t": "Ambulància ratllada",
+      "alt": [
+       "Ambulància barrada",
+       "Ambulància tatxada"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Blau",
+    "Cargol"
+   ],
+   "truc": [
+    "**Llebre corre, tortuga espera.** Vermell, de pressa. Groc, pot esperar.",
+    "**Ambulància ratllada: hi pot anar a peu.** El verd no la necessita.",
+    "**Sense paraules a posta.** Els dibuixos s'entenen en qualsevol idioma.",
+    "**El negre és el 0, no el 4.** A la targeta va abans que l'I."
+   ],
+   "trampa": "Al mètode START el negre surt com a última prioritat. A la targeta porta el número 0.",
+   "k": 7
+  },
+  {
    "id": "29reg",
    "bloc": "Triatge",
    "titol": "Les regles del START",
@@ -994,6 +1051,67 @@
     "**Una sola porta.** Així es compta tothom.",
     "**Vermells primer i repartits.** Si els envies tots al mateix hospital, el col·lapses.",
     "**Filiar = apuntar tothom.** També els il·lesos i els morts. Ho fan policia i SEM."
+   ]
+  },
+  {
+   "id": "29fil",
+   "bloc": "Organització i seguretat",
+   "titol": "Qui fa la filiació de cada víctima",
+   "p": "19",
+   "tipus": "taula",
+   "cols": [
+    "Víctima",
+    "Qui en fa la filiació"
+   ],
+   "files": [
+    [
+     "=Il·lesos no atesos pel SEM",
+     {
+      "t": "Grup d'ordre",
+      "alt": [
+       "Policia",
+       "Mossos"
+      ]
+     }
+    ],
+    [
+     "=Verds",
+     "SEM"
+    ],
+    [
+     "=Grocs",
+     "SEM"
+    ],
+    [
+     "=Vermells",
+     "SEM"
+    ],
+    [
+     "=Negres",
+     {
+      "t": "Grup d'ordre",
+      "alt": [
+       "Policia",
+       "Mossos"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Bombers",
+    "Creu Roja"
+   ],
+   "truc": [
+    "**Els ferits, el SEM; els dels extrems, la policia.** Il·lesos i morts són del grup d'ordre.",
+    "**Qui els atén els apunta.** El SEM ja té el nom dels que cura.",
+    "**Bombers no fa filiació.** Rescata i passa la víctima."
+   ],
+   "ks": [
+    0,
+    1,
+    10,
+    8,
+    7
    ]
   },
   {

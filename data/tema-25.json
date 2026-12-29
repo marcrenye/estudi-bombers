@@ -592,6 +592,85 @@
    ]
   },
   {
+   "id": "25ptr",
+   "bloc": "Valorar",
+   "titol": "Quan i on és pitjor cada patró",
+   "p": "17-19",
+   "tipus": "taula",
+   "cols": [
+    "Patró",
+    "Hores de màxima intensitat",
+    "Punts crítics"
+   ],
+   "files": [
+    [
+     "=Topogràfic, de dia",
+     {
+      "t": "De 14 a 20 h",
+      "alt": [
+       "14-20 h",
+       "14 a 20 h",
+       "14-20"
+      ]
+     },
+     "Fons i nusos de barranc"
+    ],
+    [
+     "=Topogràfic, de nit",
+     {
+      "t": "D'1 a 5 h",
+      "alt": [
+       "1-5 h",
+       "De 1 a 5 h",
+       "1 a 5 h",
+       "1-5"
+      ]
+     },
+     "Colls"
+    ],
+    [
+     "=De vent",
+     {
+      "t": "Mentre bufi el vent",
+      "alt": [
+       "Mentre es mantingui el vent",
+       "Mentre hi hagi vent"
+      ]
+     },
+     "Carenes i colls"
+    ],
+    [
+     "=Convectiu",
+     {
+      "t": "D'11 a 20 h",
+      "alt": [
+       "11-20 h",
+       "De 11 a 20 h",
+       "11 a 20 h",
+       "11-20"
+      ]
+     },
+     "Barrancs amb accés a grans valls"
+    ]
+   ],
+   "trampes": [
+    "De 6 a 9 h",
+    "Camps plans"
+   ],
+   "truc": [
+    "**El vent no mira el rellotge.** Els altres tenen hores; aquest dura el que duri el vent.",
+    "**Convectiu, comença abans.** A les 11 ja va fort; el topogràfic espera a les 14. Tots dos acaben a les 20.",
+    "**Topogràfic, barranc; vent, carena.** Un puja pels forats i l'altre corre pels cims.",
+    "**De nit, d'1 a 5.** El foc baixa i passa pels colls."
+   ],
+   "ks": [
+    1,
+    1,
+    0,
+    8
+   ]
+  },
+  {
    "id": "25con",
    "bloc": "Valorar",
    "titol": "Núvols i vents perillosos",
@@ -783,6 +862,73 @@
     "**Calent = li toca el sol.** Al matí, est. Al migdia, sud. A la tarda, oest."
    ],
    "trampa": "CPS: Campbell Prediction System, creat per Doug Campbell a finals dels anys 80."
+  },
+  {
+   "id": "25hor",
+   "bloc": "Valorar",
+   "titol": "Quan crema més cada vessant",
+   "p": "23-24",
+   "tipus": "taula",
+   "cols": [
+    "Vessant",
+    "Moment més calent"
+   ],
+   "files": [
+    [
+     "=Est",
+     {
+      "t": "Matí",
+      "alt": [
+       "Al matí"
+      ]
+     }
+    ],
+    [
+     "=Sud",
+     {
+      "t": "Migdia",
+      "alt": [
+       "Al migdia"
+      ]
+     }
+    ],
+    [
+     "=Oest",
+     {
+      "t": "Tarda",
+      "alt": [
+       "A la tarda"
+      ]
+     }
+    ],
+    [
+     "=Nord",
+     {
+      "t": "Mai del tot: és la més freda",
+      "alt": [
+       "La més freda",
+       "És la més freda",
+       "Mai"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "A la nit",
+    "A la matinada"
+   ],
+   "truc": [
+    "**Segueix el sol.** Surt per l'est, passa pel sud i es pon per l'oest: matí, migdia i tarda.",
+    "**El sud, el pic més alt.** I l'oest el segueix de prop, perquè l'aire ja és calent.",
+    "**El nord gairebé no veu el sol.** La corba és baixa tot el dia."
+   ],
+   "ordre": "Com es mou el sol",
+   "ks": [
+    1,
+    8,
+    2,
+    0
+   ]
   },
   {
    "id": "25ali",
@@ -1028,6 +1174,68 @@
     "**L'aire no acaba la feina.** Sempre cal rematar a peu.",
     "**Eixampla des d'un ancoratge; el contrafoc va a trobar-lo.** El primer fa més ampla la línia. El segon és un front nou.",
     "**Retardant, dura; escuma, vola.**"
+   ]
+  },
+  {
+   "id": "25man4",
+   "bloc": "Maniobres",
+   "titol": "L'atac amb eines manuals, per ordre",
+   "p": "29",
+   "tipus": "taula",
+   "cols": [
+    "Ordre",
+    "Què fa",
+    "Eina"
+   ],
+   "files": [
+    [
+     "=1",
+     "Refreda",
+     "Motxilla d'aigua"
+    ],
+    [
+     "=2",
+     "Sufoca",
+     {
+      "t": "Batefoc",
+      "alt": [
+       "Batefocs"
+      ]
+     }
+    ],
+    [
+     "=3",
+     "Arrossega",
+     {
+      "t": "Pulaski o gorgui",
+      "alt": [
+       "Pulaski",
+       "Gorgui"
+      ]
+     }
+    ],
+    [
+     "=4",
+     "Acaba",
+     "Pala"
+    ]
+   ],
+   "trampes": [
+    "Motoserra",
+    "Bufador",
+    "Evacua"
+   ],
+   "truc": [
+    "**«Refreda, sufoca, arrossega i acaba».** RSAA. L'aigua sempre obre pas.",
+    "**L'aigua baixa la flama i el batefoc la mata.** Si piques primer, saltes espurnes.",
+    "**Arrossega cap a la part cremada.** Les brases van cap a dins, on ja no poden encendre res."
+   ],
+   "ordre": "En fila, d'esquerra a dreta",
+   "ks": [
+    2,
+    1,
+    3,
+    0
    ]
   },
   {

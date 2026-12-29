@@ -1058,6 +1058,131 @@
    "nota": "El 0000 és inventat: cada organisme té el seu número."
   },
   {
+   "id": "3pic",
+   "bloc": "EPI",
+   "titol": "Pictogrames dels EPI",
+   "p": "22",
+   "tipus": "taula",
+   "cols": [
+    "Pictograma",
+    "Protegeix de"
+   ],
+   "files": [
+    [
+     "=Un floc de neu",
+     "Fred"
+    ],
+    [
+     "=Una flama",
+     "Calor i foc"
+    ],
+    [
+     "=Un matràs amb vapors",
+     {
+      "t": "Químic",
+      "alt": [
+       "Productes químics",
+       "Químics"
+      ]
+     }
+    ],
+    [
+     "=Un paraigua amb pluja",
+     "Mal temps"
+    ],
+    [
+     "=Una serra amb motor",
+     "Motoserra"
+    ],
+    [
+     "=Dues rodes dentades",
+     "Peces mòbils"
+    ],
+    [
+     "=Un àtom amb punts",
+     {
+      "t": "Contaminació radioactiva",
+      "alt": [
+       "Radioactiva"
+      ]
+     }
+    ],
+    [
+     "=Una armilla amb bandes",
+     "Alta visibilitat"
+    ],
+    [
+     "=Un llamp sobre una base",
+     "Electricitat estàtica"
+    ],
+    [
+     "=Un mall que pica i una lletra i",
+     {
+      "t": "Riscos mecànics",
+      "alt": [
+       "Mecànics"
+      ]
+     }
+    ],
+    [
+     "=Un ganivet que cau i una lletra i",
+     {
+      "t": "Riscos per impacte",
+      "alt": [
+       "Impacte",
+       "Impactes"
+      ]
+     }
+    ],
+    [
+     "=Un trèvol negre amb punts",
+     {
+      "t": "Radiacions ionitzants",
+      "alt": [
+       "Ionitzants"
+      ]
+     }
+    ],
+    [
+     "=Tres anells enllaçats",
+     {
+      "t": "Riscos bacteriològics",
+      "alt": [
+       "Bacteriològics"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Soroll",
+    "Caigudes",
+    "Ofegament"
+   ],
+   "truc": [
+    "**Àtom, contaminació; trèvol, radiació.** L'àtom porta partícules que s'enganxen. El trèvol és el senyal clàssic dels raigs X.",
+    "**Mall, mecànic; ganivet, impacte.** El mall aixafa i frega. El ganivet cau de cop.",
+    "**Paraigua, mal temps; floc, fred.** Un és per a la pluja i l'altre per a la temperatura.",
+    "**Tres anells, microbis.** És el mateix símbol dels residus de l'hospital."
+   ],
+   "img": [
+    "data/img/t03/pic-1.png",
+    "data/img/t03/pic-2.png",
+    "data/img/t03/pic-3.png",
+    "data/img/t03/pic-4.png",
+    "data/img/t03/pic-5.png",
+    "data/img/t03/pic-6.png",
+    "data/img/t03/pic-7.png",
+    "data/img/t03/pic-8.png",
+    "data/img/t03/pic-9.png",
+    "data/img/t03/pic-10.png",
+    "data/img/t03/pic-11.png",
+    "data/img/t03/pic-12.png",
+    "data/img/t03/pic-13.png"
+   ],
+   "disseny": "imatges",
+   "nota": "La lletra «i» vol dir que cal llegir la informació del fabricant (ampliació, no surt al manual)."
+  },
+  {
    "id": "3qui",
    "bloc": "EPI",
    "titol": "Vestits de protecció química",

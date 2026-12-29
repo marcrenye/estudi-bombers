@@ -442,6 +442,93 @@
    ]
   },
   {
+   "id": "32mma",
+   "bloc": "Vehicles grans",
+   "titol": "Quant pot pesar cada camió (MMA)",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Camió",
+    "Massa màxima"
+   ],
+   "files": [
+    [
+     "=Rígid de 2 eixos",
+     {
+      "t": "18 t",
+      "alt": [
+       "18 tones",
+       "18"
+      ]
+     }
+    ],
+    [
+     "=Rígid de 3 eixos",
+     {
+      "t": "25–26 t",
+      "alt": [
+       "25-26 t",
+       "25 o 26 t",
+       "25/26 t",
+       "25-26"
+      ]
+     }
+    ],
+    [
+     "=Rígid de 4 eixos",
+     {
+      "t": "31–32 t",
+      "alt": [
+       "31-32 t",
+       "31 o 32 t",
+       "31/32 t",
+       "31-32"
+      ]
+     }
+    ],
+    [
+     "=Tràiler de 4 eixos",
+     {
+      "t": "36–38 t",
+      "alt": [
+       "36-38 t",
+       "36 o 38 t",
+       "36/38 t",
+       "36-38"
+      ]
+     }
+    ],
+    [
+     "=Tràiler de 5 eixos o més",
+     {
+      "t": "40 t",
+      "alt": [
+       "40 tones",
+       "40"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "12 t",
+    "60 t"
+   ],
+   "truc": [
+    "**Suma uns 7 cada vegada.** 18, 25, 32 i 38, més o menys.",
+    "**Mateixos 4 eixos, però el tràiler en porta més.** 36-38 contra 31-32: reparteix el pes en més llargada.",
+    "**El sostre és 40 t.** A partir de 5 eixos ja no puja."
+   ],
+   "ordre": "De menys a més pes",
+   "ks": [
+    1,
+    1,
+    10,
+    2,
+    8
+   ],
+   "nota": "MMA: massa màxima autoritzada."
+  },
+  {
    "id": "32tre",
    "bloc": "Vehicles grans",
    "titol": "Accidents de tren",

@@ -120,6 +120,69 @@
    ]
   },
   {
+   "id": "16cav",
+   "bloc": "Animals",
+   "titol": "Què veu un cavall",
+   "p": "7",
+   "tipus": "taula",
+   "cols": [
+    "On ets",
+    "Com et veu"
+   ],
+   "files": [
+    [
+     "=Una mica lluny, just al davant",
+     {
+      "t": "Amb els dos ulls",
+      "alt": [
+       "Visió binocular",
+       "Binocular"
+      ]
+     }
+    ],
+    [
+     "=Al costat",
+     {
+      "t": "Amb un sol ull",
+      "alt": [
+       "Visió monocular",
+       "Monocular"
+      ]
+     }
+    ],
+    [
+     "=Enganxat al seu front",
+     {
+      "t": "No et veu",
+      "alt": [
+       "Angle cec",
+       "Zona cega"
+      ]
+     }
+    ],
+    [
+     "=Just al darrere",
+     {
+      "t": "No et veu",
+      "alt": [
+       "Angle cec",
+       "Zona cega"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "En blanc i negre",
+    "Només si et mous"
+   ],
+   "truc": [
+    "**Dos punts cecs: el front i la cua.** Si hi ets, no et veu i s'espanta quan et nota.",
+    "**Acosta't pel costat.** T'hi veu amb un ull i ets lluny de les potes del darrere.",
+    "**Bi, dos; mono, un.** Binocular és amb dos ulls i només passa al davant."
+   ],
+   "k": 7
+  },
+  {
    "id": "16gos",
    "bloc": "Animals",
    "titol": "Què diu el lladruc",
@@ -158,6 +221,155 @@
     "**Fluix, dubta; agut, por; greu, va de debò.**",
     "**El nerviós vol marxar.** Deixa-li una sortida."
    ]
+  },
+  {
+   "id": "16gst",
+   "bloc": "Animals",
+   "titol": "Què diu el cos del gos",
+   "p": "5",
+   "tipus": "taula",
+   "cols": [
+    "Gos",
+    "Com està"
+   ],
+   "files": [
+    [
+     "=Assegut, remenant la cua",
+     {
+      "t": "Content",
+      "alt": [
+       "Feliç"
+      ]
+     }
+    ],
+    [
+     "=Amb el davant ajupit i el cul enlaire",
+     {
+      "t": "Vol jugar",
+      "alt": [
+       "Juganer"
+      ]
+     }
+    ],
+    [
+     "=Dret, amb el cap i la cua baixos",
+     {
+      "t": "Ansiós",
+      "alt": [
+       "Nerviós"
+      ]
+     }
+    ],
+    [
+     "=Arraulit a terra",
+     {
+      "t": "Té por",
+      "alt": [
+       "Atemorit",
+       "Espantat"
+      ]
+     }
+    ],
+    [
+     "=Dret, amb orelles i cua tibades",
+     {
+      "t": "Desconfia",
+      "alt": [
+       "Desconfiat"
+      ]
+     }
+    ],
+    [
+     "=Ensenya les dents i borda",
+     "Agressiu"
+    ]
+   ],
+   "trampes": [
+    "Dorm",
+    "Té gana"
+   ],
+   "truc": [
+    "**Verd clar, bé; verd fosc, alerta.** Al manual, com més fosc és el cercle, més compte.",
+    "**Cul enlaire, vol jugar.** Fa una reverència.",
+    "**Tibat com un guardià, desconfia.** Encara no ataca, però t'està mirant.",
+    "**Arraulit no vol dir manso.** Un gos amb por i sense sortida mossega."
+   ],
+   "img": [
+    "data/img/t16/gos-1.jpg",
+    "data/img/t16/gos-2.jpg",
+    "data/img/t16/gos-3.jpg",
+    "data/img/t16/gos-4.jpg",
+    "data/img/t16/gos-5.jpg",
+    "data/img/t16/gos-6.jpg"
+   ],
+   "disseny": "imatges"
+  },
+  {
+   "id": "16gat",
+   "bloc": "Animals",
+   "titol": "La cua del gat",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Gat",
+    "Com està"
+   ],
+   "files": [
+    [
+     "=Cua dreta amb la punta doblegada",
+     {
+      "t": "Amistós",
+      "alt": [
+       "Amigable",
+       "Content"
+      ]
+     }
+    ],
+    [
+     "=Cua dreta i estarrufada",
+     {
+      "t": "Enfadat",
+      "alt": [
+       "Furiós"
+      ]
+     }
+    ],
+    [
+     "=Cua baixa entre les potes",
+     {
+      "t": "Espantat",
+      "alt": [
+       "Té por"
+      ]
+     }
+    ],
+    [
+     "=Cua que pica d'un costat a l'altre",
+     {
+      "t": "Agitat",
+      "alt": [
+       "Nerviós"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Dorm",
+    "Té gana"
+   ],
+   "truc": [
+    "**Cua amb ganxo, hola.** La punta doblegada és una salutació.",
+    "**Estarrufat, sembla més gros.** Està enfadat: no t'hi acostis.",
+    "**Cua amagada, por.** Igual que un gos.",
+    "**Remenar la cua no és alegria.** En un gat vol dir que està a punt d'esclatar."
+   ],
+   "img": [
+    "data/img/t16/gat-1.jpg",
+    "data/img/t16/gat-2.jpg",
+    "data/img/t16/gat-3.jpg",
+    "data/img/t16/gat-4.jpg"
+   ],
+   "disseny": "imatges"
   },
   {
    "id": "16him",
@@ -314,6 +526,158 @@
     "**Espasa guia, cadena talla i fre salva.**",
     "**Davant dirigeix; darrere, accelera.** Mà esquerra i mà dreta.",
     "**Kickback, la coça.** La serra salta cap a tu i el fre l'atura."
+   ]
+  },
+  {
+   "id": "16mot",
+   "bloc": "Motoserra",
+   "titol": "La motoserra, peça per peça",
+   "p": "14",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Part"
+   ],
+   "files": [
+    [
+     "=1",
+     "Protector de la mà dreta"
+    ],
+    [
+     "=2",
+     {
+      "t": "Bloqueig de l'accelerador",
+      "alt": [
+       "Bloqueig accelerador"
+      ]
+     }
+    ],
+    [
+     "=3",
+     {
+      "t": "Interruptor de parada",
+      "alt": [
+       "Interruptor parada",
+       "Interruptor On/Off"
+      ]
+     }
+    ],
+    [
+     "=4",
+     "Adhesiu de seguretat"
+    ],
+    [
+     "=5",
+     "Fre de cadena"
+    ],
+    [
+     "=6",
+     {
+      "t": "Silenciador",
+      "alt": [
+       "Silenciador del tub d'escapament"
+      ]
+     }
+    ],
+    [
+     "=7",
+     {
+      "t": "Funda de l'espasa",
+      "alt": [
+       "Funda d'espasa",
+       "Funda"
+      ]
+     }
+    ],
+    [
+     "=8",
+     "Espasa i cadena"
+    ],
+    [
+     "=9",
+     "Captor de cadena"
+    ]
+   ],
+   "trampes": [
+    "Dipòsit d'oli",
+    "Embragatge",
+    "Carburador"
+   ],
+   "truc": [
+    "**Fre a dalt, captor a baix.** El fre (5) para la cadena si l'eina salta. El captor (9) l'atrapa si es trenca.",
+    "**El protector és a la mà del darrere.** La dreta va a l'accelerador i, si la cadena es trenca, el cop va cap allà.",
+    "**Bloqueig: dos dits per accelerar.** Si no prems també el de sobre, no funciona."
+   ],
+   "figura": "data/img/t16/mot.jpg"
+  },
+  {
+   "id": "16mrc",
+   "bloc": "Motoserra",
+   "titol": "La marca de l'espasa",
+   "p": "13",
+   "tipus": "taula",
+   "cols": [
+    "Encerclat",
+    "Què vol dir"
+   ],
+   "files": [
+    [
+     "=.325\" (verd)",
+     {
+      "t": "Pas de cadena",
+      "alt": [
+       "Pas"
+      ]
+     }
+    ],
+    [
+     "=40 cm / 16\" (vermell)",
+     {
+      "t": "Longitud de l'espasa",
+      "alt": [
+       "Llargada de l'espasa"
+      ]
+     }
+    ],
+    [
+     "=1,6 mm / 0,063\" (blau)",
+     {
+      "t": "Galga o gruix",
+      "alt": [
+       "Galga",
+       "Gruix",
+       "Espessor",
+       "Amplada de la baula motriu"
+      ]
+     }
+    ],
+    [
+     "=67 (gris)",
+     {
+      "t": "Nombre de baules motrius",
+      "alt": [
+       "Baules motrius",
+       "Nombre de dents"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Potència",
+    "Any de fabricació"
+   ],
+   "truc": [
+    "**La més llarga és l'espasa.** 40 cm: no hi ha cap altra mida tan gran.",
+    "**El número sense unitats compta baules.** 67 peces que fan voltes.",
+    "**La galga és el gruix que entra a la ranura.** 1,6 mm: ben prim.",
+    "**El pas és distància entre 3 reblons, dividida per 2.** Va en polzades."
+   ],
+   "figura": "data/img/t16/mrc.jpg",
+   "ks": [
+    1,
+    8,
+    0,
+    7
    ]
   },
   {
@@ -498,6 +862,64 @@
     "**De la més fàcil a la més difícil.**"
    ],
    "trampa": "Pany encastat: dins de la porta. Pany sobreposat: es veu per la cara de dins."
+  },
+  {
+   "id": "16nse",
+   "bloc": "Portes",
+   "titol": "La seguretat de cada porta",
+   "p": "21",
+   "tipus": "taula",
+   "cols": [
+    "Porta",
+    "Nivell de seguretat"
+   ],
+   "files": [
+    [
+     "=De fusta",
+     "Nul"
+    ],
+    [
+     "=Blindada",
+     "Baix"
+    ],
+    [
+     "=Metàl·lica",
+     {
+      "t": "Mitjà",
+      "alt": [
+       "Mig",
+       "Medi"
+      ]
+     }
+    ],
+    [
+     "=De seguretat certificada",
+     {
+      "t": "Alt o més",
+      "alt": [
+       "Alt",
+       "Alt, molt alt o extrem",
+       "De grau 3 a 5"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Graus 0 a 2",
+    "Desconegut"
+   ],
+   "truc": [
+    "**Blindada sona forta, i és baixa.** Només és fusta amb una planxa d'acer. És el parany de la taula.",
+    "**Grau 3, alt; grau 4, molt alt; grau 5, extrem.** Només les certificades tenen grau.",
+    "**Com més acer, més nivell.** Cap, una planxa, un marc i tota l'estructura."
+   ],
+   "ordre": "De menys a més segura",
+   "ks": [
+    1,
+    10,
+    2,
+    8
+   ]
   },
   {
    "id": "16urg",

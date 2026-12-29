@@ -790,6 +790,112 @@
    ]
   },
   {
+   "id": "27nfs",
+   "bloc": "Com s'identifica",
+   "titol": "Els 5 graus del rombe NFPA",
+   "p": "14",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Salut (blau)",
+    "Inflamabilitat (vermell)",
+    "Reactivitat (groc)"
+   ],
+   "files": [
+    [
+     "=4",
+     "Mortal",
+     {
+      "t": "S'inflama per sota de 25 °C",
+      "alt": [
+       "Per sota de 25 °C",
+       "25 °C"
+      ]
+     },
+     {
+      "t": "Pot explotar de sobte",
+      "alt": [
+       "Explota de sobte"
+      ]
+     }
+    ],
+    [
+     "=3",
+     "Molt perillós",
+     {
+      "t": "S'inflama per sota de 37 °C",
+      "alt": [
+       "Per sota de 37 °C",
+       "37 °C"
+      ]
+     },
+     {
+      "t": "Explota amb un xoc o calor",
+      "alt": [
+       "Explota amb xoc o calor"
+      ]
+     }
+    ],
+    [
+     "=2",
+     "Perillós",
+     {
+      "t": "S'inflama per sota de 93 °C",
+      "alt": [
+       "Per sota de 93 °C",
+       "93 °C"
+      ]
+     },
+     "Canvi químic violent"
+    ],
+    [
+     "=1",
+     "Poc perillós",
+     {
+      "t": "S'inflama per sobre de 93 °C",
+      "alt": [
+       "Per sobre de 93 °C"
+      ]
+     },
+     {
+      "t": "Inestable si s'escalfa",
+      "alt": [
+       "Inestable en escalfar-se"
+      ]
+     }
+    ],
+    [
+     "=0",
+     "Sense risc",
+     {
+      "t": "No s'inflama",
+      "alt": [
+       "No crema"
+      ]
+     },
+     "Estable"
+    ]
+   ],
+   "trampes": [
+    "Per sota de 0 °C",
+    "Irritant"
+   ],
+   "truc": [
+    "**4 és el pitjor i 0 és res.** En els tres colors.",
+    "**25, 37 i 93.** Un dia de calor, el teu cos i l'aigua gairebé bullint.",
+    "**93 surt dos cops.** Per sota és un 2 i per sobre és un 1.",
+    "**Groc 4, sol; groc 3, si el colpeges.** La diferència és si cal ajuda per explotar."
+   ],
+   "ordre": "De més a menys perill",
+   "ks": [
+    8,
+    2,
+    10,
+    1,
+    7
+   ]
+  },
+  {
    "id": "27cis",
    "bloc": "Com s'identifica",
    "titol": "La forma de la cisterna",

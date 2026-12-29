@@ -97,6 +97,56 @@
    ]
   },
   {
+   "id": "31arb",
+   "bloc": "El medi i els grups",
+   "titol": "Quin servei toca: l'arbre de decisió",
+   "p": "10",
+   "tipus": "taula",
+   "cols": [
+    "Què sabem",
+    "Tipus de servei"
+   ],
+   "files": [
+    [
+     "=Sabem on és i està ferit",
+     "Rescat"
+    ],
+    [
+     "=Sabem on és i no està ferit",
+     {
+      "t": "Guiatge o acompanyament",
+      "alt": [
+       "Guiatge",
+       "Acompanyament"
+      ]
+     }
+    ],
+    [
+     "=No sabem on és",
+     {
+      "t": "Recerca",
+      "alt": [
+       "Recerca, rescat o salvament"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Evacuació preventiva",
+    "Trasllat sanitari"
+   ],
+   "truc": [
+    "**Primera pregunta que decideix: saps on és?** Si no, recerca. Si sí, mira si està ferit.",
+    "**Ferit, rescat; sencer, guiar-lo.** Per telèfon o anant-hi."
+   ],
+   "trampa": "Que hi hagi comunicació o no, no canvia el tipus de servei: les dues branques del diagrama acaben igual.",
+   "ks": [
+    8,
+    1,
+    2
+   ]
+  },
+  {
    "id": "31res",
    "bloc": "El medi i els grups",
    "titol": "On és el rescat i què cal",

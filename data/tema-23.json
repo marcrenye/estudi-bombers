@@ -550,6 +550,130 @@
    "trampa": "(81/23) Sectoritzar no evita que el foc comenci: limita que s'estengui."
   },
   {
+   "id": "23dih",
+   "bloc": "Límits al foc",
+   "titol": "Coberta i façana: distància i alçada",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Distància a la façana (d)",
+    "Alçada protegida (h)"
+   ],
+   "files": [
+    [
+     "=2,50 m o més",
+     {
+      "t": "0 m",
+      "alt": [
+       "0"
+      ]
+     }
+    ],
+    [
+     "=2,00 m",
+     {
+      "t": "1,00 m",
+      "alt": [
+       "1 m",
+       "1"
+      ]
+     }
+    ],
+    [
+     "=1,75 m",
+     {
+      "t": "1,50 m",
+      "alt": [
+       "1,5 m",
+       "1,5"
+      ]
+     }
+    ],
+    [
+     "=1,50 m",
+     {
+      "t": "2,00 m",
+      "alt": [
+       "2 m",
+       "2"
+      ]
+     }
+    ],
+    [
+     "=1,25 m",
+     {
+      "t": "2,50 m",
+      "alt": [
+       "2,5 m",
+       "2,5"
+      ]
+     }
+    ],
+    [
+     "=1,00 m",
+     {
+      "t": "3,00 m",
+      "alt": [
+       "3 m",
+       "3"
+      ]
+     }
+    ],
+    [
+     "=0,75 m",
+     {
+      "t": "3,50 m",
+      "alt": [
+       "3,5 m",
+       "3,5"
+      ]
+     }
+    ],
+    [
+     "=0,50 m",
+     {
+      "t": "4,00 m",
+      "alt": [
+       "4 m",
+       "4"
+      ]
+     }
+    ],
+    [
+     "=0 m",
+     {
+      "t": "5,00 m",
+      "alt": [
+       "5 m",
+       "5"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "6,00 m",
+    "0,25 m"
+   ],
+   "truc": [
+    "**Alçada = 5 − 2 × distància.** Prova-ho: a 1 m, 5 − 2 = 3. A 1,5 m, 5 − 3 = 2. Funciona a tota la taula.",
+    "**Dos extrems: 0 i 5, 2,50 i 0.** Enganxat a la façana calen 5 m. A 2,50 m, cap.",
+    "**Com més lluny la claraboia, menys paret has de protegir.** El foc que surt pel sostre s'allunya."
+   ],
+   "ordre": "De més lluny a més a prop",
+   "nota": "És la trobada entre la coberta d'un sector i la façana d'un altre (CTE DB SI).",
+   "ks": [
+    1,
+    1,
+    1,
+    10,
+    10,
+    2,
+    2,
+    8,
+    8
+   ]
+  },
+  {
    "id": "23fum",
    "bloc": "Instal·lacions",
    "titol": "El control de fums (SCTiEF)",
@@ -1248,6 +1372,329 @@
     "**Dues V.** Primer Visita, després Validació. No es valida res que no s'hagi escrit.",
     "**El codi: on, què i quin.** BAD-HOS-00001: Badalona, hospital, el primer."
    ]
+  },
+  {
+   "id": "23cod",
+   "bloc": "Normes i accés",
+   "titol": "El codi de la fitxa FOER",
+   "p": "30",
+   "tipus": "taula",
+   "cols": [
+    "Part del codi",
+    "Quants caràcters"
+   ],
+   "files": [
+    [
+     "=Codi del parc",
+     {
+      "t": "3 o 4 lletres",
+      "alt": [
+       "3-4 lletres"
+      ]
+     }
+    ],
+    [
+     "=Codi de l'establiment",
+     "3 lletres"
+    ],
+    [
+     "=Número de l'element al GIS",
+     {
+      "t": "5 números",
+      "alt": [
+       "5 xifres"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "2 lletres",
+    "8 números"
+   ],
+   "truc": [
+    "**Lletres, lletres i números.** Parc, tipus d'establiment i número. Com HOS-00001 per a un hospital.",
+    "**Els números són 5.** Per això el primer és 00001, amb quatre zeros."
+   ],
+   "trampa": "El manual diu que el codi del parc té 4 lletres. La Guia de correccions diu 3 o 4.",
+   "ks": [
+    8,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "23sac",
+   "bloc": "Normes i accés",
+   "titol": "Símbols de la fitxa: accessos",
+   "p": "34",
+   "tipus": "taula",
+   "cols": [
+    "Símbol",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Una figura humana",
+     {
+      "t": "Persona de contacte",
+      "alt": [
+       "Persona contacte"
+      ]
+     }
+    ],
+    [
+     "=Un rectangle verd fosc amb quadrícula",
+     {
+      "t": "Via de penetració",
+      "alt": [
+       "Via penetració"
+      ]
+     }
+    ],
+    [
+     "=Un rectangle verd clar",
+     "Escales"
+    ],
+    [
+     "=Un rectangle de vora blava contínua",
+     "Sector d'incendi"
+    ],
+    [
+     "=Un rectangle de vora vermella discontínua",
+     "Àrea de risc"
+    ],
+    [
+     "=Un rectangle groc",
+     {
+      "t": "Zona d'autoescales",
+      "alt": [
+       "Zona d'emplaçament d'autoescales",
+       "Façana accessible"
+      ]
+     }
+    ],
+    [
+     "=Una fletxa verda",
+     "Accés exterior"
+    ],
+    [
+     "=Una fletxa groga",
+     {
+      "t": "Accés per façana",
+      "alt": [
+       "Accés exterior per façana accessible"
+      ]
+     }
+    ],
+    [
+     "=Un llamp blanc sobre blau",
+     {
+      "t": "Tall elèctric",
+      "alt": [
+       "Element de tall elèctric"
+      ]
+     }
+    ],
+    [
+     "=Una vàlvula blanca sobre blau",
+     {
+      "t": "Tall de gas",
+      "alt": [
+       "Element de tall gas",
+       "Element de tall de gas"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Hidrant",
+    "Aparcament"
+   ],
+   "truc": [
+    "**Verd, per on entres; groc, amb l'autoescala.** Fletxa verda, porta. Fletxa groga, finestra.",
+    "**Blau, on talles.** Llum i gas porten quadre blau, com els senyals d'obligació.",
+    "**Vora blava, sector; vora vermella a ratlles, risc.** La contínua tanca el foc; la trencada avisa.",
+    "**Verd fosc, passadís; verd clar, escala.**"
+   ],
+   "img": [
+    "data/img/t23/acc-1.png",
+    "data/img/t23/acc-2.png",
+    "data/img/t23/acc-3.png",
+    "data/img/t23/acc-4.png",
+    "data/img/t23/acc-5.png",
+    "data/img/t23/acc-6.png",
+    "data/img/t23/acc-7.png",
+    "data/img/t23/acc-8.png",
+    "data/img/t23/acc-9.png",
+    "data/img/t23/acc-10.png"
+   ],
+   "disseny": "imatges"
+  },
+  {
+   "id": "23srs",
+   "bloc": "Normes i accés",
+   "titol": "Símbols de la fitxa: riscos",
+   "p": "34",
+   "tipus": "taula",
+   "cols": [
+    "Símbol",
+    "Risc"
+   ],
+   "files": [
+    [
+     "=Triangle amb una exclamació",
+     "Indeterminat"
+    ],
+    [
+     "=Triangle amb un llamp",
+     "Elèctric"
+    ],
+    [
+     "=Triangle amb una flama i base negra",
+     "Alta càrrega de foc"
+    ],
+    [
+     "=Triangle amb una flama vermella",
+     {
+      "t": "Inflamables",
+      "alt": [
+       "Inflamable"
+      ]
+     }
+    ],
+    [
+     "=Triangle amb ampolles verdes",
+     "Gasos a pressió"
+    ],
+    [
+     "=Triangle amb ampolles vermelles",
+     "Gasos combustibles"
+    ]
+   ],
+   "trampes": [
+    "Radioactiu",
+    "Biològic"
+   ],
+   "truc": [
+    "**Ampolla verda, pressió; ampolla vermella, crema.** El color t'ho diu.",
+    "**Flama amb base negra, molta càrrega.** El negre és tot el que hi ha per cremar.",
+    "**Exclamació, no se sap què.** Risc indeterminat."
+   ],
+   "img": [
+    "data/img/t23/ris-1.png",
+    "data/img/t23/ris-2.png",
+    "data/img/t23/ris-3.png",
+    "data/img/t23/ris-4.png",
+    "data/img/t23/ris-5.png",
+    "data/img/t23/ris-6.png"
+   ],
+   "disseny": "imatges"
+  },
+  {
+   "id": "23sin",
+   "bloc": "Normes i accés",
+   "titol": "Símbols de la fitxa: instal·lacions",
+   "p": "34",
+   "tipus": "taula",
+   "cols": [
+    "Símbol",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Una mànega enrotllada",
+     "BIE"
+    ],
+    [
+     "=Una aspa dins d'un quadre",
+     "Ascensor d'emergència"
+    ],
+    [
+     "=Dos cercles, sense quadre",
+     "Columna seca sense ràcord"
+    ],
+    [
+     "=Dos cercles dins d'un quadre",
+     "Columna seca amb ràcord"
+    ],
+    [
+     "=Dos cercles i una diagonal a sobre",
+     {
+      "t": "Columna seca amb ràcord i vàlvula",
+      "alt": [
+       "Columna seca amb vàlvula"
+      ]
+     }
+    ],
+    [
+     "=Un punt vermell",
+     "Ruixador"
+    ],
+    [
+     "=Un punt vermell dins d'un quadre",
+     {
+      "t": "Comandament de ruixadors",
+      "alt": [
+       "Comandament ruixador"
+      ]
+     }
+    ],
+    [
+     "=Un quadre amb ratlles",
+     "Exutori"
+    ],
+    [
+     "=Un quadre amb ratlles dins d'un altre",
+     {
+      "t": "Comandament d'evacuació de fums",
+      "alt": [
+       "Comandament sistema evacuació de fums"
+      ]
+     }
+    ],
+    [
+     "=Un triangle vermell cap avall",
+     {
+      "t": "Broc de gasos",
+      "alt": [
+       "Broc gasos"
+      ]
+     }
+    ],
+    [
+     "=Un triangle dins d'un quadre",
+     {
+      "t": "Comandament d'extinció per gas",
+      "alt": [
+       "Comandament extinció automàtica per gas o pols"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Extintor",
+    "Detector"
+   ],
+   "truc": [
+    "**Símbol sol, la peça; dins d'un quadre, el comandament.** Punt, ruixador; punt amb quadre, des d'on es controla. Igual amb les ratlles i el triangle.",
+    "**Punt, aigua; triangle, gas; ratlles, fum.** Són els tres dibuixos bàsics.",
+    "**Columna seca: cap quadre, quadre, i quadre amb diagonal.** Sense ràcord, amb ràcord i amb vàlvula."
+   ],
+   "img": [
+    "data/img/t23/ins-1.png",
+    "data/img/t23/ins-2.png",
+    "data/img/t23/ins-3.png",
+    "data/img/t23/ins-4.png",
+    "data/img/t23/ins-5.png",
+    "data/img/t23/ins-6.png",
+    "data/img/t23/ins-7.png",
+    "data/img/t23/ins-8.png",
+    "data/img/t23/ins-9.png",
+    "data/img/t23/ins-10.png",
+    "data/img/t23/ins-11.png"
+   ],
+   "disseny": "imatges",
+   "trampa": "A la columna seca, el quadre no vol dir comandament, sinó ràcord de connexió."
   }
  ]
 }

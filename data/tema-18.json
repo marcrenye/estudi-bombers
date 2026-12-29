@@ -125,6 +125,130 @@
    "trampa": "El manual dona un interval a cada fitxa i un sol valor a la taula resum: 4.000 per a la BUP i 3.000 per a la BRP."
   },
   {
+   "id": "18mid",
+   "bloc": "Autobombes",
+   "titol": "Mides i angles dels camions",
+   "p": "9-16",
+   "tipus": "taula",
+   "cols": [
+    "Vehicle",
+    "Llargada",
+    "Angle d'atac",
+    "Angle de sortida"
+   ],
+   "files": [
+    [
+     "=BUL",
+     {
+      "t": "6,20 m",
+      "alt": [
+       "6,195 m",
+       "6,2 m",
+       "6,195",
+       "6,2"
+      ]
+     },
+     {
+      "t": "15°",
+      "alt": [
+       "15"
+      ]
+     },
+     {
+      "t": "12°",
+      "alt": [
+       "12"
+      ]
+     }
+    ],
+    [
+     "=BRP",
+     {
+      "t": "7,21 m",
+      "alt": [
+       "7,21",
+       "7,2 m"
+      ]
+     },
+     {
+      "t": "26°",
+      "alt": [
+       "26"
+      ]
+     },
+     {
+      "t": "23°",
+      "alt": [
+       "23"
+      ]
+     }
+    ],
+    [
+     "=BUP",
+     {
+      "t": "7,35 m",
+      "alt": [
+       "7,35"
+      ]
+     },
+     {
+      "t": "13°",
+      "alt": [
+       "13"
+      ]
+     },
+     {
+      "t": "12°",
+      "alt": [
+       "12"
+      ]
+     }
+    ],
+    [
+     "=BNP",
+     {
+      "t": "7,99 m",
+      "alt": [
+       "7,991 m",
+       "7,99",
+       "8 m"
+      ]
+     },
+     {
+      "t": "24°",
+      "alt": [
+       "24"
+      ]
+     },
+     {
+      "t": "24°",
+      "alt": [
+       "24"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "9,50 m",
+    "45°",
+    "4°"
+   ],
+   "truc": [
+    "**Rurals, angles grans; urbanes, petits.** La BRP i la BNP passen de 20°; la BUL i la BUP no arriben a 16°.",
+    "**La nodrissa és la més llarga: gairebé 8 m.** I té el mateix angle davant i darrere.",
+    "**La BRP és més curta que la BUP.** 7,21 contra 7,35: ha de girar per pistes."
+   ],
+   "ordre": "De més curt a més llarg",
+   "trampa": "Al dibuix de la BUP del manual hi diu 4° d'atac. La Guia de correccions diu que ha de dir 13°.",
+   "ks": [
+    1,
+    2,
+    8,
+    0
+   ],
+   "nota": "El FSV fa 6,63 m de llarg."
+  },
+  {
    "id": "18tra",
    "bloc": "Autobombes",
    "titol": "Tracció i personal",

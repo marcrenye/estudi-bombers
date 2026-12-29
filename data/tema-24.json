@@ -164,6 +164,69 @@
    ]
   },
   {
+   "id": "24ocu",
+   "bloc": "Valorar",
+   "titol": "A quina hora hi ha gent a casa",
+   "p": "15",
+   "tipus": "taula",
+   "cols": [
+    "Hores",
+    "Ocupació dels habitatges"
+   ],
+   "files": [
+    [
+     "=De 22 a 8 h",
+     "Alta"
+    ],
+    [
+     "=De 8 a 10 h",
+     {
+      "t": "Mitjana",
+      "alt": [
+       "Mitja"
+      ]
+     }
+    ],
+    [
+     "=De 10 a 13 h",
+     "Baixa"
+    ],
+    [
+     "=De 13 a 16 h",
+     {
+      "t": "Mitjana",
+      "alt": [
+       "Mitja"
+      ]
+     }
+    ],
+    [
+     "=De 16 a 19 h",
+     "Baixa"
+    ],
+    [
+     "=De 19 a 22 h",
+     {
+      "t": "Mitjana",
+      "alt": [
+       "Mitja"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Nul·la",
+    "Molt alta"
+   ],
+   "truc": [
+    "**De nit, tothom a casa.** De 22 a 8: alta, i a més dormen.",
+    "**Dinar i sopar, mitjana.** Al migdia i al vespre hi ha mitja família.",
+    "**Matí i tarda, baixa.** Feina i escola: 10-13 i 16-19."
+   ],
+   "ordre": "Seguint el dia",
+   "k": 7
+  },
+  {
    "id": "24col",
    "bloc": "Valorar",
    "titol": "Llegir el fum: el color",
@@ -621,6 +684,79 @@
     "**Una porta EI val per dues.**"
    ],
    "nota": "Temps de la correcció oficial del manual. La taula original, i també el teu PDF de resums, posen altres valors: no els facis servir."
+  },
+  {
+   "id": "24esp",
+   "bloc": "Recerca",
+   "titol": "Quina supervivència té cada lloc",
+   "p": "22",
+   "tipus": "taula",
+   "cols": [
+    "Lloc",
+    "Probabilitat"
+   ],
+   "files": [
+    [
+     "=El recinte de l'incendi",
+     {
+      "t": "Mínima",
+      "alt": [
+       "Minima"
+      ]
+     }
+    ],
+    [
+     "=Una habitació amb portes obertes al foc",
+     "Baixa"
+    ],
+    [
+     "=Una habitació amb una porta tancada",
+     {
+      "t": "Mitjana",
+      "alt": [
+       "Mitja"
+      ]
+     }
+    ],
+    [
+     "=La planta de sobre de l'incendi",
+     {
+      "t": "Mitjana",
+      "alt": [
+       "Mitja"
+      ]
+     }
+    ],
+    [
+     "=L'última planta, amb l'escala plena de fum",
+     {
+      "t": "Mitjana",
+      "alt": [
+       "Mitja"
+      ]
+     }
+    ],
+    [
+     "=Una planta per sota de l'incendi",
+     "Alta"
+    ],
+    [
+     "=Darrere de dues portes tancades o d'una porta EI",
+     "Alta"
+    ]
+   ],
+   "trampes": [
+    "Nul·la",
+    "Desconeguda"
+   ],
+   "truc": [
+    "**Compta portes tancades: cap, una o dues.** Baixa, mitjana i alta.",
+    "**El fum puja: per sota, alta; per sobre, mitjana.** La planta de sota gairebé no se n'assabenta.",
+    "**L'última planta també pateix.** El fum de l'escala s'acumula a dalt de tot."
+   ],
+   "ordre": "De menys a més probabilitat",
+   "nota": "Colors del manual: mínima, gris; baixa, vermell; mitjana, groc; alta, blanc.",
+   "k": 7
   },
   {
    "id": "24ord",

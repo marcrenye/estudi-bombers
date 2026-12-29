@@ -818,6 +818,67 @@
    ]
   },
   {
+   "id": "12esc",
+   "bloc": "Aigua",
+   "titol": "L'escomesa d'aigua, per parts",
+   "p": "33",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Part"
+   ],
+   "files": [
+    [
+     "=1",
+     "Llit de sorra"
+    ],
+    [
+     "=2",
+     "Collet de presa en càrrega"
+    ],
+    [
+     "=3",
+     {
+      "t": "Tub d'escomesa",
+      "alt": [
+       "Tub"
+      ]
+     }
+    ],
+    [
+     "=4",
+     "Arqueta"
+    ],
+    [
+     "=5",
+     {
+      "t": "Tapa d'arqueta",
+      "alt": [
+       "Tapa"
+      ]
+     }
+    ],
+    [
+     "=6",
+     "Clau de tall"
+    ],
+    [
+     "=7",
+     "Solera de formigó"
+    ]
+   ],
+   "trampes": [
+    "Comptador",
+    "Purgador"
+   ],
+   "truc": [
+    "**El collet abraça el tub del carrer.** «En càrrega» vol dir que s'hi connecta amb l'aigua passant.",
+    "**Arqueta: caixa amb tapa i terra.** Les parets són l'arqueta (4), a sobre la tapa (5) i a sota la solera (7).",
+    "**La clau de tall és al mig de l'arqueta.** És la que obres des del carrer."
+   ],
+   "figura": "data/img/t12/esc.png"
+  },
+  {
    "id": "12arm",
    "bloc": "Aigua",
    "titol": "L'armari del comptador",
@@ -872,6 +933,117 @@
     "**El filtre va abans del comptador.** Perquè la brutícia no l'espatlli."
    ],
    "nota": "El filtre és de tipus Y, de 25 a 50 micres."
+  },
+  {
+   "id": "12mun",
+   "bloc": "Aigua",
+   "titol": "El muntant d'aigua, per parts",
+   "p": "35",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Part"
+   ],
+   "files": [
+    [
+     "=1",
+     "Vàlvula de retenció"
+    ],
+    [
+     "=2",
+     "Clau de tall"
+    ],
+    [
+     "=3",
+     "Aixeta de comprovació"
+    ],
+    [
+     "=4",
+     "Material auxiliar"
+    ],
+    [
+     "=5",
+     "Tub"
+    ],
+    [
+     "=6",
+     "Accessoris"
+    ],
+    [
+     "=7",
+     "Purgador"
+    ],
+    [
+     "=8",
+     "Aixeta de pas"
+    ]
+   ],
+   "trampes": [
+    "Filtre",
+    "Comptador"
+   ],
+   "truc": [
+    "**A baix, tres peces: retinc, tanco i comprovo.** Vàlvula de retenció (1), clau de tall (2) i aixeta de comprovació (3).",
+    "**El purgador, a dalt de tot.** L'aire puja: s'ha de treure pel punt més alt.",
+    "**L'aixeta de pas, a la branca.** És la que talla l'aigua d'aquell pis."
+   ],
+   "figura": "data/img/t12/mun.png",
+   "ordre": "De baix a dalt"
+  },
+  {
+   "id": "12bat",
+   "bloc": "Aigua",
+   "titol": "La bateria de comptadors",
+   "p": "36",
+   "tipus": "taula",
+   "cols": [
+    "Número",
+    "Part"
+   ],
+   "files": [
+    [
+     "=1",
+     "Clau de tall"
+    ],
+    [
+     "=2",
+     "Bateria de comptadors"
+    ],
+    [
+     "=3",
+     "Clau d'entrada"
+    ],
+    [
+     "=4",
+     "Aixeta de comprovació"
+    ],
+    [
+     "=5",
+     "Vàlvula de retenció"
+    ],
+    [
+     "=6",
+     "Clau de sortida"
+    ],
+    [
+     "=7",
+     "Maneguet"
+    ],
+    [
+     "=8",
+     "Tapa cega"
+    ]
+   ],
+   "trampes": [
+    "Purgador",
+    "Filtre"
+   ],
+   "truc": [
+    "**La bateria és el marc de tubs.** Hi pengen tots els comptadors de l'edifici.",
+    "**Cada comptador té porta d'entrada i de sortida.** Clau d'entrada (3) i clau de sortida (6).",
+    "**Tapa cega, lloc buit.** Tapa una sortida que encara no té comptador."
+   ],
+   "figura": "data/img/t12/bat.png"
   },
   {
    "id": "12res",
@@ -1041,6 +1213,100 @@
     "**60, 16, 4 i 0,02.** Bàsica, secundari, distribució i casa.",
     "**16 és dues vegades.** El secundari va de 60 a 16 i la distribució comença als 16 i baixa.",
     "**20 mbar, un sospir.** A casa la pressió és mínima: 20 cm d'aigua."
+   ]
+  },
+  {
+   "id": "12xar",
+   "bloc": "Gas",
+   "titol": "La xarxa de gas segons la pressió",
+   "p": "42",
+   "tipus": "taula",
+   "cols": [
+    "Tipus",
+    "Pressió",
+    "On va"
+   ],
+   "files": [
+    [
+     "=APB",
+     {
+      "t": "16–45 bar",
+      "alt": [
+       "De 16 a 45 bar",
+       "16 a 45 bar",
+       "16-45"
+      ]
+     },
+     "Grans centres de consum"
+    ],
+    [
+     "=APA",
+     {
+      "t": "4–16 bar",
+      "alt": [
+       "De 4 a 16 bar",
+       "4 a 16 bar",
+       "4-16"
+      ]
+     },
+     "Xarxa urbana principal"
+    ],
+    [
+     "=MPB",
+     {
+      "t": "0,4–4 bar",
+      "alt": [
+       "De 0,4 a 4 bar",
+       "0,4 a 4 bar",
+       "0,4-4"
+      ]
+     },
+     "Polígons i grans edificis"
+    ],
+    [
+     "=MPA",
+     {
+      "t": "0,05–0,4 bar",
+      "alt": [
+       "De 0,05 a 0,4 bar",
+       "0,05 a 0,4 bar",
+       "0,05-0,4"
+      ]
+     },
+     "Edificis residencials i comerços"
+    ],
+    [
+     "=BP",
+     {
+      "t": "Fins a 0,05 bar",
+      "alt": [
+       "0,05 bar",
+       "50 mbar",
+       "Fins a 50 mbar",
+       "0,05"
+      ]
+     },
+     "Dins de casa"
+    ]
+   ],
+   "trampes": [
+    "Més de 60 bar",
+    "1–10 bar",
+    "Plantes de GNL"
+   ],
+   "truc": [
+    "**AP, MP i BP: alta, mitjana i baixa pressió.** La lletra del final és el subgrup.",
+    "**La B va per sobre de l'A.** APB és més alta que APA, i MPB més que MPA. Compte, que sembla al revés.",
+    "**Talls: 45, 16, 4, 0,4 i 0,05.** Del 4 al 0,4 només has de córrer la coma.",
+    "**50 mbar a casa.** 0,05 bar i 50 mbar són el mateix."
+   ],
+   "ordre": "De més a menys pressió",
+   "ks": [
+    8,
+    2,
+    10,
+    1,
+    0
    ]
   },
   {

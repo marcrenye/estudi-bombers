@@ -353,6 +353,151 @@
    ]
   },
   {
+   "id": "34lld",
+   "bloc": "Valorar el risc",
+   "titol": "Els llindars de pluja de l'SMC",
+   "p": "12",
+   "tipus": "taula",
+   "cols": [
+    "Pluja",
+    "Llindar baix",
+    "Llindar alt"
+   ],
+   "files": [
+    [
+     "=Intensitat, en 30 minuts",
+     {
+      "t": "Més de 20 mm",
+      "alt": [
+       "20 mm",
+       ">20 mm",
+       "20"
+      ]
+     },
+     {
+      "t": "Més de 40 mm",
+      "alt": [
+       "40 mm",
+       ">40 mm",
+       "40"
+      ]
+     }
+    ],
+    [
+     "=Acumulació, en 24 hores",
+     {
+      "t": "Més de 100 mm",
+      "alt": [
+       "100 mm",
+       ">100 mm",
+       "100"
+      ]
+     },
+     {
+      "t": "Més de 200 mm",
+      "alt": [
+       "200 mm",
+       ">200 mm",
+       "200"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Més de 10 mm",
+    "Més de 500 mm"
+   ],
+   "truc": [
+    "**L'alt és el doble del baix.** 20 i 40; 100 i 200.",
+    "**Intensitat, mitja hora; acumulació, tot el dia.** Un xàfec o moltes hores plovent.",
+    "**Per 5.** 20 × 5 = 100 i 40 × 5 = 200: de l'una passes a l'altra."
+   ],
+   "ks": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "34mat",
+   "bloc": "Valorar el risc",
+   "titol": "La matriu de perill de l'SMC",
+   "p": "12",
+   "tipus": "taula",
+   "cols": [
+    "Llindar",
+    "Probabilitat baixa",
+    "Probabilitat mitjana",
+    "Probabilitat alta"
+   ],
+   "files": [
+    [
+     "=Alt",
+     "4",
+     "5",
+     "6"
+    ],
+    [
+     "=Baix",
+     "1",
+     "2",
+     "3"
+    ]
+   ],
+   "trampes": [
+    "0",
+    "7",
+    "8"
+   ],
+   "truc": [
+    "**1, 2, 3 a baix i 4, 5, 6 a dalt.** Igual que el teclat d'una calculadora: la fila de l'1 és la de sota.",
+    "**Mana el llindar, no la probabilitat.** Llindar alt amb poca probabilitat (4) és més que llindar baix amb molta (3).",
+    "**El 0 és quan no hi ha avís.** No surt a cap fila."
+   ],
+   "ks": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "34clr",
+   "bloc": "Valorar el risc",
+   "titol": "Els colors dels avisos",
+   "p": "12",
+   "tipus": "taula",
+   "cols": [
+    "Grau de perill",
+    "Color"
+   ],
+   "files": [
+    [
+     "=0",
+     "Verd"
+    ],
+    [
+     "=1 i 2",
+     "Groc"
+    ],
+    [
+     "=3 i 4",
+     "Taronja"
+    ],
+    [
+     "=5 i 6",
+     "Vermell"
+    ]
+   ],
+   "trampes": [
+    "Blau",
+    "Negre"
+   ],
+   "truc": [
+    "**De dos en dos.** 1-2 groc, 3-4 taronja i 5-6 vermell. Només el 0 va sol.",
+    "**Com un semàfor amb taronja.** Verd, groc, taronja i vermell."
+   ],
+   "ordre": "De menys a més perill",
+   "k": 7
+  },
+  {
    "id": "34mes",
    "bloc": "Valorar el risc",
    "titol": "Mesures per reduir el risc",
@@ -835,8 +980,7 @@
     "**De 4 en amunt, suma 2, 3 i 5.** 4 + 2 = 6, 6 + 3 = 9 i 9 + 5 = 14. Són els talls de la mar brava, la desfeta i la molt alta.",
     "**Brava, desfeta, molt alta i enorme.** Imagina-la: s'enfada, es trenca, s'aixeca i ja no hi ha paraules."
    ],
-   "trampa": "Maror i maregassa sonen semblant: la maror no passa d'1,25 m i la maregassa comença a 2,5 m.",
-   "nota": "Al manual, la taula és una imatge amb font del Meteocat. Aquests valors són els que publica el Meteocat; compara'ls amb la pàgina 23."
+   "trampa": "Maror i maregassa sonen semblant: la maror no passa d'1,25 m i la maregassa comença a 2,5 m."
   },
   {
    "id": "34zon",

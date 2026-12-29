@@ -218,6 +218,109 @@
    "trampa": "(81/19) El formigó en massa va bé a compressió i malament a tracció: per això s'arma. (81/18) A compressió, l'acer és el més resistent."
   },
   {
+   "id": "15rup",
+   "bloc": "Accions i esforços",
+   "titol": "Quant aguanta cada material (kg/cm²)",
+   "p": "9",
+   "tipus": "taula",
+   "cols": [
+    "Material",
+    "A tracció",
+    "A compressió"
+   ],
+   "files": [
+    [
+     "=Fàbrica de maó",
+     {
+      "t": "Menys de 10",
+      "alt": [
+       "< 10",
+       "<10"
+      ]
+     },
+     {
+      "t": "Fins a 300",
+      "alt": [
+       "300"
+      ]
+     }
+    ],
+    [
+     "=Formigó",
+     {
+      "t": "Menys de 25",
+      "alt": [
+       "< 25",
+       "<25"
+      ]
+     },
+     {
+      "t": "Fins a 1.000",
+      "alt": [
+       "1.000",
+       "1000",
+       "Fins a 1000"
+      ]
+     }
+    ],
+    [
+     "=Fusta",
+     {
+      "t": "700–900",
+      "alt": [
+       "700 a 900",
+       "700-900"
+      ]
+     },
+     {
+      "t": "400–700",
+      "alt": [
+       "400 a 700",
+       "400-700"
+      ]
+     }
+    ],
+    [
+     "=Acer",
+     {
+      "t": "3.000–7.500",
+      "alt": [
+       "3.000 a 7.500",
+       "3000-7500",
+       "3000 a 7500"
+      ]
+     },
+     {
+      "t": "De 2.800 a més de 7.000",
+      "alt": [
+       "2.800–7.000",
+       "2800-7000",
+       "2.800 a 7.000",
+       "2800 a més de 7000"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Fins a 50",
+    "10.000–12.000"
+   ],
+   "truc": [
+    "**Formigó i maó només volen que els aixafin.** 1.000 contra 25. Per això el formigó porta acer a dins.",
+    "**La fusta estira millor que aixafa.** 700-900 a tracció i 400-700 a compressió: les fibres són com cordes.",
+    "**L'acer serveix per a tot.** Milers en tots dos costats.",
+    "**10 i 25: gairebé res.** Són els dos que es trenquen quan els estires."
+   ],
+   "ordre": "De menys a més resistència a la tracció",
+   "ks": [
+    9,
+    7,
+    10,
+    0
+   ],
+   "nota": "Són valors orientatius de ruptura."
+  },
+  {
    "id": "15mes",
    "bloc": "Materials",
    "titol": "Pasta, morter i formigó",
@@ -258,6 +361,81 @@
    ],
    "trampa": "(81/19) Formigó: ciment pòrtland, àrids i aigua. L'acer només és al formigó armat.",
    "nota": "El detall de grava i sorra surt de l'examen oficial."
+  },
+  {
+   "id": "15cng",
+   "bloc": "Materials",
+   "titol": "Guix, calç i ciment",
+   "p": "11",
+   "tipus": "taula",
+   "cols": [
+    "Material",
+    "En assecar-se",
+    "Resistència",
+    "Flexibilitat",
+    "On va"
+   ],
+   "files": [
+    [
+     "=Guix",
+     {
+      "t": "S'expandeix",
+      "alt": [
+       "Expansivitat",
+       "Expansió"
+      ]
+     },
+     "Baixa",
+     "Baixa",
+     "Revestiments interiors"
+    ],
+    [
+     "=Calç",
+     {
+      "t": "Neutra",
+      "alt": [
+       "Neutre"
+      ]
+     },
+     {
+      "t": "Mitjana",
+      "alt": [
+       "Mitja"
+      ]
+     },
+     "Alta",
+     "Revestiments exteriors"
+    ],
+    [
+     "=Ciment",
+     {
+      "t": "Es retreu",
+      "alt": [
+       "Retracció",
+       "S'encongeix"
+      ]
+     },
+     "Alta",
+     "Baixa",
+     "Formigó i morters"
+    ]
+   ],
+   "trampes": [
+    "Molt alta",
+    "Fonaments de fusta"
+   ],
+   "truc": [
+    "**Guix creix, calç queda igual, ciment s'encongeix.** Per això el formigó fa esquerdes en assecar-se.",
+    "**Resistència en escala: guix, calç i ciment.** Baixa, mitjana i alta.",
+    "**La calç és l'única flexible.** Aguanta fora perquè es mou amb la calor i el fred.",
+    "**Guix dins, calç fora, ciment a l'estructura.** El guix no vol aigua."
+   ],
+   "ordre": "De menys a més resistència",
+   "ks": [
+    7,
+    10,
+    9
+   ]
   },
   {
    "id": "15mao",
@@ -305,6 +483,141 @@
    ],
    "trampa": "(81/21) Una paret de peu i mig fa uns 45 cm.",
    "nota": "L'ús de cada maó és una orientació (Ampliació): el manual en dona els noms i diu que llegir el gruix ajuda a saber si la paret és portant."
+  },
+  {
+   "id": "15mid",
+   "bloc": "Materials",
+   "titol": "Les mides dels maons (cm)",
+   "p": "12",
+   "tipus": "taula",
+   "cols": [
+    "Peça",
+    "Mida"
+   ],
+   "files": [
+    [
+     "=Maó foradat",
+     {
+      "t": "22,5 × 11,5 × 2,5",
+      "alt": [
+       "22,5x11,5x2,5"
+      ]
+     }
+    ],
+    [
+     "=Maó ordinari",
+     {
+      "t": "29 × 14 × 6",
+      "alt": [
+       "29x14x6"
+      ]
+     }
+    ],
+    [
+     "=Totxana",
+     {
+      "t": "29 × 14 × 10,5",
+      "alt": [
+       "29x14x10,5"
+      ]
+     }
+    ],
+    [
+     "=Format castellà",
+     {
+      "t": "25 × 12,5",
+      "alt": [
+       "25x12,5"
+      ]
+     }
+    ],
+    [
+     "=Format català",
+     {
+      "t": "30 × 15",
+      "alt": [
+       "30x15"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "40 × 20",
+    "29 × 14 × 25"
+   ],
+   "truc": [
+    "**Català 30 × 15, castellà 25 × 12,5.** En tots dos, el llarg és el doble de l'ample. El català és el gran.",
+    "**29 × 14 i un centímetre de morter fan 30 × 15.** Per això el maó real sempre és un pèl més petit que el format.",
+    "**Ordinari i totxana: mateixa planta.** Només canvia el gruix: 6 o 10,5."
+   ],
+   "trampa": "Són dues coses: el format (amb la junta) i la mida real de la peça.",
+   "ks": [
+    2,
+    9,
+    9,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "15gru",
+   "bloc": "Materials",
+   "titol": "Llegir una paret des de fora",
+   "p": "12",
+   "tipus": "taula",
+   "cols": [
+    "Paret",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Maons drets d'un sol gruix prim",
+     {
+      "t": "Envà",
+      "alt": [
+       "Paret plana",
+       "Paret plana, envà"
+      ]
+     }
+    ],
+    [
+     "=Maons plans d'un gruix",
+     {
+      "t": "Paret de 15",
+      "alt": [
+       "De 15",
+       "Paret de 15 cm",
+       "15"
+      ]
+     }
+    ],
+    [
+     "=Maons creuats de diversos gruixos",
+     {
+      "t": "Paret de 30 o més",
+      "alt": [
+       "De 30 o més",
+       "Paret de 30",
+       "30"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Mur de tàpia",
+    "Paret seca"
+   ],
+   "truc": [
+    "**Com més amples es veuen les filades, més gruixuda és.** Un envà ensenya el maó de cantell.",
+    "**15 és un maó ajagut; 30, un maó sencer cap endins.** Si veus caps de maó a la façana, la paret és gruixuda.",
+    "**L'envà no aguanta res.** La de 15 i la de 30 poden ser de càrrega."
+   ],
+   "img": [
+    "data/img/t15/gru-1.png",
+    "data/img/t15/gru-2.png",
+    "data/img/t15/gru-3.png"
+   ],
+   "disseny": "imatges"
   },
   {
    "id": "15per",
@@ -479,6 +792,49 @@
    ]
   },
   {
+   "id": "15fus",
+   "bloc": "Materials",
+   "titol": "Tipus de fusta",
+   "p": "13",
+   "tipus": "taula",
+   "cols": [
+    "Fusta",
+    "Per a què",
+    "Es defineix per"
+   ],
+   "files": [
+    [
+     "=Serrada",
+     "Bigues i llistons",
+     "La secció"
+    ],
+    [
+     "=Laminada",
+     "Bigues, jàsseres i parets",
+     "La secció o el gruix"
+    ],
+    [
+     "=Taulers",
+     "DM, aglomerat i contraxapat",
+     "El gruix"
+    ]
+   ],
+   "trampes": [
+    "Pilots",
+    "El pes"
+   ],
+   "truc": [
+    "**Serrada, tal com surt del tronc.** Es compra per la secció: tant per tant.",
+    "**Laminada, làmines enganxades.** Pot ser biga o tauler, i per això es defineix de dues maneres.",
+    "**Tauler, només gruix.** Tots fan la mateixa planxa; el que canvia és si fa 10 o 19 mil·límetres."
+   ],
+   "ks": [
+    9,
+    2,
+    10
+   ]
+  },
+  {
    "id": "15foc",
    "bloc": "Materials",
    "titol": "Com aguanten el foc",
@@ -597,6 +953,54 @@
     "**Pantalla, la paret del pàrquing.** Reté terres."
    ],
    "trampa": "(81/25) Els pilots NO són fonament superficial: són profunds, com les pantalles."
+  },
+  {
+   "id": "15prf",
+   "bloc": "Elements de l'edifici",
+   "titol": "Fonaments superficials i profunds",
+   "p": "17-18",
+   "tipus": "arbre",
+   "arrel": "Fonaments",
+   "trampes": [
+    "Forjat reticular",
+    "Coberta plana"
+   ],
+   "truc": [
+    "**La ratlla és als 3 metres.** Fins a 3, superficials. Més avall, profunds.",
+    "**Les sabates van a terra.** Totes dues són superficials.",
+    "**Mur pantalla i pilons, cap avall.** Busquen terreny bo o aguanten soterranis."
+   ],
+   "nodes": [
+    {
+     "t": "Superficials: fins a 3 m",
+     "fix": 1,
+     "k": 0,
+     "f": [
+      {
+       "t": "Sabata aïllada"
+      },
+      {
+       "t": "Sabata correguda"
+      }
+     ]
+    },
+    {
+     "t": "Profunds: més de 3 m",
+     "fix": 1,
+     "k": 9,
+     "f": [
+      {
+       "t": "Pilons"
+      },
+      {
+       "t": "Mur pantalla"
+      },
+      {
+       "t": "Mur de contenció"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "15jer",
@@ -868,6 +1272,126 @@
     "**Anys 70, el canvi.** Abans, murs. Després, pilars."
    ],
    "trampa": "(81/21) L'estructura porticada substitueix els murs per pilars i jàsseres."
+  },
+  {
+   "id": "15uni",
+   "bloc": "Sistemes constructius",
+   "titol": "L'estructura i els tancaments",
+   "p": "30-32",
+   "tipus": "taula",
+   "cols": [
+    "Sistema",
+    "Estructura i tancaments",
+    "Element clau",
+    "Època"
+   ],
+   "files": [
+    [
+     "=Murs de càrrega",
+     {
+      "t": "Units: sistema unitari",
+      "alt": [
+       "Units",
+       "Unitari",
+       "Sistema unitari"
+      ]
+     },
+     "Cantonada entre murs",
+     "Des dels romans"
+    ],
+    [
+     "=Pilars i forjats",
+     {
+      "t": "Separats",
+      "alt": [
+       "Separat",
+       "Sistema separat"
+      ]
+     },
+     "Unió de pilar i forjat",
+     {
+      "t": "Des dels anys 70",
+      "alt": [
+       "Des de 1970",
+       "Anys 70"
+      ]
+     }
+    ],
+    [
+     "=Pòrtics prefabricats de formigó",
+     {
+      "t": "Separats",
+      "alt": [
+       "Separat",
+       "Sistema separat"
+      ]
+     },
+     "Unió de pilar i jàssera",
+     {
+      "t": "Des dels anys 90",
+      "alt": [
+       "Des de 1990",
+       "Anys 90"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Coberta",
+    "Des dels anys 20"
+   ],
+   "truc": [
+    "**La paret fa de tot, sistema unitari.** El mur aguanta i alhora tanca. Si en treus un tros, toques l'estructura.",
+    "**Amb pilars, la façana és només pell.** Per això es diu separat.",
+    "**Pòrtic, jàssera; pis, forjat.** Mira què descansa sobre el pilar.",
+    "**Romans, 70 i 90.** Murs, habitatges de pilars i naus industrials."
+   ],
+   "ordre": "Del més antic al més nou",
+   "ks": [
+    9,
+    7,
+    0
+   ]
+  },
+  {
+   "id": "15cas",
+   "bloc": "Sistemes constructius",
+   "titol": "Tres cases de murs de càrrega",
+   "p": "31",
+   "tipus": "taula",
+   "cols": [
+    "Casa",
+    "Com és"
+   ],
+   "files": [
+    [
+     "=Medieval",
+     "Irregular, amb sistemes sobreposats"
+    ],
+    [
+     "=De cos",
+     "2 parets mitgeres paral·leles, a 3,5–4,5 m"
+    ],
+    [
+     "=De veïns",
+     "Murs regulars i diverses plantes"
+    ]
+   ],
+   "trampes": [
+    "Pilars de formigó",
+    "Una sola planta sense parets"
+   ],
+   "truc": [
+    "**Medieval, un trencaclosques.** S'hi ha anat afegint trossos: no et refiïs que els murs segueixin a baix.",
+    "**De cos, un passadís.** Dues parets llargues i les bigues d'una a l'altra. 3,5–4,5 m és el que fa una biga de fusta.",
+    "**De veïns, ordenada.** Els murs coincideixen de planta en planta."
+   ],
+   "ordre": "De més antiga a més nova",
+   "ks": [
+    7,
+    9,
+    2
+   ]
   },
   {
    "id": "15pun",

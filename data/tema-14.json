@@ -54,6 +54,101 @@
    ]
   },
   {
+   "id": "14prj",
+   "bloc": "Coordenades",
+   "titol": "Les projeccions del mapa",
+   "p": "6",
+   "tipus": "taula",
+   "cols": [
+    "Figura",
+    "Superfície",
+    "Posició"
+   ],
+   "files": [
+    [
+     "=Dibuix 1",
+     "Plana",
+     "Normal"
+    ],
+    [
+     "=Dibuix 2",
+     "Plana",
+     "Transversal"
+    ],
+    [
+     "=Dibuix 3",
+     "Plana",
+     {
+      "t": "Obliqua",
+      "alt": [
+       "Oblicua"
+      ]
+     }
+    ],
+    [
+     "=Dibuix 4",
+     "Cilíndrica",
+     "Normal"
+    ],
+    [
+     "=Dibuix 5",
+     "Cilíndrica",
+     "Transversal"
+    ],
+    [
+     "=Dibuix 6",
+     "Cilíndrica",
+     {
+      "t": "Obliqua",
+      "alt": [
+       "Oblicua"
+      ]
+     }
+    ],
+    [
+     "=Dibuix 7",
+     "Cònica",
+     "Normal"
+    ],
+    [
+     "=Dibuix 8",
+     "Cònica",
+     "Transversal"
+    ],
+    [
+     "=Dibuix 9",
+     "Cònica",
+     {
+      "t": "Obliqua",
+      "alt": [
+       "Oblicua"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Esfèrica",
+    "Paral·lela"
+   ],
+   "truc": [
+    "**Què envolta la Terra?** Un full, plana. Un tub, cilíndrica. Un barret de punxa, cònica.",
+    "**Normal, dret; transversal, ajagut; obliqua, inclinat.** Mira cap on apunta l'eix de la figura.",
+    "**L'UTM és cilíndrica transversal.** Un tub ajagut que va girant de fus en fus."
+   ],
+   "img": [
+    "data/img/t14/prj-1.jpg",
+    "data/img/t14/prj-2.jpg",
+    "data/img/t14/prj-3.jpg",
+    "data/img/t14/prj-4.jpg",
+    "data/img/t14/prj-5.jpg",
+    "data/img/t14/prj-6.jpg",
+    "data/img/t14/prj-7.jpg",
+    "data/img/t14/prj-8.jpg",
+    "data/img/t14/prj-9.jpg"
+   ],
+   "disseny": "imatges"
+  },
+  {
    "id": "14par",
    "bloc": "Coordenades",
    "titol": "Paral·lels i meridians",
@@ -1052,6 +1147,129 @@
     "**Aspa, no te'n refiïs.** Fa temps que ningú no l'ha revisat.",
     "**200 ara, 120 abans.** El criteri del PAIF ha pujat. Són metres cúbics."
    ]
+  },
+  {
+   "id": "14pun",
+   "bloc": "La cartografia de Bombers",
+   "titol": "Els símbols dels punts d'aigua",
+   "p": "28",
+   "tipus": "taula",
+   "cols": [
+    "Símbol",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Un quadrat blau",
+     "Bassa o piscina"
+    ],
+    [
+     "=Un triangle blau cap avall",
+     {
+      "t": "Punt d'aigua natural",
+      "alt": [
+       "Curs o massa d'aigua"
+      ]
+     }
+    ],
+    [
+     "=Un quadrat meitat blau i meitat rosa",
+     "Dipòsit cobert"
+    ],
+    [
+     "=Un quadrat amb una T a sobre",
+     {
+      "t": "Bassa accessible per a helicòpters",
+      "alt": [
+       "Bassa accessible a helicòpters"
+      ]
+     }
+    ],
+    [
+     "=Un triangle amb una T a sobre",
+     {
+      "t": "Punt natural accessible per a helicòpters",
+      "alt": [
+       "Punt natural accessible a helicòpters"
+      ]
+     }
+    ],
+    [
+     "=Un símbol sobre fons groc",
+     {
+      "t": "D'ús públic",
+      "alt": [
+       "Ús públic"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "PAIF",
+    "Hidrant",
+    "Aigua no potable"
+   ],
+   "truc": [
+    "**Quadrat, fet per l'home; triangle, natural.** Una piscina és quadrada. El triangle cap avall és una gota que cau.",
+    "**Meitat tapat, dipòsit cobert.** La part rosa és la tapa.",
+    "**La T és el rotor de l'helicòpter.** Si el veus a sobre, hi pot carregar aigua.",
+    "**Groc, de tothom.** El fons groc vol dir ús públic."
+   ],
+   "img": [
+    "data/img/t14/pun-1.png",
+    "data/img/t14/pun-2.png",
+    "data/img/t14/pun-3.png",
+    "data/img/t14/pun-4.png",
+    "data/img/t14/pun-5.png",
+    "data/img/t14/pun-6.png"
+   ],
+   "disseny": "imatges"
+  },
+  {
+   "id": "14hid",
+   "bloc": "La cartografia de Bombers",
+   "titol": "Els símbols dels hidrants",
+   "p": "28",
+   "tipus": "taula",
+   "cols": [
+    "Símbol",
+    "Què és"
+   ],
+   "files": [
+    [
+     "=Rodona blava amb vora rosa",
+     "Hidrant de columna"
+    ],
+    [
+     "=Rodona partida en quatre",
+     "Hidrant d'arqueta"
+    ],
+    [
+     "=Rodona blava amb vora negra",
+     "Hidrant no classificat"
+    ],
+    [
+     "=Rodona amb una aspa a sobre",
+     "Hidrant no revisat"
+    ]
+   ],
+   "trampes": [
+    "Boca de reg",
+    "Columna seca"
+   ],
+   "truc": [
+    "**Columna, rodona sencera.** Es veu sencer al carrer: el símbol també és ple.",
+    "**Arqueta, a quarts.** Com una tapa partida: és a sota terra i costa de trobar.",
+    "**Vora negra, no se sap.** Encara no està classificat.",
+    "**Aspa, no te'n refiïs.** Fa temps que ningú l'ha revisat."
+   ],
+   "img": [
+    "data/img/t14/hid-1.png",
+    "data/img/t14/hid-2.png",
+    "data/img/t14/hid-3.png",
+    "data/img/t14/hid-4.png"
+   ],
+   "disseny": "imatges"
   },
   {
    "id": "14c1",

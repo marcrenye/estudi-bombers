@@ -553,6 +553,75 @@
    "nota": "La fila del diàmetre val per a un mateix cabal: 2 elevat a 5 són 32."
   },
   {
+   "id": "13pca",
+   "bloc": "L'aigua en moviment",
+   "titol": "Quant es perd en cada mànega",
+   "p": "22-24",
+   "tipus": "taula",
+   "cols": [
+    "Mànega i cabal",
+    "Pèrdua cada 20 m"
+   ],
+   "files": [
+    [
+     "=70 mm a 700 l/min",
+     {
+      "t": "0,2 bar",
+      "alt": [
+       "0,2"
+      ]
+     }
+    ],
+    [
+     "=25 mm a 100 l/min",
+     {
+      "t": "0,7 bar",
+      "alt": [
+       "0,7"
+      ]
+     }
+    ],
+    [
+     "=45 mm a 700 l/min",
+     {
+      "t": "1,75 bar",
+      "alt": [
+       "1,8 bar",
+       "1,75",
+       "1,8"
+      ]
+     }
+    ],
+    [
+     "=25 mm a 200 l/min",
+     {
+      "t": "2,7 bar",
+      "alt": [
+       "2,7"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "5 bar",
+    "0,02 bar",
+    "12 bar"
+   ],
+   "truc": [
+    "**Doble de cabal, quatre vegades més.** La de 25 mm passa de 0,7 a 2,7 bar quan dobles el cabal: gairebé × 4.",
+    "**De 45 a 70, nou vegades menys.** Amb el mateix cabal, 700 l/min, de gairebé 1,8 a 0,2 bar. Guanya el diàmetre.",
+    "**Per portar aigua lluny, la grossa.** Per això la de 70 mm alimenta les altres."
+   ],
+   "ordre": "De menys a més pèrdua",
+   "ks": [
+    1,
+    10,
+    2,
+    8
+   ],
+   "nota": "Valors llegits a les gràfiques del manual (45 i 70 mm, corba de 8 bar). Són aproximats."
+  },
+  {
    "id": "13lin",
    "bloc": "L'aigua en moviment",
    "titol": "Lineals i singulars",
@@ -697,6 +766,81 @@
    ],
    "trampa": "(81/19) L'alçada efectiva sempre és menor que la teòrica.",
    "nota": "El 10,3 surt d'1 atm (1,033 kg/cm²) i és el valor que dona el teu formulari."
+  },
+  {
+   "id": "13pun",
+   "bloc": "L'aigua en moviment",
+   "titol": "El punt de funcionament de la bomba",
+   "p": "37-38",
+   "tipus": "taula",
+   "cols": [
+    "Situació",
+    "Pressió",
+    "Cabal"
+   ],
+   "files": [
+    [
+     "=2.400 rpm, sense desnivell",
+     {
+      "t": "17 bar",
+      "alt": [
+       "17"
+      ]
+     },
+     {
+      "t": "340 l/min",
+      "alt": [
+       "340"
+      ]
+     }
+    ],
+    [
+     "=2.400 rpm, amb 100 m de desnivell",
+     {
+      "t": "22 bar",
+      "alt": [
+       "22"
+      ]
+     },
+     {
+      "t": "270 l/min",
+      "alt": [
+       "270"
+      ]
+     }
+    ],
+    [
+     "=2.800 rpm, amb 100 m de desnivell",
+     {
+      "t": "26 bar",
+      "alt": [
+       "26"
+      ]
+     },
+     {
+      "t": "325 l/min",
+      "alt": [
+       "325"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "27 bar",
+    "180 l/min",
+    "10 bar"
+   ],
+   "truc": [
+    "**El punt és on es creuen dues corbes.** La de la bomba baixa i la de la instal·lació puja. Allà treballa la bomba de debò.",
+    "**Pujar un desnivell: més pressió i menys cabal.** De 17 a 22 bar, però de 340 a 270 l/min.",
+    "**Donar gas: puja tot.** De 2.400 a 2.800 rpm guanyes pressió i també cabal.",
+    "**No se sumen els 10 bar sencers.** Amb 100 m no passes de 17 a 27, sinó a 22, perquè el cabal baixa i es perd menys."
+   ],
+   "ks": [
+    1,
+    2,
+    8
+   ]
   },
   {
    "id": "13bom",
@@ -1005,6 +1149,63 @@
     "**La pinya, a la punta.** Filtra i no deixa que l'aigua torni enrere."
    ],
    "trampa": "El ràcord Barcelona no és estanc amb depressió."
+  },
+  {
+   "id": "13ple",
+   "bloc": "Mànegues i llances",
+   "titol": "Com es plega la mànega",
+   "p": "41",
+   "tipus": "taula",
+   "cols": [
+    "Mànega",
+    "Plegat"
+   ],
+   "files": [
+    [
+     "=Un rotlle gros amb els dos ràcords junts a un costat",
+     {
+      "t": "En simple",
+      "alt": [
+       "Simple",
+       "Plegat en simple"
+      ]
+     }
+    ],
+    [
+     "=Un rotlle petit i gruixut",
+     {
+      "t": "En doble",
+      "alt": [
+       "Doble",
+       "Plegat en doble"
+      ]
+     }
+    ],
+    [
+     "=Un feix llarg lligat",
+     {
+      "t": "En madeixa",
+      "alt": [
+       "Madeixa",
+       "Plegat en madeixa"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "En acordió",
+    "En estrella"
+   ],
+   "truc": [
+    "**Simple, rotlle gran; doble, rotlle petit.** Si primer la doblegues per la meitat, el rotlle fa la meitat i és el doble de gruixut.",
+    "**Madeixa, com la llana.** Va i torna i es lliga pel mig."
+   ],
+   "img": [
+    "data/img/t13/ple-1.jpg",
+    "data/img/t13/ple-2.jpg",
+    "data/img/t13/ple-3.jpg"
+   ],
+   "disseny": "imatges"
   },
   {
    "id": "13raj",

@@ -247,6 +247,41 @@
    "trampa": "L'ICS té una àrea de finances. Bombers no la fa servir."
   },
   {
+   "id": "22arb",
+   "bloc": "Organització",
+   "titol": "L'organigrama del comandament",
+   "p": "10",
+   "tipus": "arbre",
+   "arrel": "Cap d'intervenció",
+   "trampes": [
+    "Administració",
+    "Premsa"
+   ],
+   "truc": [
+    "**Dues potes: qui ho fa i qui l'ajuda.** Operacions actua i Suport li prepara el que necessita.",
+    "**De Suport en pengen dues: planificar i portar.** Planificació i logística."
+   ],
+   "trampa": "L'ICS original té una àrea més, la de finances i administració. A Bombers no s'ha implementat.",
+   "nodes": [
+    {
+     "t": "Operacions",
+     "k": 8
+    },
+    {
+     "t": "Suport",
+     "k": 10,
+     "f": [
+      {
+       "t": "Planificació"
+      },
+      {
+       "t": "Logística"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "22org",
    "bloc": "Organització",
    "titol": "De l'equip al comandament",
