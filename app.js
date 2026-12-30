@@ -94,7 +94,7 @@ const col=p=>p==null?"var(--mute)":p>=85?"var(--ok)":p>=60?"var(--mid)":"var(--k
 /* ---------- VISTES ---------- */
 const app=$("#app"),bar=$("#bar");
 function pestanya(v){vista=v;run=null;confirma=false;$$("button.tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));bar.hidden=true;document.body.classList.remove("fent","lat");document.body.style.paddingBottom="";$("#syncTop").hidden=false;mostraVista();scrollTo(0,0)}
-function mostraVista(){({estudi:vEstudi,errors:vErrors,stats:vStats})[vista]();comptaErrors()}
+function mostraVista(){({estudi:vEstudi,alea:vAlea,errors:vErrors,stats:vStats})[vista]();comptaErrors()}
 /* Llista de temes: grups, ordre i sentit (es recorden al dispositiu) */
 const GRUPS=[["molt","Molt vàlids"],["mig","Mig vàlids"],["poc","No recomanats"]];
 const ORDRES={tema:["Número de tema","De l'1 al 34","Del 34 a l'1"],pes:["Pes a l'examen","De menys a més preguntat","De més a menys preguntat"],feina:["Treballat","De menys a més treballat","De més a menys treballat"]};
@@ -155,6 +155,7 @@ function vStats(){
   const tot=R.reduce((a,r)=>[a[0]+r.ok.length,a[1]+r.ko.length],[0,0]);
   const pitjors=Object.values(LAM).flatMap(l=>l.items.map(x=>{const h=histo(x.id);return{l,x,h,e:h.filter(v=>!v).length,p:pct(h.slice(-5))}})).filter(o=>o.e&&fluix(o.x.id)).sort((a,b)=>a.p-b.p||b.e-a.e);
   app.innerHTML=`<div class="kpis"><div class="kpi"><b>${R.length}</b><span>làmines corregides</span></div><div class="kpi"><b style="color:${col(pct([].concat(Array(tot[0]).fill(1),Array(tot[1]).fill(0))))}">${Math.round(100*tot[0]/(tot[0]+tot[1]))}%</b><span>encerts en total</span></div><div class="kpi"><b>${pitjors.length}</b><span>caselles fluixes</span></div></div>
+  <section class="card sec" id="control">${control()}</section>
   ${TEMES.map(T=>{const ls=T.lamines.map(l=>({l,p:resum(l),f:fluixos(l).length})).sort((a,b)=>(a.p??101)-(b.p??101));const g=progres(T),e=nE[T.tema]||0,pj=ls.find(o=>o.p!=null&&o.p<100);
     return `<details class="card dtema" data-dt="${T.tema}" ${statOb.has(T.tema)?"open":""}><summary><span class="dcap"><h2>Tema ${T.tema} · ${esc(T.titol)}</h2><i class="fl" aria-hidden="true">›</i></span>
       <span class="dres">${g.fetes?`<span class="trk"><i style="width:${100*g.prog}%"></i></span>`:""}<span class="dl">${g.fetes?`<span>${g.fetes} de ${g.L.length} làmines fetes</span>`:`<span class="hint">Encara no començat</span>`}${g.ph==null?"":`<b style="color:${col(g.ph)}">${g.ph}% d'encerts en els 5 últims intents</b>`}${e?`<b class="de">${e} error${e===1?"":"s"}</b>`:""}</span>${pj?`<span class="hint">On falles més: ${esc(pj.l.titol)} (${pj.p}%)</span>`:""}</span></summary><p class="hint">On falles més. Percentatge d'encerts dels 5 últims intents de cada casella.</p>${ls.map(o=>`<div class="srow"><div class="sn"><b>${etq(o.l)} ${esc(o.l.titol)}</b><div class="trk"><i style="width:${o.p??0}%;background:${col(o.p)}"></i></div></div><strong style="color:${col(o.p)}">${o.p==null?"–":o.p+"%"}</strong>${o.f?`<button class="btn s pet" data-rep="${o.l.id}">Repassa ${o.f}</button>`:o.p==null?`<button class="btn s pet" data-l="${o.l.id}" data-n="1">Comença</button>`:`<span class="pet okk">Bé</span>`}</div>`).join("")}</details>`}).join("")}
@@ -162,7 +163,7 @@ function vStats(){
   <button class="btn s" id="clr">${confirma?"Segur? Prem un altre cop per esborrar":"Esborra les estadístiques"}</button>`;
   $$("[data-dt]").forEach(d=>d.ontoggle=()=>statOb[d.open?"add":"delete"](+d.dataset.dt));
   $("#clr").onclick=()=>{if(!confirma){confirma=true;vStats();return}confirma=false;store.clr=Date.now();store.runs=[];save();vStats()};
-  lligaLams();
+  lligaControl();
 }
 /* ---------- ERRORS: només per veure'ls. Hi són les caselles que vas fallar l'últim cop que les vas fer ---------- */
 let errTema=0;
@@ -183,6 +184,56 @@ function vErrors(){
     return `<article class="card errl"><h3>${esc(l.titol)}</h3><p class="hint">${etq(l)} ${E.length} error${E.length===1?"":"s"} · ${nomNiv(l,u.n)} · ${dia(u.t)} · pàg. ${l.p}</p><ul>${E.map(e=>fila(e,l)).join("")}</ul><div class="acc"><button class="btn s" data-l="${l.id}" data-n="0">Obre la làmina</button><button class="btn s" data-er="${l.id}" data-n="${u.n}">Repeteix ${E.length===1?"l'error":`els ${E.length} errors`}</button></div></article>`}).join("")}</section>`).join("");
   $$("[data-et]").forEach(b=>b.onclick=()=>{errTema=+b.dataset.et;vErrors()});
   $$("[data-er]").forEach(b=>b.onclick=()=>{const o=T.flatMap(o=>o.L).find(o=>o.l.id===b.dataset.er);comenca(o.l,+b.dataset.n,o.E.map(e=>e.x.id))});
+  lligaLams();
+}
+/* ---------- ALEATORI: làmines a l'atzar dels temes triats, només per arrossegar o amb trampes ---------- */
+/* cops: intents sencers corregits de cada làmina, de qualsevol nivell (els repassos de només els errors no compten) */
+function recompte(){const m={};for(const r of runs())if(!r.p){const o=m[r.l]??={n:0,t:0,niv:[0,0,0,0]};o.n++;o.niv[r.n]++;o.t=Math.max(o.t,r.t)}return m}
+let al={temes:[],niv:1,mode:"menys"},ses=null;
+try{const v=JSON.parse(localStorage.getItem(KEY+"_aleatori"));if(v)al={temes:(v.temes||[]).filter(Number.isInteger),niv:v.niv===2?2:1,mode:v.mode==="atzar"?"atzar":"menys"}}catch(e){}
+const alLams=()=>TEMES.filter(t=>al.temes.includes(t.tema)).flatMap(t=>t.lamines).filter(l=>l.tipus!=="calcul");
+function alSeguent(){
+  let L=alLams().filter(l=>!ses.vistes.has(l.id));
+  if(!L.length){const u=run?.l.id;ses.vistes.clear();L=alLams();if(L.length>1)L=L.filter(l=>l.id!==u)} /* ja han sortit totes: torna a començar */
+  if(al.mode==="menys"){const c=recompte(),n=l=>c[l.id]?.n||0,m=Math.min(...L.map(n));L=L.filter(l=>n(l)===m)}
+  const l=L[Math.floor(Math.random()*L.length)];ses.vistes.add(l.id);ses.k++;comenca(l,al.niv);
+}
+function vAlea(){
+  const L=alLams(),c=recompte(),no=L.filter(l=>!c[l.id]).length,tots=al.temes.length===TEMES.length;
+  const tria=(n,k,o)=>`<div class="ordf"><span>${n}</span><div class="tria" role="group" aria-label="${n}">${o.map(([v,e])=>`<button data-ak="${k}" data-av="${v}" aria-pressed="${String(al[k])===String(v)}">${e}</button>`).join("")}</div></div>`;
+  const fets=ses?runs().filter(r=>r.t>=ses.t&&r.al&&!r.p):[],bo=fets.reduce((a,r)=>a+r.ok.length,0),tt=fets.reduce((a,r)=>a+r.ok.length+r.ko.length,0);
+  app.innerHTML=`${fets.length?`<div class="card asum" role="status"><b>${fets.length} ${fets.length===1?"làmina feta":"làmines fetes"}</b> en aquesta tanda · <b style="color:${col(100*bo/tt)}">${Math.floor(100*bo/tt)}% d'encerts</b></div>`:""}
+  <div class="card ord">${tria("Nivell","niv",[[1,"Arrossegar"],[2,"Amb trampes"]])}${tria("Quines","mode",[["menys","Les que menys he fet"],["atzar","A l'atzar"]])}</div>
+  <div class="card ord"><div class="ordf atem"><span>Temes</span><button class="btn s" id="alTots">${tots?"Treu-los tots":"Tria'ls tots"}</button></div>
+  <div class="temesn" role="group" aria-label="Temes">${TEMES.map(t=>`<button data-at="${t.tema}" aria-pressed="${al.temes.includes(t.tema)}" title="${esc(t.titol)}"><b>${t.tema}</b><span>${esc(t.titol)}</span></button>`).join("")}</div></div>`;
+  $$("[data-at]").forEach(b=>b.onclick=()=>{const t=+b.dataset.at;al.temes=al.temes.includes(t)?al.temes.filter(x=>x!==t):[...al.temes,t];alDesa()});
+  $$("[data-ak]").forEach(b=>b.onclick=()=>{const k=b.dataset.ak;al[k]=k==="niv"?+b.dataset.av:b.dataset.av;alDesa()});
+  $("#alTots").onclick=()=>{al.temes=tots?[]:TEMES.map(t=>t.tema);alDesa()};
+  bar.hidden=false;
+  $("#barIn").innerHTML=`<p class="hint alinfo">${al.temes.length?`${al.temes.length} ${al.temes.length===1?"tema":"temes"} · ${L.length} làmines · ${no?`${no} encara no ${no===1?"feta":"fetes"}`:"totes fetes almenys un cop"}`:"Tria com a mínim un tema."}</p><div class="acc"><button class="btn p" id="alGo" ${L.length?"":"disabled"}>Comença</button></div>`;
+  $("#alGo").onclick=()=>{ses={t:Date.now(),k:0,vistes:new Set()};alSeguent()};
+  document.body.style.paddingBottom=bar.offsetHeight+20+"px";
+}
+function alDesa(){try{localStorage.setItem(KEY+"_aleatori",JSON.stringify(al))}catch(e){}const y=scrollY;vAlea();scrollTo(0,y)}
+/* ---------- CONTROL DE LÀMINES (a Estadístiques): les més fetes, les menys i les que falten ---------- */
+let ctl={v:"mes",tema:0,n:10};
+function control(){
+  const c=recompte(),T=TEMES.filter(t=>!ctl.tema||t.tema===ctl.tema),L=T.flatMap(t=>t.lamines),q=l=>c[l.id]?.n||0,t=l=>c[l.id]?.t||0;
+  const fe=L.filter(q),no=L.filter(l=>!q(l)),O={mes:()=>fe.sort((a,b)=>q(b)-q(a)||t(b)-t(a)),menys:()=>fe.sort((a,b)=>q(a)-q(b)||t(a)-t(b)),no:()=>no}[ctl.v]();
+  const quants=[["Cap cop",no.length],["1 cop",fe.filter(l=>q(l)===1).length],["2 o 3 cops",fe.filter(l=>q(l)>1&&q(l)<4).length],["4 o més",fe.filter(l=>q(l)>3).length]];
+  const dia=x=>new Date(x).toLocaleDateString("ca-ES",{day:"numeric",month:"short"});
+  const niv=o=>[1,2,3].filter(i=>o.niv[i]).map(i=>`${NIV[i][0]} ${o.niv[i]}`).join(" · ");
+  return `<h2>Control de làmines</h2><div class="ordf"><label for="ctT">Tema</label><select id="ctT"><option value="0">Tots els temes</option>${TEMES.map(t=>`<option value="${t.tema}" ${ctl.tema===t.tema?"selected":""}>${t.tema} · ${esc(t.titol)}</option>`).join("")}</select></div>
+  <div class="ctq">${quants.map(([n,k])=>`<div><b>${k}</b><span>${n}</span></div>`).join("")}</div>
+  <div class="tria" role="group" aria-label="Quines làmines">${[["mes","Més fetes"],["menys","Menys fetes"],["no","No fetes"]].map(([k,e])=>`<button data-ct="${k}" aria-pressed="${ctl.v===k}">${e}</button>`).join("")}</div>
+  ${O.length?O.slice(0,ctl.n).map(l=>{const o=c[l.id];return `<div class="srow"><div class="sn"><b>${etq(l)} ${esc(l.titol)}</b><span class="hint">${o?`${l.tipus==="calcul"?`Calcular ${o.n}`:niv(o)} · últim cop, ${dia(o.t)}`:`Tema ${l.tema} · ${esc(l.bloc)}`}</span></div>${o?`<strong>${o.n} ${o.n===1?"cop":"cops"}</strong>`:""}<button class="btn s pet" data-l="${l.id}" data-n="1">${o?"Fes-la":"Comença"}</button></div>`}).join(""):`<p class="hint">${ctl.v==="no"?"Les has fetes totes almenys un cop.":"Encara no n'has fet cap d'aquest tema."}</p>`}
+  ${O.length>ctl.n?`<button class="btn s" id="ctM">Mostra'n més (${O.length-ctl.n})</button>`:""}`;
+}
+function lligaControl(){
+  const re=()=>{$("#control").innerHTML=control();lligaControl()};
+  $("#ctT").onchange=e=>{ctl.tema=+e.target.value;ctl.n=10;re()};
+  $$("[data-ct]").forEach(b=>b.onclick=()=>{ctl.v=b.dataset.ct;ctl.n=10;re()});
+  if($("#ctM"))$("#ctM").onclick=()=>{ctl.n+=30;re()};
   lligaLams();
 }
 /* ---------- EXERCICI ---------- */
@@ -233,7 +284,7 @@ function tauler(l){
 }
 function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
-  app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">${etq(l)} Tema ${l.tema} · pàg. ${l.p} · ${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p>${l.ordre?`<p class="hint ordre">↕ ${esc(l.ordre)}</p>`:""}</div></div>
+  app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">${etq(l)} Tema ${l.tema} · pàg. ${l.p} · ${vista==="alea"?`Aleatori ${ses.k} · `:""}${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p>${l.ordre?`<p class="hint ordre">↕ ${esc(l.ordre)}</p>`:""}</div></div>
   ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
   ${l.figura?`<div class="card dib fig"><img src="${l.figura}" alt="Figura del manual amb les parts numerades" draggable="false"></div>`:""}${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?trucs(l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${niv===0||fet?(l.nota?`<p class="nota">${esc(l.nota)}</p>`:""):l.abans?`<p class="nota">${esc(l.abans)}</p>`:""}`;
   $("#surt").onclick=()=>pestanya(vista);
@@ -250,13 +301,15 @@ function peu(nomesText){
   let h="";
   if(niv===0&&l.tipus==="calcul")h=`<div class="acc"><button class="btn p" data-go="3">Calcular</button><button class="btn s" data-go="0">Uns altres números</button></div>`;
   else if(niv===0)h=`<div class="acc"><button class="btn p" data-go="1">Arrossegar</button><button class="btn s" data-go="2">Amb trampes</button><button class="btn s" data-go="3">Escriure</button></div>`;
+  else if(fet&&vista==="alea"){const ko=[...fet.values()].filter(r=>!r.ok).map(r=>r.x.id);run.ko=ko;h=`<div class="acc"><button class="btn p" id="seg">Següent làmina</button>${ko.length?`<button class="btn s" id="err">Repeteix ${ko.length===1?"l'error":`els ${ko.length} errors`}</button>`:""}<button class="btn s" id="tot">Torna-hi sencera</button></div>`}
   else if(fet){const ko=[...fet.values()].filter(r=>!r.ok).map(r=>r.x.id);run.ko=ko;h=`<div class="acc">${ko.length?`<button class="btn p" id="err">Repeteix els ${ko.length} errors</button>`:""}<button class="btn s" id="tot">Torna-hi sencera</button>${niv<3?`<button class="btn s" data-go="${niv+1}">${NIV[niv+1][0]}</button>`:""}</div>`}
   else{const g=new Map();run.pool.forEach(t=>g.set(t,(g.get(t)||0)+1));
     h=(niv<3?`<div class="pool" id="pool">${[...g].map(([t,n])=>`<button class="fx" data-f="${esc(t)}" aria-pressed="${run.sel===t}">${ic(t)}${esc(t)}${n>1?`<i>×${n}</i>`:""}</button>`).join("")||`<span class="hint">Ja has col·locat totes les fitxes.</span>`}</div>`:"")+
-    `<div class="acc"><button class="btn p" id="cor">${falten?`Corregeix (${falten} buides)`:"Corregeix"}</button></div>`}
+    `<div class="acc"><button class="btn p" id="cor">${falten?`Corregeix (${falten} buides)`:"Corregeix"}</button>${vista==="alea"&&!run.parcial?`<button class="btn s" id="seg">Salta-la</button>`:""}</div>`}
   const st=$("#pool")?.scrollTop||0;$("#barIn").innerHTML=h;if($("#pool"))$("#pool").scrollTop=st;
   $$("[data-go]").forEach(b=>b.onclick=()=>comenca(l,+b.dataset.go));
   if($("#cor"))$("#cor").onclick=corregeix;
+  if($("#seg"))$("#seg").onclick=alSeguent;
   if($("#err"))$("#err").onclick=()=>comenca(l,niv,run.ko);
   if($("#tot"))$("#tot").onclick=()=>comenca(l,niv);
   $$(".fx").forEach(b=>lligaFitxa(b,b.dataset.f,null));
@@ -294,7 +347,7 @@ function lligaFitxa(b,t,de){
 function corregeix(){
   const l=run.l,r=l.tipus==="arbre"?encaixa(l.nodes,l.nodes).m:l.tipus==="calcul"?l.items.filter(obert).map(x=>{const v=llegeix(run.val[x.id]||""),e=run.prob[x.id].r;return[x,x,Math.abs(v-e)<=Math.max(Math.abs(e)*.015,.006)]}):l.items.filter(obert).map(x=>[x,x,igual(run.val[x.id],x)]);
   run.fet=new Map(r.map(([s,x,ok])=>[s.id,{x,ok}]));
-  run.reg={t:Date.now(),l:l.id,n:run.niv,ok:r.filter(q=>q[2]).map(q=>q[1].id),ko:r.filter(q=>!q[2]).map(q=>q[1].id)};if(run.parcial)run.reg.p=1;
+  run.reg={t:Date.now(),l:l.id,n:run.niv,ok:r.filter(q=>q[2]).map(q=>q[1].id),ko:r.filter(q=>!q[2]).map(q=>q[1].id)};if(run.parcial)run.reg.p=1;if(vista==="alea")run.reg.al=1;
   /* què s'havia posat a cada casella fallada, per veure-ho a «Errors» */
   if(run.reg.ko.length)run.reg.v=Object.fromEntries(r.filter(q=>!q[2]&&run.val[q[0].id]).map(q=>[q[1].id,run.val[q[0].id]]));
   store.runs.push(run.reg);save();comptaErrors();vRun();scrollTo(0,0);

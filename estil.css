@@ -186,3 +186,13 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 /* apartats d'un tema: plegats són una targeta amb el resum; desplegats, el títol i les làmines */
 .bloc{margin-bottom:12px;background:var(--card);border:1px solid var(--line);border-radius:14px}.bloc summary{list-style:none;cursor:pointer;display:block;padding:14px 16px;border-radius:14px}.bloc summary::-webkit-details-marker{display:none}.bloc summary:focus-visible{outline:3px solid #ffd100;outline-offset:2px}
 .bloc .dcap h2{font-size:22px}.bloc[open]{background:none;border-color:transparent;margin-bottom:20px}.bloc[open] summary{padding:8px 0;margin-bottom:4px}.bloc[open] .dres{display:none}.bloc[open] .fl{transform:rotate(90deg)}
+
+/* Aleatori i control de làmines */
+.temesn{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,215px),1fr));gap:8px}
+.temesn button{display:flex;align-items:center;gap:10px;text-align:left;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:inherit;font:inherit;font-size:15px;line-height:1.2;padding:8px 10px;min-height:52px;cursor:pointer}
+.temesn b{font:700 23px/1 "Barlow Condensed",sans-serif;min-width:24px;text-align:center}.temesn button:hover{border-color:var(--mute)}
+.temesn button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink);font-weight:600}
+.atem{justify-content:space-between}.asum{margin-bottom:12px}.alinfo{margin:0 0 8px;text-align:center}.btn:disabled{opacity:.45;cursor:default}
+#control .tria{margin:12px 0}#control label{font-weight:600}#control select{flex:1;min-width:0;max-width:460px;min-height:46px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:inherit;font:inherit;padding:8px 10px}#ctM{width:100%;margin-top:12px}
+.ctq{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}.ctq div{border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center;line-height:1.2}.ctq b{display:block;font:700 27px/1.1 "Barlow Condensed",sans-serif}.ctq span{font-size:14px;color:var(--mute)}
+.asum+.ord,.ord:has(+.ord){margin-bottom:12px}
