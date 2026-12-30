@@ -4,6 +4,7 @@
  "lamines": [
   {
    "id": "dep",
+   "cod": 1,
    "bloc": "Decret 12/2023",
    "titol": "Pis 1 · Departament d'Interior",
    "p": "137",
@@ -120,6 +121,7 @@
   },
   {
    "id": "dgpeis",
+   "cod": 2,
    "bloc": "Decret 12/2023",
    "titol": "Pis 2 · DGPEIS: subdireccions generals",
    "p": "137",
@@ -184,6 +186,7 @@
   },
   {
    "id": "sgo1",
+   "cod": 3,
    "bloc": "Decret 12/2023",
    "titol": "Pis 3 · SGO: divisions i els seus òrgans",
    "p": "137-141",
@@ -314,6 +317,7 @@
   },
   {
    "id": "sgo2",
+   "cod": 4,
    "bloc": "Decret 12/2023",
    "titol": "Pis 3 · SGO: unitats de cada àrea",
    "p": "137-141",
@@ -408,6 +412,7 @@
   },
   {
    "id": "sgo3",
+   "cod": 5,
    "bloc": "Decret 12/2023",
    "titol": "Pis 3 · SGO completa",
    "p": "137-141",
@@ -586,6 +591,7 @@
   },
   {
    "id": "reg",
+   "cod": 6,
    "bloc": "Decret 12/2023",
    "titol": "Estructura d'una regió d'emergències",
    "p": "137 i 141",
@@ -630,6 +636,7 @@
   },
   {
    "id": "sgt",
+   "cod": 7,
    "bloc": "Decret 12/2023",
    "titol": "SGT: àrees i unitats",
    "p": "142-143",
@@ -688,6 +695,7 @@
   },
   {
    "id": "ser",
+   "cod": 8,
    "bloc": "Decret 12/2023",
    "titol": "SGPO i SGCP: serveis",
    "p": "142-144",
@@ -743,6 +751,7 @@
   },
   {
    "id": "niv",
+   "cod": 9,
    "bloc": "Decret 12/2023",
    "titol": "Nivells de l'estructura del cos (art. 37)",
    "p": "138",
@@ -800,6 +809,7 @@
   },
   {
    "id": "rt",
+   "cod": 10,
    "bloc": "Decret 12/2023",
    "titol": "Les 8 regions d'emergències",
    "p": "141 i 143",
@@ -921,6 +931,7 @@
   },
   {
    "id": "penja",
+   "cod": 11,
    "bloc": "Decret 12/2023",
    "titol": "De qui penja?",
    "p": "137-144",
@@ -1090,6 +1101,7 @@
   },
   {
    "id": "qui",
+   "cod": 12,
    "bloc": "Decret 12/2023",
    "titol": "Quin òrgan fa què",
    "p": "139-143",
@@ -1163,6 +1175,7 @@
   },
   {
    "id": "gop",
+   "cod": 13,
    "bloc": "Decret 276/2016",
    "titol": "Guàrdia: posicions de l'àmbit operatiu",
    "p": "130",
@@ -1227,6 +1240,7 @@
   },
   {
    "id": "gco",
+   "cod": 14,
    "bloc": "Decret 276/2016",
    "titol": "Guàrdia: centres de l'àmbit de coordinació",
    "p": "131",
@@ -1287,6 +1301,7 @@
   },
   {
    "id": "sis",
+   "cod": 15,
    "bloc": "Decret 276/2016",
    "titol": "SISCOM: els 5 nivells de comandament",
    "p": "135",
@@ -1344,6 +1359,7 @@
   },
   {
    "id": "sig",
+   "cod": 16,
    "bloc": "Decret 276/2016",
    "titol": "Sigles de la guàrdia",
    "p": "130-135",
@@ -1411,6 +1427,7 @@
   },
   {
    "id": "gr",
+   "cod": 17,
    "bloc": "Decret 276/2016",
    "titol": "Grups de l'àmbit de suport",
    "p": "134",
@@ -1587,5 +1604,6 @@
   "Servei de Logística": "📦",
   "Servei de Formació": "🎓",
   "Regions d'Emergències": "🗺️"
- }
+ },
+ "ucod": 17
 }

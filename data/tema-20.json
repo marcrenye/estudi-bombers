@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "20cat",
+   "cod": 1,
    "bloc": "Categories i normes",
    "titol": "Les 3 categories d'EPI",
    "p": "4",
@@ -52,6 +53,7 @@
   },
   {
    "id": "20pic",
+   "cod": 2,
    "bloc": "Categories i normes",
    "titol": "Els pictogrames dels EPI",
    "p": "5",
@@ -118,6 +120,7 @@
   },
   {
    "id": "20qui",
+   "cod": 3,
    "bloc": "Categories i normes",
    "titol": "De quina categoria és",
    "p": "4 i 7-8",
@@ -187,6 +190,7 @@
   },
   {
    "id": "20nor",
+   "cod": 4,
    "bloc": "Categories i normes",
    "titol": "Les normes EN",
    "p": "5-6",
@@ -250,6 +254,7 @@
   },
   {
    "id": "20mul",
+   "cod": 5,
    "bloc": "Categories i normes",
    "titol": "Les capes del vestit estructural",
    "p": "5",
@@ -297,6 +302,7 @@
   },
   {
    "id": "20pes",
+   "cod": 6,
    "bloc": "Les peces de l'EPI",
    "titol": "Pesant o lleuger",
    "p": "6-9",
@@ -347,6 +353,7 @@
   },
   {
    "id": "20epi",
+   "cod": 7,
    "bloc": "Les peces de l'EPI",
    "titol": "Els 3 EPI del Cos",
    "p": "10-11",
@@ -390,6 +397,7 @@
   },
   {
    "id": "20eli",
+   "cod": 8,
    "bloc": "Les peces de l'EPI",
    "titol": "Què és obligatori a cada EPI",
    "p": "10-11",
@@ -468,6 +476,7 @@
   },
   {
    "id": "20bot",
+   "cod": 9,
    "bloc": "Les peces de l'EPI",
    "titol": "Les lletres de les botes",
    "p": "9",
@@ -507,6 +516,7 @@
   },
   {
    "id": "20ris",
+   "cod": 10,
    "bloc": "Les peces de l'EPI",
    "titol": "Quin risc és i què hi afegeixes",
    "p": "12-16",
@@ -581,6 +591,7 @@
   },
   {
    "id": "20vst",
+   "cod": 11,
    "bloc": "Les peces de l'EPI",
    "titol": "Els vestits de protecció, pel dibuix",
    "p": "14",
@@ -694,6 +705,7 @@
   },
   {
    "id": "20par",
+   "cod": 12,
    "bloc": "L'ERA",
    "titol": "Les parts de l'ERA",
    "p": "17-19",
@@ -758,6 +770,7 @@
   },
   {
    "id": "20avi",
+   "cod": 13,
    "bloc": "L'ERA",
    "titol": "Els avisos de pressió",
    "p": "19",
@@ -806,6 +819,7 @@
   },
   {
    "id": "20mor",
+   "cod": 14,
    "bloc": "L'ERA",
    "titol": "L'alarma d'home mort",
    "p": "20",
@@ -845,6 +859,7 @@
   },
   {
    "id": "20cap",
+   "cod": 15,
    "bloc": "L'ERA",
    "titol": "La caputxa de rescat",
    "p": "22",
@@ -889,6 +904,7 @@
   },
   {
    "id": "20for",
+   "cod": 16,
    "bloc": "L'ERA",
    "titol": "Les fórmules de l'aire",
    "p": "20-22",
@@ -948,6 +964,7 @@
   },
   {
    "id": "20cal",
+   "cod": 17,
    "bloc": "L'ERA",
    "titol": "Càlculs: aire i autonomia",
    "p": "20-22",
@@ -1073,6 +1090,7 @@
   },
   {
    "id": "20rev",
+   "cod": 18,
    "bloc": "Manteniment",
    "titol": "Els principis de la revisió diària",
    "p": "23",
@@ -1117,6 +1135,7 @@
   },
   {
    "id": "20con",
+   "cod": 19,
    "bloc": "Manteniment",
    "titol": "On es neteja l'EPI brut",
    "p": "24-26",
@@ -1160,5 +1179,6 @@
    ],
    "trampa": "Els contaminants són invisibles i duren dies o setmanes. Si no es pot netejar, s'encapsula; i mai es toca sense guants."
   }
- ]
+ ],
+ "ucod": 19
 }

@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "11mag",
+   "cod": 1,
    "bloc": "Magnituds i lleis",
    "titol": "Les magnituds elèctriques",
    "p": "7-8",
@@ -82,6 +83,7 @@
   },
   {
    "id": "11exe",
+   "cod": 2,
    "bloc": "Magnituds i lleis",
    "titol": "Ordres de magnitud",
    "p": "7-8",
@@ -134,6 +136,7 @@
   },
   {
    "id": "11ohm",
+   "cod": 3,
    "bloc": "Magnituds i lleis",
    "titol": "Les fórmules",
    "p": "9-13",
@@ -220,6 +223,7 @@
   },
   {
    "id": "11pas",
+   "cod": 4,
    "bloc": "Magnituds i lleis",
    "titol": "Què passa si…",
    "p": "9-11",
@@ -270,6 +274,7 @@
   },
   {
    "id": "11mat",
+   "cod": 5,
    "bloc": "Magnituds i lleis",
    "titol": "Conductors i aïllants",
    "p": "6",
@@ -345,6 +350,7 @@
   },
   {
    "id": "11sep",
+   "cod": 6,
    "bloc": "Circuits",
    "titol": "Sèrie o paral·lel",
    "p": "12-14",
@@ -391,6 +397,7 @@
   },
   {
    "id": "11mes",
+   "cod": 7,
    "bloc": "Circuits",
    "titol": "Com es connecta cada cosa",
    "p": "12-14",
@@ -437,6 +444,7 @@
   },
   {
    "id": "11ele",
+   "cod": 8,
    "bloc": "Circuits",
    "titol": "Parts d'un circuit",
    "p": "11-12",
@@ -481,6 +489,7 @@
   },
   {
    "id": "11hid",
+   "cod": 9,
    "bloc": "Circuits",
    "titol": "El símil de l'aigua",
    "p": "15",
@@ -557,6 +566,7 @@
   },
   {
    "id": "11cor",
+   "cod": 10,
    "bloc": "Corrent altern i continu",
    "titol": "Els tipus de corrent",
    "p": "15-18",
@@ -606,6 +616,7 @@
   },
   {
    "id": "11xar",
+   "cod": 11,
    "bloc": "Corrent altern i continu",
    "titol": "Xifres de la xarxa europea",
    "p": "16-18",
@@ -673,6 +684,7 @@
   },
   {
    "id": "11cve",
+   "cod": 12,
    "bloc": "Corrent altern i continu",
    "titol": "Càrregues en altern",
    "p": "19",
@@ -717,6 +729,7 @@
   },
   {
    "id": "11pqs",
+   "cod": 13,
    "bloc": "Corrent altern i continu",
    "titol": "Les tres potències",
    "p": "20",
@@ -763,6 +776,7 @@
   },
   {
    "id": "11con",
+   "cod": 14,
    "bloc": "Corrent altern i continu",
    "titol": "Convertir el corrent",
    "p": "21-23",
@@ -820,6 +834,7 @@
   },
   {
    "id": "11seg",
+   "cod": 15,
    "bloc": "Riscos per a les persones",
    "titol": "Tensions i corrent de perill",
    "p": "24",
@@ -843,7 +858,13 @@
     [
      "=Llindar de fibril·lació",
      "30 mA",
-     "=No en fa, però pot aturar el cor"
+     {
+      "t": "No en fa, però pot aturar el cor",
+      "alt": [
+       "No en fa",
+       "Cap"
+      ]
+     }
     ]
    ],
    "trampes": [
@@ -866,6 +887,7 @@
   },
   {
    "id": "11efe",
+   "cod": 16,
    "bloc": "Riscos per a les persones",
    "titol": "Efectes sobre el cos",
    "p": "24",
@@ -912,6 +934,7 @@
   },
   {
    "id": "11res",
+   "cod": 17,
    "bloc": "Riscos per a les persones",
    "titol": "La resistència del cos",
    "p": "24",
@@ -951,6 +974,7 @@
   },
   {
    "id": "11cos",
+   "cod": 18,
    "bloc": "Riscos per a les persones",
    "titol": "El cos i el circuit",
    "p": "25",
@@ -994,6 +1018,7 @@
   },
   {
    "id": "11pas2",
+   "cod": 19,
    "bloc": "Riscos per a les persones",
    "titol": "La tensió de pas",
    "p": "25-26",
@@ -1041,6 +1066,7 @@
   },
   {
    "id": "11ins",
+   "cod": 20,
    "bloc": "Riscos per a les persones",
    "titol": "Riscos per a les instal·lacions",
    "p": "26-27",
@@ -1091,6 +1117,7 @@
   },
   {
    "id": "11c1",
+   "cod": 21,
    "bloc": "Magnituds i lleis",
    "titol": "Càlculs: Ohm, potència i energia",
    "p": "7-11",
@@ -1275,6 +1302,7 @@
   },
   {
    "id": "11c2",
+   "cod": 22,
    "bloc": "Circuits",
    "titol": "Càlculs: sèrie i paral·lel",
    "p": "12-18",
@@ -1398,5 +1426,6 @@
     "**Comprova-ho.** En paral·lel ha de sortir menys que la més petita. Si surt més, t'has equivocat."
    ]
   }
- ]
+ ],
+ "ucod": 22
 }

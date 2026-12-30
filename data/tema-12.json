@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "12cam",
+   "cod": 1,
    "bloc": "La xarxa elèctrica",
    "titol": "De la central a l'edifici",
    "p": "10-17",
@@ -64,6 +65,7 @@
   },
   {
    "id": "12enl",
+   "cod": 2,
    "bloc": "La xarxa elèctrica",
    "titol": "De la caixa del carrer al quadre",
    "p": "17-20",
@@ -136,6 +138,7 @@
   },
   {
    "id": "12reb",
+   "cod": 3,
    "bloc": "La xarxa elèctrica",
    "titol": "Nivells de tensió",
    "p": "11-12",
@@ -180,6 +183,7 @@
   },
   {
    "id": "12fer",
+   "cod": 4,
    "bloc": "La xarxa elèctrica",
    "titol": "Les tensions dels trens",
    "p": "8-9",
@@ -231,6 +235,7 @@
   },
   {
    "id": "12lin",
+   "cod": 5,
    "bloc": "La xarxa elèctrica",
    "titol": "Reconèixer una línia aèria",
    "p": "13-16",
@@ -289,6 +294,7 @@
   },
   {
    "id": "12aut",
+   "cod": 6,
    "bloc": "La xarxa elèctrica",
    "titol": "Plaques, bateries i grups",
    "p": "7-8",
@@ -345,6 +351,7 @@
   },
   {
    "id": "12qua",
+   "cod": 7,
    "bloc": "Quadre i proteccions",
    "titol": "Què hi ha al quadre",
    "p": "20-25",
@@ -403,6 +410,7 @@
   },
   {
    "id": "12ord",
+   "cod": 8,
    "bloc": "Quadre i proteccions",
    "titol": "L'ordre del quadre",
    "p": "19-20",
@@ -460,6 +468,7 @@
   },
   {
    "id": "12dis",
+   "cod": 9,
    "bloc": "Quadre i proteccions",
    "titol": "Què el fa saltar",
    "p": "21-24",
@@ -511,6 +520,7 @@
   },
   {
    "id": "12sen",
+   "cod": 10,
    "bloc": "Quadre i proteccions",
    "titol": "Sensibilitat del diferencial",
    "p": "23",
@@ -552,6 +562,7 @@
   },
   {
    "id": "12col",
+   "cod": 11,
    "bloc": "Quadre i proteccions",
    "titol": "Els colors dels cables",
    "p": "20",
@@ -593,6 +604,7 @@
   },
   {
    "id": "12mes",
+   "cod": 12,
    "bloc": "Quadre i proteccions",
    "titol": "Els aparells de mesura",
    "p": "26-28",
@@ -650,6 +662,7 @@
   },
   {
    "id": "12reg",
+   "cod": 13,
    "bloc": "Quadre i proteccions",
    "titol": "Les 5 regles d'or",
    "p": "28-29",
@@ -702,6 +715,7 @@
   },
   {
    "id": "12epi",
+   "cod": 14,
    "bloc": "Quadre i proteccions",
    "titol": "Protecció contra l'electricitat",
    "p": "30-32",
@@ -759,6 +773,7 @@
   },
   {
    "id": "12aig",
+   "cod": 15,
    "bloc": "Aigua",
    "titol": "L'aigua, de la xarxa a l'aixeta",
    "p": "33-36",
@@ -819,6 +834,7 @@
   },
   {
    "id": "12esc",
+   "cod": 16,
    "bloc": "Aigua",
    "titol": "L'escomesa d'aigua, per parts",
    "p": "33",
@@ -880,6 +896,7 @@
   },
   {
    "id": "12arm",
+   "cod": 17,
    "bloc": "Aigua",
    "titol": "L'armari del comptador",
    "p": "34",
@@ -936,6 +953,7 @@
   },
   {
    "id": "12mun",
+   "cod": 18,
    "bloc": "Aigua",
    "titol": "El muntant d'aigua, per parts",
    "p": "35",
@@ -992,6 +1010,7 @@
   },
   {
    "id": "12bat",
+   "cod": 19,
    "bloc": "Aigua",
    "titol": "La bateria de comptadors",
    "p": "36",
@@ -1047,6 +1066,7 @@
   },
   {
    "id": "12res",
+   "cod": 20,
    "bloc": "Aigua",
    "titol": "Aigües brutes i mides del sanejament",
    "p": "36-39",
@@ -1115,6 +1135,7 @@
   },
   {
    "id": "12gas",
+   "cod": 21,
    "bloc": "Gas",
    "titol": "Butà o gas natural",
    "p": "40-41",
@@ -1167,6 +1188,7 @@
   },
   {
    "id": "12pre",
+   "cod": 22,
    "bloc": "Gas",
    "titol": "Les pressions del gas",
    "p": "42 i 46",
@@ -1217,6 +1239,7 @@
   },
   {
    "id": "12xar",
+   "cod": 23,
    "bloc": "Gas",
    "titol": "La xarxa de gas segons la pressió",
    "p": "42",
@@ -1311,6 +1334,7 @@
   },
   {
    "id": "12tub",
+   "cod": 24,
    "bloc": "Gas",
    "titol": "Les canonades de gas",
    "p": "43",
@@ -1362,6 +1386,7 @@
   },
   {
    "id": "12cla",
+   "cod": 25,
    "bloc": "Gas",
    "titol": "Les claus de gas",
    "p": "44-45",
@@ -1420,6 +1445,7 @@
   },
   {
    "id": "12gra",
+   "cod": 26,
    "bloc": "Gas",
    "titol": "Graus d'accessibilitat i límits",
    "p": "43-46",
@@ -1479,5 +1505,6 @@
    ],
    "trampa": "(81/21) Grau 1: ni pany ni escales. Les cuines i les estufes mòbils són de circuit obert."
   }
- ]
+ ],
+ "ucod": 26
 }

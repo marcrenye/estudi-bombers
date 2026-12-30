@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "26pro",
+   "cod": 1,
    "bloc": "Vehicles",
    "titol": "El perill de cada combustible",
    "p": "9",
@@ -68,6 +69,7 @@
   },
   {
    "id": "26est",
+   "cod": 2,
    "bloc": "Vehicles",
    "titol": "Quins focs urbans hi ha més (2023)",
    "p": "3",
@@ -153,6 +155,7 @@
   },
   {
    "id": "26aig",
+   "cod": 3,
    "bloc": "Vehicles",
    "titol": "Aigua als dipòsits: sí o no?",
    "p": "13-14",
@@ -210,6 +213,7 @@
   },
   {
    "id": "26apr",
+   "cod": 4,
    "bloc": "Vehicles",
    "titol": "Com t'hi acostes",
    "p": "8 · 12",
@@ -255,6 +259,7 @@
   },
   {
    "id": "26zon",
+   "cod": 5,
    "bloc": "Vehicles",
    "titol": "Xifres del cotxe que crema",
    "p": "10-12",
@@ -314,6 +319,7 @@
   },
   {
    "id": "26gas",
+   "cod": 6,
    "bloc": "Vehicles",
    "titol": "Els gasos d'un cotxe que crema",
    "p": "7-8",
@@ -356,6 +362,7 @@
   },
   {
    "id": "26ide",
+   "cod": 7,
    "bloc": "Vehicles",
    "titol": "Reconèixer el combustible",
    "p": "10-11",
@@ -402,6 +409,7 @@
   },
   {
    "id": "26ext",
+   "cod": 8,
    "bloc": "Vehicles",
    "titol": "L'extinció estàndard",
    "p": "12-13",
@@ -452,6 +460,7 @@
   },
   {
    "id": "26con",
+   "cod": 9,
    "bloc": "Contenidors",
    "titol": "Què hi ha dins i com crema",
    "p": "17",
@@ -510,6 +519,7 @@
   },
   {
    "id": "26ris",
+   "cod": 10,
    "bloc": "Contenidors",
    "titol": "Riscos d'un contenidor",
    "p": "15-19",
@@ -566,6 +576,7 @@
   },
   {
    "id": "26alt",
+   "cod": 11,
    "bloc": "Altres focs urbans",
    "titol": "Altres focs urbans",
    "p": "20-22",
@@ -610,5 +621,6 @@
     "**Abocador, excavadora.** Remoure i mullar."
    ]
   }
- ]
+ ],
+ "ucod": 11
 }

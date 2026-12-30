@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "34par",
+   "cod": 1,
    "bloc": "El riu i les inundacions",
    "titol": "Les parts d'un riu",
    "p": "8",
@@ -63,6 +64,7 @@
   },
   {
    "id": "34tra",
+   "cod": 2,
    "bloc": "El riu i les inundacions",
    "titol": "Els trams d'un riu",
    "p": "7",
@@ -107,6 +109,7 @@
   },
   {
    "id": "34tip",
+   "cod": 3,
    "bloc": "El riu i les inundacions",
    "titol": "Tipus d'inundació",
    "p": "9",
@@ -158,6 +161,7 @@
   },
   {
    "id": "34reg",
+   "cod": 4,
    "bloc": "El riu i les inundacions",
    "titol": "Rius segons quan porten aigua",
    "p": "8",
@@ -196,6 +200,7 @@
   },
   {
    "id": "34ret",
+   "cod": 5,
    "bloc": "Valorar el risc",
    "titol": "El període de retorn",
    "p": "10-11",
@@ -249,6 +254,7 @@
   },
   {
    "id": "34cal",
+   "cod": 6,
    "bloc": "Valorar el risc",
    "titol": "Càlculs del període de retorn",
    "p": "10",
@@ -304,6 +310,7 @@
   },
   {
    "id": "34ein",
+   "cod": 7,
    "bloc": "Valorar el risc",
    "titol": "Avisos i eines",
    "p": "11-12",
@@ -354,6 +361,7 @@
   },
   {
    "id": "34lld",
+   "cod": 8,
    "bloc": "Valorar el risc",
    "titol": "Els llindars de pluja de l'SMC",
    "p": "12",
@@ -419,6 +427,7 @@
   },
   {
    "id": "34mat",
+   "cod": 9,
    "bloc": "Valorar el risc",
    "titol": "La matriu de perill de l'SMC",
    "p": "12",
@@ -460,6 +469,7 @@
   },
   {
    "id": "34clr",
+   "cod": 10,
    "bloc": "Valorar el risc",
    "titol": "Els colors dels avisos",
    "p": "12",
@@ -499,6 +509,7 @@
   },
   {
    "id": "34mes",
+   "cod": 11,
    "bloc": "Valorar el risc",
    "titol": "Mesures per reduir el risc",
    "p": "5-6",
@@ -557,6 +568,7 @@
   },
   {
    "id": "34res",
+   "cod": 12,
    "bloc": "Rescat i recerca",
    "titol": "Tipus de rescat a l'aigua",
    "p": "16-17",
@@ -603,6 +615,7 @@
   },
   {
    "id": "34rec",
+   "cod": 13,
    "bloc": "Rescat i recerca",
    "titol": "Recerca de persones",
    "p": "18-20",
@@ -658,6 +671,7 @@
   },
   {
    "id": "34bui",
+   "cod": 14,
    "bloc": "Rescat i recerca",
    "titol": "Treure i aturar l'aigua",
    "p": "14-15",
@@ -718,6 +732,7 @@
   },
   {
    "id": "34xif",
+   "cod": 15,
    "bloc": "Seguretat",
    "titol": "Límits i seguretat",
    "p": "23-25",
@@ -780,6 +795,7 @@
   },
   {
    "id": "34mar",
+   "cod": 16,
    "tipus": "taula",
    "bloc": "Seguretat",
    "titol": "Estats de la mar (escala Douglas)",
@@ -984,6 +1000,7 @@
   },
   {
    "id": "34zon",
+   "cod": 17,
    "bloc": "Seguretat",
    "titol": "Les zones a l'aigua",
    "p": "24-25",
@@ -1016,5 +1033,6 @@
     "**A la humida també armilla.** Marges i rampes rellisquen."
    ]
   }
- ]
+ ],
+ "ucod": 17
 }

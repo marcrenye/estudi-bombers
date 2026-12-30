@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "31gru",
+   "cod": 1,
    "bloc": "El medi i els grups",
    "titol": "Els grups",
    "p": "4-6",
@@ -50,6 +51,7 @@
   },
   {
    "id": "31tip",
+   "cod": 2,
    "bloc": "El medi i els grups",
    "titol": "Quin tipus de servei és",
    "p": "10-13",
@@ -98,6 +100,7 @@
   },
   {
    "id": "31arb",
+   "cod": 3,
    "bloc": "El medi i els grups",
    "titol": "Quin servei toca: l'arbre de decisió",
    "p": "10",
@@ -148,6 +151,7 @@
   },
   {
    "id": "31res",
+   "cod": 4,
    "bloc": "El medi i els grups",
    "titol": "On és el rescat i què cal",
    "p": "10-12",
@@ -198,6 +202,7 @@
   },
   {
    "id": "31met",
+   "cod": 5,
    "bloc": "El medi i els grups",
    "titol": "Què fa el mal temps",
    "p": "7-8",
@@ -248,6 +253,7 @@
   },
   {
    "id": "31cor",
+   "cod": 6,
    "bloc": "Maniobres amb cordes",
    "titol": "Les maniobres",
    "p": "15-17",
@@ -300,6 +306,7 @@
   },
   {
    "id": "31rec",
+   "cod": 7,
    "bloc": "Buscar persones",
    "titol": "Tipus de recerca",
    "p": "18-21",
@@ -357,6 +364,7 @@
   },
   {
    "id": "31com",
+   "cod": 8,
    "bloc": "Buscar persones",
    "titol": "Compara les recerques",
    "p": "18-21",
@@ -406,6 +414,7 @@
   },
   {
    "id": "31can",
+   "cod": 9,
    "bloc": "Buscar persones",
    "titol": "El gos: rastreig o venteig",
    "p": "22",
@@ -450,6 +459,7 @@
   },
   {
    "id": "31org",
+   "cod": 10,
    "bloc": "Buscar persones",
    "titol": "Organitzar la recerca",
    "p": "23-24",
@@ -497,5 +507,6 @@
     "**Tot el que no s'apunta, es torna a buscar.**"
    ]
   }
- ]
+ ],
+ "ucod": 10
 }

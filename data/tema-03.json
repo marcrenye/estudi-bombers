@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "3def",
+   "cod": 1,
    "bloc": "La llei 31/1995",
    "titol": "Definicions",
    "p": "4",
@@ -61,6 +62,7 @@
   },
   {
    "id": "3amb",
+   "cod": 2,
    "bloc": "La llei 31/1995",
    "titol": "A qui s'aplica",
    "p": "3",
@@ -127,6 +129,7 @@
   },
   {
    "id": "3pri",
+   "cod": 3,
    "bloc": "La llei 31/1995",
    "titol": "Els 9 principis de l'acció preventiva",
    "p": "5",
@@ -188,6 +191,7 @@
   },
   {
    "id": "3art",
+   "cod": 4,
    "bloc": "La llei 31/1995",
    "titol": "Articles clau",
    "p": "3-15",
@@ -262,6 +266,7 @@
   },
   {
    "id": "3pla",
+   "cod": 5,
    "bloc": "La llei 31/1995",
    "titol": "El pla de prevenció",
    "p": "6 · 8",
@@ -308,6 +313,7 @@
   },
   {
    "id": "3for",
+   "cod": 6,
    "bloc": "Drets i obligacions",
    "titol": "La formació",
    "p": "7",
@@ -354,6 +360,7 @@
   },
   {
    "id": "3gre",
+   "cod": 7,
    "bloc": "Drets i obligacions",
    "titol": "Risc greu i imminent",
    "p": "7",
@@ -398,6 +405,7 @@
   },
   {
    "id": "3sal",
+   "cod": 8,
    "bloc": "Drets i obligacions",
    "titol": "Salut, maternitat i menors",
    "p": "8-9",
@@ -461,6 +469,7 @@
   },
   {
    "id": "3obl",
+   "cod": 9,
    "bloc": "Drets i obligacions",
    "titol": "De qui és l'obligació",
    "p": "5-10",
@@ -518,6 +527,7 @@
   },
   {
    "id": "3mod",
+   "cod": 10,
    "bloc": "Prevenció i participació",
    "titol": "Com s'organitza la prevenció",
    "p": "10-11",
@@ -568,6 +578,7 @@
   },
   {
    "id": "3del",
+   "cod": 11,
    "bloc": "Prevenció i participació",
    "titol": "Quants delegats de prevenció",
    "p": "13",
@@ -637,6 +648,7 @@
   },
   {
    "id": "3cas",
+   "cod": 12,
    "bloc": "Prevenció i participació",
    "titol": "Quants delegats toquen?",
    "p": "13",
@@ -702,6 +714,7 @@
   },
   {
    "id": "3hor",
+   "cod": 13,
    "bloc": "Prevenció i participació",
    "titol": "Crèdit d'hores al mes",
    "p": "14",
@@ -754,6 +767,7 @@
   },
   {
    "id": "3com",
+   "cod": 14,
    "bloc": "Prevenció i participació",
    "titol": "El comitè de seguretat i salut",
    "p": "15",
@@ -811,6 +825,7 @@
   },
   {
    "id": "3nep",
+   "cod": 15,
    "bloc": "EPI",
    "titol": "La normativa dels EPI",
    "p": "16",
@@ -855,6 +870,7 @@
   },
   {
    "id": "3epi",
+   "cod": 16,
    "bloc": "EPI",
    "titol": "És un EPI o no?",
    "p": "17 · 24",
@@ -914,6 +930,7 @@
   },
   {
    "id": "3cat",
+   "cod": 17,
    "bloc": "EPI",
    "titol": "Les 3 categories",
    "p": "18 · 21",
@@ -957,6 +974,7 @@
   },
   {
    "id": "3ris",
+   "cod": 18,
    "bloc": "EPI",
    "titol": "De quina categoria és?",
    "p": "18",
@@ -1020,6 +1038,7 @@
   },
   {
    "id": "3mar",
+   "cod": 19,
    "bloc": "EPI",
    "titol": "El marcatge CE",
    "p": "21-22",
@@ -1059,6 +1078,7 @@
   },
   {
    "id": "3pic",
+   "cod": 20,
    "bloc": "EPI",
    "titol": "Pictogrames dels EPI",
    "p": "22",
@@ -1184,6 +1204,7 @@
   },
   {
    "id": "3qui",
+   "cod": 21,
    "bloc": "EPI",
    "titol": "Vestits de protecció química",
    "p": "20",
@@ -1240,6 +1261,7 @@
   },
   {
    "id": "3niv",
+   "cod": 22,
    "bloc": "EPI",
    "titol": "Nivells que usen els bombers",
    "p": "20",
@@ -1295,5 +1317,6 @@
     "**El + és el kit de la covid.** FFP2, guants i ulleres."
    ]
   }
- ]
+ ],
+ "ucod": 22
 }

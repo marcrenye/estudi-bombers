@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "16pre",
+   "cod": 1,
    "bloc": "Animals",
    "titol": "Abans de tocar l'animal",
    "p": "4",
@@ -49,6 +50,7 @@
   },
   {
    "id": "16ani",
+   "cod": 2,
    "bloc": "Animals",
    "titol": "Com s'agafa cada animal",
    "p": "5-8",
@@ -121,6 +123,7 @@
   },
   {
    "id": "16cav",
+   "cod": 3,
    "bloc": "Animals",
    "titol": "Què veu un cavall",
    "p": "7",
@@ -184,6 +187,7 @@
   },
   {
    "id": "16gos",
+   "cod": 4,
    "bloc": "Animals",
    "titol": "Què diu el lladruc",
    "p": "5",
@@ -224,6 +228,7 @@
   },
   {
    "id": "16gst",
+   "cod": 5,
    "bloc": "Animals",
    "titol": "Què diu el cos del gos",
    "p": "5",
@@ -306,6 +311,7 @@
   },
   {
    "id": "16gat",
+   "cod": 6,
    "bloc": "Animals",
    "titol": "La cua del gat",
    "p": "6",
@@ -373,6 +379,7 @@
   },
   {
    "id": "16him",
+   "cod": 7,
    "bloc": "Animals",
    "titol": "Abella, vespa o asiàtica",
    "p": "8-10",
@@ -424,6 +431,7 @@
   },
   {
    "id": "16vet",
+   "cod": 8,
    "bloc": "Animals",
    "titol": "Emergències veterinàries",
    "p": "10",
@@ -474,6 +482,7 @@
   },
   {
    "id": "16par",
+   "cod": 9,
    "bloc": "Motoserra",
    "titol": "Les parts de la motoserra",
    "p": "12-14",
@@ -530,6 +539,7 @@
   },
   {
    "id": "16mot",
+   "cod": 10,
    "bloc": "Motoserra",
    "titol": "La motoserra, peça per peça",
    "p": "14",
@@ -612,6 +622,7 @@
   },
   {
    "id": "16mrc",
+   "cod": 11,
    "bloc": "Motoserra",
    "titol": "La marca de l'espasa",
    "p": "13",
@@ -682,6 +693,7 @@
   },
   {
    "id": "16xif",
+   "cod": 12,
    "bloc": "Motoserra",
    "titol": "Distàncies i xifres",
    "p": "15-18",
@@ -739,6 +751,7 @@
   },
   {
    "id": "16cal",
+   "cod": 13,
    "bloc": "Motoserra",
    "titol": "Calcula la zona de seguretat",
    "p": "15",
@@ -774,6 +787,7 @@
   },
   {
    "id": "16tal",
+   "cod": 14,
    "bloc": "Motoserra",
    "titol": "Per on es comença a tallar",
    "p": "15-17",
@@ -819,6 +833,7 @@
   },
   {
    "id": "16por",
+   "cod": 15,
    "bloc": "Portes",
    "titol": "Tipus de porta",
    "p": "20-21",
@@ -865,6 +880,7 @@
   },
   {
    "id": "16nse",
+   "cod": 16,
    "bloc": "Portes",
    "titol": "La seguretat de cada porta",
    "p": "21",
@@ -923,6 +939,7 @@
   },
   {
    "id": "16urg",
+   "cod": 17,
    "bloc": "Portes",
    "titol": "Quina urgència hi ha",
    "p": "19-20",
@@ -968,6 +985,7 @@
   },
   {
    "id": "16alt",
+   "cod": 18,
    "bloc": "Altres serveis",
    "titol": "Alarmes, façanes i vessaments",
    "p": "22-25",
@@ -1016,5 +1034,6 @@
     "**Absorbent brut = residu.** No el deixis a la cuneta."
    ]
   }
- ]
+ ],
+ "ucod": 18
 }

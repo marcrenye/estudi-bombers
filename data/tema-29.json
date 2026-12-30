@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "29def",
+   "cod": 1,
    "bloc": "Què és un IMV",
    "titol": "Quan és un IMV",
    "p": "3",
@@ -39,6 +40,7 @@
   },
   {
    "id": "29car",
+   "cod": 2,
    "bloc": "Què és un IMV",
    "titol": "És un IMV o una altra cosa",
    "p": "3",
@@ -93,6 +95,7 @@
   },
   {
    "id": "29tip",
+   "cod": 3,
    "bloc": "Què és un IMV",
    "titol": "Tipus d'IMV segons la causa",
    "p": "5-7",
@@ -151,6 +154,7 @@
   },
   {
    "id": "29sta",
+   "cod": 4,
    "bloc": "Triatge",
    "titol": "El mètode START, pregunta a pregunta",
    "p": "9-10",
@@ -424,6 +428,7 @@
   },
   {
    "id": "29col",
+   "cod": 5,
    "bloc": "Triatge",
    "titol": "Els 4 colors",
    "p": "10-11",
@@ -475,6 +480,7 @@
   },
   {
    "id": "29tar",
+   "cod": 6,
    "bloc": "Triatge",
    "titol": "La targeta de triatge",
    "p": "11",
@@ -532,6 +538,7 @@
   },
   {
    "id": "29reg",
+   "cod": 7,
    "bloc": "Triatge",
    "titol": "Les regles del START",
    "p": "9",
@@ -590,6 +597,7 @@
   },
   {
    "id": "29ca1",
+   "cod": 8,
    "bloc": "Triatge",
    "titol": "Classifica: casos del manual",
    "p": "12-13",
@@ -673,6 +681,7 @@
   },
   {
    "id": "29ca2",
+   "cod": 9,
    "bloc": "Triatge",
    "titol": "Classifica: casos nous",
    "p": "9-10",
@@ -738,6 +747,7 @@
   },
   {
    "id": "29bas",
+   "cod": 10,
    "bloc": "Triatge",
    "titol": "Triatge bàsic o avançat",
    "p": "9-12",
@@ -793,6 +803,7 @@
   },
   {
    "id": "29met",
+   "cod": 11,
    "bloc": "Triatge",
    "titol": "Altres mètodes",
    "p": "13-14",
@@ -842,6 +853,7 @@
   },
   {
    "id": "29man",
+   "cod": 12,
    "bloc": "Organització i seguretat",
    "titol": "Qui mana",
    "p": "16",
@@ -903,6 +915,7 @@
   },
   {
    "id": "29pas",
+   "cod": 13,
    "bloc": "Organització i seguretat",
    "titol": "Com s'organitza",
    "p": "15-19",
@@ -951,6 +964,7 @@
   },
   {
    "id": "29zon",
+   "cod": 14,
    "bloc": "Organització i seguretat",
    "titol": "Les zones i els cercles",
    "p": "16-18",
@@ -1000,6 +1014,7 @@
   },
   {
    "id": "29eva",
+   "cod": 15,
    "bloc": "Organització i seguretat",
    "titol": "Àrea sanitària, evacuació i filiació",
    "p": "18-20",
@@ -1055,6 +1070,7 @@
   },
   {
    "id": "29fil",
+   "cod": 16,
    "bloc": "Organització i seguretat",
    "titol": "Qui fa la filiació de cada víctima",
    "p": "19",
@@ -1116,6 +1132,7 @@
   },
   {
    "id": "29seg",
+   "cod": 17,
    "bloc": "Organització i seguretat",
    "titol": "Si hi ha sospita de delicte",
    "p": "20-21",
@@ -1158,5 +1175,6 @@
     "**Sempre n'hi pot haver una altra.** Segon atac: el perill més gran."
    ]
   }
- ]
+ ],
+ "ucod": 17
 }

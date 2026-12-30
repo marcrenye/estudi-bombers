@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "25par",
+   "cod": 1,
    "bloc": "Conèixer l'incendi",
    "titol": "Les parts d'un incendi",
    "p": "9-10",
@@ -28,7 +29,7 @@
     [
      "=C",
      "Flanc dret",
-     "=Velocitat moderada"
+     "Velocitat moderada"
     ],
     [
      "=D",
@@ -70,6 +71,7 @@
   },
   {
    "id": "25sec",
+   "cod": 2,
    "bloc": "Conèixer l'incendi",
    "titol": "Els números dels sectors",
    "p": "11",
@@ -122,6 +124,7 @@
   },
   {
    "id": "25ent",
+   "cod": 3,
    "bloc": "Conèixer l'incendi",
    "titol": "Segons l'entorn",
    "p": "12-13",
@@ -172,6 +175,7 @@
   },
   {
    "id": "25cap",
+   "cod": 4,
    "bloc": "Conèixer l'incendi",
    "titol": "Segons què crema",
    "p": "14-15",
@@ -216,6 +220,7 @@
   },
   {
    "id": "25cpa",
+   "cod": 5,
    "bloc": "Conèixer l'incendi",
    "titol": "Focs de capçades",
    "p": "15",
@@ -256,6 +261,7 @@
   },
   {
    "id": "25fla",
+   "cod": 6,
    "bloc": "Conèixer l'incendi",
    "titol": "Intensitat dels focs de superfície",
    "p": "14-15",
@@ -300,6 +306,7 @@
   },
   {
    "id": "25mid",
+   "cod": 7,
    "bloc": "Conèixer l'incendi",
    "titol": "Segons la mida",
    "p": "6 · 16",
@@ -356,6 +363,7 @@
   },
   {
    "id": "25ha",
+   "cod": 8,
    "bloc": "Conèixer l'incendi",
    "titol": "Càlculs amb hectàrees i flames",
    "p": "16 · 23 · 39",
@@ -429,6 +437,7 @@
   },
   {
    "id": "25fit",
+   "cod": 9,
    "bloc": "Conèixer l'incendi",
    "titol": "Fites de la història",
    "p": "5 · 8",
@@ -481,6 +490,7 @@
   },
   {
    "id": "25gen",
+   "cod": 10,
    "bloc": "Conèixer l'incendi",
    "titol": "Les 6 generacions d'incendis",
    "p": "7",
@@ -543,6 +553,7 @@
   },
   {
    "id": "25pat",
+   "cod": 11,
    "bloc": "Valorar",
    "titol": "Què mou el foc: els patrons",
    "p": "16-21",
@@ -593,6 +604,7 @@
   },
   {
    "id": "25ptr",
+   "cod": 12,
    "bloc": "Valorar",
    "titol": "Quan i on és pitjor cada patró",
    "p": "17-19",
@@ -672,6 +684,7 @@
   },
   {
    "id": "25con",
+   "cod": 13,
    "bloc": "Valorar",
    "titol": "Núvols i vents perillosos",
    "p": "18-20",
@@ -726,6 +739,7 @@
   },
   {
    "id": "25fum",
+   "cod": 14,
    "bloc": "Valorar",
    "titol": "Llegir la columna: la forma",
    "p": "21-22",
@@ -770,6 +784,7 @@
   },
   {
    "id": "25col",
+   "cod": 15,
    "bloc": "Valorar",
    "titol": "Llegir la columna: color i densitat",
    "p": "21-22",
@@ -825,6 +840,7 @@
   },
   {
    "id": "25cps",
+   "cod": 16,
    "bloc": "Valorar",
    "titol": "El sistema CPS",
    "p": "24-25",
@@ -865,6 +881,7 @@
   },
   {
    "id": "25hor",
+   "cod": 17,
    "bloc": "Valorar",
    "titol": "Quan crema més cada vessant",
    "p": "23-24",
@@ -932,6 +949,7 @@
   },
   {
    "id": "25ali",
+   "cod": 18,
    "bloc": "Valorar",
    "titol": "L'alineació de forces",
    "p": "25",
@@ -978,6 +996,7 @@
   },
   {
    "id": "25exe",
+   "cod": 19,
    "bloc": "Valorar",
    "titol": "Calcula l'alineació",
    "p": "24-25",
@@ -1022,6 +1041,7 @@
   },
   {
    "id": "25pas",
+   "cod": 20,
    "bloc": "Valorar",
    "titol": "Els 5 passos per valorar",
    "p": "25-27",
@@ -1065,6 +1085,7 @@
   },
   {
    "id": "25man",
+   "cod": 21,
    "bloc": "Maniobres",
    "titol": "Atac directe o indirecte",
    "p": "27-32",
@@ -1116,6 +1137,7 @@
   },
   {
    "id": "25ein",
+   "cod": 22,
    "bloc": "Maniobres",
    "titol": "Eines i maniobres",
    "p": "28-32",
@@ -1178,6 +1200,7 @@
   },
   {
    "id": "25man4",
+   "cod": 23,
    "bloc": "Maniobres",
    "titol": "L'atac amb eines manuals, per ordre",
    "p": "29",
@@ -1240,6 +1263,7 @@
   },
   {
    "id": "25eta",
+   "cod": 24,
    "bloc": "Maniobres",
    "titol": "Etapes i fases",
    "p": "33-34",
@@ -1257,7 +1281,7 @@
     ],
     [
      "=2",
-     "=Atac",
+     "Atac",
      "Estabilitzat"
     ],
     [
@@ -1292,6 +1316,7 @@
   },
   {
    "id": "25lac",
+   "cod": 25,
    "bloc": "Seguretat",
    "titol": "El protocol LACES",
    "p": "38-39",
@@ -1343,6 +1368,7 @@
   },
   {
    "id": "25atr",
+   "cod": 26,
    "bloc": "Seguretat",
    "titol": "Atrapament amb l'autobomba",
    "p": "39-40",
@@ -1389,6 +1415,7 @@
   },
   {
    "id": "25atx",
+   "cod": 27,
    "bloc": "Seguretat",
    "titol": "Xifres de l'atrapament",
    "p": "39",
@@ -1436,6 +1463,7 @@
   },
   {
    "id": "25ris",
+   "cod": 28,
    "bloc": "Seguretat",
    "titol": "Riscos i què s'hi fa",
    "p": "35-36",
@@ -1483,5 +1511,6 @@
     "**Aigua del cel pesa.** Tones que cauen: surt de la trajectòria."
    ]
   }
- ]
+ ],
+ "ucod": 28
 }

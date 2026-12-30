@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "18fam",
+   "cod": 1,
    "bloc": "Autobombes",
    "titol": "Reconeix el vehicle",
    "p": "6",
@@ -74,6 +75,7 @@
   },
   {
    "id": "18aig",
+   "cod": 2,
    "bloc": "Autobombes",
    "titol": "Quanta aigua porten",
    "p": "6-12",
@@ -126,6 +128,7 @@
   },
   {
    "id": "18mid",
+   "cod": 3,
    "bloc": "Autobombes",
    "titol": "Mides i angles dels camions",
    "p": "9-16",
@@ -250,6 +253,7 @@
   },
   {
    "id": "18tra",
+   "cod": 4,
    "bloc": "Autobombes",
    "titol": "Tracció i personal",
    "p": "9-12",
@@ -268,7 +272,7 @@
     [
      "=BRP",
      "4x4 reforçada",
-     "=3 a 6"
+     "3 a 6"
     ],
     [
      "=BNP",
@@ -293,6 +297,7 @@
   },
   {
    "id": "18pun",
+   "cod": 5,
    "bloc": "Autobombes",
    "titol": "Què fa bé i què no",
    "p": "8-12",
@@ -343,6 +348,7 @@
   },
   {
    "id": "18nod",
+   "cod": 6,
    "bloc": "Autobombes",
    "titol": "La nodrissa, en números",
    "p": "11-12",
@@ -389,6 +395,7 @@
   },
   {
    "id": "18cod",
+   "cod": 7,
    "bloc": "Autobombes",
    "titol": "El codi de 5 dígits",
    "p": "4-5",
@@ -429,6 +436,7 @@
   },
   {
    "id": "18com",
+   "cod": 8,
    "bloc": "Autobombes",
    "titol": "Què tenen totes les autobombes",
    "p": "8",
@@ -472,6 +480,7 @@
   },
   {
    "id": "18gru",
+   "cod": 9,
    "bloc": "Vehicles especials",
    "titol": "Grua pesada o lleugera",
    "p": "15",
@@ -511,6 +520,7 @@
   },
   {
    "id": "18aea",
+   "cod": 10,
    "bloc": "Vehicles especials",
    "titol": "L'autoescala (AEA)",
    "p": "13-16",
@@ -572,6 +582,7 @@
   },
   {
    "id": "18esp",
+   "cod": 11,
    "bloc": "Vehicles especials",
    "titol": "Salvament o risc químic",
    "p": "16-17",
@@ -625,6 +636,7 @@
   },
   {
    "id": "18san",
+   "cod": 12,
    "bloc": "Altres vehicles",
    "titol": "Vehicles sanitaris",
    "p": "17-18",
@@ -643,7 +655,7 @@
     [
      "=A2",
      "Transport col·lectiu",
-     "=1 tècnic"
+     "1 tècnic"
     ],
     [
      "=B",
@@ -683,6 +695,7 @@
   },
   {
    "id": "18uni",
+   "cod": 13,
    "bloc": "Altres vehicles",
    "titol": "Vehicles de comandament",
    "p": "18-19",
@@ -728,6 +741,7 @@
   },
   {
    "id": "18log",
+   "cod": 14,
    "bloc": "Altres vehicles",
    "titol": "Suport logístic",
    "p": "19-20",
@@ -771,6 +785,7 @@
   },
   {
    "id": "18aer",
+   "cod": 15,
    "bloc": "Aire i manteniment",
    "titol": "Mitjans aeris",
    "p": "6-7 · 20-21",
@@ -820,6 +835,7 @@
   },
   {
    "id": "18rev",
+   "cod": 16,
    "bloc": "Aire i manteniment",
    "titol": "La revisió diària",
    "p": "22-23",
@@ -864,6 +880,7 @@
   },
   {
    "id": "18tri",
+   "cod": 17,
    "bloc": "Aire i manteniment",
    "titol": "Quin vehicle hi envies?",
    "p": "6-20",
@@ -927,5 +944,6 @@
     "**UPC porta gent; UCP mana.** Les mateixes lletres girades: compte."
    ]
   }
- ]
+ ],
+ "ucod": 17
 }

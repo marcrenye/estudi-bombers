@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "30tip",
+   "cod": 1,
    "bloc": "Col·lapse i recerca",
    "titol": "Tipus de col·lapse",
    "p": "7-9",
@@ -50,6 +51,7 @@
   },
   {
    "id": "30rec",
+   "cod": 2,
    "bloc": "Col·lapse i recerca",
    "titol": "Recerca de víctimes, en ordre",
    "p": "9-12",
@@ -96,6 +98,7 @@
   },
   {
    "id": "30equ",
+   "cod": 3,
    "bloc": "Col·lapse i recerca",
    "titol": "Qui és qui",
    "p": "4-6",
@@ -141,6 +144,7 @@
   },
   {
    "id": "30apu",
+   "cod": 4,
    "bloc": "Apuntalaments",
    "titol": "Tipus d'apuntalament",
    "p": "13-17",
@@ -186,6 +190,7 @@
   },
   {
    "id": "30par",
+   "cod": 5,
    "bloc": "Apuntalaments",
    "titol": "Les parts de l'apuntalament vertical",
    "p": "13",
@@ -232,6 +237,7 @@
   },
   {
    "id": "30xif",
+   "cod": 6,
    "bloc": "Apuntalaments",
    "titol": "Xifres i regles",
    "p": "13-17",
@@ -289,6 +295,7 @@
   },
   {
    "id": "30vic",
+   "cod": 7,
    "bloc": "Marques i senyals",
    "titol": "El marcatge de víctimes",
    "p": "18-19",
@@ -341,6 +348,7 @@
   },
   {
    "id": "30aco",
+   "cod": 8,
    "bloc": "Marques i senyals",
    "titol": "Els senyals acústics",
    "p": "23",
@@ -388,6 +396,7 @@
   },
   {
    "id": "30mar",
+   "cod": 9,
    "bloc": "Marques i senyals",
    "titol": "Colors i vehicles",
    "p": "17-20",
@@ -438,6 +447,7 @@
   },
   {
    "id": "30seg",
+   "cod": 10,
    "bloc": "Seguretat",
    "titol": "LACES i equip SOS",
    "p": "20-22",
@@ -493,6 +503,7 @@
   },
   {
    "id": "30ris",
+   "cod": 11,
    "bloc": "Seguretat",
    "titol": "Riscos i EPI",
    "p": "21-24",
@@ -546,5 +557,6 @@
     "**Forjat danyat, lligat.** Tracta'l com si ja hagués caigut."
    ]
   }
- ]
+ ],
+ "ucod": 11
 }

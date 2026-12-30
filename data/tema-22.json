@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "22xif",
+   "cod": 1,
    "bloc": "Principis",
    "titol": "D'on surt el sistema",
    "p": "4-5",
@@ -56,6 +57,7 @@
   },
   {
    "id": "22com",
+   "cod": 2,
    "bloc": "Principis",
    "titol": "Únic, integrat o unificat",
    "p": "5-6",
@@ -102,6 +104,7 @@
   },
   {
    "id": "22pri",
+   "cod": 3,
    "bloc": "Principis",
    "titol": "Els altres principis",
    "p": "7-9",
@@ -159,6 +162,7 @@
   },
   {
    "id": "22tra",
+   "cod": 4,
    "bloc": "Principis",
    "titol": "Quan s'escurça el tram",
    "p": "9",
@@ -197,6 +201,7 @@
   },
   {
    "id": "22fun",
+   "cod": 5,
    "bloc": "Organització",
    "titol": "Les funcions",
    "p": "9-11",
@@ -248,6 +253,7 @@
   },
   {
    "id": "22arb",
+   "cod": 6,
    "bloc": "Organització",
    "titol": "L'organigrama del comandament",
    "p": "10",
@@ -283,6 +289,7 @@
   },
   {
    "id": "22org",
+   "cod": 7,
    "bloc": "Organització",
    "titol": "De l'equip al comandament",
    "p": "11",
@@ -338,5 +345,6 @@
     "**Zona, diversos sectors.**"
    ]
   }
- ]
+ ],
+ "ucod": 7
 }

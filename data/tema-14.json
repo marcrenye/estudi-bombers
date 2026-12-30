@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "14sis",
+   "cod": 1,
    "bloc": "Coordenades",
    "titol": "Dos sistemes de coordenades",
    "p": "7-9",
@@ -55,6 +56,7 @@
   },
   {
    "id": "14prj",
+   "cod": 2,
    "bloc": "Coordenades",
    "titol": "Les projeccions del mapa",
    "p": "6",
@@ -150,6 +152,7 @@
   },
   {
    "id": "14par",
+   "cod": 3,
    "bloc": "Coordenades",
    "titol": "Paral·lels i meridians",
    "p": "7",
@@ -192,6 +195,7 @@
   },
   {
    "id": "14utm",
+   "cod": 4,
    "bloc": "Coordenades",
    "titol": "Xifres de l'UTM",
    "p": "8-9",
@@ -273,6 +277,7 @@
   },
   {
    "id": "14xy",
+   "cod": 5,
    "bloc": "Coordenades",
    "titol": "Què falla en aquestes coordenades",
    "p": "9",
@@ -318,6 +323,7 @@
   },
   {
    "id": "14dat",
+   "cod": 6,
    "bloc": "Coordenades",
    "titol": "Els datums",
    "p": "9",
@@ -359,6 +365,7 @@
   },
   {
    "id": "14cor",
+   "cod": 7,
    "bloc": "Llegir el mapa",
    "titol": "Llegir les corbes de nivell",
    "p": "12-14",
@@ -423,6 +430,7 @@
   },
   {
    "id": "14cnv",
+   "cod": 8,
    "bloc": "Llegir el mapa",
    "titol": "El vocabulari del relleu",
    "p": "12-13",
@@ -479,6 +487,7 @@
   },
   {
    "id": "14esc",
+   "cod": 9,
    "bloc": "Llegir el mapa",
    "titol": "Un centímetre al mapa",
    "p": "11",
@@ -529,6 +538,7 @@
   },
   {
    "id": "14tip",
+   "cod": 10,
    "bloc": "Llegir el mapa",
    "titol": "Tipus de mapes digitals",
    "p": "10-11",
@@ -578,6 +588,7 @@
   },
   {
    "id": "14bru",
+   "cod": 11,
    "bloc": "Orientar-se",
    "titol": "Fer servir la brúixola",
    "p": "17-18",
@@ -628,6 +639,7 @@
   },
   {
    "id": "14sol",
+   "cod": 12,
    "bloc": "Orientar-se",
    "titol": "On és el sol",
    "p": "18-19",
@@ -681,6 +693,7 @@
   },
   {
    "id": "14est",
+   "cod": 13,
    "bloc": "Orientar-se",
    "titol": "Per on surt i es pon",
    "p": "19",
@@ -732,6 +745,7 @@
   },
   {
    "id": "14nat",
+   "cod": 14,
    "bloc": "Orientar-se",
    "titol": "Orientar-se sense brúixola",
    "p": "20-21",
@@ -796,6 +810,7 @@
   },
   {
    "id": "14gns",
+   "cod": 15,
    "bloc": "Orientar-se",
    "titol": "Els sistemes de satèl·lits",
    "p": "23",
@@ -853,6 +868,7 @@
   },
   {
    "id": "14gpf",
+   "cod": 16,
    "bloc": "Orientar-se",
    "titol": "Com funciona el GPS",
    "p": "22-25",
@@ -911,6 +927,7 @@
   },
   {
    "id": "14cam",
+   "cod": 17,
    "bloc": "La cartografia de Bombers",
    "titol": "Els camins al mapa",
    "p": "27-28",
@@ -975,6 +992,7 @@
   },
   {
    "id": "14coe",
+   "cod": 18,
    "bloc": "La cartografia de Bombers",
    "titol": "La COE en xifres",
    "p": "26-31",
@@ -1037,6 +1055,7 @@
   },
   {
    "id": "14soc",
+   "cod": 19,
    "bloc": "La cartografia de Bombers",
    "titol": "El codi SOC",
    "p": "32-33",
@@ -1099,6 +1118,7 @@
   },
   {
    "id": "14aig",
+   "cod": 20,
    "bloc": "La cartografia de Bombers",
    "titol": "Punts d'aigua i hidrants",
    "p": "28",
@@ -1150,6 +1170,7 @@
   },
   {
    "id": "14pun",
+   "cod": 21,
    "bloc": "La cartografia de Bombers",
    "titol": "Els símbols dels punts d'aigua",
    "p": "28",
@@ -1227,6 +1248,7 @@
   },
   {
    "id": "14hid",
+   "cod": 22,
    "bloc": "La cartografia de Bombers",
    "titol": "Els símbols dels hidrants",
    "p": "28",
@@ -1273,6 +1295,7 @@
   },
   {
    "id": "14c1",
+   "cod": 23,
    "bloc": "Llegir el mapa",
    "titol": "Càlculs: escala, desnivell i distància",
    "p": "9-33",
@@ -1451,5 +1474,6 @@
     "**3-4-5 et salva.** Si les diferències són 300 i 400, la distància és 500."
    ]
   }
- ]
+ ],
+ "ucod": 23
 }

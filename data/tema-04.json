@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "4ll",
+   "cod": 1,
    "bloc": "Les dues lleis",
    "titol": "Quina llei és quina",
    "p": "4 · 3 (17/2015)",
@@ -50,6 +51,7 @@
   },
   {
    "id": "4xif",
+   "cod": 2,
    "bloc": "Les dues lleis",
    "titol": "Xifres de les lleis",
    "p": "8 · 5-18 (17/2015)",
@@ -111,6 +113,7 @@
   },
   {
    "id": "4amb",
+   "cod": 3,
    "bloc": "Les dues lleis",
    "titol": "Àmbits de la llei 19/2020",
    "p": "5-6",
@@ -189,6 +192,7 @@
   },
   {
    "id": "4dis",
+   "cod": 4,
    "bloc": "Paraules clau",
    "titol": "Tipus de discriminació",
    "p": "19-20",
@@ -257,6 +261,7 @@
   },
   {
    "id": "4fob",
+   "cod": 5,
    "bloc": "Paraules clau",
    "titol": "Contra qui va cada rebuig",
    "p": "19-21",
@@ -320,6 +325,7 @@
   },
   {
    "id": "4def",
+   "cod": 6,
    "bloc": "Paraules clau",
    "titol": "Altres definicions",
    "p": "19 · 17 (17/2015)",
@@ -387,6 +393,7 @@
   },
   {
    "id": "4ass",
+   "cod": 7,
    "bloc": "Protocol d'assetjament",
    "titol": "Direcció de l'assetjament",
    "p": "11-12",
@@ -432,6 +439,7 @@
   },
   {
    "id": "4pro",
+   "cod": 8,
    "bloc": "Protocol d'assetjament",
    "titol": "El procediment",
    "p": "16-18",
@@ -488,5 +496,6 @@
     "**2 reunions l'any i 1 informe.** La comissió de seguiment."
    ]
   }
- ]
+ ],
+ "ucod": 8
 }

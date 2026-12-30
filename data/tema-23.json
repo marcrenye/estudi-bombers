@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "23exi",
+   "cod": 1,
    "bloc": "Normes i accés",
    "titol": "Les 6 exigències bàsiques",
    "p": "4",
@@ -60,6 +61,7 @@
   },
   {
    "id": "23act",
+   "cod": 2,
    "bloc": "Normes i accés",
    "titol": "Protecció activa i passiva",
    "p": "4-5",
@@ -134,6 +136,7 @@
   },
   {
    "id": "23nor",
+   "cod": 3,
    "bloc": "Normes i accés",
    "titol": "Quina norma regula què",
    "p": "5-7",
@@ -187,6 +190,7 @@
   },
   {
    "id": "23acc",
+   "cod": 4,
    "bloc": "Normes i accés",
    "titol": "Xifres d'accés i de vies protegides",
    "p": "8-10",
@@ -244,6 +248,7 @@
   },
   {
    "id": "23ent",
+   "cod": 5,
    "bloc": "Normes i accés",
    "titol": "Per on entrar a l'edifici",
    "p": "9-10 i 40",
@@ -282,6 +287,7 @@
   },
   {
    "id": "23rea",
+   "cod": 6,
    "bloc": "Límits al foc",
    "titol": "Reacció al foc: les 7 classes",
    "p": "11",
@@ -346,6 +352,7 @@
   },
   {
    "id": "23sid",
+   "cod": 7,
    "bloc": "Límits al foc",
    "titol": "Fums (s) i gotes (d)",
    "p": "11",
@@ -403,6 +410,7 @@
   },
   {
    "id": "23rei",
+   "cod": 8,
    "bloc": "Límits al foc",
    "titol": "Resistència al foc: R, E, I",
    "p": "11-12",
@@ -454,6 +462,7 @@
   },
   {
    "id": "23ele",
+   "cod": 9,
    "bloc": "Límits al foc",
    "titol": "Què s'exigeix a cada element",
    "p": "12",
@@ -505,6 +514,7 @@
   },
   {
    "id": "23pro",
+   "cod": 10,
    "bloc": "Límits al foc",
    "titol": "Límits a la propagació exterior",
    "p": "13-16",
@@ -551,6 +561,7 @@
   },
   {
    "id": "23dih",
+   "cod": 11,
    "bloc": "Límits al foc",
    "titol": "Coberta i façana: distància i alçada",
    "p": "15",
@@ -675,6 +686,7 @@
   },
   {
    "id": "23fum",
+   "cod": 12,
    "bloc": "Instal·lacions",
    "titol": "El control de fums (SCTiEF)",
    "p": "17-19",
@@ -720,6 +732,7 @@
   },
   {
    "id": "23hid",
+   "cod": 13,
    "bloc": "Instal·lacions",
    "titol": "Tipus d'hidrant",
    "p": "20",
@@ -764,6 +777,7 @@
   },
   {
    "id": "23hix",
+   "cod": 14,
    "bloc": "Instal·lacions",
    "titol": "Hidrants: camions i indústria",
    "p": "20-21",
@@ -822,6 +836,7 @@
   },
   {
    "id": "23col",
+   "cod": 15,
    "bloc": "Instal·lacions",
    "titol": "La columna seca",
    "p": "22",
@@ -886,6 +901,7 @@
   },
   {
    "id": "23cob",
+   "cod": 16,
    "bloc": "Instal·lacions",
    "titol": "Quan cal columna seca",
    "p": "22",
@@ -938,6 +954,7 @@
   },
   {
    "id": "23prv",
+   "cod": 17,
    "bloc": "Instal·lacions",
    "titol": "La prova de la columna seca",
    "p": "22",
@@ -977,6 +994,7 @@
   },
   {
    "id": "23bom",
+   "cod": 18,
    "bloc": "Instal·lacions",
    "titol": "Com arrenquen les bombes",
    "p": "24",
@@ -1028,6 +1046,7 @@
   },
   {
    "id": "23rui",
+   "cod": 19,
    "bloc": "Instal·lacions",
    "titol": "Tipus de ruixadors",
    "p": "26",
@@ -1073,6 +1092,7 @@
   },
   {
    "id": "23ext",
+   "cod": 20,
    "bloc": "Instal·lacions",
    "titol": "Altres sistemes automàtics",
    "p": "25-27",
@@ -1113,6 +1133,7 @@
   },
   {
    "id": "23cla",
+   "cod": 21,
    "bloc": "Conceptes del foc",
    "titol": "Les classes de foc",
    "p": "36-37",
@@ -1170,6 +1191,7 @@
   },
   {
    "id": "23vel",
+   "cod": 22,
    "bloc": "Conceptes del foc",
    "titol": "Velocitat de la combustió",
    "p": "36",
@@ -1217,6 +1239,7 @@
   },
   {
    "id": "23mec",
+   "cod": 23,
    "bloc": "Conceptes del foc",
    "titol": "Com s'apaga: el tetraedre",
    "p": "35-37",
@@ -1267,6 +1290,7 @@
   },
   {
    "id": "23cer",
+   "cod": 24,
    "bloc": "Normes i accés",
    "titol": "Què entra al catàleg de risc (CER)",
    "p": "28-29",
@@ -1319,6 +1343,7 @@
   },
   {
    "id": "23foe",
+   "cod": 25,
    "bloc": "Normes i accés",
    "titol": "El cicle de la fitxa FOER",
    "p": "30",
@@ -1375,6 +1400,7 @@
   },
   {
    "id": "23cod",
+   "cod": 26,
    "bloc": "Normes i accés",
    "titol": "El codi de la fitxa FOER",
    "p": "30",
@@ -1424,6 +1450,7 @@
   },
   {
    "id": "23sac",
+   "cod": 27,
    "bloc": "Normes i accés",
    "titol": "Símbols de la fitxa: accessos",
    "p": "34",
@@ -1532,6 +1559,7 @@
   },
   {
    "id": "23srs",
+   "cod": 28,
    "bloc": "Normes i accés",
    "titol": "Símbols de la fitxa: riscos",
    "p": "34",
@@ -1592,6 +1620,7 @@
   },
   {
    "id": "23sin",
+   "cod": 29,
    "bloc": "Normes i accés",
    "titol": "Símbols de la fitxa: instal·lacions",
    "p": "34",
@@ -1696,5 +1725,6 @@
    "disseny": "imatges",
    "trampa": "A la columna seca, el quadre no vol dir comandament, sinó ràcord de connexió."
   }
- ]
+ ],
+ "ucod": 29
 }

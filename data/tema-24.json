@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "24fac",
+   "cod": 1,
    "bloc": "Valorar",
    "titol": "El nom de les façanes",
    "p": "8",
@@ -58,6 +59,7 @@
   },
   {
    "id": "24pla",
+   "cod": 2,
    "bloc": "Valorar",
    "titol": "Quina planta crema",
    "p": "10-11",
@@ -105,6 +107,7 @@
   },
   {
    "id": "24tip",
+   "cod": 3,
    "bloc": "Valorar",
    "titol": "Cada edifici, un repte",
    "p": "6-8",
@@ -165,6 +168,7 @@
   },
   {
    "id": "24ocu",
+   "cod": 4,
    "bloc": "Valorar",
    "titol": "A quina hora hi ha gent a casa",
    "p": "15",
@@ -228,6 +232,7 @@
   },
   {
    "id": "24col",
+   "cod": 5,
    "bloc": "Valorar",
    "titol": "Llegir el fum: el color",
    "p": "12",
@@ -279,6 +284,7 @@
   },
   {
    "id": "24fum",
+   "cod": 6,
    "bloc": "Valorar",
    "titol": "Llegir el fum: com surt",
    "p": "12-13",
@@ -334,6 +340,7 @@
   },
   {
    "id": "24pro",
+   "cod": 7,
    "bloc": "Valorar",
    "titol": "Com es propaga",
    "p": "13-14",
@@ -380,6 +387,7 @@
   },
   {
    "id": "24man",
+   "cod": 8,
    "bloc": "Extinció",
    "titol": "Ofensiva o defensiva",
    "p": "16-20",
@@ -429,6 +437,7 @@
   },
   {
    "id": "24cab",
+   "cod": 9,
    "bloc": "Extinció",
    "titol": "Quina mànega",
    "p": "16-19",
@@ -486,6 +495,7 @@
   },
   {
    "id": "24lin",
+   "cod": 10,
    "bloc": "Extinció",
    "titol": "La línia d'atac interior",
    "p": "18",
@@ -542,6 +552,7 @@
   },
   {
    "id": "24rai",
+   "cod": 11,
    "bloc": "Extinció",
    "titol": "Els raigs de la llança",
    "p": "17 · 35",
@@ -586,6 +597,7 @@
   },
   {
    "id": "24tra",
+   "cod": 12,
    "bloc": "Extinció",
    "titol": "L'atac transicional",
    "p": "19-20",
@@ -629,6 +641,7 @@
   },
   {
    "id": "24sup",
+   "cod": 13,
    "bloc": "Recerca",
    "titol": "Probabilitat de supervivència",
    "p": "21-22",
@@ -687,6 +700,7 @@
   },
   {
    "id": "24esp",
+   "cod": 14,
    "bloc": "Recerca",
    "titol": "Quina supervivència té cada lloc",
    "p": "22",
@@ -760,6 +774,7 @@
   },
   {
    "id": "24ord",
+   "cod": 15,
    "bloc": "Recerca",
    "titol": "En quin ordre es busca",
    "p": "22",
@@ -806,6 +821,7 @@
   },
   {
    "id": "24rec",
+   "cod": 16,
    "bloc": "Recerca",
    "titol": "Com es busca",
    "p": "23-25",
@@ -867,6 +883,7 @@
   },
   {
    "id": "24ven",
+   "cod": 17,
    "bloc": "Ventilació",
    "titol": "Tipus de ventilació",
    "p": "26-28",
@@ -918,6 +935,7 @@
   },
   {
    "id": "24vre",
+   "cod": 18,
    "bloc": "Ventilació",
    "titol": "Regles de ventilació",
    "p": "26-28",
@@ -974,6 +992,7 @@
   },
   {
    "id": "24ent",
+   "cod": 19,
    "bloc": "Seguretat",
    "titol": "L'entrada segura",
    "p": "35-36",
@@ -1015,6 +1034,7 @@
   },
   {
    "id": "24zon",
+   "cod": 20,
    "bloc": "Seguretat",
    "titol": "La zona calenta i el control",
    "p": "32-33",
@@ -1065,6 +1085,7 @@
   },
   {
    "id": "24cod",
+   "cod": 21,
    "bloc": "Seguretat",
    "titol": "El codi vermell",
    "p": "33-34",
@@ -1106,6 +1127,7 @@
   },
   {
    "id": "24ris",
+   "cod": 22,
    "bloc": "Seguretat",
    "titol": "Riscos i mesures",
    "p": "30-31",
@@ -1159,6 +1181,7 @@
   },
   {
    "id": "24dec",
+   "cod": 23,
    "bloc": "Seguretat",
    "titol": "Frases del decàleg",
    "p": "37",
@@ -1209,6 +1232,7 @@
   },
   {
    "id": "24his",
+   "cod": 24,
    "bloc": "Seguretat",
    "titol": "Incendis que van ensenyar",
    "p": "5",
@@ -1251,5 +1275,6 @@
     "**Windsor, la torre que s'esfondra.** Accés difícil i molta gent, la nau de Badalona."
    ]
   }
- ]
+ ],
+ "ucod": 24
 }

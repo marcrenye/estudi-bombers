@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "1est",
+   "cod": 1,
    "bloc": "Constitució",
    "titol": "L'estructura, en números",
    "p": "4 · 28",
@@ -37,8 +38,8 @@
     ],
     [
      "=Disposicions derogatòries",
-     "=1",
-     "=1"
+     "1",
+     "1"
     ],
     [
      "=Disposicions finals",
@@ -71,6 +72,7 @@
   },
   {
    "id": "1tce",
+   "cod": 2,
    "bloc": "Constitució",
    "titol": "Els 10 títols de la Constitució",
    "p": "4",
@@ -152,6 +154,7 @@
   },
   {
    "id": "1dce",
+   "cod": 3,
    "bloc": "Constitució",
    "titol": "Dates de la Constitució",
    "p": "28",
@@ -198,6 +201,7 @@
   },
   {
    "id": "1val",
+   "cod": 4,
    "bloc": "Constitució",
    "titol": "Principis i valors de la Constitució",
    "p": "3-5",
@@ -255,6 +259,7 @@
   },
   {
    "id": "1dre",
+   "cod": 5,
    "bloc": "Constitució",
    "titol": "Drets del títol I i com es protegeixen",
    "p": "6-7",
@@ -268,67 +273,145 @@
     [
      "=14",
      "Igualtat davant la llei",
-     "=Protecció especial"
+     {
+      "t": "Protecció especial",
+      "alt": [
+       "Té recurs d'empara",
+       "Amb empara"
+      ]
+     }
     ],
     [
      "=15",
      "Vida i integritat",
-     "Secció 1a: drets fonamentals"
+     {
+      "t": "Secció 1a",
+      "alt": [
+       "1a",
+       "Drets fonamentals"
+      ]
+     }
     ],
     [
      "=17",
      "Llibertat personal",
-     "=Secció 1a"
+     {
+      "t": "Secció 1a",
+      "alt": [
+       "1a",
+       "Drets fonamentals"
+      ]
+     }
     ],
     [
      "=18",
      "Intimitat i domicili",
-     "=Secció 1a"
+     {
+      "t": "Secció 1a",
+      "alt": [
+       "1a",
+       "Drets fonamentals"
+      ]
+     }
     ],
     [
      "=20",
      "Llibertat d'expressió",
-     "=Secció 1a"
+     {
+      "t": "Secció 1a",
+      "alt": [
+       "1a",
+       "Drets fonamentals"
+      ]
+     }
     ],
     [
      "=21",
      "Reunió",
-     "=Secció 1a"
+     {
+      "t": "Secció 1a",
+      "alt": [
+       "1a",
+       "Drets fonamentals"
+      ]
+     }
     ],
     [
      "=22",
      "Associació",
-     "=Secció 1a"
+     {
+      "t": "Secció 1a",
+      "alt": [
+       "1a",
+       "Drets fonamentals"
+      ]
+     }
     ],
     [
      "=27",
      "Ensenyament",
-     "=Secció 1a"
+     {
+      "t": "Secció 1a",
+      "alt": [
+       "1a",
+       "Drets fonamentals"
+      ]
+     }
     ],
     [
      "=28",
      "Sindicació",
-     "=Secció 1a"
+     {
+      "t": "Secció 1a",
+      "alt": [
+       "1a",
+       "Drets fonamentals"
+      ]
+     }
     ],
     [
      "=29",
      "Vaga",
-     "=Secció 1a"
+     {
+      "t": "Secció 1a",
+      "alt": [
+       "1a",
+       "Drets fonamentals"
+      ]
+     }
     ],
     [
      "=30.2",
      "Objecció de consciència",
-     "=Té recurs d'empara"
+     {
+      "t": "Protecció especial",
+      "alt": [
+       "Té recurs d'empara",
+       "Amb empara"
+      ]
+     }
     ],
     [
      "=33",
      "Propietat",
-     "Secció 2a: drets i deures"
+     {
+      "t": "Secció 2a",
+      "alt": [
+       "2a",
+       "Drets i deures"
+      ]
+     }
     ],
     [
      "=35",
      "Treball",
-     "=Secció 2a"
+     {
+      "t": "Secció 2a",
+      "alt": [
+       "2a",
+       "Drets i deures"
+      ]
+     }
     ]
    ],
    "trampes": [
@@ -343,10 +426,12 @@
     "**27 escola, 28 sindicat i 29 vaga.** El sindicat va abans que la vaga.",
     "**33 propietat i 35 treball: secció 2a.** Són drets, però sense empara."
    ],
-   "trampa": "El treball i la propietat són de la secció 2a: no tenen recurs d'empara."
+   "trampa": "El treball i la propietat són de la secció 2a: no tenen recurs d'empara.",
+   "nota": "Secció 1a: drets fonamentals. Secció 2a: drets i deures. L'article 14 i el 30.2 no són a la secció 1a, però també tenen recurs d'empara."
   },
   {
    "id": "1rec",
+   "cod": 6,
    "bloc": "Constitució",
    "titol": "Recurs d'inconstitucionalitat o d'empara",
    "p": "7 · 13",
@@ -370,7 +455,7 @@
     [
      "=Qui pot posar tots dos",
      "Defensor del Poble",
-     "=Defensor del Poble"
+     "Defensor del Poble"
     ]
    ],
    "trampes": [
@@ -391,6 +476,7 @@
   },
   {
    "id": "1maj",
+   "cod": 7,
    "bloc": "Constitució",
    "titol": "Tipus de majoria",
    "p": "8",
@@ -437,6 +523,7 @@
   },
   {
    "id": "1per",
+   "cod": 8,
    "bloc": "Constitució",
    "titol": "Quina majoria cal",
    "p": "8-13",
@@ -498,6 +585,7 @@
   },
   {
    "id": "1ref",
+   "cod": 9,
    "bloc": "Constitució",
    "titol": "Reforma de la Constitució",
    "p": "13",
@@ -547,6 +635,7 @@
   },
   {
    "id": "1ale",
+   "cod": 10,
    "bloc": "Constitució",
    "titol": "Alarma, excepció i setge",
    "p": "11",
@@ -593,6 +682,7 @@
   },
   {
    "id": "1ini",
+   "cod": 11,
    "bloc": "Constitució",
    "titol": "Qui pot proposar una llei",
    "p": "9 · 19",
@@ -610,13 +700,33 @@
     ],
     [
      "=Text del Govern",
-     "=Projecte de llei",
-     "=Projecte de llei"
+     {
+      "t": "Projecte de llei",
+      "alt": [
+       "Projecte"
+      ]
+     },
+     {
+      "t": "Projecte de llei",
+      "alt": [
+       "Projecte"
+      ]
+     }
     ],
     [
      "=Text dels parlamentaris",
-     "Proposició de llei",
-     "=Proposició de llei"
+     {
+      "t": "Proposició de llei",
+      "alt": [
+       "Proposició"
+      ]
+     },
+     {
+      "t": "Proposició de llei",
+      "alt": [
+       "Proposició"
+      ]
+     }
     ],
     [
      "=Reforma de l'Estatut (títols I i II)",
@@ -642,6 +752,7 @@
   },
   {
    "id": "1nor",
+   "cod": 12,
    "bloc": "Constitució",
    "titol": "Tipus de normes",
    "p": "3 · 9",
@@ -692,6 +803,7 @@
   },
   {
    "id": "1tea",
+   "cod": 13,
    "bloc": "Estatut",
    "titol": "Els 7 títols de l'Estatut",
    "p": "15",
@@ -756,6 +868,7 @@
   },
   {
    "id": "1dea",
+   "cod": 14,
    "bloc": "Estatut",
    "titol": "Dates de l'Estatut",
    "p": "28",
@@ -812,6 +925,7 @@
   },
   {
    "id": "1pre",
+   "cod": 15,
    "bloc": "Estatut",
    "titol": "Articles clau de l'Estatut",
    "p": "16 · 21",
@@ -884,6 +998,7 @@
   },
   {
    "id": "1com",
+   "cod": 16,
    "bloc": "Estatut",
    "titol": "Tipus de competències",
    "p": "22",
@@ -929,6 +1044,7 @@
   },
   {
    "id": "1rea",
+   "cod": 17,
    "bloc": "Estatut",
    "titol": "Reforma de l'Estatut",
    "p": "24-25",
@@ -985,6 +1101,7 @@
   },
   {
    "id": "1cam",
+   "cod": 18,
    "bloc": "Institucions comparades",
    "titol": "Congrés, Senat i Parlament",
    "p": "8-9 · 18 · 29-30",
@@ -1011,7 +1128,7 @@
     [
      "=Diputació permanent",
      "21",
-     "=21",
+     "21",
      "23"
     ],
     [
@@ -1042,6 +1159,7 @@
   },
   {
    "id": "1dip",
+   "cod": 19,
    "bloc": "Institucions comparades",
    "titol": "Els 135 diputats per província",
    "p": "18",
@@ -1088,6 +1206,7 @@
   },
   {
    "id": "1moc",
+   "cod": 20,
    "bloc": "Institucions comparades",
    "titol": "Moció de censura",
    "p": "11 · 19",
@@ -1106,12 +1225,12 @@
     [
      "=Majoria per aprovar-la",
      "Absoluta",
-     "=Absoluta"
+     "Absoluta"
     ],
     [
      "=Ha de portar",
      "Un candidat nou",
-     "=Un candidat nou"
+     "Un candidat nou"
     ]
    ],
    "trampes": [
@@ -1131,6 +1250,7 @@
   },
   {
    "id": "1ins",
+   "cod": 21,
    "bloc": "Institucions comparades",
    "titol": "Qui fa el mateix a Catalunya",
    "p": "30-31",
@@ -1188,6 +1308,7 @@
   },
   {
    "id": "1man",
+   "cod": 22,
    "bloc": "Institucions comparades",
    "titol": "Membres i mandats",
    "p": "30-31",
@@ -1205,23 +1326,23 @@
     ],
     [
      "=Síndic de Greuges",
-     "=1",
+     "1",
      "9 anys"
     ],
     [
      "=Tribunal Constitucional",
      "12",
-     "=9 anys"
+     "9 anys"
     ],
     [
      "=Consell de Garanties Estatutàries",
      "9",
-     "=9 anys"
+     "9 anys"
     ],
     [
      "=Consell General del Poder Judicial",
      "20 i president",
-     "=5 anys"
+     "5 anys"
     ],
     [
      "=Sindicatura de Comptes",
@@ -1253,6 +1374,7 @@
   },
   {
    "id": "1gen",
+   "cod": 23,
    "bloc": "Administració catalana",
    "titol": "La Generalitat, per dins",
    "p": "16 · 21",
@@ -1306,6 +1428,7 @@
   },
   {
    "id": "1org",
+   "cod": 24,
    "bloc": "Administració catalana",
    "titol": "Òrgans de l'Administració",
    "p": "26",
@@ -1370,6 +1493,7 @@
   },
   {
    "id": "1fun",
+   "cod": 25,
    "bloc": "Administració catalana",
    "titol": "Qui fa què",
    "p": "20 · 27",
@@ -1429,5 +1553,6 @@
     "**Els diners, el Parlament.** Aprova els pressupostos."
    ]
   }
- ]
+ ],
+ "ucod": 25
 }

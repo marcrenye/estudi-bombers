@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "9fon",
+   "cod": 1,
    "bloc": "Magnituds i unitats",
    "titol": "Les 7 magnituds fonamentals",
    "p": "5",
@@ -75,6 +76,7 @@
   },
   {
    "id": "9der",
+   "cod": 2,
    "bloc": "Magnituds i unitats",
    "titol": "Magnituds derivades",
    "p": "6",
@@ -144,6 +146,7 @@
   },
   {
    "id": "9pre",
+   "cod": 3,
    "bloc": "Magnituds i unitats",
    "titol": "Els prefixos",
    "p": "7",
@@ -228,6 +231,7 @@
   },
   {
    "id": "9equ",
+   "cod": 4,
    "bloc": "Magnituds i unitats",
    "titol": "Equivalències",
    "p": "6-7",
@@ -311,6 +315,7 @@
   },
   {
    "id": "9esc",
+   "cod": 5,
    "bloc": "Magnituds i unitats",
    "titol": "Escalars i vectorials",
    "p": "9 i 19",
@@ -372,6 +377,7 @@
   },
   {
    "id": "9vec",
+   "cod": 6,
    "bloc": "Magnituds i unitats",
    "titol": "Les parts d'un vector",
    "p": "9",
@@ -410,6 +416,7 @@
   },
   {
    "id": "9are",
+   "cod": 7,
    "bloc": "Geometria i trigonometria",
    "titol": "Àrees i volums",
    "p": "11-12",
@@ -514,6 +521,7 @@
   },
   {
    "id": "9mes",
+   "cod": 8,
    "bloc": "Geometria i trigonometria",
    "titol": "Més àrees i volums",
    "p": "11-12",
@@ -594,6 +602,7 @@
   },
   {
    "id": "9sct",
+   "cod": 9,
    "bloc": "Geometria i trigonometria",
    "titol": "Sinus, cosinus i tangent",
    "p": "13",
@@ -630,6 +639,7 @@
   },
   {
    "id": "9tri",
+   "cod": 10,
    "bloc": "Geometria i trigonometria",
    "titol": "Valors de sinus, cosinus i tangent",
    "p": "13",
@@ -690,7 +700,13 @@
      "=90°",
      "1",
      "0",
-     "=∞"
+     {
+      "t": "Infinit (∞)",
+      "alt": [
+       "Infinit",
+       "No existeix"
+      ]
+     }
     ]
    ],
    "trampes": [
@@ -707,6 +723,7 @@
   },
   {
    "id": "9mov",
+   "cod": 11,
    "bloc": "Moviment, forces i energia",
    "titol": "Fórmules del moviment",
    "p": "15-18",
@@ -769,6 +786,7 @@
   },
   {
    "id": "9new",
+   "cod": 12,
    "bloc": "Moviment, forces i energia",
    "titol": "Les lleis de Newton",
    "p": "18-19",
@@ -821,6 +839,7 @@
   },
   {
    "id": "9fen",
+   "cod": 13,
    "bloc": "Moviment, forces i energia",
    "titol": "Fórmules de força i energia",
    "p": "18-28",
@@ -932,6 +951,7 @@
   },
   {
    "id": "9pro",
+   "cod": 14,
    "bloc": "Moviment, forces i energia",
    "titol": "Què passa si…",
    "p": "23-28",
@@ -1005,6 +1025,7 @@
   },
   {
    "id": "9pal",
+   "cod": 15,
    "bloc": "Màquines simples",
    "titol": "Els 3 gèneres de palanca",
    "p": "30",
@@ -1055,6 +1076,7 @@
   },
   {
    "id": "9exe",
+   "cod": 16,
    "bloc": "Màquines simples",
    "titol": "Exemples de palanques",
    "p": "30",
@@ -1130,6 +1152,7 @@
   },
   {
    "id": "9pol",
+   "cod": 17,
    "bloc": "Màquines simples",
    "titol": "Les politges",
    "p": "34-35",
@@ -1177,6 +1200,7 @@
   },
   {
    "id": "9trm",
+   "cod": 18,
    "bloc": "Màquines simples",
    "titol": "Més trams, menys força i més corda",
    "p": "35",
@@ -1271,6 +1295,7 @@
   },
   {
    "id": "9avm",
+   "cod": 19,
    "bloc": "Màquines simples",
    "titol": "L'avantatge mecànic",
    "p": "29-35",
@@ -1327,6 +1352,7 @@
   },
   {
    "id": "9c1",
+   "cod": 20,
    "bloc": "Moviment, forces i energia",
    "titol": "Càlculs: unitats",
    "p": "6-8",
@@ -1457,6 +1483,7 @@
   },
   {
    "id": "9c2",
+   "cod": 21,
    "bloc": "Moviment, forces i energia",
    "titol": "Càlculs: moviment i energia",
    "p": "15-28",
@@ -1645,6 +1672,7 @@
   },
   {
    "id": "9c3",
+   "cod": 22,
    "bloc": "Màquines simples",
    "titol": "Càlculs: màquines simples",
    "p": "29-35",
@@ -1822,5 +1850,6 @@
     "**Polispast: la força es divideix i la corda es multiplica.** Pel mateix número: els trams."
    ]
   }
- ]
+ ],
+ "ucod": 22
 }

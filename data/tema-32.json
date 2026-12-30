@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "32mun",
+   "cod": 1,
    "bloc": "El vehicle",
    "titol": "Els muntants",
    "p": "6",
@@ -57,6 +58,7 @@
   },
   {
    "id": "32est",
+   "cod": 2,
    "bloc": "El vehicle",
    "titol": "Estructural o no",
    "p": "5-7",
@@ -105,6 +107,7 @@
   },
   {
    "id": "32vid",
+   "cod": 3,
    "bloc": "El vehicle",
    "titol": "Tipus de vidre",
    "p": "7",
@@ -150,6 +153,7 @@
   },
   {
    "id": "32mov",
+   "cod": 4,
    "bloc": "El vehicle",
    "titol": "Moviments d'un vehicle",
    "p": "8-9",
@@ -201,6 +205,7 @@
   },
   {
    "id": "32seg",
+   "cod": 5,
    "bloc": "El vehicle",
    "titol": "Els 3 tipus de seguretat",
    "p": "9-10",
@@ -246,6 +251,7 @@
   },
   {
    "id": "32pro",
+   "cod": 6,
    "bloc": "El vehicle",
    "titol": "Sistemes de propulsió",
    "p": "7-8",
@@ -296,6 +302,7 @@
   },
   {
    "id": "32bus",
+   "cod": 7,
    "bloc": "Vehicles grans",
    "titol": "Mides d'un autobús",
    "p": "11-13",
@@ -354,6 +361,7 @@
   },
   {
    "id": "32aut",
+   "cod": 8,
    "bloc": "Vehicles grans",
    "titol": "Autocar o autobús",
    "p": "11-12",
@@ -398,6 +406,7 @@
   },
   {
    "id": "32cam",
+   "cod": 9,
    "bloc": "Vehicles grans",
    "titol": "Tipus de camió",
    "p": "14",
@@ -443,6 +452,7 @@
   },
   {
    "id": "32mma",
+   "cod": 10,
    "bloc": "Vehicles grans",
    "titol": "Quant pot pesar cada camió (MMA)",
    "p": "15",
@@ -530,6 +540,7 @@
   },
   {
    "id": "32tre",
+   "cod": 11,
    "bloc": "Vehicles grans",
    "titol": "Accidents de tren",
    "p": "17-20",
@@ -591,6 +602,7 @@
   },
   {
    "id": "32pos",
+   "cod": 12,
    "bloc": "Valoració",
    "titol": "Com ha quedat el vehicle",
    "p": "21-22",
@@ -634,6 +646,7 @@
   },
   {
    "id": "32imp",
+   "cod": 13,
    "bloc": "Valoració",
    "titol": "Tipus d'impacte",
    "p": "21",
@@ -683,6 +696,7 @@
   },
   {
    "id": "32veh",
+   "cod": 14,
    "bloc": "Valoració",
    "titol": "Vehicle A o B",
    "p": "22",
@@ -717,6 +731,7 @@
   },
   {
    "id": "32atr",
+   "cod": 15,
    "bloc": "Valoració",
    "titol": "Tipus d'atrapament",
    "p": "22",
@@ -757,6 +772,7 @@
   },
   {
    "id": "32ali",
+   "cod": 16,
    "bloc": "Valoració",
    "titol": "Tipus d'alliberament",
    "p": "22-23",
@@ -802,6 +818,7 @@
   },
   {
    "id": "32alt",
+   "cod": 17,
    "bloc": "Valoració",
    "titol": "Impacte d'alta energia",
    "p": "23",
@@ -848,6 +865,7 @@
   },
   {
    "id": "32ec",
+   "cod": 18,
    "bloc": "Valoració",
    "titol": "Càlculs d'energia cinètica",
    "p": "23",
@@ -919,6 +937,7 @@
   },
   {
    "id": "32les",
+   "cod": 19,
    "bloc": "Valoració",
    "titol": "Mecanismes de lesió",
    "p": "23-24",
@@ -975,6 +994,7 @@
   },
   {
    "id": "32eds",
+   "cod": 20,
    "bloc": "Maniobres",
    "titol": "Punts d'estabilització",
    "p": "26",
@@ -1020,6 +1040,7 @@
   },
   {
    "id": "32niv",
+   "cod": 21,
    "bloc": "Maniobres",
    "titol": "Nivells d'estabilització",
    "p": "25-27",
@@ -1065,6 +1086,7 @@
   },
   {
    "id": "32bol",
+   "cod": 22,
    "bloc": "Maniobres",
    "titol": "Estabilitzar un vehicle bolcat",
    "p": "26",
@@ -1099,6 +1121,7 @@
   },
   {
    "id": "32tip",
+   "cod": 23,
    "bloc": "Maniobres",
    "titol": "Els 4 tipus de maniobra",
    "p": "24-33",
@@ -1177,6 +1200,7 @@
   },
   {
    "id": "32noms",
+   "cod": 24,
    "bloc": "Maniobres",
    "titol": "Maniobres amb sobrenom",
    "p": "22-33",
@@ -1228,6 +1252,7 @@
   },
   {
    "id": "32qui",
+   "cod": 25,
    "bloc": "Maniobres",
    "titol": "Quina maniobra allibera què",
    "p": "31-33",
@@ -1277,6 +1302,7 @@
   },
   {
    "id": "32ago",
+   "cod": 26,
    "bloc": "Seguretat",
    "titol": "Zones a l'accident",
    "p": "34",
@@ -1333,6 +1359,7 @@
   },
   {
    "id": "32ris",
+   "cod": 27,
    "bloc": "Seguretat",
    "titol": "Riscos i mesures",
    "p": "35-37",
@@ -1386,5 +1413,6 @@
     "**Bateria, sempre fora.**"
    ]
   }
- ]
+ ],
+ "ucod": 27
 }

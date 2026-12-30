@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "15acc",
+   "cod": 1,
    "bloc": "Accions i esforços",
    "titol": "Les accions sobre l'edifici",
    "p": "6",
@@ -45,6 +46,7 @@
   },
   {
    "id": "15cad",
+   "cod": 2,
    "bloc": "Accions i esforços",
    "titol": "De l'acció al col·lapse",
    "p": "5-7",
@@ -102,6 +104,7 @@
   },
   {
    "id": "15esf",
+   "cod": 3,
    "bloc": "Accions i esforços",
    "titol": "Els 6 esforços",
    "p": "7-9",
@@ -174,6 +177,7 @@
   },
   {
    "id": "15mat",
+   "cod": 4,
    "bloc": "Accions i esforços",
    "titol": "Quin material resisteix bé",
    "p": "8",
@@ -219,6 +223,7 @@
   },
   {
    "id": "15rup",
+   "cod": 5,
    "bloc": "Accions i esforços",
    "titol": "Quant aguanta cada material (kg/cm²)",
    "p": "9",
@@ -322,6 +327,7 @@
   },
   {
    "id": "15mes",
+   "cod": 6,
    "bloc": "Materials",
    "titol": "Pasta, morter i formigó",
    "p": "10",
@@ -364,6 +370,7 @@
   },
   {
    "id": "15cng",
+   "cod": 7,
    "bloc": "Materials",
    "titol": "Guix, calç i ciment",
    "p": "11",
@@ -439,6 +446,7 @@
   },
   {
    "id": "15mao",
+   "cod": 8,
    "bloc": "Materials",
    "titol": "Els maons",
    "p": "11-12",
@@ -486,6 +494,7 @@
   },
   {
    "id": "15mid",
+   "cod": 9,
    "bloc": "Materials",
    "titol": "Les mides dels maons (cm)",
    "p": "12",
@@ -561,6 +570,7 @@
   },
   {
    "id": "15gru",
+   "cod": 10,
    "bloc": "Materials",
    "titol": "Llegir una paret des de fora",
    "p": "12",
@@ -621,6 +631,7 @@
   },
   {
    "id": "15per",
+   "cod": 11,
    "bloc": "Materials",
    "titol": "Perfils d'acer laminat",
    "p": "14",
@@ -685,6 +696,7 @@
   },
   {
    "id": "15for",
+   "cod": 12,
    "bloc": "Materials",
    "titol": "Formats dels materials",
    "p": "11-15",
@@ -793,6 +805,7 @@
   },
   {
    "id": "15fus",
+   "cod": 13,
    "bloc": "Materials",
    "titol": "Tipus de fusta",
    "p": "13",
@@ -836,6 +849,7 @@
   },
   {
    "id": "15foc",
+   "cod": 14,
    "bloc": "Materials",
    "titol": "Com aguanten el foc",
    "p": "21-31",
@@ -892,6 +906,7 @@
   },
   {
    "id": "15fon",
+   "cod": 15,
    "bloc": "Elements de l'edifici",
    "titol": "Els fonaments",
    "p": "16-17",
@@ -956,6 +971,7 @@
   },
   {
    "id": "15prf",
+   "cod": 16,
    "bloc": "Elements de l'edifici",
    "titol": "Fonaments superficials i profunds",
    "p": "17-18",
@@ -1004,6 +1020,7 @@
   },
   {
    "id": "15jer",
+   "cod": 17,
    "bloc": "Elements de l'edifici",
    "titol": "El camí de les càrregues",
    "p": "26-27",
@@ -1060,6 +1077,7 @@
   },
   {
    "id": "15est",
+   "cod": 18,
    "bloc": "Elements de l'edifici",
    "titol": "Estructural o no",
    "p": "18-24",
@@ -1131,6 +1149,7 @@
   },
   {
    "id": "15ver",
+   "cod": 19,
    "bloc": "Elements de l'edifici",
    "titol": "Els elements verticals",
    "p": "19-20",
@@ -1181,6 +1200,7 @@
   },
   {
    "id": "15hor",
+   "cod": 20,
    "bloc": "Elements de l'edifici",
    "titol": "Els elements horitzontals",
    "p": "21-23",
@@ -1225,6 +1245,7 @@
   },
   {
    "id": "15sis",
+   "cod": 21,
    "bloc": "Sistemes constructius",
    "titol": "Els sistemes estructurals",
    "p": "27-32",
@@ -1275,6 +1296,7 @@
   },
   {
    "id": "15uni",
+   "cod": 22,
    "bloc": "Sistemes constructius",
    "titol": "L'estructura i els tancaments",
    "p": "30-32",
@@ -1355,6 +1377,7 @@
   },
   {
    "id": "15cas",
+   "cod": 23,
    "bloc": "Sistemes constructius",
    "titol": "Tres cases de murs de càrrega",
    "p": "31",
@@ -1395,6 +1418,7 @@
   },
   {
    "id": "15pun",
+   "cod": 24,
    "bloc": "Sistemes constructius",
    "titol": "El punt feble de cada sistema",
    "p": "28-32",
@@ -1440,6 +1464,7 @@
   },
   {
    "id": "15prt",
+   "cod": 25,
    "bloc": "Sistemes constructius",
    "titol": "Les tres parts d'un edifici",
    "p": "25",
@@ -1481,5 +1506,6 @@
     "**La coberta és abric.** Protegeix, no és divisió."
    ]
   }
- ]
+ ],
+ "ucod": 25
 }

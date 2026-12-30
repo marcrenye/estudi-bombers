@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "6nor",
+   "cod": 1,
    "bloc": "Llei de Bombers (5/1994)",
    "titol": "Dues lleis i dos reglaments",
    "p": "109-131",
@@ -50,6 +51,7 @@
   },
   {
    "id": "6est",
+   "cod": 2,
    "bloc": "Llei de Bombers (5/1994)",
    "titol": "Els 7 títols de la Llei 5/1994",
    "p": "116",
@@ -111,6 +113,7 @@
   },
   {
    "id": "6spe",
+   "cod": 3,
    "bloc": "Llei de Bombers (5/1994)",
    "titol": "Qui forma els serveis de bombers",
    "p": "117",
@@ -167,6 +170,7 @@
   },
   {
    "id": "6esc",
+   "cod": 4,
    "bloc": "Llei de Bombers (5/1994)",
    "titol": "Escales i categories",
    "p": "118",
@@ -221,6 +225,7 @@
   },
   {
    "id": "6sup",
+   "cod": 5,
    "bloc": "Llei de Bombers (5/1994)",
    "titol": "L'escala de suport",
    "p": "118",
@@ -265,6 +270,7 @@
   },
   {
    "id": "6acc",
+   "cod": 6,
    "bloc": "Llei de Bombers (5/1994)",
    "titol": "Accés i promoció en xifres",
    "p": "118-121",
@@ -316,6 +322,7 @@
   },
   {
    "id": "6trr",
+   "cod": 7,
    "bloc": "Llei de Bombers (5/1994)",
    "titol": "L'organització territorial",
    "p": "119",
@@ -358,6 +365,7 @@
   },
   {
    "id": "6mun",
+   "cod": 8,
    "bloc": "Llei de Bombers (5/1994)",
    "titol": "Municipis i bombers",
    "p": "120",
@@ -402,6 +410,7 @@
   },
   {
    "id": "6com",
+   "cod": 9,
    "bloc": "Llei de Bombers (5/1994)",
    "titol": "Voluntaris i d'empresa",
    "p": "120-121",
@@ -446,6 +455,7 @@
   },
   {
    "id": "6dre",
+   "cod": 10,
    "bloc": "Drets, deures i faltes",
    "titol": "Drets i deures del bomber",
    "p": "119",
@@ -505,6 +515,7 @@
   },
   {
    "id": "6fal",
+   "cod": 11,
    "bloc": "Drets, deures i faltes",
    "titol": "Les faltes del Cos de Bombers",
    "p": "120",
@@ -582,6 +593,7 @@
   },
   {
    "id": "6san",
+   "cod": 12,
    "bloc": "Drets, deures i faltes",
    "titol": "Qui sanciona al Cos",
    "p": "120",
@@ -622,6 +634,7 @@
   },
   {
    "id": "6fin",
+   "cod": 13,
    "bloc": "Protecció civil: plans",
    "titol": "Les 6 actuacions de protecció civil",
    "p": "122-128",
@@ -678,6 +691,7 @@
   },
   {
    "id": "6esp",
+   "cod": 14,
    "bloc": "Protecció civil: plans",
    "titol": "Cada risc, el seu pla",
    "p": "126",
@@ -761,6 +775,7 @@
   },
   {
    "id": "6tip",
+   "cod": 15,
    "bloc": "Protecció civil: plans",
    "titol": "Els tres tipus de pla",
    "p": "124-126",
@@ -805,6 +820,7 @@
   },
   {
    "id": "6tra",
+   "cod": 16,
    "bloc": "Protecció civil: plans",
    "titol": "Qui informa, aprova i homologa",
    "p": "124-126",
@@ -854,6 +870,7 @@
   },
   {
    "id": "6xif",
+   "cod": 17,
    "bloc": "Protecció civil: plans",
    "titol": "Xifres dels plans",
    "p": "124-130",
@@ -916,6 +933,7 @@
   },
   {
    "id": "6aut",
+   "cod": 18,
    "bloc": "Protecció civil: qui mana",
    "titol": "Autoritats i centres",
    "p": "128-130",
@@ -976,6 +994,7 @@
   },
   {
    "id": "6alc",
+   "cod": 19,
    "bloc": "Protecció civil: qui mana",
    "titol": "L'alcalde: què pot delegar",
    "p": "130",
@@ -1034,6 +1053,7 @@
   },
   {
    "id": "6act",
+   "cod": 20,
    "bloc": "Protecció civil: qui mana",
    "titol": "Qui activa",
    "p": "127",
@@ -1078,6 +1098,7 @@
   },
   {
    "id": "6ciu",
+   "cod": 21,
    "bloc": "Protecció civil: qui mana",
    "titol": "El ciutadà en una emergència",
    "p": "117-123",
@@ -1112,6 +1133,7 @@
   },
   {
    "id": "6inf",
+   "cod": 22,
    "bloc": "Protecció civil: qui mana",
    "titol": "Multes de protecció civil",
    "p": "131",
@@ -1158,6 +1180,7 @@
   },
   {
    "id": "6pot",
+   "cod": 23,
    "bloc": "Protecció civil: qui mana",
    "titol": "Fins on pot multar cadascú",
    "p": "131",
@@ -1196,5 +1219,6 @@
     "**Conseller, fins a les greus; Govern, fins a les molt greus.** Són els mateixos imports que els màxims de les faltes."
    ]
   }
- ]
+ ],
+ "ucod": 23
 }

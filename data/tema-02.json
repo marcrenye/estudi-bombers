@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "2nor",
+   "cod": 1,
    "bloc": "Normes i personal",
    "titol": "Quina norma regula què",
    "p": "4",
@@ -63,6 +64,7 @@
   },
   {
    "id": "2cla",
+   "cod": 2,
    "bloc": "Normes i personal",
    "titol": "Classes d'empleats públics",
    "p": "6-8",
@@ -114,6 +116,7 @@
   },
   {
    "id": "2xif",
+   "cod": 3,
    "bloc": "Normes i personal",
    "titol": "Interins i eventuals: les xifres",
    "p": "7",
@@ -159,6 +162,7 @@
   },
   {
    "id": "2adq",
+   "cod": 4,
    "bloc": "Normes i personal",
    "titol": "Com s'adquireix la condició de funcionari",
    "p": "6",
@@ -205,6 +209,7 @@
   },
   {
    "id": "2per",
+   "cod": 5,
    "bloc": "Normes i personal",
    "titol": "Què fa perdre la condició",
    "p": "6",
@@ -264,6 +269,7 @@
   },
   {
    "id": "2req",
+   "cod": 6,
    "bloc": "Normes i personal",
    "titol": "Requisits per presentar-s'hi",
    "p": "18",
@@ -282,17 +288,32 @@
     [
      "=Edat màxima",
      "No passar la de jubilació",
-     "=Igual"
+     {
+      "t": "Igual",
+      "alt": [
+       "El mateix"
+      ]
+     }
     ],
     [
      "=Expedient",
      "No haver estat separat del servei",
-     "=Igual"
+     {
+      "t": "Igual",
+      "alt": [
+       "El mateix"
+      ]
+     }
     ],
     [
      "=Estudis",
      "Tenir la titulació exigida",
-     "=Igual"
+     {
+      "t": "Igual",
+      "alt": [
+       "El mateix"
+      ]
+     }
     ]
    ],
    "trampes": [
@@ -313,6 +334,7 @@
   },
   {
    "id": "2dre",
+   "cod": 7,
    "bloc": "Drets, permisos i sou",
    "titol": "Drets: individuals o col·lectius",
    "p": "8",
@@ -380,6 +402,7 @@
   },
   {
    "id": "2car",
+   "cod": 8,
    "bloc": "Drets, permisos i sou",
    "titol": "Carrera i promoció",
    "p": "9",
@@ -425,6 +448,7 @@
   },
   {
    "id": "2sou",
+   "cod": 9,
    "bloc": "Drets, permisos i sou",
    "titol": "De què està fet el sou",
    "p": "10",
@@ -480,6 +504,7 @@
   },
   {
    "id": "2prm",
+   "cod": 10,
    "bloc": "Drets, permisos i sou",
    "titol": "Permisos i vacances",
    "p": "11-13",
@@ -545,6 +570,7 @@
   },
   {
    "id": "2mor",
+   "cod": 11,
    "bloc": "Drets, permisos i sou",
    "titol": "Permís per mort o malaltia greu",
    "p": "11",
@@ -583,6 +609,7 @@
   },
   {
    "id": "2sit",
+   "cod": 12,
    "bloc": "Situacions i mobilitat",
    "titol": "Les situacions administratives",
    "p": "14-16",
@@ -644,6 +671,7 @@
   },
   {
    "id": "2exv",
+   "cod": 13,
    "bloc": "Situacions i mobilitat",
    "titol": "Les excedències voluntàries",
    "p": "15",
@@ -723,6 +751,7 @@
   },
   {
    "id": "2exf",
+   "cod": 14,
    "bloc": "Situacions i mobilitat",
    "titol": "Expectativa i excedència forçosa",
    "p": "16",
@@ -773,6 +802,7 @@
   },
   {
    "id": "2pro",
+   "cod": 15,
    "bloc": "Situacions i mobilitat",
    "titol": "Sistemes de provisió de llocs",
    "p": "18-21",
@@ -838,6 +868,7 @@
   },
   {
    "id": "2ext",
+   "cod": 16,
    "bloc": "Situacions i mobilitat",
    "titol": "Xifres dels sistemes extraordinaris",
    "p": "19-21",
@@ -888,6 +919,7 @@
   },
   {
    "id": "2cmp",
+   "cod": 17,
    "bloc": "Incompatibilitats i disciplina",
    "titol": "Què és compatible",
    "p": "22 i 31",
@@ -944,6 +976,7 @@
   },
   {
    "id": "2rem",
+   "cod": 18,
    "bloc": "Incompatibilitats i disciplina",
    "titol": "Límit de sou amb dos llocs",
    "p": "23",
@@ -988,6 +1021,7 @@
   },
   {
    "id": "2fal",
+   "cod": 19,
    "bloc": "Incompatibilitats i disciplina",
    "titol": "Quina falta és",
    "p": "24-25",
@@ -1075,6 +1109,7 @@
   },
   {
    "id": "2san",
+   "cod": 20,
    "bloc": "Incompatibilitats i disciplina",
    "titol": "Les sancions",
    "p": "26",
@@ -1095,37 +1130,37 @@
     [
      "=Separació del servei",
      "Sí",
-     "=—",
-     "=—"
+     "No",
+     "No"
     ],
     [
      "=Trasllat amb canvi de residència",
      "Sí, i 2 anys sense concursar",
-     "=—",
-     "=—"
+     "No",
+     "No"
     ],
     [
      "=Trasllat a la mateixa localitat",
-     "=—",
+     "No",
      "Sí",
-     "=—"
+     "No"
     ],
     [
      "=Perdre el comandament",
      "3 anys",
      "2 anys",
-     "=—"
+     "No"
     ],
     [
      "=Pèrdua de graus",
      "De 2 a 3",
      "D'1 a 2",
-     "=—"
+     "No"
     ],
     [
      "=Amonestació",
-     "=—",
-     "=—",
+     "No",
+     "No",
      "Sí"
     ]
    ],
@@ -1152,6 +1187,7 @@
   },
   {
    "id": "2qui",
+   "cod": 21,
    "bloc": "Incompatibilitats i disciplina",
    "titol": "Qui sanciona i quan prescriu",
    "p": "23 i 27",
@@ -1200,5 +1236,6 @@
    ],
    "trampa": "L'expedient dura com a màxim 6 mesos. Per separar del servei cal l'informe de la Comissió Tècnica de la Funció Pública."
   }
- ]
+ ],
+ "ucod": 21
 }

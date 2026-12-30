@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "13pro",
+   "cod": 1,
    "bloc": "Pressió i líquids en repòs",
    "titol": "Propietats dels líquids",
    "p": "5-7",
@@ -68,6 +69,7 @@
   },
   {
    "id": "13den",
+   "cod": 2,
    "bloc": "Pressió i líquids en repòs",
    "titol": "Sura o s'enfonsa?",
    "p": "5-6",
@@ -118,6 +120,7 @@
   },
   {
    "id": "13uni",
+   "cod": 3,
    "bloc": "Pressió i líquids en repòs",
    "titol": "Unitats de pressió",
    "p": "8",
@@ -180,6 +183,7 @@
   },
   {
    "id": "13abs",
+   "cod": 4,
    "bloc": "Pressió i líquids en repòs",
    "titol": "Quina pressió mesura cada cosa",
    "p": "9-10",
@@ -231,6 +235,7 @@
   },
   {
    "id": "13pri",
+   "cod": 5,
    "bloc": "Pressió i líquids en repòs",
    "titol": "Els tres principis",
    "p": "10-11",
@@ -275,6 +280,7 @@
   },
   {
    "id": "13for",
+   "cod": 6,
    "bloc": "Pressió i líquids en repòs",
    "titol": "Fórmules d'hidràulica",
    "p": "7-26",
@@ -358,6 +364,7 @@
   },
   {
    "id": "13reg",
+   "cod": 7,
    "bloc": "L'aigua en moviment",
    "titol": "Règim laminar i turbulent",
    "p": "12",
@@ -400,6 +407,7 @@
   },
   {
    "id": "13ber",
+   "cod": 8,
    "bloc": "L'aigua en moviment",
    "titol": "Bernoulli i Venturi: què puja i què baixa",
    "p": "14-25",
@@ -451,6 +459,7 @@
   },
   {
    "id": "13ven",
+   "cod": 9,
    "bloc": "L'aigua en moviment",
    "titol": "Qui fa servir cada principi",
    "p": "10-27",
@@ -507,6 +516,7 @@
   },
   {
    "id": "13per",
+   "cod": 10,
    "bloc": "L'aigua en moviment",
    "titol": "Pèrdues de càrrega: què hi influeix",
    "p": "20-24",
@@ -554,6 +564,7 @@
   },
   {
    "id": "13pca",
+   "cod": 11,
    "bloc": "L'aigua en moviment",
    "titol": "Quant es perd en cada mànega",
    "p": "22-24",
@@ -623,6 +634,7 @@
   },
   {
    "id": "13lin",
+   "cod": 12,
    "bloc": "L'aigua en moviment",
    "titol": "Lineals i singulars",
    "p": "20-24",
@@ -673,6 +685,7 @@
   },
   {
    "id": "13cop",
+   "cod": 13,
    "bloc": "L'aigua en moviment",
    "titol": "Cop d'ariet i cavitació",
    "p": "27-28",
@@ -723,6 +736,7 @@
   },
   {
    "id": "13asp",
+   "cod": 14,
    "bloc": "L'aigua en moviment",
    "titol": "L'aspiració",
    "p": "8 i 26-27",
@@ -769,6 +783,7 @@
   },
   {
    "id": "13pun",
+   "cod": 15,
    "bloc": "L'aigua en moviment",
    "titol": "El punt de funcionament de la bomba",
    "p": "37-38",
@@ -844,6 +859,7 @@
   },
   {
    "id": "13bom",
+   "cod": 16,
    "bloc": "Bombes",
    "titol": "Com és cada bomba",
    "p": "29-33",
@@ -901,6 +917,7 @@
   },
   {
    "id": "13cev",
+   "cod": 17,
    "bloc": "Bombes",
    "titol": "Centrífuga o volumètrica",
    "p": "29-37",
@@ -952,6 +969,7 @@
   },
   {
    "id": "13par",
+   "cod": 18,
    "bloc": "Bombes",
    "titol": "Les parts de la centrífuga",
    "p": "29-30",
@@ -1004,6 +1022,7 @@
   },
   {
    "id": "13man",
+   "cod": 19,
    "bloc": "Mànegues i llances",
    "titol": "Les tres mànegues",
    "p": "39-41",
@@ -1054,6 +1073,7 @@
   },
   {
    "id": "13cap",
+   "cod": 20,
    "bloc": "Mànegues i llances",
    "titol": "Les 4 capes de la mànega",
    "p": "39-40",
@@ -1100,6 +1120,7 @@
   },
   {
    "id": "13mvm",
+   "cod": 21,
    "bloc": "Mànegues i llances",
    "titol": "Mànega o manegot",
    "p": "39-42",
@@ -1152,6 +1173,7 @@
   },
   {
    "id": "13ple",
+   "cod": 22,
    "bloc": "Mànegues i llances",
    "titol": "Com es plega la mànega",
    "p": "41",
@@ -1209,6 +1231,7 @@
   },
   {
    "id": "13raj",
+   "cod": 23,
    "bloc": "Mànegues i llances",
    "titol": "Els tres rajos",
    "p": "43-44",
@@ -1258,6 +1281,7 @@
   },
   {
    "id": "13lla",
+   "cod": 24,
    "bloc": "Mànegues i llances",
    "titol": "Tipus de llança",
    "p": "45-47",
@@ -1310,6 +1334,7 @@
   },
   {
    "id": "13c1",
+   "cod": 25,
    "bloc": "Pressió i líquids en repòs",
    "titol": "Càlculs: pressió i principis",
    "p": "7-11",
@@ -1452,6 +1477,7 @@
   },
   {
    "id": "13c2",
+   "cod": 26,
    "bloc": "L'aigua en moviment",
    "titol": "Càlculs: cabal, velocitat i pèrdues",
    "p": "13-26",
@@ -1618,5 +1644,6 @@
     "**Compte: meitat de diàmetre, un quart de secció.** La velocitat es fa × 4."
    ]
   }
- ]
+ ],
+ "ucod": 26
 }

@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "10par",
+   "cod": 1,
    "bloc": "Àtoms i enllaços",
    "titol": "Les partícules de l'àtom",
    "p": "6",
@@ -53,6 +54,7 @@
   },
   {
    "id": "10zna",
+   "cod": 2,
    "bloc": "Àtoms i enllaços",
    "titol": "Z, N i A",
    "p": "7",
@@ -93,6 +95,7 @@
   },
   {
    "id": "10iso",
+   "cod": 3,
    "bloc": "Àtoms i enllaços",
    "titol": "Els isòtops de l'hidrogen",
    "p": "8",
@@ -143,6 +146,7 @@
   },
   {
    "id": "10enl",
+   "cod": 4,
    "bloc": "Àtoms i enllaços",
    "titol": "Els enllaços entre àtoms",
    "p": "8-9",
@@ -192,6 +196,7 @@
   },
   {
    "id": "10int",
+   "cod": 5,
    "bloc": "Àtoms i enllaços",
    "titol": "Forces entre molècules",
    "p": "10",
@@ -233,6 +238,7 @@
   },
   {
    "id": "10tip",
+   "cod": 6,
    "bloc": "Reaccions i mols",
    "titol": "Tipus de reacció",
    "p": "11-13",
@@ -303,6 +309,7 @@
   },
   {
    "id": "10com",
+   "cod": 7,
    "bloc": "Reaccions i mols",
    "titol": "Combustions ajustades",
    "p": "13-15",
@@ -367,6 +374,7 @@
   },
   {
    "id": "10mol",
+   "cod": 8,
    "bloc": "Reaccions i mols",
    "titol": "Fórmules i xifres dels mols",
    "p": "13-14",
@@ -432,6 +440,7 @@
   },
   {
    "id": "10est",
+   "cod": 9,
    "bloc": "Estats i gasos",
    "titol": "Els tres estats",
    "p": "15",
@@ -481,6 +490,7 @@
   },
   {
    "id": "10can",
+   "cod": 10,
    "bloc": "Estats i gasos",
    "titol": "Els canvis d'estat",
    "p": "16 i 24",
@@ -551,6 +561,7 @@
   },
   {
    "id": "10eva",
+   "cod": 11,
    "bloc": "Estats i gasos",
    "titol": "Evaporació o ebullició",
    "p": "17",
@@ -595,6 +606,7 @@
   },
   {
    "id": "10llg",
+   "cod": 12,
    "bloc": "Estats i gasos",
    "titol": "Les lleis dels gasos",
    "p": "19-20",
@@ -645,6 +657,7 @@
   },
   {
    "id": "10cri",
+   "cod": 13,
    "bloc": "Estats i gasos",
    "titol": "Temperatura crítica",
    "p": "18-19",
@@ -717,6 +730,7 @@
   },
   {
    "id": "10fas",
+   "cod": 14,
    "bloc": "Estats i gasos",
    "titol": "Punt triple i punt crític: aigua i CO₂",
    "p": "18",
@@ -817,6 +831,7 @@
   },
   {
    "id": "10caf",
+   "cod": 15,
    "bloc": "Calor i propietats",
    "titol": "Calor i temperatura",
    "p": "22-24",
@@ -874,6 +889,7 @@
   },
   {
    "id": "10esp",
+   "cod": 16,
    "bloc": "Calor i propietats",
    "titol": "Calor específica",
    "p": "23",
@@ -925,6 +941,7 @@
   },
   {
    "id": "10ter",
+   "cod": 17,
    "bloc": "Calor i propietats",
    "titol": "Exotèrmica o endotèrmica",
    "p": "21-24",
@@ -969,6 +986,7 @@
   },
   {
    "id": "10hid",
+   "cod": 18,
    "bloc": "Calor i propietats",
    "titol": "Alcans i alquens",
    "p": "25",
@@ -1037,6 +1055,7 @@
   },
   {
    "id": "10alc",
+   "cod": 19,
    "bloc": "Calor i propietats",
    "titol": "L'estat dels alcans",
    "p": "25",
@@ -1081,6 +1100,7 @@
   },
   {
    "id": "10des",
+   "cod": 20,
    "bloc": "Calor i propietats",
    "titol": "Densitat relativa: qui sura",
    "p": "26-27",
@@ -1127,6 +1147,7 @@
   },
   {
    "id": "10ppr",
+   "cod": 21,
    "bloc": "Calor i propietats",
    "titol": "Conductivitat, viscositat i tensió",
    "p": "27-29",
@@ -1183,6 +1204,7 @@
   },
   {
    "id": "10c1",
+   "cod": 22,
    "bloc": "Estats i gasos",
    "titol": "Càlculs: gasos i mols",
    "p": "14-20",
@@ -1339,6 +1361,7 @@
   },
   {
    "id": "10c2",
+   "cod": 23,
    "bloc": "Calor i propietats",
    "titol": "Càlculs: calor",
    "p": "22-24",
@@ -1454,5 +1477,6 @@
    ],
    "abans": "Es fan servir 80 i 540, arrodonits. Amb 79,7 i 539 també es dona per bo."
   }
- ]
+ ],
+ "ucod": 23
 }

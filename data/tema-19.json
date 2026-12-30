@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "19cam",
+   "cod": 1,
    "bloc": "Conduir",
    "titol": "Per què un camió és diferent",
    "p": "6",
@@ -50,6 +51,7 @@
   },
   {
    "id": "19sen",
+   "cod": 2,
    "bloc": "Conduir",
    "titol": "Llums i sirena",
    "p": "7-8",
@@ -101,6 +103,7 @@
   },
   {
    "id": "19com",
+   "cod": 3,
    "bloc": "Conduir",
    "titol": "Circular en comboi",
    "p": "6",
@@ -145,6 +148,7 @@
   },
   {
    "id": "19met",
+   "cod": 4,
    "bloc": "Conduir",
    "titol": "Mal temps",
    "p": "10-12",
@@ -197,6 +201,7 @@
   },
   {
    "id": "19sny",
+   "cod": 5,
    "bloc": "Conduir",
    "titol": "Els senyals del mal temps",
    "p": "8",
@@ -248,6 +253,7 @@
   },
   {
    "id": "19xif",
+   "cod": 6,
    "bloc": "Conduir",
    "titol": "Xifres per conduir",
    "p": "11-24",
@@ -301,6 +307,7 @@
   },
   {
    "id": "19for",
+   "cod": 7,
    "bloc": "Conduir",
    "titol": "Camins forestals",
    "p": "8-10",
@@ -362,6 +369,7 @@
   },
   {
    "id": "19cad",
+   "cod": 8,
    "bloc": "Mecànica",
    "titol": "La cadena cinemàtica",
    "p": "12-13",
@@ -433,6 +441,7 @@
   },
   {
    "id": "19tra",
+   "cod": 9,
    "bloc": "Mecànica",
    "titol": "Tipus de tracció",
    "p": "13-14",
@@ -478,6 +487,7 @@
   },
   {
    "id": "19red",
+   "cod": 10,
    "bloc": "Mecànica",
    "titol": "Canviar de tracció",
    "p": "16",
@@ -524,6 +534,7 @@
   },
   {
    "id": "19blo",
+   "cod": 11,
    "bloc": "Mecànica",
    "titol": "Bloquejar els diferencials",
    "p": "17-18",
@@ -570,6 +581,7 @@
   },
   {
    "id": "19dif",
+   "cod": 12,
    "bloc": "Mecànica",
    "titol": "El diferencial",
    "p": "17",
@@ -627,6 +639,7 @@
   },
   {
    "id": "19ang",
+   "cod": 13,
    "bloc": "Mecànica",
    "titol": "Els angles del vehicle",
    "p": "18-19",
@@ -671,6 +684,7 @@
   },
   {
    "id": "19mol",
+   "cod": 14,
    "bloc": "Mecànica",
    "titol": "Tipus de molls",
    "p": "15",
@@ -716,6 +730,7 @@
   },
   {
    "id": "19ava",
+   "cod": 15,
    "bloc": "Mecànica",
    "titol": "Senyals d'avaria i altres peces",
    "p": "14-20",
@@ -771,6 +786,7 @@
   },
   {
    "id": "19act",
+   "cod": 16,
    "bloc": "Seguretat",
    "titol": "Seguretat activa o passiva",
    "p": "20-22",
@@ -839,6 +855,7 @@
   },
   {
    "id": "19sig",
+   "cod": 17,
    "bloc": "Seguretat",
    "titol": "Els sistemes i les sigles",
    "p": "21-22",
@@ -883,6 +900,7 @@
   },
   {
    "id": "19anys",
+   "cod": 18,
    "bloc": "Seguretat",
    "titol": "Des de quan són obligatoris",
    "p": "21-22",
@@ -922,6 +940,7 @@
   },
   {
    "id": "19nor",
+   "cod": 19,
    "bloc": "Seguretat",
    "titol": "Normes dins del camió",
    "p": "22-24",
@@ -976,5 +995,6 @@
     "**Compte tornant.** Molts accidents passen quan ja no hi ha pressa."
    ]
   }
- ]
+ ],
+ "ucod": 19
 }

@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "17ele",
+   "cod": 1,
    "bloc": "Parlar per ràdio",
    "titol": "Els 6 elements de la comunicació",
    "p": "6",
@@ -60,6 +61,7 @@
   },
   {
    "id": "17bon",
+   "cod": 2,
    "bloc": "Parlar per ràdio",
    "titol": "Com és una bona comunicació",
    "p": "7",
@@ -110,6 +112,7 @@
   },
   {
    "id": "17pri",
+   "cod": 3,
    "bloc": "Parlar per ràdio",
    "titol": "Què té prioritat",
    "p": "8",
@@ -151,6 +154,7 @@
   },
   {
    "id": "17con",
+   "cod": 4,
    "bloc": "Parlar per ràdio",
    "titol": "Una conversa pas a pas",
    "p": "10-11",
@@ -201,6 +205,7 @@
   },
   {
    "id": "17xif",
+   "cod": 5,
    "bloc": "Parlar per ràdio",
    "titol": "Xifres de la ràdio",
    "p": "7-21",
@@ -267,6 +272,7 @@
   },
   {
    "id": "17mar",
+   "cod": 6,
    "bloc": "Parlar per ràdio",
    "titol": "Els marcadors",
    "p": "26-27",
@@ -349,6 +355,7 @@
   },
   {
    "id": "17sen",
+   "cod": 7,
    "bloc": "Parlar per ràdio",
    "titol": "La qualitat del senyal",
    "p": "12-13",
@@ -400,6 +407,7 @@
   },
   {
    "id": "17ab1",
+   "cod": 8,
    "bloc": "Alfabet i codis",
    "titol": "L'alfabet: de la A a la M",
    "p": "11",
@@ -501,6 +509,7 @@
   },
   {
    "id": "17ab2",
+   "cod": 9,
    "bloc": "Alfabet i codis",
    "titol": "L'alfabet: de la N a la Z",
    "p": "11",
@@ -586,6 +595,7 @@
   },
   {
    "id": "17ab3",
+   "cod": 10,
    "bloc": "Alfabet i codis",
    "titol": "L'alfabet amb dibuixos",
    "p": "11",
@@ -722,6 +732,7 @@
   },
   {
    "id": "17llt",
+   "cod": 11,
    "bloc": "Alfabet i codis",
    "titol": "Lletrejar una matrícula",
    "p": "11-12",
@@ -766,6 +777,7 @@
   },
   {
    "id": "17zul",
+   "cod": 12,
    "bloc": "Alfabet i codis",
    "titol": "Els codis ZULU",
    "p": "28",
@@ -826,6 +838,7 @@
   },
   {
    "id": "17hab",
+   "cod": 13,
    "bloc": "Canals",
    "titol": "Canals d'una intervenció habitual",
    "p": "14-15",
@@ -865,6 +878,7 @@
   },
   {
    "id": "17gra",
+   "cod": 14,
    "bloc": "Canals",
    "titol": "Canals d'una gran emergència",
    "p": "15-16",
@@ -910,6 +924,7 @@
   },
   {
    "id": "17mod",
+   "cod": 15,
    "bloc": "La xarxa RESCAT",
    "titol": "Mode xarxa o mode directe",
    "p": "19-20",
@@ -960,6 +975,7 @@
   },
   {
    "id": "17tru",
+   "cod": 16,
    "bloc": "La xarxa RESCAT",
    "titol": "Tipus de trucada",
    "p": "20-22",
@@ -1015,6 +1031,7 @@
   },
   {
    "id": "17pon",
+   "cod": 17,
    "bloc": "La xarxa RESCAT",
    "titol": "Pont ràdio o repetidor",
    "p": "22-24",
@@ -1057,6 +1074,7 @@
   },
   {
    "id": "17res",
+   "cod": 18,
    "bloc": "La xarxa RESCAT",
    "titol": "La xarxa RESCAT",
    "p": "17-18",
@@ -1112,6 +1130,7 @@
   },
   {
    "id": "17dad",
+   "cod": 19,
    "bloc": "La xarxa RESCAT",
    "titol": "La xarxa RESCAT, en números",
    "p": "17",
@@ -1203,6 +1222,7 @@
   },
   {
    "id": "17usr",
+   "cod": 20,
    "bloc": "La xarxa RESCAT",
    "titol": "Qui té més terminals",
    "p": "17",
@@ -1292,5 +1312,6 @@
     1
    ]
   }
- ]
+ ],
+ "ucod": 20
 }

@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "33nus",
+   "cod": 1,
    "bloc": "Cordes, nusos i maniobres",
    "titol": "Els nusos",
    "p": "6",
@@ -58,6 +59,7 @@
   },
   {
    "id": "33nor",
+   "cod": 2,
    "bloc": "Alçada: normes i seguretat",
    "titol": "Les normes",
    "p": "4-5",
@@ -105,6 +107,7 @@
   },
   {
    "id": "33sis",
+   "cod": 3,
    "bloc": "Alçada: normes i seguretat",
    "titol": "Sistemes contra caigudes",
    "p": "11-12",
@@ -150,6 +153,7 @@
   },
   {
    "id": "33seg",
+   "cod": 4,
    "bloc": "Alçada: normes i seguretat",
    "titol": "Regles de seguretat",
    "p": "7 · 12-13",
@@ -206,6 +210,7 @@
   },
   {
    "id": "33cor",
+   "cod": 5,
    "bloc": "Cordes, nusos i maniobres",
    "titol": "Tipus de cordes",
    "p": "5-6",
@@ -251,6 +256,7 @@
   },
   {
    "id": "33man",
+   "cod": 6,
    "bloc": "Cordes, nusos i maniobres",
    "titol": "Maniobres en alçada",
    "p": "8-11",
@@ -312,6 +318,7 @@
   },
   {
    "id": "33esc",
+   "cod": 7,
    "bloc": "Cordes, nusos i maniobres",
    "titol": "Escala de ganxos o colissa",
    "p": "10-11",
@@ -350,6 +357,7 @@
   },
   {
    "id": "33pol",
+   "cod": 8,
    "bloc": "Politges",
    "titol": "Quant ajuda cada muntatge",
    "p": "7 · 10",
@@ -373,7 +381,7 @@
     [
      "=Groga a dalt i verda a baix, corda lligada al sostre",
      "Fixa i mòbil, corda al sostre",
-     "=50 kg"
+     "50 kg"
     ],
     [
      "=Groga a dalt i verda a baix, corda lligada a la càrrega",
@@ -404,6 +412,7 @@
   },
   {
    "id": "33pls",
+   "cod": 9,
    "bloc": "Politges",
    "titol": "Els polispasts del manual",
    "p": "10",
@@ -487,6 +496,7 @@
   },
   {
    "id": "33reg",
+   "cod": 10,
    "bloc": "Politges",
    "titol": "Regles que cauen a l'examen",
    "p": "7",
@@ -561,6 +571,7 @@
   },
   {
    "id": "33cal",
+   "cod": 11,
    "bloc": "Politges",
    "titol": "Càlculs de politges",
    "p": "7",
@@ -658,6 +669,7 @@
   },
   {
    "id": "33asc",
+   "cod": 12,
    "bloc": "Ascensors",
    "titol": "Els 3 tipus d'ascensor",
    "p": "14-17",
@@ -708,6 +720,7 @@
   },
   {
    "id": "33par",
+   "cod": 13,
    "bloc": "Ascensors",
    "titol": "Les parts de l'ascensor d'adherència",
    "p": "15",
@@ -770,6 +783,7 @@
   },
   {
    "id": "33sgr",
+   "cod": 14,
    "bloc": "Ascensors",
    "titol": "Peces de seguretat i vocabulari",
    "p": "14-17",
@@ -824,6 +838,7 @@
   },
   {
    "id": "33hid",
+   "cod": 15,
    "bloc": "Ascensors",
    "titol": "Les parts de l'ascensor hidràulic",
    "p": "16, correcció",
@@ -874,6 +889,7 @@
   },
   {
    "id": "33tal",
+   "cod": 16,
    "bloc": "Rescat en ascensors",
    "titol": "Assegurar el tall elèctric",
    "p": "19",
@@ -918,6 +934,7 @@
   },
   {
    "id": "33res",
+   "cod": 17,
    "bloc": "Rescat en ascensors",
    "titol": "Com es treu la gent",
    "p": "17-18",
@@ -941,7 +958,7 @@
     [
      "=Sense cambra",
      "Desbloqueig automàtic des de l'armari",
-     "=Fins a una planta segura"
+     "Fins a una planta segura"
     ]
    ],
    "trampes": [
@@ -962,6 +979,7 @@
   },
   {
    "id": "33sen",
+   "cod": 18,
    "bloc": "Rescat en ascensors",
    "titol": "Pujar o baixar la cabina?",
    "p": "15",
@@ -1008,6 +1026,7 @@
   },
   {
    "id": "33pas",
+   "cod": 19,
    "bloc": "Rescat en ascensors",
    "titol": "Rescat en ascensor, pas a pas",
    "p": "18-20",
@@ -1058,5 +1077,6 @@
    ],
    "trampa": "Durant tota la maniobra, parlar amb les persones atrapades."
   }
- ]
+ ],
+ "ucod": 19
 }

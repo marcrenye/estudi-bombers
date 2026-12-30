@@ -5,6 +5,7 @@
  "lamines": [
   {
    "id": "5ll",
+   "cod": 1,
    "bloc": "Principis",
    "titol": "La llei en un cop d'ull",
    "p": "1-2",
@@ -63,6 +64,7 @@
   },
   {
    "id": "5art",
+   "cod": 2,
    "bloc": "Principis",
    "titol": "Articles clau",
    "p": "1-6",
@@ -140,6 +142,7 @@
   },
   {
    "id": "5dre",
+   "cod": 3,
    "bloc": "Principis",
    "titol": "Drets i obligacions",
    "p": "2-4",
@@ -193,6 +196,7 @@
   },
   {
    "id": "5que",
+   "cod": 4,
    "bloc": "Quina llengua toca",
    "titol": "En quina llengua es fa",
    "p": "3-6",
@@ -258,6 +262,7 @@
   },
   {
    "id": "5aco",
+   "cod": 5,
    "bloc": "Quina llengua toca",
    "titol": "I si no hi ha acord?",
    "p": "5",
@@ -301,5 +306,6 @@
    ],
    "trampa": "No triar no és el mateix que no posar-se d'acord."
   }
- ]
+ ],
+ "ucod": 5
 }

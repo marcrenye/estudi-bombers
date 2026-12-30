@@ -14,6 +14,7 @@
  "lamines": [
   {
    "id": "27ris",
+   "cod": 1,
    "bloc": "Els riscos",
    "titol": "Els 4 riscos NRBQ",
    "p": "4-6",
@@ -65,6 +66,7 @@
   },
   {
    "id": "27pla",
+   "cod": 2,
    "bloc": "Els riscos",
    "titol": "Els plans d'emergència",
    "p": "4-6",
@@ -105,6 +107,7 @@
   },
   {
    "id": "27xif",
+   "cod": 3,
    "bloc": "Els riscos",
    "titol": "Xifres del tema",
    "p": "4-32",
@@ -175,6 +178,7 @@
   },
   {
    "id": "27ad1",
+   "cod": 4,
    "bloc": "Com s'identifica",
    "titol": "Etiquetes ADR: de l'1 al 4",
    "p": "11-12",
@@ -253,6 +257,7 @@
   },
   {
    "id": "27ad2",
+   "cod": 5,
    "bloc": "Com s'identifica",
    "titol": "Etiquetes ADR: del 5 al 9",
    "p": "11-12",
@@ -327,6 +332,7 @@
   },
   {
    "id": "27clp",
+   "cod": 6,
    "bloc": "Com s'identifica",
    "titol": "Pictogrames CLP",
    "p": "10-11",
@@ -401,6 +407,7 @@
   },
   {
    "id": "27com",
+   "cod": 7,
    "bloc": "Com s'identifica",
    "titol": "Com es llegeix la placa taronja",
    "p": "11",
@@ -446,6 +453,7 @@
   },
   {
    "id": "27num",
+   "cod": 8,
    "bloc": "Com s'identifica",
    "titol": "Què vol dir cada xifra",
    "p": "11",
@@ -514,6 +522,7 @@
   },
   {
    "id": "27cod",
+   "cod": 9,
    "bloc": "Com s'identifica",
    "titol": "Codis de perill del manual",
    "p": "12",
@@ -589,6 +598,7 @@
   },
   {
    "id": "27cex",
+   "cod": 10,
    "bloc": "Com s'identifica",
    "titol": "Codis que han sortit a l'examen",
    "p": "11-12",
@@ -674,6 +684,7 @@
   },
   {
    "id": "27nfc",
+   "cod": 11,
    "bloc": "Com s'identifica",
    "titol": "Rombe NFPA 704: els colors",
    "p": "13-14",
@@ -727,6 +738,7 @@
   },
   {
    "id": "27nfn",
+   "cod": 12,
    "bloc": "Com s'identifica",
    "titol": "Llegir el rombe NFPA",
    "p": "13-14",
@@ -791,6 +803,7 @@
   },
   {
    "id": "27nfs",
+   "cod": 13,
    "bloc": "Com s'identifica",
    "titol": "Els 5 graus del rombe NFPA",
    "p": "14",
@@ -897,6 +910,7 @@
   },
   {
    "id": "27cis",
+   "cod": 14,
    "bloc": "Com s'identifica",
    "titol": "La forma de la cisterna",
    "p": "12-13",
@@ -955,6 +969,7 @@
   },
   {
    "id": "27sis",
+   "cod": 15,
    "bloc": "Com s'identifica",
    "titol": "Quin sistema es fa servir on",
    "p": "10-13",
@@ -1000,6 +1015,7 @@
   },
   {
    "id": "27det",
+   "cod": 16,
    "bloc": "Com s'identifica",
    "titol": "Amb què es detecta",
    "p": "14-15",
@@ -1069,6 +1085,7 @@
   },
   {
    "id": "27ffd",
+   "cod": 17,
    "bloc": "La intervenció",
    "titol": "Font, flux i diana",
    "p": "16-19",
@@ -1117,6 +1134,7 @@
   },
   {
    "id": "27man",
+   "cod": 18,
    "bloc": "La intervenció",
    "titol": "Les 14 maniobres",
    "p": "19-27",
@@ -1205,6 +1223,7 @@
   },
   {
    "id": "27com2",
+   "cod": 19,
    "bloc": "La intervenció",
    "titol": "Com es fa cada maniobra",
    "p": "20-27",
@@ -1282,6 +1301,7 @@
   },
   {
    "id": "27zon",
+   "cod": 20,
    "bloc": "La intervenció",
    "titol": "El zonatge",
    "p": "28-29",
@@ -1332,6 +1352,7 @@
   },
   {
    "id": "27pas",
+   "cod": 21,
    "bloc": "La intervenció",
    "titol": "Passos de la descontaminació",
    "p": "30-31",
@@ -1381,6 +1402,7 @@
   },
   {
    "id": "27des",
+   "cod": 22,
    "bloc": "La intervenció",
    "titol": "Tipus de descontaminació",
    "p": "31-32",
@@ -1431,6 +1453,7 @@
   },
   {
    "id": "27ves",
+   "cod": 23,
    "bloc": "La intervenció",
    "titol": "Els vestits de protecció",
    "p": "33-34",
@@ -1486,5 +1509,6 @@
    ],
    "trampa": "Els antiesquitxos no tenen protecció tèrmica i no serveixen amb gasos tòxics concentrats."
   }
- ]
+ ],
+ "ucod": 23
 }
