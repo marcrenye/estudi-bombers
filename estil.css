@@ -110,6 +110,7 @@ table .fixa,table .forat{padding:7px 9px;font-size:15px}table .fixa:not(.resp){b
 .galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr));gap:12px}
 .galeria section{display:flex;flex-direction:column;gap:7px;border:1.5px solid var(--line);border-radius:12px;padding:10px}
 .im{background:#e9eaec;border-radius:8px;padding:10px;display:grid;place-items:center;height:158px}.im img,.im svg{display:block;width:100%;height:138px;object-fit:contain}
+.galeria .rot{margin:2px 0 1px;font-size:17px;line-height:1.25;min-height:2.5em;display:flex;align-items:center}@media(max-width:480px){.galeria .rot{min-height:0}}
 .galeria small{display:block;font-size:13px;color:var(--mute);line-height:1.2;margin-bottom:2px}
 .taula .galeria .forat{height:auto}.taula .galeria .fixa.resp{background:light-dark(#f1edea,#2a2627);font-weight:600}
 .galeria .fixa,.galeria .forat{font-size:15px;padding:7px 10px}

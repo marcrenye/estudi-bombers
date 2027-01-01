@@ -507,7 +507,7 @@
    "cod": 10,
    "bloc": "Drets, permisos i sou",
    "titol": "Permisos i vacances",
-   "p": "11-13",
+   "p": "11-12 i 29",
    "tipus": "taula",
    "cols": [
     "Motiu",
@@ -516,19 +516,19 @@
    ],
    "files": [
     [
-     "=Mudança",
+     "=Trasllat de domicili (mudança)",
      "1 dia",
      "Sense canvi de residència"
     ],
     [
-     "=Dies per a coses pròpies",
+     "=Assumptes particulars",
      "6 dies",
-     "L'any, per assumptes particulars"
+     "Cada any"
     ],
     [
      "=Casament",
      "15 dies",
-     "Per matrimoni"
+     "El propi, no el d'un familiar"
     ],
     [
      "=Naixement d'un fill",
@@ -541,9 +541,9 @@
      "Fill de menys de 12 mesos"
     ],
     [
-     "=Descans d'estiu",
+     "=Vacances (segons el TREBEP)",
      "22 dies hàbils",
-     "L'any, segons el TREBEP"
+     "Cada any"
     ]
    ],
    "trampes": [
@@ -552,21 +552,25 @@
     "Fill de menys de 6 anys"
    ],
    "img": [
-    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🚚</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">📦</text></svg>",
-    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏝️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">📅</text></svg>",
-    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">💍</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">👰</text></svg>",
-    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🤰</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">👶</text></svg>",
-    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🍼</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">⏰</text></svg>",
-    "<svg viewBox=\"0 0 200 110\" font-family=\"Barlow,Arial,sans-serif\"><rect x=\"4\" y=\"4\" width=\"192\" height=\"102\" rx=\"14\" fill=\"#dfe7ef\"/><text x=\"61\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">🏖️</text><text x=\"139\" y=\"77\" font-size=\"62\" text-anchor=\"middle\">☀️</text></svg>"
+    "<svg viewBox=\"0 0 200 110\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect width=\"200\" height=\"110\" rx=\"10\" fill=\"#dcecf7\"/><path d=\"M0 88H200V100Q200 110 190 110H10Q0 110 0 100Z\" fill=\"#a5c98b\"/><g transform=\"translate(6 0)\"><rect x=\"6\" y=\"48\" width=\"40\" height=\"40\" fill=\"#fff3d6\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M0 50L26 24L52 50Z\" fill=\"#c0392b\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><rect x=\"20\" y=\"64\" width=\"12\" height=\"24\" fill=\"#6d4c41\" stroke=\"#2b2b2b\" stroke-width=\"2\"/></g><g transform=\"translate(142 0)\"><rect x=\"6\" y=\"48\" width=\"40\" height=\"40\" fill=\"#fde3e0\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M0 50L26 24L52 50Z\" fill=\"#2f6fa8\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><rect x=\"20\" y=\"64\" width=\"12\" height=\"24\" fill=\"#6d4c41\" stroke=\"#2b2b2b\" stroke-width=\"2\"/></g><rect x=\"68\" y=\"50\" width=\"38\" height=\"32\" fill=\"#f4a83a\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M106 60H120L129 71V82H106Z\" fill=\"#fff\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M110 64H118L123 71H110Z\" fill=\"#9fd0ee\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"84\" r=\"7\" fill=\"#333\"/><circle cx=\"80\" cy=\"84\" r=\"2.6\" fill=\"#ddd\"/><circle cx=\"117\" cy=\"84\" r=\"7\" fill=\"#333\"/><circle cx=\"117\" cy=\"84\" r=\"2.6\" fill=\"#ddd\"/><rect x=\"78\" y=\"58\" width=\"18\" height=\"15\" fill=\"#c98b4b\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M87 58V73\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M70 30H122M112 21L124 30L112 39\" fill=\"none\" stroke=\"#c8102e\" stroke-width=\"5\"/></svg>",
+    "<svg viewBox=\"0 0 200 110\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect width=\"200\" height=\"110\" rx=\"10\" fill=\"#ece6f5\"/><path d=\"M18 104Q18 66 46 66Q74 66 74 104Z\" fill=\"#5e35b1\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"44\" r=\"19\" fill=\"#f3c9a5\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M27 44A19 19 0 0 1 65 44Q46 29.75 27 44Z\" fill=\"#4e342e\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><circle cx=\"39\" cy=\"46\" r=\"2\" fill=\"#222\"/><circle cx=\"53\" cy=\"46\" r=\"2\" fill=\"#222\"/><path d=\"M40 53Q46 58 52 53\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"86\" y=\"14\" width=\"86\" height=\"88\" rx=\"6\" fill=\"#fffdf5\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><rect x=\"114\" y=\"8\" width=\"30\" height=\"12\" rx=\"4\" fill=\"#9e9e9e\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><rect x=\"96\" y=\"28\" width=\"13\" height=\"13\" rx=\"2\" fill=\"#fff\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M99 34L102 38L108 29\" fill=\"none\" stroke=\"#2e7d32\" stroke-width=\"3.2\"/><path d=\"M116 35H160\" stroke=\"#777\" stroke-width=\"4\"/><rect x=\"96\" y=\"52\" width=\"13\" height=\"13\" rx=\"2\" fill=\"#fff\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M99 58L102 62L108 53\" fill=\"none\" stroke=\"#2e7d32\" stroke-width=\"3.2\"/><path d=\"M116 59H150\" stroke=\"#777\" stroke-width=\"4\"/><rect x=\"96\" y=\"76\" width=\"13\" height=\"13\" rx=\"2\" fill=\"#fff\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M99 82L102 86L108 77\" fill=\"none\" stroke=\"#2e7d32\" stroke-width=\"3.2\"/><path d=\"M116 83H156\" stroke=\"#777\" stroke-width=\"4\"/></svg>",
+    "<svg viewBox=\"0 0 200 110\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect width=\"200\" height=\"110\" rx=\"10\" fill=\"#fdeaf0\"/><path d=\"M34 106L40 66Q48 58 56 66L62 106Z\" fill=\"#263238\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M43 64L48 76L53 64Z\" fill=\"#fff\"/><path d=\"M48 66L44 63V69ZM48 66L52 63V69Z\" fill=\"#c8102e\"/><circle cx=\"48\" cy=\"44\" r=\"16\" fill=\"#f3c9a5\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M32 44A16 16 0 0 1 64 44Q48 32.0 32 44Z\" fill=\"#3e2723\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M78 42Q72 80 66 106H124Q116 80 112 42Q95 16 78 42Z\" fill=\"#fff\" opacity=\".85\" stroke=\"#b0a0a8\" stroke-width=\"1.5\"/><path d=\"M76 106L86 68Q95 60 104 68L114 106Z\" fill=\"#fff\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"46\" r=\"16\" fill=\"#f3c9a5\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M79 46A16 16 0 0 1 111 46Q95 34.0 79 46Z\" fill=\"#8d5524\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M81 33Q95 20 109 33\" fill=\"none\" stroke=\"#f48fb1\" stroke-width=\"5\"/><circle cx=\"74\" cy=\"84\" r=\"7\" fill=\"#e91e63\"/><circle cx=\"68\" cy=\"78\" r=\"5\" fill=\"#ffb300\"/><circle cx=\"80\" cy=\"78\" r=\"5\" fill=\"#ef5350\"/><circle cx=\"146\" cy=\"62\" r=\"17\" fill=\"none\" stroke=\"#7a5b00\" stroke-width=\"8\"/><circle cx=\"146\" cy=\"62\" r=\"17\" fill=\"none\" stroke=\"#ffca28\" stroke-width=\"5\"/><circle cx=\"168\" cy=\"62\" r=\"17\" fill=\"none\" stroke=\"#7a5b00\" stroke-width=\"8\"/><circle cx=\"168\" cy=\"62\" r=\"17\" fill=\"none\" stroke=\"#ffca28\" stroke-width=\"5\"/><path d=\"M157 34C150 26 146 20 151 16Q155 14 157 19Q159 14 163 16C168 20 164 26 157 34Z\" fill=\"#c8102e\"/></svg>",
+    "<svg viewBox=\"0 0 200 110\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect width=\"200\" height=\"110\" rx=\"10\" fill=\"#e3f2ee\"/><path d=\"M44 34Q36 38 44 52\" fill=\"none\" stroke=\"#8d6e63\" stroke-width=\"5\"/><path d=\"M34 56H166L154 90H46Z\" fill=\"#a1745b\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M66 58V88M90 58V88M114 58V88M138 58V88\" stroke=\"#7b523c\" stroke-width=\"3\"/><path d=\"M40 98Q100 112 160 98\" fill=\"none\" stroke=\"#5d4037\" stroke-width=\"6\"/><path d=\"M62 90V101M138 90V101\" stroke=\"#5d4037\" stroke-width=\"5\"/><path d=\"M44 52H156V58H44Z\" fill=\"#fff\"/><path d=\"M84 56Q92 30 128 34Q154 38 156 58H84Z\" fill=\"#81c9ec\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"42\" r=\"15\" fill=\"#f7d2b4\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M68 28q5 -7 7 0\" fill=\"none\" stroke=\"#6d4c41\" stroke-width=\"2.5\"/><path d=\"M62 42q3 3 6 0M72 42q3 3 6 0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M66 49q4 4 8 0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M44 34Q50 8 100 10\" fill=\"none\" stroke=\"#8d6e63\" stroke-width=\"5\"/><path d=\"M100 10V18\" stroke=\"#8d6e63\" stroke-width=\"2\"/><path d=\"M100 17l2.4 5 5.6.6-4.2 3.7 1.2 5.4-5-2.8-5 2.8 1.2-5.4-4.2-3.7 5.6-.6Z\" fill=\"#ffca28\" stroke=\"#a67c00\"/></svg>",
+    "<svg viewBox=\"0 0 200 110\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect width=\"200\" height=\"110\" rx=\"10\" fill=\"#fff1dc\"/><path d=\"M44 106Q40 64 78 62Q118 62 122 106Z\" fill=\"#ec7f9a\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M58 36Q50 70 62 74L94 72Q106 60 100 32Z\" fill=\"#5d3a24\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"38\" r=\"18\" fill=\"#f3c9a5\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M61 36Q64 16 82 18Q98 20 97 38Q86 34 80 27Q74 35 61 36Z\" fill=\"#5d3a24\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M71 42q3 3 6 0M84 42q3 3 6 0M76 49q4 4 9 0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M72 92Q74 76 92 78L126 88Q128 102 112 104H80Q70 102 72 92Z\" fill=\"#fff\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"84\" r=\"12\" fill=\"#f7d2b4\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M74 84q3 3 6 0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M50 84Q56 104 92 100\" fill=\"none\" stroke=\"#2b2b2b\" stroke-width=\"12\"/><path d=\"M50 84Q56 104 92 100\" fill=\"none\" stroke=\"#ec7f9a\" stroke-width=\"8\"/><circle cx=\"95\" cy=\"99\" r=\"5\" fill=\"#f3c9a5\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M146 48H172V92Q172 98 166 98H152Q146 98 146 92Z\" fill=\"#fff\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M147 64H171V92Q171 97 166 97H152Q147 97 147 92Z\" fill=\"#fbe9b7\"/><path d=\"M146 62h9M146 72h9M146 82h9\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><rect x=\"143\" y=\"38\" width=\"32\" height=\"10\" rx=\"3\" fill=\"#4aa3d8\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M150 38Q150 30 156 28Q155 20 159 20Q163 20 162 28Q168 30 168 38Z\" fill=\"#e8a46c\" stroke=\"#2b2b2b\" stroke-width=\"2\"/></svg>",
+    "<svg viewBox=\"0 0 200 110\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect width=\"200\" height=\"110\" rx=\"10\" fill=\"#bfe6f7\"/><circle cx=\"172\" cy=\"24\" r=\"13\" fill=\"#ffca28\"/><path d=\"M172 4v5M172 39v5M152 24h5M187 24h5M158 10l4 4M186 10l-4 4M158 38l4-4M186 38l-4-4\" stroke=\"#ffca28\" stroke-width=\"3.5\"/><path d=\"M0 62H200V90H0Z\" fill=\"#3fa7d6\"/><path d=\"M10 70q7 -5 14 0t14 0M150 72q7 -5 14 0t14 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M0 84Q100 72 200 84V100Q200 110 190 110H10Q0 110 0 100Z\" fill=\"#f3d9a0\"/><path d=\"M70 32L84 96\" stroke=\"#6d4c41\" stroke-width=\"4\"/><path d=\"M22 50Q28 14 66 12Q102 12 116 30Z\" fill=\"#fff\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M22 50Q28 14 66 12Q50 22 53 42ZM84 36Q84 20 66 12Q102 12 116 30Z\" fill=\"#e53935\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M132 62V54Q132 50 136 50H152Q156 50 156 54V62\" fill=\"none\" stroke=\"#2b2b2b\" stroke-width=\"2\" /><rect x=\"118\" y=\"62\" width=\"52\" height=\"38\" rx=\"5\" fill=\"#8e5a2b\" stroke=\"#2b2b2b\" stroke-width=\"2\"/><path d=\"M128 62V100M160 62V100\" stroke=\"#5d3a1a\" stroke-width=\"4\"/><circle cx=\"144\" cy=\"80\" r=\"7\" fill=\"#fdd835\" stroke=\"#2b2b2b\" stroke-width=\"2\"/></svg>"
    ],
    "disseny": "imatges",
    "truc": [
-    "**1, 6, 15, 16 i 22.** Mudança, propis, casament, fill i vacances. Tots de menys a més.",
+    "**1, 6, 15, 16 i 22.** Trasllat, assumptes particulars, casament, fill i vacances. Tots de menys a més.",
     "**Casament 15 dies; fill 16 setmanes.** Compte amb la unitat: dies contra setmanes.",
     "**22 hàbils, un mes sense caps de setmana.**",
     "**Lactància, 1 hora fins als 12 mesos.**"
    ],
-   "trampa": "Segons el DL 1/1997, les vacances són un mes. (81/16) El moment de fer-les depèn de les necessitats del servei."
+   "trampa": [
+    "Segons el DL 1/1997, les vacances són un mes. (81/16) El moment de fer-les depèn de les necessitats del servei.",
+    "Si qui es casa és un familiar fins a 2n grau, és 1 dia, o 2 si és fora de Catalunya."
+   ],
+   "rot": 1
   },
   {
    "id": "2mor",
