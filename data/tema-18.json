@@ -691,7 +691,8 @@
     "**VIR, Vehicle d'Intervenció Ràpida.** Arriba i cura, però no s'endú ningú.",
     "**1, 2 i equip.** Personal: A un tècnic, B dos, i C tècnic i infermer."
    ],
-   "nota": "Regulats pel Reial decret 836/2012."
+   "nota": "Regulats pel Reial decret 836/2012.",
+   "cec": 1
   },
   {
    "id": "18uni",

@@ -239,7 +239,7 @@ function lligaControl(){
 /* ---------- EXERCICI ---------- */
 function comenca(l,niv,nomes){
   if(l.tipus==="calcul"&&niv)niv=3;
-  run={l,niv,buits:new Set(niv===0?[]:nomes||l.items.map(x=>x.id)),val:{},fet:null,sel:null,parcial:!!nomes};
+  run={l,niv,buits:new Set(niv===0?[]:nomes||l.items.map(x=>x.id)),val:{},fet:null,sel:null,parcial:!!nomes,ord:l.cec&&niv?shuffle(l.cel.map((_,i)=>i)):null};
   if(l.tipus==="calcul")run.prob=Object.fromEntries(l.items.map(x=>[x.id,genera(x.p)]));
   const T=l.items.filter(obert).map(x=>x.t);
   run.pool=niv===1||niv===2?shuffle(niv===2?[...T,...l.trampes.filter(t=>!l.items.some(x=>x.t===t))]:T):[];
@@ -269,9 +269,11 @@ function barres(l){const v=run.niv===0||run.fet,n=t=>parseFloat(t.replace(",",".
   return `<div class="barres">${l.cel.map((f,i)=>`<section style="--c:${COL[i%8]}"><h3>${esc(f[0].t)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div><small>${esc(l.cols[k+1])}</small>${casella(x)}</div>`).join("")}</div>${v?`<div class="rang"><i style="left:${n(f[1].t)/.8}%;width:${(n(f[2].t)-n(f[1].t))/.8}%"></i></div>`:""}</section>`).join("")}</div>${v?`<div class="eix"><span>0 %</span><span>20</span><span>40</span><span>60</span><span>80 %</span></div>`:""}`}
 /* Galeria: es veu la imatge i s'ha de dir què és. Amb «rot», el nom del dibuix surt escrit a sota. Una imatge és un fitxer o un SVG escrit a les dades */
 const imatge=(v,alt)=>v.startsWith("<")?`<div class="im" role="img" aria-label="${esc(alt)}">${v}</div>`:`<div class="im"><img src="${v}" alt="${esc(alt)}" draggable="false"></div>`;
-const galeria=l=>`<div class="galeria g${l.cols.length}">${l.cel.map((f,i)=>`<section>${imatge(l.img[i],f[0].t)}${l.rot?`<h3 class="rot">${esc(f[0].t)}</h3>`:""}${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</section>`).join("")}</div>`;
+const galeria=l=>`<div class="galeria g${l.cols.length}">${files(l).map(([f,i])=>`<section>${imatge(l.img[i],f[0].t)}${l.rot?`<h3 class="rot">${esc(f[0].t)}</h3>`:""}${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</section>`).join("")}</div>`;
 /* Esquema: cada resposta es deixa al seu lloc del dibuix. A les dades, «esq» porta les caixes [x%, y px, ample%, color], les línies i els sí/no */
 const esquema=l=>`<div class="esquema" style="height:${l.esq.h}px;--alt:${l.esq.alt}px"><svg viewBox="0 0 100 ${l.esq.h}" preserveAspectRatio="none" aria-hidden="true"><path d="${l.esq.lin}"/></svg>${l.esq.et.map(([x,y,t])=>`<span class="et" style="left:${x}%;top:${y}px" aria-hidden="true">${esc(t)}</span>`).join("")}${l.cel.map((f,i)=>{const[x,y,w,c]=l.esq.caixes[i];return `<div class="cx" style="left:${x}%;top:${y}px;width:${w}%;--cx:${c};--tx:${c==="#fbc02d"?"#111":"#fff"}">${casella(f[1])}</div>`}).join("")}</div>`;
+/* Amb «cec», en fer l'exercici les files surten barrejades i en gris: ni el color ni l'ordre poden dir la resposta. El color torna en corregir */
+const files=l=>(run.ord||l.cel.map((_,i)=>i)).map(i=>[l.cel[i],i]);
 function tauler(l){
   if(l.tipus==="calcul")return calculs(l);
   if(l.disseny==="esquema")return esquema(l);
@@ -280,11 +282,11 @@ function tauler(l){
   if(l.tipus==="arbre")return `<div class="arrel">${ic(l.arrel)}<span>${esc(l.arrel)}</span></div>${arbre(l.nodes,0)}`;
   const cap=(f,i)=>`<span class="cp">${ajuda()&&l.ic?`<i class="ic" aria-hidden="true">${l.ic[i]}</i>`:""}<span>${esc(f[0].t)}</span></span>`;
   if(l.disseny)return `<div class="${l.disseny} ${l.id}">${l.cel.map((f,i)=>{const p=l.pos?.[i];return `<section style="--c:${COL[l.disseny==="escala"?0:i%8]};--i:${i};${l.disseny==="escala"&&l.ks?`--h:${COL[l.ks[i]]};--red:${COL[l.ks[i]]};`:""}${p?`grid-area:${p[0]}/${p[1]}/auto/span ${p[2]||1}`:""}"><h3>${cap(l.id==="sis"?[{t:"Nivell "+f[0].t}]:f,i)}</h3><div class="cs">${f.slice(1).map((x,k)=>`<div>${l.cols.length>2?`<small>${esc(l.cols[k+1])}</small>`:""}${casella(x)}</div>`).join("")}</div></section>`}).join("")}</div>`;
-  return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${l.cel.map((f,i)=>`<tr style="--c:${COL[l.ks?.[i]??l.k??i%8]}">${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${cap(f,i)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  return `<div class="tw"><table class="c${l.cols.length}"><thead><tr>${l.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${files(l).map(([f,i])=>`<tr style="--c:${COL[run.ord&&!run.fet?7:l.ks?.[i]??l.k??i%8]}">${f.map((x,k)=>k?`<td data-c="${esc(l.cols[k])}">${casella(x)}</td>`:`<th scope="row">${cap(f,i)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
-  app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">${etq(l)} Tema ${l.tema} · pàg. ${l.p} · ${vista==="alea"?`Aleatori ${ses.k} · `:""}${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p>${l.ordre?`<p class="hint ordre">↕ ${esc(l.ordre)}</p>`:""}</div></div>
+  app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">${etq(l)} Tema ${l.tema} · pàg. ${l.p} · ${vista==="alea"?`Aleatori ${ses.k} · `:""}${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p>${l.ordre&&!run.ord?`<p class="hint ordre">↕ ${esc(l.ordre)}</p>`:""}</div></div>
   ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
   ${l.figura?`<div class="card dib fig"><img src="${l.figura}" alt="Figura del manual amb les parts numerades" draggable="false"></div>`:""}${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?trucs(l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${niv===0||fet?(l.nota?`<p class="nota">${esc(l.nota)}</p>`:""):l.abans?`<p class="nota">${esc(l.abans)}</p>`:""}`;
   $("#surt").onclick=()=>pestanya(vista);

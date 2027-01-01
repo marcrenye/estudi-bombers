@@ -589,7 +589,8 @@
     "**Uniforme: portar-lo fora, greu; no portar-lo a dins, lleu.** Compte, és l'intercanvi preferit."
    ],
    "trampa": "(81/24) Insubordinació: molt greu. (81/21) Uniforme en situacions alienes: greu. (68/06) Compte amb estar de servei o no.",
-   "nota": "Consumir begudes alcohòliques, sense arribar a embriagar-se, consta com a falta greu."
+   "nota": "Consumir begudes alcohòliques, sense arribar a embriagar-se, consta com a falta greu.",
+   "cec": 1
   },
   {
    "id": "6san",

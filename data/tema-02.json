@@ -1155,7 +1155,8 @@
     "**Abús d'autoritat, només greu.** Sembla molt greu i no ho és: compte.",
     "**Tolerar, també greu.** El cap que mira cap a una altra banda."
    ],
-   "trampa": "(81/24) Tolerar les faltes greus dels subordinats és falta greu. Abandonar el servei no és el mateix que faltar un dia."
+   "trampa": "(81/24) Tolerar les faltes greus dels subordinats és falta greu. Abandonar el servei no és el mateix que faltar un dia.",
+   "cec": 1
   },
   {
    "id": "2san",

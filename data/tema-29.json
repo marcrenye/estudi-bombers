@@ -911,7 +911,8 @@
     "**Hi ha delicte? Mossos. No n'hi ha? Bombers. Curar? SEM.**",
     "**Busca la paraula: «accident» o «intencionada».** Una explosió pot ser de l'un o de l'altre."
    ],
-   "trampa": "No mana qui arriba primer: mana segons el tipus d'incident."
+   "trampa": "No mana qui arriba primer: mana segons el tipus d'incident.",
+   "cec": 1
   },
   {
    "id": "29pas",
