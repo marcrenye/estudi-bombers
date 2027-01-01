@@ -62,37 +62,37 @@
    ],
    "files": [
     [
-     "=Un gos",
+     "=Gos",
      "Llaç i morrió",
      "Mossegades, sobretot dins del cotxe"
     ],
     [
-     "=Un gat",
+     "=Gat",
      "Tovallola i gàbia",
      "Mai llaç: s'asfixia"
     ],
     [
-     "=Un porc i una ovella",
+     "=Porc i ovella",
      "Tanques i passadissos",
      "L'estampida del grup"
     ],
     [
-     "=Un cavall i una vaca",
+     "=Cavall i vaca",
      "Acostar-se pel costat",
      "Les coces"
     ],
     [
-     "=Un ocell",
+     "=Ocell",
      "Tovallola i lloc fosc",
      "Ales molt fràgils"
     ],
     [
-     "=Una serp",
+     "=Serp",
      "Ganxo o pinces",
      "Escurçons verinosos"
     ],
     [
-     "=Una tortuga",
+     "=Tortuga",
      "Pels costats de la closca",
      "La boca"
     ]
@@ -119,7 +119,8 @@
     "**Porc i ovella, un passadís.** Si en va un, hi van tots.",
     "**Ocell, a les fosques es calma.**",
     "**Serp, eina llarga; tortuga, pels costats.** Sempre lluny de la boca."
-   ]
+   ],
+   "rot": 1
   },
   {
    "id": "16cav",
