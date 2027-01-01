@@ -106,7 +106,7 @@ function ordenaTemes(T){
   return T.slice().sort((a,b)=>{const x=k(a),y=k(b);return (x==null)-(y==null)||(x==null?0:s*(x-y))||(b.pes??-1)-(a.pes??-1)||a.tema-b.tema});
 }
 /* Cops que s'ha fet una làmina: una boleta verda per cada un fins a 10; a partir d'11, escrit */
-const boles=n=>{const t=`Feta ${n} ${n===1?"vegada":"vegades"}`;return n>10?t:`<span class="boles" role="img" aria-label="${t}" title="${t}">${"<i></i>".repeat(n)}</span>`};
+const boles=n=>{const t=`Feta ${n} ${n===1?"vegada":"vegades"}`;return n>10?`<span class="molts">${t}</span>`:`<span class="boles" role="img" aria-label="${t}" title="${t}">${"<i></i>".repeat(n)}</span>`};
 /* Progrés d'un tema: làmines corregides almenys un cop i encerts del que ja s'ha fet */
 /* p: l'últim cop de cada quadre (el que es veu a dins); ph: els 5 últims intents de cada casella (Estadístiques) */
 function progres(t){const L=t.lamines,ids=new Set(L.map(l=>l.id)),fets=new Set(),ult={};
