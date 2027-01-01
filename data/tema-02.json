@@ -532,7 +532,7 @@
     ],
     [
      "=Naixement d'un fill",
-     "16 setmanes",
+     "20 setmanes",
      "Per a cada progenitor"
     ],
     [
@@ -548,7 +548,8 @@
    ],
    "trampes": [
     "3 dies",
-    "20 setmanes",
+    "16 setmanes",
+    "19 setmanes",
     "Fill de menys de 6 anys"
    ],
    "img": [
@@ -561,16 +562,28 @@
    ],
    "disseny": "imatges",
    "truc": [
-    "**1, 6, 15, 16 i 22.** Trasllat, assumptes particulars, casament, fill i vacances. Tots de menys a més.",
-    "**Casament 15 dies; fill 16 setmanes.** Compte amb la unitat: dies contra setmanes.",
+    "**1, 6, 15, 20 i 22.** Trasllat, assumptes particulars, casament, fill i vacances. Tots de menys a més.",
+    "**Casament 15 dies; fill 20 setmanes.** Compte amb la unitat: dies contra setmanes.",
+    "**6 + 11 + 3 = 20.** Les setmanes pel fill: 6 d'obligatòries i seguides després del part, 11 fins als 12 mesos i 3 fins als 8 anys.",
     "**22 hàbils, un mes sense caps de setmana.**",
     "**Lactància, 1 hora fins als 12 mesos.**"
    ],
    "trampa": [
     "Segons el DL 1/1997, les vacances són un mes. (81/16) El moment de fer-les depèn de les necessitats del servei.",
-    "Si qui es casa és un familiar fins a 2n grau, és 1 dia, o 2 si és fora de Catalunya."
+    "Si qui es casa és un familiar fins a 2n grau, és 1 dia, o 2 si és fora de Catalunya.",
+    "Família monoparental: 34 setmanes. Si el fill té una discapacitat, o per cada fill a partir del segon en un part múltiple, 2 setmanes més, una per a cada progenitor."
    ],
-   "rot": 1
+   "rot": 1,
+   "idf": [
+    0,
+    1,
+    2,
+    6,
+    4,
+    5
+   ],
+   "abans": "La llei va canviar el novembre del 2026: respon amb la vigent.",
+   "nota": "Ampliació: el naixement no segueix el temari, que és del 2023 i diu 16 setmanes. Les 20 són del Reial decret llei 42/2026, per a naixements des del 26 de novembre del 2026 (abans, 19). A l'examen compta la llei vigent el dia de la prova (base 6.1.1 de la 81/26)."
   },
   {
    "id": "2mor",
@@ -580,36 +593,69 @@
    "p": "11",
    "tipus": "taula",
    "cols": [
-    "Familiar",
+    "Cas",
     "Mateixa localitat",
     "Localitat diferent"
    ],
    "files": [
     [
-     "=1r grau (pares i fills)",
+     "=Mort del cònjuge o parella de fet, pares o fills",
+     "10 dies",
+     "10 dies"
+    ],
+    [
+     "=Mort dels sogres (1r grau d'afinitat)",
      "3 dies",
      "5 dies"
     ],
     [
-     "=2n grau (germans, avis i nets)",
-     "2 dies",
+     "=Mort de germans, avis o nets (2n grau)",
+     "3 dies",
+     "5 dies"
+    ],
+    [
+     "=Malaltia greu o accident d'un familiar de 1r grau",
+     "5 dies",
+     "5 dies"
+    ],
+    [
+     "=Malaltia greu o accident d'un familiar de 2n grau",
+     "4 dies",
      "4 dies"
     ]
    ],
    "trampes": [
-    "1 dia",
+    "2 dies",
     "7 dies"
    ],
    "ic": [
-    "👪",
-    "👵"
+    "🖤",
+    "🤵",
+    "👵",
+    "🏥",
+    "🚑"
    ],
    "truc": [
-    "**3 i 2; fora, dos més.** Primer grau, 3 dies. Segon grau, 2. Si és en una altra localitat, 5 i 4.",
-    "**1r grau, un pas; 2n grau, dos passos.** Pares i fills són a un pas. Germans, avis i nets, a dos.",
+    "**Mort dels teus, 10.** Cònjuge o parella de fet, pares i fills: els de la teva sang i la teva parella. No compta on sigui.",
+    "**La resta, 3; i fora, 5.** Sogres, germans, avis i nets: dos dies més si és en una altra localitat.",
+    "**Malaltia: 5 i 4.** 1r grau, 5; 2n grau, 4. A la malaltia tampoc compta la localitat.",
+    "**El sogre és de 1r grau, però no de la teva sang.** Per això no en té 10: és la trampa fàcil.",
     "**El germà és de 2n.** Puges al pare i tornes a baixar: dos passos."
    ],
-   "nota": "Són dies hàbils. Les xifres són les del temari; si la norma canvia, mana la vigent."
+   "nota": "Ampliació: no segueix el temari, que és del 2023. Són dies hàbils, segons l'article 48 del TREBEP amb el Reial decret llei 42/2026, vigent des del 26 de novembre del 2026. A l'examen compta la llei vigent el dia de la prova (base 6.1.1 de la 81/26).",
+   "idf": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ordre": "Primer la mort i després la malaltia. De més a menys dies",
+   "trampa": [
+    "El permís per mort es pot començar dins de les 4 setmanes posteriors.",
+    "El temari encara posa junts mort i malaltia: 3 o 5 dies per al 1r grau i 2 o 4 per al 2n. Ja no val."
+   ],
+   "abans": "La llei va canviar el novembre del 2026: respon amb la vigent."
   },
   {
    "id": "2sit",
