@@ -131,63 +131,216 @@
    "id": "3pri",
    "cod": 3,
    "bloc": "La llei 31/1995",
-   "titol": "Els 9 principis de l'acció preventiva",
+   "titol": "Els principis de l'acció preventiva",
    "p": "5",
    "tipus": "taula",
    "cols": [
-    "Ordre",
-    "Principi"
+    "Principi",
+    "Com continua"
    ],
    "files": [
     [
-     "=1",
+     "=Primer de tots",
      "Evitar els riscos"
     ],
     [
-     "=2",
+     "=Segon",
      "Avaluar els que no es poden evitar"
     ],
     [
-     "=3",
-     "Combatre'ls en l'origen"
+     "=Tercer",
+     {
+      "t": "Combatre'ls en l'origen",
+      "alt": [
+       "Combatre els riscos en el seu origen",
+       "Combatre'ls en el seu origen"
+      ]
+     }
     ],
     [
-     "=4",
-     "Adaptar la feina a la persona"
+     "=Adaptar…",
+     "la feina a la persona"
     ],
     [
-     "=5",
-     "Tenir en compte l'evolució de la tècnica"
+     "=Tenir en compte l'evolució de…",
+     "la tècnica"
     ],
     [
-     "=6",
-     "Substituir el perillós"
+     "=Substituir el que és perillós pel que…",
+     {
+      "t": "comporti poc o cap perill",
+      "alt": [
+       "tingui poc o cap perill",
+       "poc o cap perill"
+      ]
+     }
     ],
     [
-     "=7",
-     "Planificar la prevenció"
+     "=Planificar…",
+     "la prevenció"
     ],
     [
-     "=8",
-     "Protecció col·lectiva abans que individual"
+     "=Donar prioritat a la protecció…",
+     {
+      "t": "col·lectiva",
+      "alt": [
+       "col·lectiva abans que la individual"
+      ]
+     }
     ],
     [
-     "=9",
-     "Donar instruccions"
+     "=Facilitar als treballadors…",
+     {
+      "t": "les degudes instruccions",
+      "alt": [
+       "instruccions"
+      ]
+     }
     ]
    ],
    "trampes": [
-    "Donar EPI a tothom",
-    "Adaptar la persona a la feina"
+    "Combatre'ls quan es manifestin",
+    "la persona a la feina",
+    "individual",
+    "sigui més econòmic",
+    "els costos",
+    "la producció"
    ],
-   "ordre": "En l'ordre de la llei (article 15)",
+   "ordre": "Els tres primers, en ordre. Els altres sis, només cal reconèixer-los",
    "truc": [
-    "**EV-AV-COM-AD-TEC-SU-PLA-COL-IN.** Evitar, Avaluar, Combatre, Adaptar, Tècnica, Substituir, Planificar, Col·lectiva i Instruccions.",
-    "**Tres blocs de tres.** El risc (evitar, avaluar, combatre). La feina (adaptar, tècnica, substituir). L'empresa (planificar, col·lectiva, instruccions).",
-    "**Evitar primer, dir-ho l'últim.** Les instruccions són l'últim recurs.",
-    "**Barana abans que arnès.** Col·lectiva davant d'individual."
+    "**Evito, avaluo, combato.** Els tres primers fan cadena: el que no s'evita, s'avalua; i el que s'avalua, es combat en l'origen.",
+    "**La sabata es fa a mida del peu, no al revés.** La feina, igual: s'adapta a la persona.",
+    "**Barana abans que arnès.** La barana protegeix tothom (col·lectiva); l'arnès, només qui el porta (individual).",
+    "**L'origen, no l'accident.** Si surt una gotera, es tapa la fuita: no es posa només la galleda."
    ],
-   "trampa": "El primer sempre és EVITAR. L'EPI és l'últim recurs: ho han preguntat 3 vegades."
+   "trampa": [
+    "(81/16) Quina és la primera mesura? EVITAR els riscos. Les altres tres opcions eren principis de la llei: per això cal saber quin va primer.",
+    "(81/23) L'EPI es fa servir quan els riscos no es poden evitar."
+   ],
+   "idf": [
+    0,
+    1,
+    2,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "abans": "Comença cada frase pel que hi ha a l'esquerra i tria com acaba."
+  },
+  {
+   "id": "3pot",
+   "cod": 23,
+   "bloc": "La llei 31/1995",
+   "titol": "Principi o trampa?",
+   "p": "5",
+   "tipus": "taula",
+   "cols": [
+    "Frase",
+    "És un principi?",
+    "Què hi falla"
+   ],
+   "files": [
+    [
+     "=Evitar els riscos",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Tenir en compte l'evolució de la tècnica",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Planificar la prevenció",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Facilitar les degudes instruccions als treballadors",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Combatre els riscos només quan es manifestin",
+     "No",
+     {
+      "t": "Es combaten en l'origen",
+      "alt": [
+       "En l'origen",
+       "Ha de ser en l'origen"
+      ]
+     }
+    ],
+    [
+     "=Adaptar la persona a la feina",
+     "No",
+     {
+      "t": "És al revés: la feina a la persona",
+      "alt": [
+       "La feina a la persona",
+       "És al revés"
+      ]
+     }
+    ],
+    [
+     "=Prioritzar la protecció individual",
+     "No",
+     {
+      "t": "Primer va la col·lectiva",
+      "alt": [
+       "La col·lectiva",
+       "Primer la col·lectiva"
+      ]
+     }
+    ],
+    [
+     "=Avaluar només els riscos que es poden evitar",
+     "No",
+     {
+      "t": "S'avaluen els que no es poden evitar",
+      "alt": [
+       "Els que no es poden evitar"
+      ]
+     }
+    ],
+    [
+     "=Substituir el perillós pel que surti més barat",
+     "No",
+     {
+      "t": "Ha de tenir poc o cap perill",
+      "alt": [
+       "Poc o cap perill",
+       "Pel que tingui poc o cap perill"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Només ho fan els delegats",
+    "Cal el permís de la Inspecció"
+   ],
+   "ks": [
+    1,
+    1,
+    1,
+    1,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "ordre": "Primer les correctes i després les trampes",
+   "cec": 1,
+   "truc": [
+    "**Desconfia de «només».** Les trampes solen retallar el principi: «només quan es manifestin», «només els que es poden evitar».",
+    "**Busca el gir.** Persona i feina, individual i col·lectiva: fan servir les paraules bones, però al revés.",
+    "**Cap principi parla de diners.** Si surt «barat» o «costos», és trampa."
+   ],
+   "trampa": "(81/24) Hi van posar «només quan es manifestin», «adaptar la persona al treball» i «prioritzar la protecció individual». La bona era «Evitar els riscos»."
   },
   {
    "id": "3art",
@@ -1330,5 +1483,5 @@
    ]
   }
  ],
- "ucod": 22
+ "ucod": 23
 }
