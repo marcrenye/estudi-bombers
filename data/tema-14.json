@@ -228,11 +228,21 @@
     ],
     [
      "=Xifres de la X a Catalunya",
-     "6"
+     {
+      "t": "6 xifres",
+      "alt": [
+       "6"
+      ]
+     }
     ],
     [
      "=Xifres de la Y a Catalunya",
-     "7"
+     {
+      "t": "7 xifres",
+      "alt": [
+       "7"
+      ]
+     }
     ],
     [
      "=X al meridià central",
@@ -251,7 +261,7 @@
     "24",
     "30N",
     "15°",
-    "5"
+    "5 xifres"
    ],
    "ic": [
     "🌍",

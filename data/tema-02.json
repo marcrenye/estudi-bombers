@@ -1204,8 +1204,18 @@
     ],
     [
      "=Pèrdua de graus",
-     "De 2 a 3",
-     "D'1 a 2",
+     {
+      "t": "De 2 a 3 graus",
+      "alt": [
+       "De 2 a 3"
+      ]
+     },
+     {
+      "t": "D'1 a 2 graus",
+      "alt": [
+       "D'1 a 2"
+      ]
+     },
      "No"
     ],
     [
@@ -1217,7 +1227,7 @@
    ],
    "trampes": [
     "De 6 a 10 anys",
-    "De 3 a 5"
+    "De 3 a 5 graus"
    ],
    "ic": [
     "⛔",
@@ -1233,7 +1243,8 @@
     "**Suspensió: 15 dies i 1 any són les fronteres.** Lleu fins a 15 dies, greu fins a 1 any i molt greu fins a 6.",
     "**Separació, només la pitjor.** Amonestació, només la més petita.",
     "**Trasllat: lluny si és molt greu; a prop si és greu.** Amb canvi de residència o sense.",
-    "**Comandament: 3 i 2 anys.** Un any menys si és greu."
+    "**Comandament: 3 i 2 anys.** Un any menys si és greu.",
+    "**Graus: el 2 és la frontera.** Greu, d'1 a 2; molt greu, de 2 a 3."
    ]
   },
   {

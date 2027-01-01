@@ -779,7 +779,12 @@
    "files": [
     [
      "=A partir de quants treballadors",
-     "50"
+     {
+      "t": "50 treballadors",
+      "alt": [
+       "50"
+      ]
+     }
     ],
     [
      "=Cada quant es reuneix",
@@ -791,7 +796,12 @@
     ],
     [
      "=Membres amb 3 delegats",
-     "6"
+     {
+      "t": "6 membres",
+      "alt": [
+       "6"
+      ]
+     }
     ],
     [
      "=Hi poden anar sense vot",
@@ -803,9 +813,9 @@
     ]
    ],
    "trampes": [
-    "30",
+    "30 treballadors",
     "Cada mes",
-    "5",
+    "5 membres",
     "Només l'empresari"
    ],
    "ic": [
