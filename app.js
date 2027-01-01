@@ -94,7 +94,7 @@ const col=p=>p==null?"var(--mute)":p>=85?"var(--ok)":p>=60?"var(--mid)":"var(--k
 /* ---------- VISTES ---------- */
 const app=$("#app"),bar=$("#bar");
 function pestanya(v){vista=v;run=null;confirma=false;$$("button.tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.v===v));bar.hidden=true;document.body.classList.remove("fent","lat");document.body.style.paddingBottom="";$("#syncTop").hidden=false;mostraVista();scrollTo(0,0)}
-function mostraVista(){({estudi:vEstudi,alea:vAlea,errors:vErrors,stats:vStats})[vista]();comptaErrors()}
+function mostraVista(){({estudi:vEstudi,lleis:vLleis,alea:vAlea,errors:vErrors,stats:vStats})[vista]();comptaErrors()}
 /* Llista de temes: grups, ordre i sentit (es recorden al dispositiu) */
 const GRUPS=[["molt","Molt vàlids"],["mig","Mig vàlids"],["poc","No recomanats"]];
 const ORDRES={tema:["Número de tema","De l'1 al 34","Del 34 a l'1"],pes:["Pes a l'examen","De menys a més preguntat","De més a menys preguntat"],feina:["Treballat","De menys a més treballat","De més a menys treballat"]};
@@ -129,6 +129,20 @@ function llistaTemes(){
   $("#sentit").onclick=()=>posa({desc:!ll.desc});
   $$("[data-t]").forEach(b=>b.onclick=()=>{temaSel=+b.dataset.t;try{localStorage.setItem(KEY+"_tema",temaSel)}catch(e){}vEstudi();scrollTo(0,0)});
 }
+const comptes=()=>{const veg={};for(const r of runs())if(!r.p)veg[r.l]=(veg[r.l]||0)+1;return[Object.fromEntries(errorsActuals().flatMap(o=>o.L.map(x=>[x.l.id,x.E.length]))),veg]};
+/* Un apartat plegable amb les seves làmines. k: clau per recordar si és obert; un: és l'únic de la pàgina */
+function apartat(b,L,k,un,err,veg){const q=progres({lamines:L}),e=L.reduce((a,l)=>a+(err[l.id]||0),0);
+
+    return `<details class="bloc" data-bl="${esc(k)}" ${blocOb.has(k)||un?"open":""}><summary><span class="dcap"><h2>${esc(b)}</h2><i class="fl" aria-hidden="true">›</i></span><span class="dres">${q.fetes?`<span class="trk"><i style="width:${100*q.prog}%"></i></span>`:""}<span class="dl"><span>${q.fetes?`${q.fetes} de ${L.length} làmines fetes`:`${L.length} ${L.length===1?"làmina":"làmines"} · Encara no començat`}</span>${q.p==null?"":`<b style="color:${col(q.p)}">${q.p}% d'encerts</b>`}${e?`<b class="de">🔴 ${e} error${e===1?"":"s"}</b>`:""}</span></span></summary><div class="lams">${L.map(l=>{const f=fluixos(l).length;const e=err[l.id];return `<article class="card lam${e?" amberr":""}">${e?`<span class="cerr" role="img" aria-label="${e} error${e===1?"":"s"}" title="${e} error${e===1?"":"s"}">${e}</span>`:""}<h3>${esc(l.titol)}</h3><p class="hint">${etq(l)} ${l.items.length} ${l.tipus==="calcul"?"càlculs":"caselles"} · pàg. ${l.p}</p><p class="vegades ${veg[l.id]?"":"cap0"}">${veg[l.id]?boles(veg[l.id]):"Encara no feta"}</p><div class="nivs">${NIV.map((n,i)=>{if(l.tipus==="calcul"&&(i===1||i===2))return"";const d=i?darrer(l,i):null;const q=!i?["",""]:d==null?["nofet","encara no fet"]:d===100?["net","fet sense errors"]:["ambko","fet amb errors"];return `<button class="niv ${q[0]}" data-l="${l.id}" data-n="${i}" title="${l.tipus==="calcul"&&i?"Problemes amb números nous cada cop":n[1]}${q[1]?` (${q[1]})`:""}">${nomNiv(l,i)}${i?`<small style="color:${col(d)}">${d==null?"–":d+"%"}</small>`:"<small>&nbsp;</small>"}</button>`}).join("")}</div>${f?`<button class="lnk" data-rep="${l.id}">Repassa ${f===1?"la casella fluixa":`les ${f} caselles fluixes`}</button>`:""}</article>`}).join("")}</div></details>`}
+function lligaApartats(){$$("[data-bl]").forEach(d=>d.ontoggle=()=>{blocOb[d.open?"add":"delete"](d.dataset.bl);try{localStorage.setItem(KB,JSON.stringify([...blocOb]))}catch(e){}});}
+const quadreProg=(g,n="làmines fetes")=>`<div class="card ptema"><div class="pt"><div class="ptl"><b>${g.fetes} de ${g.L.length}</b> ${n}<span>${Math.round(100*g.prog)}%</span></div><div class="trk"><i style="width:${100*g.prog}%"></i></div></div><div class="ptp" style="color:${col(g.p)}"><b>${g.p==null?"–":g.p+"%"}</b><small>${g.p==null?"sense dades":"d'encerts"}</small></div></div>`;
+/* Pestanya «Lleis»: les làmines marcades amb «llei» (objecte i definicions), per tema i per llei. Són les mateixes que surten dins de cada tema */
+function vLleis(){
+  const G=TEMES.map(T=>[T,T.lamines.filter(l=>l.llei)]).filter(g=>g[1].length),[err,veg]=comptes();
+  app.innerHTML=`<div class="cap"><div><h2>Lleis: objecte i definicions</h2><p class="hint">El que més pregunten de les lleis, tema per tema.</p></div></div>${quadreProg(progres({lamines:G.flatMap(g=>g[1])}))}`+
+  G.map(([T,L])=>`<section class="sec lleis"><h2 class="tllei"><span class="tn">${T.tema}</span>${esc(T.titol)}</h2>${[...new Set(L.map(l=>l.bloc))].map(b=>apartat(b,L.filter(l=>l.bloc===b),"L"+T.tema+"|"+b,false,err,veg)).join("")}</section>`).join("");
+  lligaApartats();lligaLams();
+}
 function vEstudi(){
   const T=TEMES.find(t=>t.tema===temaSel);
   if(!T){ /* Nivell 1: llista de temes */
@@ -138,12 +152,11 @@ function vEstudi(){
   /* Nivell 2: dins el tema */
   const blocs=[...new Set(T.lamines.map(l=>l.bloc))],g=progres(T);
   /* vegades: intents sencers corregits, de qualsevol nivell; els repassos de només els errors no compten */
-  const err=Object.fromEntries(errorsActuals().flatMap(o=>o.L.map(x=>[x.l.id,x.E.length]))),veg={};for(const r of runs())if(!r.p)veg[r.l]=(veg[r.l]||0)+1;
+  const[err,veg]=comptes();
   app.innerHTML=`<div class="cap"><button class="btn s torna" id="temes">‹ Temes</button><div><h2>Tema ${T.tema} · ${esc(T.titol)}</h2></div></div>
-  <div class="card ptema"><div class="pt"><div class="ptl"><b>${g.fetes} de ${g.L.length}</b> làmines fetes<span>${Math.round(100*g.prog)}%</span></div><div class="trk"><i style="width:${100*g.prog}%"></i></div></div><div class="ptp" style="color:${col(g.p)}"><b>${g.p==null?"–":g.p+"%"}</b><small>${g.p==null?"sense dades":"d'encerts"}</small></div></div>`+
-  blocs.map(b=>{const L=T.lamines.filter(l=>l.bloc===b),q=progres({lamines:L}),e=L.reduce((a,l)=>a+(err[l.id]||0),0),k=T.tema+"|"+b;
-    return `<details class="bloc" data-bl="${esc(k)}" ${blocOb.has(k)||blocs.length===1?"open":""}><summary><span class="dcap"><h2>${esc(b)}</h2><i class="fl" aria-hidden="true">›</i></span><span class="dres">${q.fetes?`<span class="trk"><i style="width:${100*q.prog}%"></i></span>`:""}<span class="dl"><span>${q.fetes?`${q.fetes} de ${L.length} làmines fetes`:`${L.length} ${L.length===1?"làmina":"làmines"} · Encara no començat`}</span>${q.p==null?"":`<b style="color:${col(q.p)}">${q.p}% d'encerts</b>`}${e?`<b class="de">🔴 ${e} error${e===1?"":"s"}</b>`:""}</span></span></summary><div class="lams">${L.map(l=>{const f=fluixos(l).length;const e=err[l.id];return `<article class="card lam${e?" amberr":""}">${e?`<span class="cerr" role="img" aria-label="${e} error${e===1?"":"s"}" title="${e} error${e===1?"":"s"}">${e}</span>`:""}<h3>${esc(l.titol)}</h3><p class="hint">${etq(l)} ${l.items.length} ${l.tipus==="calcul"?"càlculs":"caselles"} · pàg. ${l.p}</p><p class="vegades ${veg[l.id]?"":"cap0"}">${veg[l.id]?boles(veg[l.id]):"Encara no feta"}</p><div class="nivs">${NIV.map((n,i)=>{if(l.tipus==="calcul"&&(i===1||i===2))return"";const d=i?darrer(l,i):null;const q=!i?["",""]:d==null?["nofet","encara no fet"]:d===100?["net","fet sense errors"]:["ambko","fet amb errors"];return `<button class="niv ${q[0]}" data-l="${l.id}" data-n="${i}" title="${l.tipus==="calcul"&&i?"Problemes amb números nous cada cop":n[1]}${q[1]?` (${q[1]})`:""}">${nomNiv(l,i)}${i?`<small style="color:${col(d)}">${d==null?"–":d+"%"}</small>`:"<small>&nbsp;</small>"}</button>`}).join("")}</div>${f?`<button class="lnk" data-rep="${l.id}">Repassa ${f===1?"la casella fluixa":`les ${f} caselles fluixes`}</button>`:""}</article>`}).join("")}</div></details>`}).join("");
-  $$("[data-bl]").forEach(d=>d.ontoggle=()=>{blocOb[d.open?"add":"delete"](d.dataset.bl);try{localStorage.setItem(KB,JSON.stringify([...blocOb]))}catch(e){}});
+  ${quadreProg(g)}`+
+  blocs.map(b=>apartat(b,T.lamines.filter(l=>l.bloc===b),T.tema+"|"+b,blocs.length===1,err,veg)).join("");
+  lligaApartats();
   $("#temes").onclick=()=>{temaSel=null;try{localStorage.removeItem(KEY+"_tema")}catch(e){}vEstudi();scrollTo(0,0)};
   lligaLams();
 }
@@ -290,7 +303,7 @@ function vRun(){
   const {l,niv,fet}=run,bo=fet?[...fet.values()].filter(r=>r.ok).length:0,tot=run.buits.size;
   app.innerHTML=`<div class="cap"><button class="btn s torna" id="surt">Surt</button><div><h2>${esc(l.titol)}</h2><p class="hint">${etq(l)} Tema ${l.tema} · pàg. ${l.p} · ${vista==="alea"?`Aleatori ${ses.k} · `:""}${run.parcial?"Repàs · ":""}${nomNiv(l,niv)}</p>${l.ordre&&!run.ord?`<p class="hint ordre">↕ ${esc(l.ordre)}</p>`:""}</div></div>
   ${fet?`<div class="fb ${bo===tot?"ok":"ko"}" role="status"><b>${bo} de ${tot}</b> ${bo===tot?"Tot correcte.":"En vermell, el que has posat; a sota, la resposta bona."}</div>`:""}
-  ${l.figura?`<div class="card dib fig"><img src="${l.figura}" alt="Figura del manual amb les parts numerades" draggable="false"></div>`:""}${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}">${tauler(l)}</div>${niv===0||fet?trucs(l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${niv===0||fet?(l.nota?`<p class="nota">${esc(l.nota)}</p>`:""):l.abans?`<p class="nota">${esc(l.abans)}</p>`:""}`;
+  ${l.figura?`<div class="card dib fig"><img src="${l.figura}" alt="Figura del manual amb les parts numerades" draggable="false"></div>`:""}${l.dibuix&&(niv===0||fet)?`<div class="card dib">${l.dibuix}</div>`:""}<div class="card tauler ${l.tipus}${l.llei||l.defs?" defs":""}">${tauler(l)}</div>${niv===0||fet?trucs(l.truc)+avis("truc trampa","⚠️","Trampa",l.trampa):""}${niv===0||fet?(l.nota?`<p class="nota">${esc(l.nota)}</p>`:""):l.abans?`<p class="nota">${esc(l.abans)}</p>`:""}`;
   $("#surt").onclick=()=>pestanya(vista);
   $$("[data-bo]").forEach(b=>b.onclick=()=>daBona(b.dataset.bo));
   if(niv===3&&!fet)$$("input.esc").forEach((i,k,a)=>{i.oninput=()=>{run.val[i.dataset.s]=i.value.trim();peu(true)};i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();(a[k+1]||$("#cor")).focus()}}});

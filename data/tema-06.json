@@ -4,6 +4,136 @@
  "icones": {},
  "lamines": [
   {
+   "id": "6obj",
+   "cod": 24,
+   "bloc": "Objecte de les lleis",
+   "titol": "Objecte de les dues lleis",
+   "p": "116 · 121",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Llei 5/1994: ______ general de les accions i els serveis de prevenció i extinció d'incendis…",
+     {
+      "t": "l'ordenació",
+      "alt": [
+       "ordenació"
+      ]
+     }
+    ],
+    [
+     "=…i de ______ a Catalunya",
+     "salvaments"
+    ],
+    [
+     "=…i fixa l'estructura i el ______ del Cos de Bombers de la Generalitat",
+     "règim estatutari"
+    ],
+    [
+     "=…i regula el ______ d'aquests serveis",
+     "finançament"
+    ],
+    [
+     "=Llei 4/1997: accions destinades a protegir les persones, els béns i ______…",
+     {
+      "t": "el medi ambient",
+      "alt": [
+       "medi ambient"
+      ]
+     }
+    ],
+    [
+     "=…davant situacions de greu risc ______…",
+     "col·lectiu"
+    ],
+    [
+     "=…de catàstrofes i de ______ públiques",
+     "calamitats"
+    ]
+   ],
+   "trampes": [
+    "la privatització",
+    "laboral",
+    "els animals",
+    "transport sanitari",
+    "règim sancionador",
+    "individual",
+    "obres"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**Bombers: ordeno, fixo i financo.** Ordenació dels serveis, estatut del Cos i diners.",
+    "**Protecció civil: persones, béns i medi ambient.** En aquest ordre surt a la llei.",
+    "**Risc, catàstrofe i calamitat.** Les tres situacions que surten a la llei."
+   ],
+   "trampa": "(2003) Ja es va preguntar què és la protecció civil. El risc ha de ser col·lectiu: un accident d'una sola persona no ho és."
+  },
+  {
+   "id": "6fi7",
+   "cod": 25,
+   "bloc": "Objecte de les lleis",
+   "titol": "Les 7 finalitats de la protecció civil",
+   "p": "121-122",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Què és",
+    "Finalitat"
+   ],
+   "files": [
+    [
+     "=Anàlisi objectiva dels riscos greus i la seva localització en el territori",
+     "Previsió"
+    ],
+    [
+     "=Actuacions per disminuir els riscos i detectar-los immediatament, per mitjà de la vigilància",
+     "Prevenció"
+    ],
+    [
+     "=Definir les respostes, la coordinació, les comunicacions, el comandament i el control dels organismes que hi actuen",
+     "Planificació"
+    ],
+    [
+     "=Anul·lar les causes i pal·liar, corregir i minimitzar els efectes de les catàstrofes i les calamitats",
+     "Intervenció"
+    ],
+    [
+     "=Tornar a posar en marxa els serveis essencials i fer plans de recuperació de la normalitat",
+     {
+      "t": "Restabliment",
+      "alt": [
+       "Restabliment dels serveis essencials"
+      ]
+     }
+    ],
+    [
+     "=Que les persones dels grups d'intervenció estiguin a punt, de manera adequada",
+     "Preparació"
+    ],
+    [
+     "=Que les persones i els col·lectius que puguin resultar afectats sàpiguen què han de fer",
+     "Informació i formació"
+    ]
+   ],
+   "trampes": [
+    "Sanció",
+    "Indemnització",
+    "Rehabilitació",
+    "Investigació"
+   ],
+   "cec": 1,
+   "truc": [
+    "**Previsió analitza; prevenció disminueix.** Veig el risc i després l'abaixo.",
+    "**Preparació, els grups; informació i formació, la població.** Als que actuen i als que ho pateixen.",
+    "**Tres P, una I, una R, una P i una I.** Abans de l'emergència, les tres primeres."
+   ],
+   "trampa": "Les finalitats són 7 (article 3). «Rehabilitació» és el nom d'una de les actuacions (fitxa T6-13), no d'una finalitat."
+  },
+  {
    "id": "6nor",
    "cod": 1,
    "bloc": "Llei de Bombers (5/1994)",
@@ -1222,5 +1352,5 @@
    ]
   }
  ],
- "ucod": 23
+ "ucod": 25
 }

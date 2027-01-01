@@ -4,6 +4,60 @@
  "icones": {},
  "lamines": [
   {
+   "id": "2obj",
+   "cod": 22,
+   "bloc": "Objecte de les lleis",
+   "titol": "Objecte del TREBEP i del DL 1/1997",
+   "p": "5",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=TREBEP: establir ______ del règim estatutari dels funcionaris públics",
+     "les bases"
+    ],
+    [
+     "=TREBEP: determinar les normes aplicables al personal ______ al servei de les administracions públiques",
+     "laboral"
+    ],
+    [
+     "=DL 1/1997: establir ______ de la funció pública de la Generalitat…",
+     {
+      "t": "l'ordenació i la regulació",
+      "alt": [
+       "ordenació i regulació"
+      ]
+     }
+    ],
+    [
+     "=…en exercici de les competències fixades per ______",
+     {
+      "t": "l'Estatut",
+      "alt": [
+       "Estatut"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "els horaris",
+    "eventual",
+    "la privatització",
+    "la Constitució",
+    "el sou"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**L'Estat posa les BASES; la Generalitat hi edifica a sobre.** TREBEP, les bases; DL 1/1997, l'ordenació i la regulació.",
+    "**El TREBEP té dos objectes.** Un per als funcionaris i un altre per als laborals."
+   ],
+   "trampa": "Al TREBEP, els funcionaris hi tenen «les bases del règim estatutari»; els laborals, només «les normes aplicables»."
+  },
+  {
    "id": "2nor",
    "cod": 1,
    "bloc": "Normes i personal",
@@ -1299,5 +1353,5 @@
    "trampa": "L'expedient dura com a màxim 6 mesos. Per separar del servei cal l'informe de la Comissió Tècnica de la Funció Pública."
   }
  ],
- "ucod": 21
+ "ucod": 22
 }

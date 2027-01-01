@@ -4,6 +4,100 @@
  "icones": {},
  "lamines": [
   {
+   "id": "5obj",
+   "cod": 6,
+   "bloc": "Objecte de la llei",
+   "titol": "Objecte i objectius de la Llei 1/1998",
+   "p": "1",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Objecte: desenvolupar ______ de l'Estatut d'autonomia…",
+     {
+      "t": "l'article 3",
+      "alt": [
+       "article 3"
+      ]
+     }
+    ],
+    [
+     "=…per tal ______, fomentar i normalitzar l'ús de la llengua catalana en tots els àmbits…",
+     {
+      "t": "d'emparar",
+      "alt": [
+       "emparar"
+      ]
+     }
+    ],
+    [
+     "=…i l'ús de l'aranès a ______…",
+     {
+      "t": "la Vall d'Aran",
+      "alt": [
+       "Vall d'Aran"
+      ]
+     }
+    ],
+    [
+     "=…i garantir l'ús ______ del català i del castellà",
+     "normal i oficial"
+    ],
+    [
+     "=Objectiu: donar ______ a l'ús oficial del català i del castellà…",
+     "efectivitat"
+    ],
+    [
+     "=…sense cap ______ per als ciutadans i ciutadanes",
+     "discriminació"
+    ],
+    [
+     "=Objectiu: normalitzar l'ús del català en l'Administració, ______, els mitjans, les indústries culturals i el món socioeconòmic",
+     {
+      "t": "l'ensenyament",
+      "alt": [
+       "ensenyament"
+      ]
+     }
+    ],
+    [
+     "=Objectiu: assegurar l'extensió del ______ del català a tots els ciutadans",
+     "coneixement"
+    ],
+    [
+     "=Objectiu: assolir ______ en els drets i els deures lingüístics",
+     {
+      "t": "la igualtat",
+      "alt": [
+       "igualtat"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "l'article 6",
+    "d'imposar",
+    "tot Lleida",
+    "preferent",
+    "preu",
+    "multa",
+    "l'esport",
+    "cost"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**EFN: Emparar, Fomentar i Normalitzar.** El protegeixo, l'empenyo i el faig habitual.",
+    "**Català i castellà, «normal i oficial»; aranès, a la Vall d'Aran.**",
+    "**Cinc mons per normalitzar.** Administració, escola, mitjans, cultura i empresa."
+   ],
+   "trampa": "Per al català i el castellà, l'ús és «normal i oficial». «Preferent» no surt a l'objecte.",
+   "nota": "El temari hi posa «emprar», però la llei diu «emparar», que vol dir protegir."
+  },
+  {
    "id": "5ll",
    "cod": 1,
    "bloc": "Principis",
@@ -307,5 +401,5 @@
    "trampa": "No triar no és el mateix que no posar-se d'acord."
   }
  ],
- "ucod": 5
+ "ucod": 6
 }

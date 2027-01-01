@@ -293,7 +293,12 @@
     ],
     [
      "=Capacitisme",
-     "Persones amb diversitat funcional"
+     {
+      "t": "Persones amb discapacitat",
+      "alt": [
+       "Discapacitat"
+      ]
+     }
     ],
     [
      "=Edatisme",
@@ -321,7 +326,20 @@
     "**Áporos, pobre; xenos, estranger.** Són grecs.",
     "**Edatisme, edat; capacitisme, capacitat; antisemitisme, jueus.** Els tres que acaben en -isme.",
     "**Romafòbia, roma, no Roma.** Els «roma» són el poble gitano."
-   ]
+   ],
+   "idf": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    20,
+    6,
+    7,
+    8,
+    9
+   ],
+   "nota": "Capacitisme: des del 10 de novembre de 2026 la llei diu «persones amb discapacitat» (Llei 15/2026). El temari encara diu «amb diversitat funcional»."
   },
   {
    "id": "4def",
@@ -390,6 +408,1213 @@
     "**Mercat, cobro; cura, no cobro.**",
     "**Coeducació, educar junts i igual de debò.**"
    ]
+  },
+  {
+   "id": "4o19",
+   "cod": 9,
+   "bloc": "Llei 19/2020: objecte i definicions",
+   "titol": "Objecte i finalitat",
+   "p": "4",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Objecte: garantir el dret a la ______ i a la no-discriminació…",
+     "igualtat de tracte"
+    ],
+    [
+     "=…i erradicar qualsevol actuació que pugui atemptar contra la ______ de les persones…",
+     "dignitat"
+    ],
+    [
+     "=…i contra el lliure ______ i la lliure expressió…",
+     "desenvolupament"
+    ],
+    [
+     "=…de la pròpia personalitat i de les ______ personals",
+     "capacitats"
+    ],
+    [
+     "=Regula els drets i les obligacions de les persones ______, públiques i privades",
+     "físiques i jurídiques"
+    ],
+    [
+     "=Les mesures dels poders públics han de prevenir, eliminar i ______ tota forma de discriminació",
+     "corregir"
+    ],
+    [
+     "=Finalitat: ______ qualsevol de les formes de discriminació",
+     "evitar"
+    ]
+   ],
+   "trampes": [
+    "compensar",
+    "sancionar",
+    "reduir",
+    "propietat",
+    "igualtat de sou",
+    "només jurídiques",
+    "quotes de gènere"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**Objecte, GARANTIR; finalitat, EVITAR.** Garanteixo el dret per evitar la discriminació.",
+    "**Dignitat, desenvolupament i expressió.** El que protegeix: com em tracten, com creixo i com em mostro.",
+    "**Prevenir, eliminar i corregir.** Abans, durant i després. A les accions positives, l'última és «compensar»."
+   ],
+   "trampa": "(81/24) Es preguntava l'objecte. Les opcions falses parlaven de quotes, proves físiques i experiència prèvia."
+  },
+  {
+   "id": "4d1",
+   "cod": 10,
+   "bloc": "Llei 19/2020: objecte i definicions",
+   "titol": "Rebutjos: quina paraula és?",
+   "p": "19-21",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "Paraula"
+   ],
+   "files": [
+    [
+     "=Hostilitat o prejudici cap als jueus com a grup religiós o ètnic",
+     "Antisemitisme"
+    ],
+    [
+     "=Rebuig, menyspreu o odi envers les persones pobres, sense sostre o sense llar",
+     "Aporofòbia"
+    ],
+    [
+     "=Aversió o discriminació contra les persones bisexuals",
+     "Bifòbia"
+    ],
+    [
+     "=Aversió o discriminació contra les persones amb discapacitat",
+     "Capacitisme"
+    ],
+    [
+     "=Estereotipació i discriminació contra persones o grups sobre la base de l'edat",
+     "Edatisme"
+    ],
+    [
+     "=Aversió o discriminació contra les persones homosexuals",
+     "Homofòbia"
+    ],
+    [
+     "=Forma específica de racisme, social i institucional, envers el poble gitano",
+     {
+      "t": "Romafòbia o antigitanisme",
+      "alt": [
+       "Romafòbia",
+       "Antigitanisme"
+      ]
+     }
+    ],
+    [
+     "=Aversió o discriminació contra les persones transsexuals",
+     "Transfòbia"
+    ],
+    [
+     "=Odi, hostilitat o rebuig cap a persones d'origen estranger o percebudes com a estrangeres",
+     "Xenofòbia"
+    ],
+    [
+     "=Distinció, exclusió, restricció o preferència per raó de raça, color de pell, llinatge o origen nacional o ètnic",
+     "Racisme"
+    ]
+   ],
+   "trampes": [
+    "Islamofòbia",
+    "Misogínia",
+    "Estigmatització",
+    "Sexisme"
+   ],
+   "cec": 1,
+   "truc": [
+    "**Áporos, sense recursos; xenos, de fora.** Aporofòbia, pobres; xenofòbia, estrangers.",
+    "**Bi, homo i trans: la mateixa frase.** «Aversió o discriminació contra les persones…» i el nom diu quines. El capacitisme també comença així.",
+    "**Racisme, raça; xenofòbia, procedència.** I la romafòbia és un racisme concret: contra el poble gitano.",
+    "**Edatisme comença per EDAT.**"
+   ],
+   "trampa": "(81/23) Van posar la definició d'aporofòbia com a resposta falsa d'«accions positives».",
+   "nota": "Capacitisme: la Llei 15/2026 ho va canviar, i des del 10 de novembre de 2026 la llei diu «persones amb discapacitat». El temari encara diu «amb diversitat funcional»."
+  },
+  {
+   "id": "4d2",
+   "cod": 11,
+   "bloc": "Llei 19/2020: objecte i definicions",
+   "titol": "Discriminacions: quina és?",
+   "p": "19-20",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "Paraula"
+   ],
+   "files": [
+    [
+     "=Una persona és tractada d'una manera menys favorable que una altra en una situació anàloga, per algun dels motius de l'article 1",
+     {
+      "t": "Discriminació directa",
+      "alt": [
+       "Directa"
+      ]
+     }
+    ],
+    [
+     "=Una disposició, un criteri o una pràctica pretesament neutres poden causar un perjudici major a una persona",
+     {
+      "t": "Discriminació indirecta",
+      "alt": [
+       "Indirecta"
+      ]
+     }
+    ],
+    [
+     "=Una persona pateix una forma agreujada i específica per la interacció de diversos motius",
+     {
+      "t": "Discriminació múltiple",
+      "alt": [
+       "Múltiple"
+      ]
+     }
+    ],
+    [
+     "=Una persona la pateix a conseqüència de la seva relació amb una altra persona o un grup",
+     {
+      "t": "Discriminació per associació",
+      "alt": [
+       "Per associació",
+       "Associació"
+      ]
+     }
+    ],
+    [
+     "=Una persona la pateix perquè li han atribuït una característica que no té",
+     {
+      "t": "Discriminació per error",
+      "alt": [
+       "Per error",
+       "Error"
+      ]
+     }
+    ],
+    [
+     "=Procés pel qual un grup amb poder defineix el que és normal i en deixa fora altres conductes",
+     {
+      "t": "Discriminació per estigmatització",
+      "alt": [
+       "Per estigmatització"
+      ]
+     }
+    ],
+    [
+     "=Maltractament contra persones o grups pel fet de defensar persones o grups discriminats",
+     {
+      "t": "Discriminació de segon ordre",
+      "alt": [
+       "De segon ordre",
+       "Segon ordre"
+      ]
+     }
+    ],
+    [
+     "=Una persona és, ha estat o pot ser tractada, per raó de sexe o de la seva condició biològica, d'una manera menys favorable",
+     {
+      "t": "Discriminació per raó de gènere",
+      "alt": [
+       "Per raó de gènere"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Estigmatització",
+    "Represàlia discriminatòria",
+    "Victimització secundària",
+    "Discriminació positiva"
+   ],
+   "cec": 1,
+   "truc": [
+    "**Directa, es veu; indirecta, sembla neutra.** «Pretesament neutres» només surt a la indirecta.",
+    "**Associació, per qui m'acompanya; error, per qui es pensen que soc.**",
+    "**Segon ordre, el defensor.** Rep per defensar un altre.",
+    "**Procés o atribució?** La discriminació per estigmatització és un procés d'un grup amb poder; l'estigmatització sola és posar qualitats negatives."
+   ],
+   "trampa": "Hi ha dues paraules molt semblants: «estigmatització» i «discriminació per estigmatització».",
+   "nota": "El temari escurça algunes definicions. Aquí hi ha el que diu la llei, perquè l'examen copia la llei."
+  },
+  {
+   "id": "4d3",
+   "cod": 12,
+   "bloc": "Llei 19/2020: objecte i definicions",
+   "titol": "Mesures i conceptes: quina paraula és?",
+   "p": "19-21",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "Paraula"
+   ],
+   "files": [
+    [
+     "=Diferències de tracte orientades a prevenir, eliminar i, si escau, compensar qualsevol forma de discriminació en la seva dimensió col·lectiva o social",
+     {
+      "t": "Accions positives",
+      "alt": [
+       "Acció positiva"
+      ]
+     }
+    ],
+    [
+     "=Modificacions i adaptacions necessàries i adequades, sense cap càrrega desproporcionada o indeguda, per a les persones amb discapacitat",
+     {
+      "t": "Ajustos raonables",
+      "alt": [
+       "Ajust raonable"
+      ]
+     }
+    ],
+    [
+     "=Acció educativa que potencia la igualtat real d'oportunitats i l'eliminació de qualsevol mena de discriminació",
+     "Coeducació"
+    ],
+    [
+     "=Qualsevol distinció, exclusió, restricció o preferència que tingui per objecte o per resultat anul·lar o menyscabar drets",
+     "Discriminació"
+    ],
+    [
+     "=Atribució de qualitats negatives i despectives sobre un grup o col·lectiu, que és tractat amb prejudicis",
+     "Estigmatització"
+    ],
+    [
+     "=Qualsevol de les situacions en què una persona es pot trobar a Catalunya: immigrada, regular o irregular, o empadronada",
+     "Situació administrativa"
+    ]
+   ],
+   "trampes": [
+    "Representació paritària",
+    "Discriminació per estigmatització",
+    "Victimització secundària",
+    "Racisme"
+   ],
+   "cec": 1,
+   "truc": [
+    "**Acció positiva, l'escaló; ajust raonable, la rampa.** L'escaló és per a un col·lectiu; la rampa, per a una persona amb discapacitat.",
+    "**Càrrega desproporcionada, ajust raonable.** Si surt la paraula «càrrega», ja la tens.",
+    "**DERP: Distinció, Exclusió, Restricció i Preferència.** Les quatre formes de discriminar.",
+    "**Administrativa, papers.** Residència, treball i padró."
+   ],
+   "trampa": "(81/23 i 81/25) Accions positives ha sortit dues vegades. El 81/25 hi van posar els ajustos raonables com a trampa.",
+   "nota": "El temari escurça algunes definicions. Aquí hi ha el que diu la llei, perquè l'examen copia la llei."
+  },
+  {
+   "id": "4d4",
+   "cod": 13,
+   "bloc": "Llei 19/2020: objecte i definicions",
+   "titol": "Abusos i violències: quina paraula és?",
+   "p": "19-21",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "Paraula"
+   ],
+   "files": [
+    [
+     "=Comportament que té per objectiu atemptar contra la dignitat d'una persona i crear-li un entorn intimidatori, hostil o ofensiu",
+     "Assetjament discriminatori"
+    ],
+    [
+     "=Tota conducta que promogui, propagui, inciti o justifiqui la intolerància, la discriminació i la violència cap a persones o grups",
+     {
+      "t": "Conducta o discurs d'odi",
+      "alt": [
+       "Discurs d'odi",
+       "Conducta d'odi"
+      ]
+     }
+    ],
+    [
+     "=Agressions que pateixen les persones per raó de gènere i del teixit normatiu, de rols i de patrons de relació que se'n deriven",
+     {
+      "t": "Feminicidis i violències masclistes",
+      "alt": [
+       "Violències masclistes",
+       "Feminicidis"
+      ]
+     }
+    ],
+    [
+     "=Instrucció o conducta similar d'una autoritat, un òrgan o un superior jeràrquic que impliqui una discriminació",
+     {
+      "t": "Ordre de discriminar",
+      "alt": [
+       "Ordre, inducció, instrucció o recomanació de discriminar"
+      ]
+     }
+    ],
+    [
+     "=Tracte advers de l'Administració contra qui ha presentat una queixa, reclamació, denúncia, demanda o recurs",
+     {
+      "t": "Represàlia discriminatòria",
+      "alt": [
+       "Represàlia"
+      ]
+     }
+    ],
+    [
+     "=Maltractament addicional per culpa dels dèficits, les duplicitats o les fragmentacions de les intervencions dels organismes responsables",
+     "Victimització secundària"
+    ]
+   ],
+   "trampes": [
+    "Discriminació de segon ordre",
+    "Assetjament sexual",
+    "Estigmatització",
+    "Discriminació indirecta"
+   ],
+   "cec": 1,
+   "truc": [
+    "**Queixa, represàlia.** Et castiguen per haver-te queixat.",
+    "**Secundària, la segona ferida.** La primera la fa l'agressor; la segona, qui t'havia d'ajudar.",
+    "**Entorn hostil, assetjament.** Si surt la paraula «entorn», és això.",
+    "**Ordre, de dalt a baix.** Autoritat, òrgan o superior jeràrquic."
+   ],
+   "trampa": "Represàlia: et passa a tu per denunciar. Segon ordre: et passa per defensar un altre.",
+   "nota": "El temari escurça algunes definicions. Aquí hi ha el que diu la llei, perquè l'examen copia la llei."
+  },
+  {
+   "id": "4c1",
+   "cod": 14,
+   "bloc": "Llei 19/2020: objecte i definicions",
+   "titol": "Completa: mesures i conceptes",
+   "p": "19-21",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Accions positives: prevenir, eliminar i, si escau, ______ qualsevol forma de discriminació…",
+     "compensar"
+    ],
+    [
+     "=…en la seva dimensió ______…",
+     "col·lectiva o social"
+    ],
+    [
+     "=…i s'apliquen ______ les situacions de discriminació que les justifiquen",
+     "mentre subsisteixin"
+    ],
+    [
+     "=Ajustos raonables: no han d'imposar cap càrrega ______",
+     "desproporcionada o indeguda"
+    ],
+    [
+     "=Coeducació: potencia la igualtat real ______",
+     {
+      "t": "d'oportunitats",
+      "alt": [
+       "oportunitats"
+      ]
+     }
+    ],
+    [
+     "=Discriminació: qualsevol distinció, exclusió, restricció o ______",
+     "preferència"
+    ],
+    [
+     "=Discriminació: té per objecte o per resultat anul·lar o ______ drets",
+     "menyscabar"
+    ],
+    [
+     "=Estigmatització: atribució de qualitats ______ sobre un grup",
+     "negatives i despectives"
+    ],
+    [
+     "=Discurs d'odi: conducta que promogui, propagui, inciti o ______ la intolerància",
+     "justifiqui"
+    ]
+   ],
+   "trampes": [
+    "corregir",
+    "individual",
+    "durant quatre anys",
+    "econòmica",
+    "opinió",
+    "positives",
+    "critiqui"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**Mentre subsisteixin: l'escaló es treu quan tothom hi arriba.** No tenen una durada fixa.",
+    "**Compensar i corregir.** Compensar va amb les accions positives; corregir, amb l'objecte de la llei.",
+    "**Col·lectiva o social.** L'acció positiva ajuda un grup, no una persona sola."
+   ],
+   "trampa": "(81/23 i 81/25) «En la seva dimensió col·lectiva o social» surt a l'examen, però el temari se ho salta.",
+   "nota": "El temari escurça algunes definicions. Aquí hi ha el que diu la llei, perquè l'examen copia la llei."
+  },
+  {
+   "id": "4c2",
+   "cod": 15,
+   "bloc": "Llei 19/2020: objecte i definicions",
+   "titol": "Completa: discriminacions i abusos",
+   "p": "19-21",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Directa: tracte menys favorable que a una altra persona en una situació ______",
+     "anàloga"
+    ],
+    [
+     "=Indirecta: disposició, criteri o pràctica pretesament ______…",
+     {
+      "t": "neutres",
+      "alt": [
+       "neutra",
+       "neutre"
+      ]
+     }
+    ],
+    [
+     "=…que poden causar un perjudici ______ a una persona",
+     {
+      "t": "major",
+      "alt": [
+       "més gran"
+      ]
+     }
+    ],
+    [
+     "=Múltiple: una forma ______ de discriminació",
+     "agreujada i específica"
+    ],
+    [
+     "=Per associació: a conseqüència de la seva ______ amb una persona o un grup",
+     "relació"
+    ],
+    [
+     "=Per error: li han atribuït ______ alguna característica, circumstància o condició",
+     "erròniament"
+    ],
+    [
+     "=Per estigmatització: un grup amb ______ defineix el que és normal",
+     "poder"
+    ],
+    [
+     "=De segon ordre: maltractament pel fet de ______ persones o grups discriminats",
+     "defensar"
+    ],
+    [
+     "=Represàlia: tracte advers de ______ contra qui s'ha queixat",
+     {
+      "t": "l'Administració",
+      "alt": [
+       "Administració"
+      ]
+     }
+    ],
+    [
+     "=Victimització secundària: per dèficits, duplicitats o ______ de les intervencions",
+     "fragmentacions"
+    ],
+    [
+     "=Ordre de discriminar: d'una autoritat, un òrgan o un ______",
+     "superior jeràrquic"
+    ]
+   ],
+   "trampes": [
+    "injustes",
+    "menor",
+    "idèntica",
+    "atacar",
+    "l'empresa",
+    "retards",
+    "company de feina",
+    "diners"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**Anàloga vol dir semblant, no idèntica.**",
+    "**Represàlia, l'Administració.** La llei només hi posa l'Administració, no l'empresa.",
+    "**DDF: Dèficits, Duplicitats i Fragmentacions.** El que falla quan et tornen a fer patir: falta ajuda, te la demanen dues vegades o va a trossos."
+   ],
+   "nota": "El temari escurça algunes definicions. Aquí hi ha el que diu la llei, perquè l'examen copia la llei."
+  },
+  {
+   "id": "4t19",
+   "cod": 16,
+   "bloc": "Llei 19/2020: objecte i definicions",
+   "titol": "Definició o trampa?",
+   "p": "19-21",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "És correcta?",
+    "Què hi falla"
+   ],
+   "files": [
+    [
+     "=Aporofòbia: rebuig, menyspreu o odi envers les persones pobres, sense sostre o sense llar",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Edatisme: estereotipació i discriminació contra persones o grups sobre la base de l'edat",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Discriminació de segon ordre: maltractament contra persones o grups pel fet de defensar persones o grups discriminats",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Accions positives: modificacions i adaptacions necessàries i adequades per garantir el gaudi dels drets",
+     "No",
+     {
+      "t": "Això són els ajustos raonables",
+      "alt": [
+       "Ajustos raonables"
+      ]
+     }
+    ],
+    [
+     "=Accions positives: diferències de tracte orientades al rebuig, el menyspreu o l'odi",
+     "No",
+     {
+      "t": "Això és l'aporofòbia",
+      "alt": [
+       "Aporofòbia"
+      ]
+     }
+    ],
+    [
+     "=Accions positives: diferències de tracte que s'han d'aplicar de manera permanent",
+     "No",
+     {
+      "t": "Només mentre duri la discriminació",
+      "alt": [
+       "Mentre subsisteixi la discriminació",
+       "Mentre duri la discriminació"
+      ]
+     }
+    ],
+    [
+     "=Discriminació directa: un criteri pretesament neutre causa un perjudici major a una persona",
+     "No",
+     {
+      "t": "Això és la indirecta",
+      "alt": [
+       "Indirecta",
+       "Discriminació indirecta"
+      ]
+     }
+    ],
+    [
+     "=Discriminació per associació: li han atribuït erròniament una característica",
+     "No",
+     {
+      "t": "Això és per error",
+      "alt": [
+       "Per error",
+       "Discriminació per error"
+      ]
+     }
+    ],
+    [
+     "=Xenofòbia: hostilitat o prejudici cap als jueus com a grup religiós o ètnic",
+     "No",
+     {
+      "t": "Això és l'antisemitisme",
+      "alt": [
+       "Antisemitisme"
+      ]
+     }
+    ],
+    [
+     "=Represàlia discriminatòria: maltractament addicional pels dèficits dels organismes responsables",
+     "No",
+     {
+      "t": "Això és la victimització secundària",
+      "alt": [
+       "Victimització secundària"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Això és la coeducació",
+    "Només val per a menors"
+   ],
+   "ks": [
+    1,
+    1,
+    1,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "ordre": "Primer les correctes i després les trampes",
+   "cec": 1,
+   "abans": "Algunes definicions tenen una paraula canviada o són d'una altra paraula.",
+   "truc": [
+    "**Llegeix la definició tapant el nom.** Digues quina paraula és i després mira si coincideix.",
+    "**Trampa preferida: la definició d'una veïna.** Està ben escrita, però és d'una altra paraula de la mateixa llei."
+   ],
+   "trampa": "(81/23 i 81/25) Les dues primeres trampes d'accions positives són calcades de l'examen."
+  },
+  {
+   "id": "4o17",
+   "cod": 17,
+   "bloc": "Llei 17/2015: objecte i definicions",
+   "titol": "Objecte i primeres finalitats",
+   "p": "3-4 (17/2015)",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Objecte: establir i regular els ______…",
+     {
+      "t": "mecanismes i recursos",
+      "alt": [
+       "mecanismes i els recursos"
+      ]
+     }
+    ],
+    [
+     "=…per a fer efectiu el dret a la igualtat i a la no-discriminació per raó de ______…",
+     "sexe"
+    ],
+    [
+     "=…en tots els àmbits, ______ de la vida",
+     "etapes i circumstàncies"
+    ],
+    [
+     "=Finalitat 1: eliminar les discriminacions, les desigualtats i la ______",
+     "invisibilitat"
+    ],
+    [
+     "=Finalitat 2: reconèixer el paper dels treballs familiar, domèstic i de ______",
+     {
+      "t": "cura de persones",
+      "alt": [
+       "cura"
+      ]
+     }
+    ],
+    [
+     "=Finalitat 3: afavorir una distribució ______ entre dones i homes del treball",
+     "corresponsable"
+    ],
+    [
+     "=Finalitat 4: que les dones aportin tot el seu potencial al progrés i a la ______ social i econòmica",
+     "transformació"
+    ]
+   ],
+   "trampes": [
+    "edat",
+    "només en l'àmbit laboral",
+    "sancions i multes",
+    "obligatòria",
+    "neteja",
+    "violència",
+    "pau"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**Mecanismes i recursos.** La màquina i la gasolina per fer funcionar el dret.",
+    "**Àmbits, etapes i circumstàncies.** On, quan i com: sempre.",
+    "**Invisibilitat és la que s'oblida.** Discriminació i desigualtat surten soles; la tercera, no es veu."
+   ],
+   "trampa": "(81/23) Es preguntava l'objecte. Les trampes el limitaven a «l'àmbit laboral» o a «la salut»: són tots els àmbits."
+  },
+  {
+   "id": "4f17",
+   "cod": 18,
+   "bloc": "Llei 17/2015: objecte i definicions",
+   "titol": "Les altres finalitats",
+   "p": "3-4 (17/2015)",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Abordar, prevenir i erradicar tota mena de ______ contra dones i infants",
+     "violència masclista"
+    ],
+    [
+     "=Reconèixer el dret de les dones al propi ______",
+     "cos"
+    ],
+    [
+     "=Reparar el dèficit històric en la redistribució de la ______",
+     "riquesa"
+    ],
+    [
+     "=Combatre la feminització de la ______",
+     "pobresa"
+    ],
+    [
+     "=Potenciar un model de relacions que erradiqui el domini i l'explotació de ______",
+     "gènere"
+    ],
+    [
+     "=Donar suport a les ______, instrument eficaç per corregir desigualtats",
+     "famílies"
+    ],
+    [
+     "=Regular un sistema de ______ amb una distribució equitativa de les responsabilitats envers els fills",
+     "permisos parentals"
+    ]
+   ],
+   "trampes": [
+    "empreses",
+    "assetjament laboral",
+    "feina",
+    "classe social",
+    "beques",
+    "negoci"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**Riquesa i pobresa, la mateixa finalitat.** Es reparteix la riquesa per combatre la pobresa.",
+    "**Famílies i permisos parentals tanquen la llista.** Són les finalitats 10 i 11.",
+    "**Són 11 finalitats.** La cinquena és la llarga: el que han de garantir les polítiques públiques."
+   ]
+  },
+  {
+   "id": "4p17",
+   "cod": 19,
+   "bloc": "Llei 17/2015: objecte i definicions",
+   "titol": "Què han de garantir les polítiques públiques",
+   "p": "3-4 (17/2015)",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Que remoguin els ______ imposats per raó de sexe",
+     "obstacles"
+    ],
+    [
+     "=Que contribueixin a erradicar els ______ culturals",
+     "estereotips"
+    ],
+    [
+     "=Que assegurin l'exercici efectiu de la plena ______",
+     "ciutadania"
+    ],
+    [
+     "=Que dones i homes participin en condicions ______ en la vida familiar, política i social",
+     {
+      "t": "d'igualtat efectiva",
+      "alt": [
+       "d'igualtat",
+       "igualtat"
+      ]
+     }
+    ],
+    [
+     "=Que afirmin l'autonomia i la ______ de les dones",
+     "llibertat"
+    ],
+    [
+     "=Que eliminin la discriminació i promoguin ______ de les dones",
+     {
+      "t": "l'apoderament",
+      "alt": [
+       "apoderament"
+      ]
+     }
+    ],
+    [
+     "=Que integrin la ______ en tots els àmbits",
+     "perspectiva de gènere"
+    ]
+   ],
+   "trampes": [
+    "impostos",
+    "festes",
+    "de mèrit",
+    "l'ocupació temporal",
+    "paritat numèrica",
+    "nacionalitat"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**Primer trec, després poso.** Trec obstacles i estereotips; poso ciutadania, igualtat, llibertat, apoderament i perspectiva.",
+    "**Autonomia i llibertat, juntes.** Qui és autònom decideix; qui és lliure, ho pot fer."
+   ],
+   "trampa": "Totes set són dins de la finalitat número 5 de la llei."
+  },
+  {
+   "id": "4e1",
+   "cod": 20,
+   "bloc": "Llei 17/2015: objecte i definicions",
+   "titol": "Igualtat i treball: quina paraula és?",
+   "p": "17 (17/2015)",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "Paraula"
+   ],
+   "files": [
+    [
+     "=Institucions, òrgans estatutaris, administracions públiques de Catalunya i els organismes i les entitats que en depenen",
+     "Poders públics"
+    ],
+    [
+     "=Conjunt d'activitats remunerades que produeixen béns i serveis",
+     "Treball de mercat"
+    ],
+    [
+     "=Conjunt d'activitats no remunerades d'atenció i cura dels membres de la família",
+     {
+      "t": "Treball domèstic i de cura de persones",
+      "alt": [
+       "Treball domèstic i de cura",
+       "Treball domèstic"
+      ]
+     }
+    ],
+    [
+     "=Acció educadora que valora indistintament l'experiència, les aptituds i l'aportació de dones i homes, sense estereotips sexistes",
+     "Coeducació"
+    ],
+    [
+     "=Presa en consideració de les diferències entre dones i homes per a l'anàlisi, la planificació, el disseny i l'execució de polítiques",
+     "Perspectiva de gènere"
+    ],
+    [
+     "=Distribució justa dels drets, beneficis, obligacions, oportunitats i recursos, amb respecte de la diferència entre dones i homes",
+     "Equitat de gènere"
+    ],
+    [
+     "=Condició de ser iguals homes i dones en les possibilitats de desenvolupament personal i de presa de decisions",
+     "Igualtat de gènere"
+    ],
+    [
+     "=Situació que garanteix la presència de les dones en una proporció adequada en cada circumstància",
+     "Representació equilibrada"
+    ],
+    [
+     "=Situació en què cap sexe no supera el 60% ni és inferior al 40%",
+     "Representació paritària"
+    ]
+   ],
+   "trampes": [
+    "Transversalitat",
+    "Accions positives",
+    "Corresponsabilitat",
+    "Apoderament"
+   ],
+   "cec": 1,
+   "truc": [
+    "**EQUItat reparteix; igualtat permet.** Equitat, distribució justa; igualtat, les mateixes possibilitats.",
+    "**Paritària, percentatges; equilibrada, proporció adequada.** Si veus números, és la paritària.",
+    "**Mercat, cobro; cura, no cobro.**",
+    "**Perspectiva, les ulleres.** Miro cada política i veig com afecta les dones."
+   ],
+   "trampa": "(81/24) Es preguntava l'equitat de gènere: és la «distribució justa»."
+  },
+  {
+   "id": "4e2",
+   "cod": 21,
+   "bloc": "Llei 17/2015: objecte i definicions",
+   "titol": "Discriminació i assetjament: quina paraula és?",
+   "p": "17-18 (17/2015)",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "Paraula"
+   ],
+   "files": [
+    [
+     "=Imatges simplificades que atribueixen uns rols fixats sobre els comportaments pretesament «correctes» o «normals»",
+     "Estereotips de gènere"
+    ],
+    [
+     "=Una persona és, ha estat o pot ser tractada, per raó de sexe, d'una manera menys favorable que una altra en una situació anàloga",
+     {
+      "t": "Discriminació directa",
+      "alt": [
+       "Directa"
+      ]
+     }
+    ],
+    [
+     "=Situació creada per una disposició, un criteri, una interpretació o una pràctica pretesament neutres que perjudiquen més un dels sexes",
+     {
+      "t": "Discriminació indirecta",
+      "alt": [
+       "Indirecta"
+      ]
+     }
+    ],
+    [
+     "=Una dona, pel fet de pertànyer a altres grups que també solen ser discriminats, pateix formes agreujades i específiques",
+     {
+      "t": "Discriminació múltiple",
+      "alt": [
+       "Múltiple"
+      ]
+     }
+    ],
+    [
+     "=Qualsevol instrucció que impliqui una discriminació, directa o indirecta, per raó de sexe",
+     "Ordre de discriminar"
+    ],
+    [
+     "=Comportament que, per motiu del sexe d'una persona, atempta contra la seva dignitat o la seva integritat física o psíquica",
+     "Assetjament per raó de sexe"
+    ],
+    [
+     "=Comportament verbal, no verbal o físic, de naturalesa sexual, que atempta contra la dignitat d'una persona",
+     "Assetjament sexual"
+    ]
+   ],
+   "trampes": [
+    "Discriminació per error",
+    "Assetjament discriminatori",
+    "Represàlia",
+    "Rols de gènere"
+   ],
+   "cec": 1,
+   "truc": [
+    "**Naturalesa sexual, sexual; pel fet de ser dona o home, per raó de sexe.** Són dos assetjaments diferents.",
+    "**Imatges, estereotips.** Un estereotip és una foto fixa de com «ha de ser» algú.",
+    "**Múltiple, en aquesta llei, sempre parla d'una dona.** A la 19/2020 parla d'una persona."
+   ],
+   "trampa": "La indirecta deixa de ser-ho si es pot justificar amb criteris objectius, sense relació amb el gènere."
+  },
+  {
+   "id": "4ce",
+   "cod": 22,
+   "bloc": "Llei 17/2015: objecte i definicions",
+   "titol": "Completa les definicions",
+   "p": "17-18 (17/2015)",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Perspectiva de gènere: té en compte com les diverses actuacions afecten ______",
+     {
+      "t": "les dones",
+      "alt": [
+       "dones"
+      ]
+     }
+    ],
+    [
+     "=Equitat de gènere: distribució ______ dels drets, beneficis, obligacions, oportunitats i recursos",
+     "justa"
+    ],
+    [
+     "=Equitat de gènere: amb respecte de la ______ entre dones i homes en la societat",
+     "diferència"
+    ],
+    [
+     "=Igualtat de gènere: sense les limitacions imposades pels ______ tradicionals",
+     "rols de gènere"
+    ],
+    [
+     "=Representació equilibrada: presència de les dones en una proporció ______",
+     "adequada"
+    ],
+    [
+     "=Representació paritària: cap sexe no supera el ______…",
+     "60%"
+    ],
+    [
+     "=…ni és inferior al ______…",
+     "40%"
+    ],
+    [
+     "=…i ha de tendir a assolir el ______ de cada sexe",
+     "50%"
+    ],
+    [
+     "=Estereotips: imatges ______ que atribueixen uns rols fixats",
+     "simplificades"
+    ],
+    [
+     "=Assetjament sexual: amb el propòsit o ______ d'atemptar contra la dignitat",
+     {
+      "t": "l'efecte",
+      "alt": [
+       "efecte"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "70%",
+    "30%",
+    "igual",
+    "majoritària",
+    "distància",
+    "científiques",
+    "les empreses",
+    "horaris"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**60, 40 i 50.** Màxim 60, mínim 40 i l'objectiu al mig.",
+    "**Equilibrada no té número.** Només diu «adequada en cada circumstància».",
+    "**Equitat respecta la diferència.** No diu que tothom rebi el mateix: diu que el repartiment sigui just."
+   ],
+   "trampa": "L'assetjament sexual val amb el propòsit o amb l'efecte: no cal que hi hagi intenció."
+  },
+  {
+   "id": "4t17",
+   "cod": 23,
+   "bloc": "Llei 17/2015: objecte i definicions",
+   "titol": "Definició o trampa?",
+   "p": "17-18 (17/2015)",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "És correcta?",
+    "Què hi falla"
+   ],
+   "files": [
+    [
+     "=Treball de mercat: activitats remunerades que produeixen béns i serveis en el mercat laboral",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Estereotips de gènere: imatges simplificades que atribueixen uns rols fixats segons el sexe",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Ordre de discriminar: qualsevol instrucció que impliqui la discriminació, directa o indirecta, per raó de sexe",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Equitat de gènere: condició de ser iguals homes i dones en les possibilitats de desenvolupament personal",
+     "No",
+     {
+      "t": "Això és la igualtat de gènere",
+      "alt": [
+       "Igualtat de gènere"
+      ]
+     }
+    ],
+    [
+     "=Igualtat de gènere: distribució justa dels drets, beneficis, obligacions, oportunitats i recursos",
+     "No",
+     {
+      "t": "Això és l'equitat de gènere",
+      "alt": [
+       "Equitat de gènere"
+      ]
+     }
+    ],
+    [
+     "=Representació paritària: la meitat exacta de dones i la meitat exacta d'homes",
+     "No",
+     {
+      "t": "Cada sexe, entre el 40% i el 60%",
+      "alt": [
+       "Entre el 40% i el 60%"
+      ]
+     }
+    ],
+    [
+     "=Representació equilibrada: cap sexe no supera el 60% ni és inferior al 40%",
+     "No",
+     {
+      "t": "Això és la paritària",
+      "alt": [
+       "Paritària",
+       "Representació paritària"
+      ]
+     }
+    ],
+    [
+     "=Assetjament sexual: comportament que, per motiu del sexe d'una persona, atempta contra la seva dignitat",
+     "No",
+     {
+      "t": "Això és per raó de sexe",
+      "alt": [
+       "Per raó de sexe",
+       "Assetjament per raó de sexe"
+      ]
+     }
+    ],
+    [
+     "=Treball domèstic i de cura: activitats remunerades d'atenció als membres de la família",
+     "No",
+     {
+      "t": "No són remunerades",
+      "alt": [
+       "No remunerades"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Això és la coeducació",
+    "Només val a les empreses"
+   ],
+   "ks": [
+    1,
+    1,
+    1,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "ordre": "Primer les correctes i després les trampes",
+   "cec": 1,
+   "abans": "Algunes definicions tenen una paraula canviada o són d'una altra paraula.",
+   "truc": [
+    "**Equitat i igualtat, sempre de trampa l'una de l'altra.** «Justa» és equitat; «possibilitats» és igualtat.",
+    "**El 50% és la meta, no l'obligació.** La llei diu «ha de tendir a»."
+   ],
+   "trampa": "(81/24) Van preguntar l'equitat. A l'examen la llei hi surt com a «15/2017», però és la 17/2015."
   },
   {
    "id": "4ass",
@@ -497,5 +1722,5 @@
    ]
   }
  ],
- "ucod": 8
+ "ucod": 23
 }

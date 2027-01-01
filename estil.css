@@ -197,3 +197,10 @@ a.estudi:hover{background:rgba(255,255,255,.15)}
 #control .tria{margin:12px 0}#control label{font-weight:600}#control select{flex:1;min-width:0;max-width:460px;min-height:46px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:inherit;font:inherit;padding:8px 10px}#ctM{width:100%;margin-top:12px}
 .ctq{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}.ctq div{border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center;line-height:1.2}.ctq b{display:block;font:700 27px/1.1 "Barlow Condensed",sans-serif}.ctq span{font-size:14px;color:var(--mute)}
 .asum+.ord,.ord:has(+.ord){margin-bottom:12px}
+/* Pestanya «Lleis» */
+.tllei{display:flex;align-items:center;gap:10px}.lleis .bloc h2{margin-bottom:0}
+.tllei .tn{flex:none}
+@media(max-width:480px){.tabs{gap:0}.tab{font-size:14px!important;padding:12px 2px!important}}
+.tllei .tn{color:var(--redd);font-size:30px}
+/* Textos llargs a l'esquerra: la definició ocupa més que la resposta i els buits no canvien de mida */
+@media(min-width:681px){.defs table{table-layout:fixed}.defs .c2 th:first-child{width:60%}.defs .c3 th:first-child{width:54%}.defs .c3 th:nth-child(2){width:15%}}

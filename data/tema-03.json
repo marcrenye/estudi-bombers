@@ -340,7 +340,8 @@
     "**Busca el gir.** Persona i feina, individual i col·lectiva: fan servir les paraules bones, però al revés.",
     "**Cap principi parla de diners.** Si surt «barat» o «costos», és trampa."
    ],
-   "trampa": "(81/24) Hi van posar «només quan es manifestin», «adaptar la persona al treball» i «prioritzar la protecció individual». La bona era «Evitar els riscos»."
+   "trampa": "(81/24) Hi van posar «només quan es manifestin», «adaptar la persona al treball» i «prioritzar la protecció individual». La bona era «Evitar els riscos».",
+   "defs": 1
   },
   {
    "id": "3art",
@@ -463,6 +464,344 @@
     "**1 dia de baixa.** Més d'1 dia, s'apunta.",
     "**Sempre respon l'empresari.** Encara que ho encarregui a un altre."
    ]
+  },
+  {
+   "id": "3obj",
+   "cod": 24,
+   "bloc": "Llei 31/1995: objecte i definicions",
+   "titol": "Objecte de la llei",
+   "p": "3",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=L'objecte és promoure ______ dels treballadors…",
+     "la seguretat i la salut"
+    ],
+    [
+     "=…per mitjà de l'aplicació de ______…",
+     "mesures"
+    ],
+    [
+     "=…i de les activitats necessàries per a ______ dels riscos derivats del treball",
+     {
+      "t": "la prevenció",
+      "alt": [
+       "prevenció"
+      ]
+     }
+    ],
+    [
+     "=Principis generals: l'eliminació o la ______ dels riscos",
+     "disminució"
+    ],
+    [
+     "=Principis generals: la informació i la ______",
+     "consulta"
+    ],
+    [
+     "=Principis generals: la participació ______",
+     "equilibrada"
+    ],
+    [
+     "=Les seves normes laborals són dret necessari mínim ______",
+     "indisponible"
+    ],
+    [
+     "=…i es poden millorar en els ______",
+     "convenis col·lectius"
+    ]
+   ],
+   "trampes": [
+    "la producció i els beneficis",
+    "sancions",
+    "la reparació",
+    "paritària",
+    "voluntària",
+    "disponible",
+    "contractes individuals"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**Seguretat i salut, sempre juntes.** Són les dues paraules que surten a tota la llei.",
+    "**ICPF: Informació, Consulta, Participació i Formació.** Els quatre drets del treballador: m'ho diuen, m'ho pregunten, hi prenc part i me n'ensenyen.",
+    "**Mínim, no màxim.** El conveni pot millorar la llei, però mai rebaixar-la: per això és «indisponible»."
+   ],
+   "trampa": "La participació és «equilibrada». «Paritària» és una paraula de la llei d'igualtat."
+  },
+  {
+   "id": "3dfn",
+   "cod": 25,
+   "bloc": "Llei 31/1995: objecte i definicions",
+   "titol": "Quina paraula és?",
+   "p": "4",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "Paraula"
+   ],
+   "files": [
+    [
+     "=Activitats o mesures adoptades o previstes en totes les fases d'activitat de l'empresa per evitar o disminuir els riscos derivats del treball",
+     "Prevenció"
+    ],
+    [
+     "=Possibilitat que un treballador pateixi un determinat dany derivat del treball",
+     "Risc laboral"
+    ],
+    [
+     "=Malalties, patologies o lesions sofertes amb motiu o ocasió del treball",
+     {
+      "t": "Danys derivats del treball",
+      "alt": [
+       "Dany derivat del treball"
+      ]
+     }
+    ],
+    [
+     "=El que sigui probable racionalment que es materialitzi en un futur immediat i pugui suposar un dany greu per a la salut",
+     {
+      "t": "Risc laboral greu i imminent",
+      "alt": [
+       "Risc greu i imminent"
+      ]
+     }
+    ],
+    [
+     "=Processos, activitats, equips o productes que, en absència de mesures preventives específiques, originen riscos",
+     "Potencialment perillosos"
+    ],
+    [
+     "=Qualsevol màquina, aparell, instrument o instal·lació que es fa servir per treballar",
+     "Equip de treball"
+    ],
+    [
+     "=Qualsevol característica que pugui tenir una influència significativa en la generació de riscos",
+     "Condició de treball"
+    ],
+    [
+     "=Qualsevol equip destinat a ser portat o subjectat pel treballador perquè el protegeixi d'un o de diversos riscos",
+     {
+      "t": "Equip de protecció individual (EPI)",
+      "alt": [
+       "Equip de protecció individual",
+       "EPI"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Accident de treball",
+    "Malaltia professional",
+    "Pla de prevenció",
+    "Vigilància de la salut"
+   ],
+   "cec": 1,
+   "truc": [
+    "**Risc, pot passar; dany, ja ha passat.** «Possibilitat» porta a risc; «sofertes» porta a dany.",
+    "**Greu, dany greu; imminent, futur immediat.** El nom ja porta la definició a dins.",
+    "**Equip de treball, l'agafes; EPI, te'l poses.**",
+    "**Condició, tot el que envolta la feina.** Locals, agents, procediments i organització."
+   ],
+   "trampa": "(81/25 i 81/24) El risc greu i imminent ha sortit dues vegades. Sempre és «probable», mai «segur»."
+  },
+  {
+   "id": "3cmp",
+   "cod": 26,
+   "bloc": "Llei 31/1995: objecte i definicions",
+   "titol": "Completa les definicions",
+   "p": "4",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Text de la llei",
+    "Hi falta"
+   ],
+   "files": [
+    [
+     "=Prevenció: activitats o mesures previstes en ______ de l'empresa",
+     "totes les fases d'activitat"
+    ],
+    [
+     "=Prevenció: amb la finalitat d'evitar o ______ els riscos",
+     "disminuir"
+    ],
+    [
+     "=Risc laboral: la ______ que un treballador pateixi un dany derivat del treball",
+     "possibilitat"
+    ],
+    [
+     "=Gravetat d'un risc: la probabilitat que es produeixi el dany i la seva ______",
+     "severitat"
+    ],
+    [
+     "=Danys derivats del treball: malalties, patologies o lesions sofertes amb motiu o ______ del treball",
+     "ocasió"
+    ],
+    [
+     "=Risc greu i imminent: el que sigui ______ racionalment que es materialitzi…",
+     "probable"
+    ],
+    [
+     "=Risc greu i imminent: …en un futur ______…",
+     "immediat"
+    ],
+    [
+     "=Potencialment perillosos: originen riscos en absència de ______",
+     {
+      "t": "mesures preventives específiques",
+      "alt": [
+       "mesures preventives"
+      ]
+     }
+    ],
+    [
+     "=Condició de treball: pot tenir una influència ______ en la generació de riscos",
+     "significativa"
+    ],
+    [
+     "=EPI: equip destinat a ser portat o ______ pel treballador",
+     "subjectat"
+    ]
+   ],
+   "trampes": [
+    "segur",
+    "mediat",
+    "certesa",
+    "freqüència",
+    "transferir",
+    "fabricat",
+    "la jornada laboral"
+   ],
+   "abans": "Omple el buit de cada frase amb les paraules exactes de la llei.",
+   "truc": [
+    "**Gravetat = probabilitat × severitat.** Si passarà i com de fort serà.",
+    "**Probable i immediat.** A l'examen canvien una sola paraula: «segur» per «probable» o «mediat» per «immediat».",
+    "**EPI: portat o subjectat.** La sabata la portes; l'arnès el subjectes."
+   ],
+   "trampa": "(81/25) Les quatre opcions eren la mateixa frase amb «probable» o «segur», i «immediat» o «mediat»."
+  },
+  {
+   "id": "3trm",
+   "cod": 27,
+   "bloc": "Llei 31/1995: objecte i definicions",
+   "titol": "Definició o trampa?",
+   "p": "4",
+   "tipus": "taula",
+   "llei": 1,
+   "cols": [
+    "Definició",
+    "És correcta?",
+    "Què hi falla"
+   ],
+   "files": [
+    [
+     "=Prevenció: activitats o mesures en totes les fases d'activitat de l'empresa per evitar o disminuir els riscos",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Danys derivats del treball: malalties, patologies o lesions sofertes amb motiu o ocasió del treball",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Equip de treball: qualsevol màquina, aparell, instrument o instal·lació que es fa servir per treballar",
+     "Sí",
+     "Res, és correcta"
+    ],
+    [
+     "=Risc greu i imminent: el que sigui segur que es materialitzi en un futur immediat i pugui suposar un dany greu",
+     "No",
+     {
+      "t": "És probable, no segur",
+      "alt": [
+       "Probable",
+       "Probable, no segur"
+      ]
+     }
+    ],
+    [
+     "=Risc greu i imminent: el que sigui probable que es materialitzi en un futur mediat i pugui suposar un dany greu",
+     "No",
+     {
+      "t": "És immediat, no mediat",
+      "alt": [
+       "Immediat",
+       "Immediat, no mediat"
+      ]
+     }
+    ],
+    [
+     "=Risc greu i imminent: el que pugui suposar un dany per a la salut en qualsevol grau",
+     "No",
+     {
+      "t": "El dany ha de ser greu",
+      "alt": [
+       "Dany greu"
+      ]
+     }
+    ],
+    [
+     "=Risc laboral: el dany que ja ha patit un treballador",
+     "No",
+     {
+      "t": "És la possibilitat de patir-lo",
+      "alt": [
+       "La possibilitat",
+       "És la possibilitat"
+      ]
+     }
+    ],
+    [
+     "=Equip de protecció individual: el que protegeix tots els treballadors d'una zona",
+     "No",
+     {
+      "t": "El porta cada treballador",
+      "alt": [
+       "El porta el treballador"
+      ]
+     }
+    ],
+    [
+     "=Condició de treball: qualsevol característica, encara que no influeixi en els riscos",
+     "No",
+     {
+      "t": "Ha d'influir en els riscos",
+      "alt": [
+       "Ha d'influir"
+      ]
+     }
+    ]
+   ],
+   "trampes": [
+    "Falta el permís de la Inspecció",
+    "Només val per als bombers"
+   ],
+   "ks": [
+    1,
+    1,
+    1,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "ordre": "Primer les correctes i després les trampes",
+   "cec": 1,
+   "abans": "Algunes definicions tenen una paraula canviada o són d'una altra paraula.",
+   "truc": [
+    "**Mira l'adjectiu.** La trampa gairebé sempre és una sola paraula: segur, mediat, qualsevol.",
+    "**Possibilitat o ja ha passat?** Si ja ha passat, és un dany i no un risc."
+   ],
+   "trampa": "(81/24 i 81/25) Les tres trampes de risc greu i imminent d'aquesta fitxa van sortir a l'examen."
   },
   {
    "id": "3for",
@@ -1483,5 +1822,5 @@
    ]
   }
  ],
- "ucod": 23
+ "ucod": 27
 }
